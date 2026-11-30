@@ -4,7 +4,7 @@
 
   var UI = {
     ko: {
-      home: '홈', brandSub: 'Lingua Arena', europe: '유럽 언어권', asia: '아시아 언어권',
+      home: '홈', guide: '문자·발음 가이드', guideSub: '알파벳, 소리, 읽는 법을 먼저 익혀 보세요', brandSub: 'Lingua Arena', europe: '유럽 언어권', asia: '아시아 언어권',
       liveLabel: 'A1 공개 유닛', levelsLabel: '레벨', soon: '준비 중', open: '열기',
       unit: '유닛', start: '시작하기', cats: '6개 영역', noData: '이 유닛의 데이터를 찾을 수 없습니다.',
       back: '← 돌아가기', hide: '뜻 가리기', show: '뜻 보이기', example: '예문', explain: '설명',
@@ -20,7 +20,7 @@
       langHeroSub: 'A1~C2 단계마다 어휘·문법·듣기·읽기·말하기·쓰기 6개 영역을 공부합니다.', unitsReady: '공개된 유닛', planned: '예정',
     },
     en: {
-      home: 'Home', brandSub: 'Lingua Arena', europe: 'European languages', asia: 'Asian languages',
+      home: 'Home', guide: 'Writing & pronunciation guide', guideSub: 'Learn the letters, sounds and how to read first', brandSub: 'Lingua Arena', europe: 'European languages', asia: 'Asian languages',
       liveLabel: 'A1 units live', levelsLabel: 'Levels', soon: 'Coming soon', open: 'Open',
       unit: 'Unit', start: 'Start', cats: '6 skills', noData: 'Could not find data for this unit.',
       back: '← Back', hide: 'Hide meanings', show: 'Show meanings', example: 'Example', explain: 'Explanation',

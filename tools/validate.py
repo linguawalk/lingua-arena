@@ -175,6 +175,30 @@ def main():
             err(rel, 'duplicate ids inside file')
         by_unit.setdefault((m.get('level'), m.get('unit')), {})[lang] = (rel, signature({**d, 'lang': lang}))
 
+
+    # writing-system guides
+    for gf in sorted(glob.glob(os.path.join(ROOT, 'data', '*', 'guide.json'))):
+        rel = os.path.relpath(gf, ROOT)
+        try:
+            g = json.load(open(gf, encoding='utf-8'))
+        except Exception as e:  # noqa
+            err(rel, f'invalid JSON: {e}')
+            continue
+        for k in ('lang', 'title', 'intro', 'sections'):
+            if k not in g:
+                err(rel, f'missing {k}')
+        for s in g.get('sections', []):
+            for b in s.get('blocks', []):
+                if b.get('t') == 'quiz':
+                    for i, q in enumerate(b['items']):
+                        if not (0 <= q['answer'] < len(q['options'])):
+                            err(rel, f'quiz {i} answer out of range')
+                if b.get('t') == 'table':
+                    n = len(b['head'])
+                    for r in b['rows']:
+                        if len(r) != n:
+                            err(rel, f'table row length {len(r)} != {n}: {r[0]}')
+
     # parallel check
     for key, langs in by_unit.items():
         if len(langs) < 2:

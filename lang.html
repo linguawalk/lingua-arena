@@ -18,6 +18,7 @@
   var L = window.LA;
   var app = document.getElementById('app');
   var code = L.qs().l || 'en';
+  var HAS_GUIDE = ['en'];
 
   function render(c) {
     var lang = c.languages.filter(function (x) { return x.code === code; })[0];
@@ -27,7 +28,8 @@
     var html = L.header(crumbs) + '<main><div class="wrap">' +
       '<section class="hero"><span class="eyebrow">' + L.esc(L.pick(c.families[lang.family])) + '</span>' +
       '<h1 lang="' + lang.code + '">' + L.esc(lang.native) + ' <span style="color:var(--ink-dim);font-size:.55em">' + L.esc(lang.name) + '</span></h1>' +
-      '<p class="sub">' + L.esc(L.t('langHeroSub')) + '</p></section><section class="block">';
+      '<p class="sub">' + L.esc(L.t('langHeroSub')) + '</p></section>' +
+      (HAS_GUIDE.indexOf(lang.code) >= 0 ? '<section class="block"><a class="card" href="guide.html?l=' + lang.code + '"><span class="native" style="font-size:20px">📖 ' + L.esc(L.t('guide')) + '</span><span class="en">' + L.esc(L.t('guideSub')) + '</span></a></section>' : '') + '<section class="block">';
 
     c.levels.forEach(function (lv, idx) {
       var list = c[lv.id + '_units'] || [];
