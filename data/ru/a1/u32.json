@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "ru_a1_u32",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a1",
+  "unit": 32,
+  "concept": "A1.U32",
+  "status": "live",
+  "title": {
+   "target": "Что вы делаете сейчас?",
+   "ko": "지금 하는 일",
+   "en": "What are you doing now?"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "сейчас",
+   "pos": "adv",
+   "read": "seychas",
+   "ko": "지금",
+   "en": "now",
+   "ex": {
+    "t": "Сейчас я изучаю русский.",
+    "read": "Seychas ya izuchayu russkiy.",
+    "ko": "저는 지금 공부해요.",
+    "en": "I am studying now."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "читать",
+   "pos": "verb",
+   "read": "chitat",
+   "ko": "읽다",
+   "en": "read",
+   "ex": {
+    "t": "Он читает книгу.",
+    "read": "On chitayet knigu.",
+    "ko": "그는 책을 읽고 있어요.",
+    "en": "He is reading a book."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "писать",
+   "pos": "verb",
+   "read": "pisat",
+   "ko": "쓰다",
+   "en": "write",
+   "ex": {
+    "t": "Я пишу письмо.",
+    "read": "Ya pishu pismo.",
+    "ko": "저는 편지를 쓰고 있어요.",
+    "en": "I am writing a letter."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "слушать",
+   "pos": "verb",
+   "read": "slushat",
+   "ko": "듣다",
+   "en": "listen",
+   "ex": {
+    "t": "Она слушает музыку.",
+    "read": "Ona slushayet muzyku.",
+    "ko": "그녀는 음악을 듣고 있어요.",
+    "en": "She is listening to music."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "смотреть",
+   "pos": "verb",
+   "read": "smotret",
+   "ko": "보다",
+   "en": "watch",
+   "ex": {
+    "t": "Мы смотрим телевизор.",
+    "read": "My smotrim televizor.",
+    "ko": "우리는 텔레비전을 보고 있어요.",
+    "en": "We are watching TV."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "есть",
+   "pos": "verb",
+   "read": "yest",
+   "ko": "먹다",
+   "en": "eat",
+   "ex": {
+    "t": "Они обедают.",
+    "read": "Oni obedayut.",
+    "ko": "그들은 점심을 먹고 있어요.",
+    "en": "They are eating lunch."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "пить",
+   "pos": "verb",
+   "read": "pit",
+   "ko": "마시다",
+   "en": "drink",
+   "ex": {
+    "t": "Я пью воду.",
+    "read": "Ya pyu vodu.",
+    "ko": "저는 물을 마시고 있어요.",
+    "en": "I am drinking water."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "изучать",
+   "pos": "verb",
+   "read": "izuchat",
+   "ko": "공부하다",
+   "en": "study",
+   "ex": {
+    "t": "Я изучаю английский.",
+    "read": "Ya izuchayu angliyskiy.",
+    "ko": "저는 영어를 공부하고 있어요.",
+    "en": "I am studying English."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ждать",
+   "pos": "verb",
+   "read": "zhdat",
+   "ko": "기다리다",
+   "en": "wait",
+   "ex": {
+    "t": "Я жду автобус.",
+    "read": "Ya zhdu avtobus.",
+    "ko": "저는 버스를 기다리고 있어요.",
+    "en": "I am waiting for the bus."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "прямо сейчас",
+   "pos": "adv",
+   "read": "pryamo seychas",
+   "ko": "지금 막",
+   "en": "right now",
+   "ex": {
+    "t": "Прямо сейчас я занят.",
+    "read": "Pryamo seychas ya zanyat.",
+    "ko": "저는 지금 바빠요.",
+    "en": "I'm busy right now."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "현재형으로 '지금 ~하고 있다' 표현: Что вы делаете? · сейчас",
+   "en": "The present tense for 'now': Что вы делаете? · сейчас"
+  },
+  "explain": {
+   "ko": "러시아어에는 '~하고 있다'를 나타내는 진행형이 없습니다. 같은 현재형이 '한다'와 '하고 있다'를 모두 나타냅니다. 지금 하는 일은 'Что вы делаете (сейчас)?'로 묻고 'Я читаю.', 'Он слушает музыку.'로 답합니다. '~을 기다리다'는 'ждать + 대격'(Я жду автобус)이고, 부정은 'не'입니다.",
+   "en": "Russian has no continuous tense: the same present form means 'I read' and 'I am reading'. Ask 'Что вы делаете (сейчас)?' and answer 'Я читаю.', 'Он слушает музыку.' 'To wait for' is 'ждать + accusative' (Я жду автобус); negate with 'не'."
+  },
+  "table": {
+   "head": [
+    "주어 / Лицо",
+    "слушать",
+    "читать"
+   ],
+   "rows": [
+    [
+     "я",
+     "слушаю",
+     "читаю"
+    ],
+    [
+     "ты",
+     "слушаешь",
+     "читаешь"
+    ],
+    [
+     "он / она",
+     "слушает",
+     "читает"
+    ],
+    [
+     "мы · вы · они",
+     "слушаем · слушаете · слушают",
+     "читаем · читаете · читают"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "현재형 하나로 '하다'와 '하고 있다'를 모두 나타냅니다.",
+    "en": "One present form means both 'do' and 'be doing'."
+   },
+   {
+    "ko": "지금을 강조하려면 сейчас를 넣습니다.",
+    "en": "Add сейчас to stress 'now'."
+   },
+   {
+    "ko": "부정은 동사 앞에 не: Я не читаю.",
+    "en": "Negate with не before the verb: Я не читаю."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Сейчас я изучаю английский.",
+    "read": "Seychas ya izuchayu angliyskiy.",
+    "ko": "저는 지금 공부하고 있어요.",
+    "en": "I am studying now."
+   },
+   {
+    "t": "Он читает книгу.",
+    "read": "On chitayet knigu.",
+    "ko": "그는 책을 읽고 있어요.",
+    "en": "He is reading a book."
+   },
+   {
+    "t": "Они обедают.",
+    "read": "Oni obedayut.",
+    "ko": "그들은 점심을 먹고 있어요.",
+    "en": "They are eating lunch."
+   },
+   {
+    "t": "Что вы делаете?",
+    "read": "Chto vy delayete?",
+    "ko": "당신은 무엇을 하고 있어요?",
+    "en": "What are you doing?"
+   },
+   {
+    "t": "Я жду автобус.",
+    "read": "Ya zhdu avtobus.",
+    "ko": "저는 버스를 기다리고 있어요.",
+    "en": "I am waiting for the bus."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Я ___ английский сейчас.",
+    "options": [
+     "изучаю",
+     "изучает",
+     "изучаешь"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Он ___ книгу.",
+    "options": [
+     "читает",
+     "читаю",
+     "читаешь"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Они ___ обед.",
+    "options": [
+     "едят",
+     "ест",
+     "ем"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Она ___ музыку.",
+    "options": [
+     "слушает",
+     "слушаю",
+     "слушаешь"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы делаете?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무엇을 하고 있어요?",
+     "en": "(Question) What are you doing?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я учусь.",
+       "Мне десять лет.",
+       "Это книга."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы сейчас учитесь?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 당신은 공부하고 있어요?",
+     "en": "(Question) Are you studying?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, учусь.",
+       "Это ручка.",
+       "В девять часов."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что ты делаешь?"
+      },
+      {
+       "s": "B",
+       "t": "Я изучаю английский. А ты?"
+      },
+      {
+       "s": "A",
+       "t": "Я слушаю музыку."
+      },
+      {
+       "s": "B",
+       "t": "Какую музыку?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 무엇을 하고 있어요?\nB: 저는 영어를 공부하고 있어요. 당신은요?\nA: 저는 음악을 듣고 있어요.\nB: 어떤 음악이에요?",
+     "en": "A: What are you doing?\nB: I'm studying English. And you?\nA: I'm listening to music.\nB: What music?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делает А?",
+      "options": [
+       "Слушает музыку",
+       "Изучает английский",
+       "Читает книгу"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Сейчас воскресенье, день. Папа читает газету. Мама готовит. Я смотрю телевизор."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지금은 일요일 오후예요. 아빠는 신문을 읽고 있어요. 엄마는 요리하고 있어요. 저는 텔레비전을 보고 있어요.",
+     "en": "It is Sunday afternoon. Dad is reading the newspaper. Mum is cooking. I am watching TV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делает мама?",
+      "options": [
+       "Готовит",
+       "Читает",
+       "Смотрит телевизор"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы сейчас делаете?"
+      },
+      {
+       "s": "B",
+       "t": "Я жду автобус."
+      },
+      {
+       "s": "A",
+       "t": "Куда вы едете?"
+      },
+      {
+       "s": "B",
+       "t": "В мэрию."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 지금 무엇을 하고 있어요?\n손님: 저는 버스를 기다리고 있어요.\n직원: 어디에 가요?\n손님: 시청에 가요.",
+     "en": "Clerk: What are you doing now?\nGuest: I'm waiting for the bus.\nClerk: Where are you going?\nGuest: I'm going to the city hall."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Гость ждёт ______",
+      "answers": [
+       "автобус"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Едет в ______",
+      "answers": [
+       "мэрию"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Я ___ сейчас.\n2) Он ___ книгу.\n3) Они ___ обед.",
+    "trans": {
+     "ko": "1) 저는 지금 공부하고 있어요. 2) 그는 책을 읽고 있어요. 3) 그들은 점심을 먹고 있어요.",
+     "en": "1) I am studying now. 2) He is reading a book. 3) They are eating lunch."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Я ___ сейчас.",
+      "options": [
+       "изучаю",
+       "изучает",
+       "изучаешь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Он ___ книгу.",
+      "options": [
+       "читает",
+       "читаю",
+       "читаешь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Они ___ обед.",
+      "options": [
+       "едят",
+       "ест",
+       "ем"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Сейчас воскресенье, день. Папа (1) газету. Мама (2). Я (3) телевизор.",
+    "trans": {
+     "ko": "지금은 일요일 오후예요. 아빠는 신문을 읽고 있어요. 엄마는 요리하고 있어요. 저는 텔레비전을 보고 있어요.",
+     "en": "It is Sunday afternoon. Dad is reading the newspaper. Mum is cooking. I am watching TV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "читает",
+       "читаю",
+       "читаешь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "готовит",
+       "готовлю",
+       "готовишь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "смотрю",
+       "смотрит",
+       "смотришь"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "СООБЩЕНИЯ\n— Что ты делаешь? — Делаю уроки.\n— Смотрю фильм.",
+    "trans": {
+     "ko": "문자 메시지\n지금 뭐 해? - 숙제하고 있어.\n나는 영화 보고 있어.",
+     "en": "TEXT MESSAGE\nWhat are you doing? - I'm doing my homework.\nI'm watching a film."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делает первый человек?",
+      "options": [
+       "Делает уроки",
+       "Смотрит фильм",
+       "Читает"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что делает второй человек?",
+      "options": [
+       "Делает уроки",
+       "Смотрит фильм",
+       "Читает"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Ханна сейчас в кафе. Она пьёт кофе. Она не читает книгу.",
+    "trans": {
+     "ko": "해나는 지금 카페에 있어요. 그녀는 커피를 마시고 있어요. 그녀는 책을 읽고 있지 않아요.",
+     "en": "Hana is in a cafe now. She is drinking coffee. She isn't reading a book."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Ханна в кафе.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Ханна читает книгу.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Ханна любит чай.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что вы делаете?",
+    "read": "Chto vy delayete?",
+    "ko": "무엇을 하고 있어요?",
+    "en": "What are you doing?",
+    "situation": {
+     "ko": "지금 하는 일을 물을 때",
+     "en": "Asking what someone is doing"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Я учусь.",
+    "read": "Ya uchus.",
+    "ko": "저는 공부하고 있어요.",
+    "en": "I'm studying.",
+    "situation": {
+     "ko": "내가 하는 일을 말할 때",
+     "en": "Saying what you are doing"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Он смотрит телевизор.",
+    "read": "On smotrit televizor.",
+    "ko": "그는 텔레비전을 보고 있어요.",
+    "en": "He's watching TV.",
+    "situation": {
+     "ko": "다른 사람이 하는 일",
+     "en": "What someone else is doing"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Она слушает музыку.",
+    "read": "Ona slushayet muzyku.",
+    "ko": "그녀는 음악을 듣고 있어요.",
+    "en": "She's listening to music.",
+    "situation": {
+     "ko": "다른 사람이 하는 일",
+     "en": "What someone else is doing"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Мы обедаем.",
+    "read": "My obedayem.",
+    "ko": "우리는 점심을 먹고 있어요.",
+    "en": "We're having lunch.",
+    "situation": {
+     "ko": "함께 하는 일",
+     "en": "What we are doing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Сейчас я занят.",
+    "read": "Seychas ya zanyat.",
+    "ko": "저는 지금 바빠요.",
+    "en": "I'm busy right now.",
+    "situation": {
+     "ko": "지금 상태를 말할 때",
+     "en": "Saying how you are now"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Вы сейчас учитесь?",
+    "read": "Vy seychas uchites?",
+    "ko": "당신은 지금 공부해요?",
+    "en": "Are you studying now?",
+    "situation": {
+     "ko": "확인할 때",
+     "en": "Checking"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Нет, я не учусь.",
+    "read": "Net, ya ne uchus.",
+    "ko": "아니요, 저는 공부하지 않아요.",
+    "en": "No, I'm not studying.",
+    "situation": {
+     "ko": "아니라고 말할 때",
+     "en": "Saying no"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Сейчас я ~.",
+    "read": "Seychas ya ~.",
+    "ko": "저는 지금 ~하고 있어요.",
+    "en": "I am ~ing now."
+   },
+   {
+    "id": "w2",
+    "t": "Он / Она ~.",
+    "read": "On / Ona ~.",
+    "ko": "그는 ~하고 있어요.",
+    "en": "He is ~ing."
+   },
+   {
+    "id": "w3",
+    "t": "Вы ~?",
+    "read": "Vy ~?",
+    "ko": "당신은 ~하고 있어요?",
+    "en": "Are you ~ing?"
+   },
+   {
+    "id": "w4",
+    "t": "Я не ~.",
+    "read": "Ya ne ~.",
+    "ko": "저는 ~하고 있지 않아요.",
+    "en": "I am not ~ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "지금 하고 있는 일을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about what you are doing now."
+   },
+   "must_include": [
+    {
+     "label": "Я ~ (현재형)",
+     "match": [
+      "я "
+     ]
+    },
+    {
+     "label": "Мой друг ~",
+     "match": [
+      "мой друг"
+     ]
+    },
+    {
+     "label": "сейчас",
+     "match": [
+      "сейчас"
+     ]
+    }
+   ],
+   "model": "Сейчас я изучаю русский. Я пью воду. Мой друг слушает музыку.",
+   "model_trans": {
+    "ko": "저는 지금 영어를 공부하고 있어요. 저는 물을 마시고 있어요. 제 친구는 음악을 듣고 있어요.",
+    "en": "I am studying English now. I am drinking water. My friend is listening to music."
+   }
+  }
+ }
+}
