@@ -40,6 +40,11 @@
         return '<div class="box"><div class="row">' + tg(p.a) + sp(p.a) + '<span class="dim">vs</span>' + tg(p.b) + sp(p.b) + '</div><div class="dim">' + esc(L.pick(p.note)) + '</div></div>';
       }).join('') + '</div>';
     },
+    compose: function (b) {
+      return '<div class="vgrid">' + b.items.map(function (i) {
+        return '<div class="box"><div class="row"><span class="read" style="font-size:16px">' + i.parts.map(esc).join(' + ') + '</span><span class="dim">=</span>' + tg(i.ch, 'tgt big') + '<span class="spacer"></span>' + sp(i.say) + '</div><div class="dim">' + esc(L.pick(i.note)) + '</div></div>';
+      }).join('') + '</div>';
+    },
     quiz: function (b) {
       return '<div class="box">' + b.items.map(function (q, i) {
         var key = 'q' + (i + 1); reg[key] = q;

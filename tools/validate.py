@@ -193,6 +193,8 @@ def main():
                     for i, q in enumerate(b['items']):
                         if not (0 <= q['answer'] < len(q['options'])):
                             err(rel, f'quiz {i} answer out of range')
+                if b.get('t') == 'table' and b.get('say_col', 0) < 0 and 'say_words' in b and len(b['say_words']) != len(b['rows']):
+                    err(rel, 'say_words length != rows')
                 if b.get('t') == 'table':
                     n = len(b['head'])
                     for r in b['rows']:
