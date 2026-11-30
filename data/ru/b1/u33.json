@@ -1,0 +1,843 @@
+{
+ "meta": {
+  "id": "ru_b1_u33",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 33,
+  "concept": "B1.U33",
+  "status": "live",
+  "title": {
+   "target": "Собеседование и резюме",
+   "ko": "취업 면접과 이력서",
+   "en": "Job interviews and CVs"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "резюме",
+   "pos": "noun",
+   "read": "rezyume",
+   "ko": "이력서",
+   "en": "CV",
+   "ex": {
+    "t": "Отправьте резюме на почту.",
+    "read": "Otpravte rezyume na pochtu.",
+    "ko": "이력서를 이메일로 보내 주세요.",
+    "en": "Please email me your CV."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "опыт",
+   "pos": "noun",
+   "read": "opyt",
+   "ko": "경험",
+   "en": "experience",
+   "ex": {
+    "t": "У меня три года опыта.",
+    "read": "U menya tri goda opyta.",
+    "ko": "저는 판매 분야에서 3년의 경험이 있어요.",
+    "en": "I have three years of experience in sales."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "квалификация",
+   "pos": "noun",
+   "read": "kvalifikatsiya",
+   "ko": "자격",
+   "en": "qualification",
+   "ex": {
+    "t": "У меня подходящая квалификация.",
+    "read": "U menya podkhodyashchaya kvalifikatsiya.",
+    "ko": "저는 경영학 학위가 있어요.",
+    "en": "I have a degree in business."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "подать заявку",
+   "pos": "verb",
+   "read": "podat zayavku",
+   "ko": "지원하다",
+   "en": "apply",
+   "ex": {
+    "t": "Я подал заявку на должность.",
+    "read": "Ya podal zayavku na dolzhnost.",
+    "ko": "저는 마케팅 직책에 지원했어요.",
+    "en": "I applied for the marketing position."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "сильная сторона",
+   "pos": "noun",
+   "read": "silnaya storona",
+   "ko": "강점",
+   "en": "strength",
+   "ex": {
+    "t": "Моя сильная сторона — командная работа.",
+    "read": "Moya silnaya storona — komandnaya rabota.",
+    "ko": "제 강점은 팀워크예요.",
+    "en": "My strength is teamwork."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "слабая сторона",
+   "pos": "noun",
+   "read": "slabaya storona",
+   "ko": "약점",
+   "en": "weakness",
+   "ex": {
+    "t": "Моя слабая сторона — перфекционизм.",
+    "read": "Moya slabaya storona — perfektsionizm.",
+    "ko": "제 약점은 가끔 너무 완벽을 추구한다는 거예요.",
+    "en": "My weakness is that I sometimes aim for perfection."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "обязанность",
+   "pos": "noun",
+   "read": "obyazannost",
+   "ko": "책임",
+   "en": "responsibility",
+   "ex": {
+    "t": "В мои обязанности входило обучение.",
+    "read": "V moi obyazannosti vkhodilo obucheniye.",
+    "ko": "저는 신입 사원을 교육할 책임이 있었어요.",
+    "en": "I was responsible for training new staff."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "навык",
+   "pos": "noun",
+   "read": "navyk",
+   "ko": "기술",
+   "en": "skill",
+   "ex": {
+    "t": "У меня отличные навыки работы с компьютером.",
+    "read": "U menya otlichnyye navyki raboty s kompyuterom.",
+    "ko": "저는 컴퓨터 기술이 뛰어나요.",
+    "en": "I have excellent computer skills."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "зарплата",
+   "pos": "noun",
+   "read": "zarplata",
+   "ko": "급여",
+   "en": "salary",
+   "ex": {
+    "t": "Как определяется годовая зарплата?",
+    "read": "Kak opredelyayetsya godovaya zarplata?",
+    "ko": "급여는 경력에 따라 달라요.",
+    "en": "The salary depends on experience."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "командная работа",
+   "pos": "noun",
+   "read": "komandnaya rabota",
+   "ko": "팀워크",
+   "en": "teamwork",
+   "ex": {
+    "t": "Я люблю командную работу.",
+    "read": "Ya lyublyu komandnuyu rabotu.",
+    "ko": "이 일은 팀워크가 중요해요.",
+    "en": "Teamwork is important in this job."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "опыт: работаю уже · работал · я бы хотел · я подал заявку на",
+   "en": "experience: работаю уже · работал · я бы хотел · я подал заявку на"
+  },
+  "explain": {
+   "ko": "지금까지 이어지는 경력은 현재형에 'уже / с'를 붙여 말합니다: Я работаю в продажах уже три года. 끝난 일은 과거형으로 말합니다: В мои обязанности входило обучение новых сотрудников. 동기는 'Я бы хотел(а) + 원형', 'Меня интересует + 주격'으로 말합니다. 지원은 'подать заявку на + 대격'입니다: Я подал заявку на должность маркетолога. 강점은 'Моя сильная сторона — …', 'Я хорошо умею + 원형'으로 나타냅니다.",
+   "en": "Experience that continues up to now uses the present with 'уже / с': Я работаю в продажах уже три года. Finished jobs use the past: В мои обязанности входило обучение новых сотрудников. Motivation is 'Я бы хотел(а) + infinitive' or 'Меня интересует + nominative'. Applying is 'подать заявку на + accusative': Я подал заявку на должность маркетолога. Strengths: 'Моя сильная сторона — …', 'Я хорошо умею + infinitive'."
+  },
+  "table": {
+   "head": [
+    "구조 / Структура",
+    "표현 / Выражения",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "경력 / Опыт",
+     "работаю уже · с + 생격",
+     "Я работаю в продажах уже три года."
+    ],
+    [
+     "지원 / Заявка",
+     "подать заявку на + 대격",
+     "Я подал заявку на должность маркетолога."
+    ],
+    [
+     "강점 / Сильная сторона",
+     "Моя сильная сторона — …",
+     "Моя сильная сторона — командная работа."
+    ],
+    [
+     "담당 / Обязанности",
+     "в мои обязанности входило …",
+     "В мои обязанности входило обучение новых сотрудников."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "현재까지의 경력은 현재형 + 'уже'로 씁니다(완료 과거형이 아님).",
+    "en": "Ongoing experience uses the present + 'уже', not the past."
+   },
+   {
+    "ko": "'интересует'는 관심 대상을 주어로 둡니다(Меня интересует эта должность).",
+    "en": "'интересует' takes the thing of interest as subject (Меня интересует эта должность)."
+   },
+   {
+    "ko": "'входить в обязанности'는 '담당이었다'라는 뜻입니다.",
+    "en": "'входить в обязанности' means 'to be part of one's duties'."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Я работаю в продажах уже три года.",
+    "read": "Ya rabotayu v prodazhakh uzhe tri goda.",
+    "ko": "저는 판매 분야에서 3년의 경험이 있어요.",
+    "en": "I have three years of experience in sales."
+   },
+   {
+    "t": "Я подал заявку на должность маркетолога.",
+    "read": "Ya podal zayavku na dolzhnost marketologa.",
+    "ko": "저는 마케팅 직책에 지원했어요.",
+    "en": "I applied for the marketing position."
+   },
+   {
+    "t": "Моя сильная сторона — командная работа.",
+    "read": "Moya silnaya storona — komandnaya rabota.",
+    "ko": "제 강점은 팀워크예요.",
+    "en": "My strength is teamwork."
+   },
+   {
+    "t": "В мои обязанности входило обучение новых сотрудников.",
+    "read": "V moi obyazannosti vkhodilo obucheniye novykh sotrudnikov.",
+    "ko": "저는 신입 사원을 교육할 책임이 있었어요.",
+    "en": "I was responsible for training new staff."
+   },
+   {
+    "t": "Меня интересует эта должность.",
+    "read": "Menya interesuyet eta dolzhnost.",
+    "ko": "급여는 경력에 따라 달라요.",
+    "en": "The salary depends on experience."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Я работаю в продажах ___ три года.",
+    "options": [
+     "уже",
+     "ещё",
+     "вот"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Я подал заявку ___ должность маркетолога.",
+    "options": [
+     "на",
+     "в",
+     "за"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Моя ___ сторона — командная работа.",
+    "options": [
+     "сильная",
+     "сильный",
+     "силой"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "В мои обязанности ___ обучение новых сотрудников.",
+    "options": [
+     "входило",
+     "входит бы",
+     "входя"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Расскажите немного о себе."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 자기소개를 해 주세요.",
+     "en": "(Question) Could you tell me about yourself?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я работаю в продажах три года.",
+       "Я работал в продажах завтра.",
+       "Это продажи."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Почему вы подали заявку на эту должность?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 이 직책에 지원하셨어요?",
+     "en": "(Question) Why did you apply for this position?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я хотел бы узнать что-то новое.",
+       "Я подал вчера.",
+       "Это заявка."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Расскажите о своём опыте."
+      },
+      {
+       "s": "B",
+       "t": "Я работаю в продажах три года, а в мои обязанности входило также обучение новых сотрудников."
+      },
+      {
+       "s": "A",
+       "t": "Какие у вас сильные стороны?"
+      },
+      {
+       "s": "B",
+       "t": "Моя сильная сторона — командная работа. Мне нравится работать с людьми."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 경력에 대해 말씀해 주세요.\nB: 저는 판매 분야에서 3년 일했고 신입 사원을 교육할 책임도 있었어요.\nA: 강점은 무엇인가요?\nB: 제 강점은 팀워크예요. 다른 사람들과 함께 일하는 것을 좋아해요.",
+     "en": "A: Tell me about your experience.\nB: I've worked in sales for three years, and I was also responsible for training new staff.\nA: What are your strengths?\nB: My strength is teamwork. I enjoy working with other people."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какая сильная сторона у женщины?",
+      "options": [
+       "Командная работа",
+       "Знание языков",
+       "Скорость"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Здравствуйте. Меня зовут Ева Ли. Я работаю в продажах уже три года. Теперь я хотела бы новых задач, поэтому подала заявку на должность в отделе маркетинга. Я говорю по-английски и по-французски и отлично владею компьютером."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요. 저는 에바 리입니다. 저는 판매 분야에서 3년 일했습니다. 지금은 새로운 도전을 하고 싶어서 마케팅 직책에 지원했습니다. 저는 영어와 프랑스어를 할 수 있고 컴퓨터 기술도 뛰어납니다.",
+     "en": "Hello. My name is Eva Lee. I've worked in sales for three years. Now I'd like a new challenge, so I've applied for the marketing position. I can speak English and French, and I have excellent computer skills."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "На какую должность подала заявку Ева?",
+      "options": [
+       "В отдел маркетинга",
+       "В отдел продаж",
+       "В бухгалтерию"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Кем вы видите себя через пять лет?"
+      },
+      {
+       "s": "B",
+       "t": "Я хотел бы стать руководителем группы."
+      },
+      {
+       "s": "A",
+       "t": "Есть ли у вас вопросы о зарплате?"
+      },
+      {
+       "s": "B",
+       "t": "Да, как определяется годовая зарплата?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "면접관: 5년 후에는 어떤 모습일 것 같아요?\n지원자: 팀장이 되어 있고 싶어요.\n면접관: 급여에 대해 질문이 있으신가요?\n지원자: 네, 연봉은 어떻게 결정되나요?",
+     "en": "Interviewer: Where do you see yourself in five years?\nCandidate: I'd like to be a team leader.\nInterviewer: Do you have any questions about the salary?\nCandidate: Yes, how is the annual salary decided?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Кандидат хочет стать ______ группы",
+      "answers": [
+       "руководителем"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Кандидат спрашивает о ______",
+      "answers": [
+       "зарплате"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) У меня три года ___ в продажах.\n2) Я подал заявку ___ должность маркетолога.\n3) Моя сильная ___ — командная работа.",
+    "trans": {
+     "ko": "1) 저는 판매 분야에서 3년의 경험이 있어요. 2) 저는 마케팅 직책에 지원했어요. 3) 제 강점은 팀워크예요.",
+     "en": "1) I have three years of experience in sales. 2) I applied for the marketing position. 3) My strength is teamwork."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "У меня три года ___ в продажах.",
+      "options": [
+       "опыта",
+       "опыт",
+       "опыту"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Я подал заявку ___ должность маркетолога.",
+      "options": [
+       "на",
+       "в",
+       "за"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Моя сильная ___ — командная работа.",
+      "options": [
+       "сторона",
+       "стороны",
+       "стороне"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Здравствуйте. Меня зовут Ева Ли. Я (1) в продажах уже три года. Теперь я хотела бы новых задач, поэтому подала заявку (2) должность в отделе маркетинга. Я говорю по-английски и по-французски и отлично владею (3) компьютером.",
+    "trans": {
+     "ko": "안녕하세요. 저는 에바 리입니다. 저는 판매 분야에서 3년 일했습니다. 지금은 새로운 도전을 하고 싶어서 마케팅 직책에 지원했습니다. 저는 영어와 프랑스어를 할 수 있고 컴퓨터 기술도 뛰어납니다.",
+     "en": "Hello. My name is Eva Lee. I've worked in sales for three years. Now I'd like a new challenge, so I've applied for the marketing position. I can speak English and French, and I have excellent computer skills."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "работаю",
+       "работал",
+       "работать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "на",
+       "в",
+       "по"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "навыками",
+       "навыки",
+       "навык"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОБЪЯВЛЕНИЕ О РАБОТЕ\nТребуется помощник по маркетингу\nТребования: высшее образование в области бизнеса и не менее двух лет опыта\nПреимущество: иностранные языки\nОтправляйте резюме на hr@company.com. Срок подачи: 30 июня",
+    "trans": {
+     "ko": "구인 광고\n마케팅 담당자 모집\n자격: 경영 관련 학위, 2년 이상의 경험\n우대: 외국어 능력\n지원: 이력서를 hr@company.com으로 보내 주세요. 마감: 6월 30일",
+     "en": "JOB AD\nMarketing assistant wanted\nRequirements: a degree in business and at least two years of experience\nAdvantage: foreign languages\nApply: send your CV to hr@company.com. Deadline: 30 June"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что требуется для этой работы?",
+      "options": [
+       "Высшее образование и два года опыта",
+       "Знание языков",
+       "Только резюме"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Каков срок подачи?",
+      "options": [
+       "30 июня",
+       "1 июля",
+       "15 июня"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Том вчера проходил собеседование. Он уверенно отвечал на вопросы, и интервьюера впечатлил его опыт. Результат будет на следующей неделе.",
+    "trans": {
+     "ko": "톰은 어제 면접을 봤어요. 그는 질문에 자신 있게 대답했고 면접관은 그의 경험에 감명을 받았어요. 결과는 다음 주에 나올 거예요.",
+     "en": "Tom had an interview yesterday. He answered the questions confidently and the interviewer was impressed by his experience. The result will come next week."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Том вчера проходил собеседование.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Интервьюер остался разочарован.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Том хочет работать за границей.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Расскажите немного о себе.",
+    "read": "Rasskazhite nemnogo o sebe.",
+    "ko": "자기소개를 해 주세요.",
+    "en": "Could you tell me about yourself?",
+    "situation": {
+     "ko": "면접의 첫 질문",
+     "en": "A typical first question"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Я работаю в продажах три года.",
+    "read": "Ya rabotayu v prodazhakh tri goda.",
+    "ko": "저는 판매 분야에서 3년 일했어요.",
+    "en": "I've worked in sales for three years.",
+    "situation": {
+     "ko": "경력을 말할 때",
+     "en": "Describing experience"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Я хотел бы узнать что-то новое.",
+    "read": "Ya khotel by uznat chto-to novoye.",
+    "ko": "왜 이 직책에 지원하셨어요?",
+    "en": "Why did you apply for this position?",
+    "situation": {
+     "ko": "지원 동기를 물을 때",
+     "en": "Asking about motivation"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Я подал заявку на эту должность.",
+    "read": "Ya podal zayavku na etu dolzhnost.",
+    "ko": "새로운 것을 배우고 싶어서요.",
+    "en": "I'd like to learn something new.",
+    "situation": {
+     "ko": "동기를 말할 때",
+     "en": "Giving a reason"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Моя сильная сторона — командная работа.",
+    "read": "Moya silnaya storona — komandnaya rabota.",
+    "ko": "강점이 무엇인가요?",
+    "en": "What are your strengths?",
+    "situation": {
+     "ko": "강점을 물을 때",
+     "en": "Asking about strengths"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "В мои обязанности входило обучение.",
+    "read": "V moi obyazannosti vkhodilo obucheniye.",
+    "ko": "제 강점은 팀워크예요.",
+    "en": "My strength is teamwork.",
+    "situation": {
+     "ko": "강점을 말할 때",
+     "en": "Talking about strengths"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Как определяется зарплата?",
+    "read": "Kak opredelyayetsya zarplata?",
+    "ko": "5년 후 어떤 모습일 것 같아요?",
+    "en": "Where do you see yourself in five years?",
+    "situation": {
+     "ko": "미래 계획을 물을 때",
+     "en": "Asking about future plans"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Меня интересует эта должность.",
+    "read": "Menya interesuyet eta dolzhnost.",
+    "ko": "질문이 있으신가요?",
+    "en": "Do you have any questions for us?",
+    "situation": {
+     "ko": "면접을 마칠 때",
+     "en": "Ending the interview"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Я подал заявку на ~.",
+    "read": "Ya podal zayavku na ~.",
+    "ko": "저는 ~에서 ~년 일했어요.",
+    "en": "I've worked in ~ for ~ years."
+   },
+   {
+    "id": "w2",
+    "t": "Я работаю ~ уже ~.",
+    "read": "Ya rabotayu ~ uzhe ~.",
+    "ko": "저는 ~에 지원했어요.",
+    "en": "I applied for ~."
+   },
+   {
+    "id": "w3",
+    "t": "Моя сильная сторона — ~.",
+    "read": "Moya silnaya storona — ~.",
+    "ko": "제 강점은 ~예요.",
+    "en": "My strength is ~."
+   },
+   {
+    "id": "w4",
+    "t": "В мои обязанности входило ~.",
+    "read": "V moi obyazannosti vkhodilo ~.",
+    "ko": "저는 ~할 책임이 있었어요.",
+    "en": "I was responsible for -ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "지원하고 싶은 직업을 정하고 지원 동기와 경력을 4문장으로 써 보세요.",
+    "en": "Choose a job you would like to apply for and write 4 sentences about your motivation and experience."
+   },
+   "must_include": [
+    {
+     "label": "работаю ~ уже",
+     "match": [
+      "работаю",
+      "работал"
+     ]
+    },
+    {
+     "label": "подал заявку на ~",
+     "match": [
+      "подал заявку",
+      "подала заявку"
+     ]
+    },
+    {
+     "label": "Моя сильная сторона — ~",
+     "match": [
+      "моя сильная сторона"
+     ]
+    },
+    {
+     "label": "входило ~",
+     "match": [
+      "входило",
+      "отвечал за",
+      "отвечала за"
+     ]
+    }
+   ],
+   "model": "Я подал заявку на должность маркетолога. Я работаю в продажах уже три года, а в мои обязанности входило также обучение новых сотрудников. Моя сильная сторона — командная работа. Меня интересует эта должность, потому что я хотел бы узнать что-то новое.",
+   "model_trans": {
+    "ko": "저는 마케팅 직책에 지원했어요. 저는 판매 분야에서 3년 일했고 신입 사원을 교육할 책임도 있었어요. 제 강점은 팀워크예요. 새로운 것을 배우고 싶어서 이 직책에 관심이 있어요.",
+    "en": "I applied for the marketing position. I've worked in sales for three years and I was also responsible for training new staff. My strength is teamwork. I'm interested in this position because I'd like to learn something new."
+   }
+  }
+ }
+}

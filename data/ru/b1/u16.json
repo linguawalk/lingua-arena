@@ -1,0 +1,846 @@
+{
+ "meta": {
+  "id": "ru_b1_u16",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 16,
+  "concept": "B1.U16",
+  "status": "live",
+  "title": {
+   "target": "Более точные сравнения",
+   "ko": "더 정확하게 비교하기",
+   "en": "Comparing more precisely"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "такой же … как",
+   "pos": "phrase",
+   "read": "takoy zhe … kak",
+   "ko": "~만큼 ~한",
+   "en": "as … as",
+   "ex": {
+    "t": "Этот отель такой же дорогой, как тот.",
+    "read": "Etot otel takoy zhe dorogoy, kak tot.",
+    "ko": "이 호텔은 그것만큼 비싸지 않아요.",
+    "en": "This hotel isn't as expensive as that one."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "чем …, тем",
+   "pos": "phrase",
+   "read": "chem …, tem",
+   "ko": "~하면 할수록 더 ~한",
+   "en": "the more … the more",
+   "ex": {
+    "t": "Чем больше практикуешься, тем лучше получается.",
+    "read": "Chem bolshe praktikuyeshsya, tem luchshe poluchayetsya.",
+    "ko": "더 연습할수록 더 잘하게 돼요.",
+    "en": "The more you practise, the better you get."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "слишком",
+   "pos": "adv",
+   "read": "slishkom",
+   "ko": "너무 ~한 (그래서 ~할 수 없다)",
+   "en": "too",
+   "ex": {
+    "t": "Кофе слишком горячий, чтобы его пить.",
+    "read": "Kofe slishkom goryachiy, chtoby yego pit.",
+    "ko": "커피가 너무 뜨거워서 마실 수 없어요.",
+    "en": "The coffee is too hot to drink."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "достаточно",
+   "pos": "adv",
+   "read": "dostatochno",
+   "ko": "충분히 ~한",
+   "en": "enough",
+   "ex": {
+    "t": "Комната достаточно большая для всех.",
+    "read": "Komnata dostatochno bolshaya dlya vsekh.",
+    "ko": "그는 충분히 빠르지 않았어요.",
+    "en": "He wasn't fast enough."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "так",
+   "pos": "adv",
+   "read": "tak",
+   "ko": "매우 ~한 (so)",
+   "en": "so",
+   "ex": {
+    "t": "Люди здесь так дружелюбны!",
+    "read": "Lyudi zdes tak druzhelyubny!",
+    "ko": "날씨가 너무 더워서 나갈 수 없었어요.",
+    "en": "It was so hot that we couldn't go out."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "такой",
+   "pos": "det",
+   "read": "takoy",
+   "ko": "정말 ~한 (such)",
+   "en": "such",
+   "ex": {
+    "t": "Это был такой хороший фильм!",
+    "read": "Eto byl takoy khoroshiy film!",
+    "ko": "정말 좋은 영화였어요!",
+    "en": "It was such a good film!"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "гораздо",
+   "pos": "phrase",
+   "read": "gorazdo",
+   "ko": "훨씬 더",
+   "en": "much more",
+   "ex": {
+    "t": "Здесь гораздо лучше, чем дома.",
+    "read": "Zdes gorazdo luchshe, chem doma.",
+    "ko": "기차가 버스보다 훨씬 더 편해요.",
+    "en": "The train is much more comfortable than the bus."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "немного",
+   "pos": "phrase",
+   "read": "nemnogo",
+   "ko": "약간 더",
+   "en": "a bit",
+   "ex": {
+    "t": "Этот диван немного меньше.",
+    "read": "Etot divan nemnogo menshe.",
+    "ko": "오늘은 어제보다 조금 더 따뜻해요.",
+    "en": "It's a bit warmer today than yesterday."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "самый",
+   "pos": "phrase",
+   "read": "samyy",
+   "ko": "가장 ~한",
+   "en": "the most",
+   "ex": {
+    "t": "Сон — самое важное.",
+    "read": "Son — samoye vazhnoye.",
+    "ko": "이건 제가 가 본 곳 중 가장 아름다운 곳이에요.",
+    "en": "This is the most beautiful place I've ever been to."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "почти",
+   "pos": "adv",
+   "read": "pochti",
+   "ko": "거의",
+   "en": "almost",
+   "ex": {
+    "t": "Я почти закончил.",
+    "read": "Ya pochti zakonchil.",
+    "ko": "우리는 거의 도착했어요.",
+    "en": "We're almost there."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "такой же … как · не такой … как · чем …, тем … · слишком / достаточно",
+   "en": "такой же … как · не такой … как · чем …, тем … · слишком / достаточно"
+  },
+  "explain": {
+   "ko": "같음은 'такой же ... как'(성·수·격 일치)로, 덜함은 'не такой ... как'로 말합니다: Этот отель не такой дорогой, как тот. 두 가지가 함께 변할 때는 'чем + 비교급, тем + 비교급'입니다: Чем больше практикуешься, тем лучше получается. '너무 ~해서 ~할 수 없다'는 'слишком + 형용사, чтобы + 원형', '충분히'는 'достаточно'입니다. 강조는 'так + 형용사', 'такой + 명사구', 'гораздо / намного + 비교급'으로 합니다.",
+   "en": "Equality is 'такой же ... как' (agreeing in gender, number and case), less is 'не такой ... как': Этот отель не такой дорогой, как тот. Two things changing together use 'чем + comparative, тем + comparative': Чем больше практикуешься, тем лучше получается. 'Too ... to' is 'слишком + adjective, чтобы + infinitive'; 'enough' is 'достаточно'. For emphasis use 'так + adjective', 'такой + noun phrase', 'гораздо / намного + comparative'."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "형태 / Форма",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "같음 / Равенство",
+     "такой же ... как",
+     "Этот отель такой же дорогой, как тот."
+    ],
+    [
+     "덜함 / Меньше",
+     "не такой ... как",
+     "Этот отель не такой дорогой, как тот."
+    ],
+    [
+     "함께 변함 / Чем …, тем",
+     "чем + 비교급, тем + 비교급",
+     "Чем больше практикуешься, тем лучше получается."
+    ],
+    [
+     "너무 · 충분히 / Избыток · достаточно",
+     "слишком · достаточно + 형용사",
+     "Кофе слишком горячий, чтобы его пить."
+    ],
+    [
+     "강조 / Усиление",
+     "так + 형용사 · такой + 명사 · гораздо + 비교급",
+     "Это такой хороший фильм! Здесь гораздо лучше."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'такой'는 뒤에 오는 명사의 성·수·격에 맞춰 변합니다.",
+    "en": "'такой' agrees with the noun that follows."
+   },
+   {
+    "ko": "'чем ..., тем ...' 뒤에는 비교급을 씁니다.",
+    "en": "'чем ..., тем ...' takes comparatives."
+   },
+   {
+    "ko": "'слишком'는 지나침을, 'достаточно'는 충분함을 뜻합니다.",
+    "en": "'слишком' means too much; 'достаточно' means enough."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Этот отель не такой дорогой, как тот.",
+    "read": "Etot otel ne takoy dorogoy, kak tot.",
+    "ko": "이 호텔은 저 호텔만큼 비싸지 않아요.",
+    "en": "This hotel isn't as expensive as that one."
+   },
+   {
+    "t": "Чем больше практикуешься, тем лучше получается.",
+    "read": "Chem bolshe praktikuyeshsya, tem luchshe poluchayetsya.",
+    "ko": "더 연습할수록 더 잘하게 돼요.",
+    "en": "The more you practise, the better you get."
+   },
+   {
+    "t": "Кофе слишком горячий, чтобы его пить.",
+    "read": "Kofe slishkom goryachiy, chtoby yego pit.",
+    "ko": "커피가 너무 뜨거워서 마실 수 없어요.",
+    "en": "The coffee is too hot to drink."
+   },
+   {
+    "t": "Это был такой хороший фильм!",
+    "read": "Eto byl takoy khoroshiy film!",
+    "ko": "날씨가 너무 더워서 우리는 나갈 수 없었어요.",
+    "en": "It was so hot that we couldn't go out."
+   },
+   {
+    "t": "Комната достаточно большая для всех нас.",
+    "read": "Komnata dostatochno bolshaya dlya vsekh nas.",
+    "ko": "정말 좋은 영화였어요!",
+    "en": "It was such a good film!"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Этот отель не ___ дорогой, как тот.",
+    "options": [
+     "такой",
+     "такая",
+     "так"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Чем больше практикуешься, ___ лучше получается.",
+    "options": [
+     "тем",
+     "чем",
+     "так"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Кофе ___ горячий, чтобы его пить.",
+    "options": [
+     "слишком",
+     "достаточно",
+     "очень"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Это был ___ хороший фильм!",
+    "options": [
+     "такой",
+     "так",
+     "такого"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Этот отель дороже, чем тот?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 호텔이 저 호텔보다 더 비싼가요?",
+     "en": "(Question) Is this hotel more expensive than that one?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Нет, он не такой дорогой, как тот.",
+       "Да, это отель.",
+       "Он был в июне."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Комната достаточно большая для всех нас?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 방은 우리 모두에게 충분히 커요?",
+     "en": "(Question) Is the room big enough for all of us?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, она достаточно большая для всех.",
+       "Нет, это комната.",
+       "Она на втором этаже вчера."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какую квартиру возьмём? Эта больше."
+      },
+      {
+       "s": "B",
+       "t": "Но она не такая близкая к станции, как та."
+      },
+      {
+       "s": "A",
+       "t": "Верно, зато аренда гораздо дешевле."
+      },
+      {
+       "s": "B",
+       "t": "Тогда берём эту. Каждый месяц будем экономить много денег."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어느 아파트가 좋을까? 이건 더 넓어.\nB: 그런데 저 아파트만큼 역에서 가깝지 않아.\nA: 맞아. 하지만 월세가 훨씬 싸.\nB: 그럼 이걸로 하자. 매달 돈을 많이 아낄 수 있어.",
+     "en": "A: Which flat should we take? This one is bigger.\nB: But it isn't as close to the station as that one.\nA: True, but the rent is much cheaper.\nB: Then let's take this one. We'll save a lot of money every month."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему они выбирают квартиру?",
+      "options": [
+       "Она гораздо дешевле",
+       "Она ближе к станции",
+       "Она новая"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Наш опрос показывает, что чем старше становятся люди, тем больше они заботятся о здоровье. Двадцатилетние сказали, что это не так важно, а пятидесятилетние — что это гораздо важнее. Большинство респондентов назвали самым важным сон, но меньше половины из них высыпаются достаточно."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저희 설문에 따르면 사람들은 나이가 들수록 건강에 더 신경을 씁니다. 스무 살은 건강이 그렇게 중요하지 않다고 답했고, 쉰 살은 훨씬 더 중요하다고 답했습니다. 응답자 대부분이 가장 중요한 것으로 수면을 꼽았지만 충분히 자는 사람은 절반도 안 되었습니다.",
+     "en": "Our survey shows that the older people get, the more they care about their health. Twenty-year-olds said it wasn't as important, while fifty-year-olds said it was much more important. Most respondents named sleep as the most important thing, but fewer than half of them get enough."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Кто сказал, что здоровье гораздо важнее?",
+      "options": [
+       "Пятидесятилетние",
+       "Двадцатилетние",
+       "Дети"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Мебельный магазин."
+      },
+      {
+       "s": "B",
+       "t": "Я ищу диван, но не слишком большой."
+      },
+      {
+       "s": "A",
+       "t": "Как насчёт этого? Он меньше того и примерно по той же цене."
+      },
+      {
+       "s": "B",
+       "t": "Мне нравится цвет. Сколько он стоит?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 가구점입니다.\n손님: 소파를 찾고 있는데 너무 크지 않았으면 해요.\n직원: 이 모델은 어떠세요? 저것보다 작고 가격은 비슷해요.\n손님: 색상이 마음에 드네요. 얼마예요?",
+     "en": "Assistant: Furniture shop.\nCustomer: I'm looking for a sofa, but not one that's too big.\nAssistant: How about this one? It's smaller than that one and about the same price.\nCustomer: I like the colour. How much is it?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Нужен диван не слишком ______",
+      "answers": [
+       "большой"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Покупательнице нравится ______",
+      "answers": [
+       "цвет"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Этот отель не ___ дорогой, как тот.\n2) Чем больше практикуешься, ___ лучше получается.\n3) Кофе ___ горячий, чтобы его пить.",
+    "trans": {
+     "ko": "1) 이 호텔은 저 호텔만큼 비싸지 않아요. 2) 더 연습할수록 더 잘하게 돼요. 3) 커피가 너무 뜨거워서 마실 수 없어요.",
+     "en": "1) This hotel isn't as expensive as that one. 2) The more you practise, the better you get. 3) The coffee is too hot to drink."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Этот отель не ___ дорогой, как тот.",
+      "options": [
+       "такой",
+       "такая",
+       "так"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Чем больше практикуешься, ___ лучше получается.",
+      "options": [
+       "тем",
+       "чем",
+       "так"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Кофе ___ горячий, чтобы его пить.",
+      "options": [
+       "слишком",
+       "достаточно",
+       "очень"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Привет, Джису! Новый город (1) лучше, чем я ожидал. Квартира не такая большая, (2) моя старая, но гораздо светлее. А люди (3) дружелюбные!",
+    "trans": {
+     "ko": "안녕, 지수! 새 도시는 생각보다 훨씬 좋아. 집은 예전 집만큼 크지 않지만 훨씬 밝아. 그리고 사람들이 정말 친절해! 네가 이렇게 멋진 곳에 와 봤으면 좋겠어.",
+     "en": "Hi Jisoo, The new city is much nicer than I expected. The flat isn't as big as my old one, but it's much brighter. And the people are so friendly! I wish you could see such a lovely place."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "гораздо",
+       "самый",
+       "очень"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "как",
+       "чем",
+       "что"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "такие",
+       "так",
+       "такой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ВЕЛОСИПЕД ИЛИ АВТОБУС\nПо дороге на работу велосипед часто быстрее автобуса, особенно в час пик, когда автобусы стоят в пробках. Но в дождь ехать на велосипеде не так удобно, как на автобусе. Что касается стоимости, велосипед гораздо дешевле.",
+    "trans": {
+     "ko": "자전거 vs 버스\n출근길에는 자전거가 버스보다 더 빠를 때가 많습니다. 특히 러시아워에는 버스가 교통 체증에 갇히기 쉽습니다. 하지만 비가 올 때는 자전거는 버스만큼 편하지 않습니다. 비용은 자전거가 훨씬 적게 듭니다.",
+     "en": "BIKE VS BUS\nOn the way to work, a bike is often faster than the bus, especially in the rush hour when buses get stuck in traffic. But in the rain, cycling isn't as comfortable as taking the bus. In terms of cost, cycling is much cheaper."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Когда велосипед быстрее автобуса?",
+      "options": [
+       "В час пик",
+       "Ночью",
+       "В дождь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что дешевле?",
+      "options": [
+       "Велосипед",
+       "Автобус",
+       "Одинаково"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Марко пошёл смотреть новую квартиру, но она ему не понравилась. Комнаты были недостаточно большими, а кухня слишком тёмной. Он решил поискать лучшую, даже если она будет дороже.",
+    "trans": {
+     "ko": "마르코는 새 아파트를 보러 갔지만 마음에 들지 않았어요. 방이 충분히 크지 않았고 부엌은 너무 어두웠어요. 그는 더 비싸더라도 더 나은 집을 찾아보기로 했어요.",
+     "en": "Marco went to see a new flat, but he didn't like it. The rooms weren't big enough and the kitchen was too dark. He decided to look for a better one, even if it was more expensive."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Марко не понравилась квартира.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Кухня была слишком светлой.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Марко нашёл новую квартиру.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Этот отель дороже, чем тот?",
+    "read": "Etot otel dorozhe, chem tot?",
+    "ko": "이 호텔이 저 호텔보다 더 비싼가요?",
+    "en": "Is this hotel more expensive than that one?",
+    "situation": {
+     "ko": "비교를 물을 때",
+     "en": "Asking for a comparison"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Он не такой дорогой, как тот.",
+    "read": "On ne takoy dorogoy, kak tot.",
+    "ko": "아니요, 저 호텔만큼 비싸지 않아요.",
+    "en": "No, it isn't as expensive as that one.",
+    "situation": {
+     "ko": "비교를 답할 때",
+     "en": "Answering with as … as"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Чем больше практикуешься, тем лучше получается.",
+    "read": "Chem bolshe praktikuyeshsya, tem luchshe poluchayetsya.",
+    "ko": "연습할수록 더 잘하게 돼요.",
+    "en": "The more you practise, the better you get.",
+    "situation": {
+     "ko": "비례 관계를 말할 때",
+     "en": "Describing a proportional change"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Комната достаточно большая для всех нас.",
+    "read": "Komnata dostatochno bolshaya dlya vsekh nas.",
+    "ko": "커피가 너무 뜨거워서 마실 수 없어요.",
+    "en": "The coffee is too hot to drink.",
+    "situation": {
+     "ko": "너무 ~함을 말할 때",
+     "en": "Saying something is too much"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Кофе слишком горячий, чтобы его пить.",
+    "read": "Kofe slishkom goryachiy, chtoby yego pit.",
+    "ko": "그 방은 우리가 쓰기에 충분히 커요.",
+    "en": "The room is big enough for us.",
+    "situation": {
+     "ko": "충분함을 말할 때",
+     "en": "Saying something is enough"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Это был такой хороший фильм!",
+    "read": "Eto byl takoy khoroshiy film!",
+    "ko": "정말 좋은 하루였어요!",
+    "en": "It was such a good day!",
+    "situation": {
+     "ko": "감탄할 때",
+     "en": "Expressing enthusiasm"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Здесь гораздо лучше.",
+    "read": "Zdes gorazdo luchshe.",
+    "ko": "날씨가 너무 추워서 나가지 않았어요.",
+    "en": "It was so cold that we stayed in.",
+    "situation": {
+     "ko": "원인과 결과를 말할 때",
+     "en": "Giving cause and result"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Я почти закончил.",
+    "read": "Ya pochti zakonchil.",
+    "ko": "이건 제가 가 본 가장 아름다운 곳이에요.",
+    "en": "This is the most beautiful place I've ever visited.",
+    "situation": {
+     "ko": "최상급을 말할 때",
+     "en": "Using a superlative"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ не такой ~, как ~.",
+    "read": "~ ne takoy ~, kak ~.",
+    "ko": "~는 ~만큼 ~하지 않아요.",
+    "en": "~ isn't as ~ as ~."
+   },
+   {
+    "id": "w2",
+    "t": "Чем ~, тем ~.",
+    "read": "Chem ~, tem ~.",
+    "ko": "~할수록 더 ~해요.",
+    "en": "The more ~, the more ~."
+   },
+   {
+    "id": "w3",
+    "t": "~ слишком ~, чтобы ~.",
+    "read": "~ slishkom ~, chtoby ~.",
+    "ko": "~는 너무 ~해서 ~할 수 없어요.",
+    "en": "~ is too ~ to ~."
+   },
+   {
+    "id": "w4",
+    "t": "~ достаточно ~ для ~.",
+    "read": "~ dostatochno ~ dlya ~.",
+    "ko": "~는 충분히 ~해요.",
+    "en": "~ is ~ enough."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "두 가지를 비교하는 3문장을 써 보세요: as … as를 쓴 문장, the more … the more를 쓴 문장, too 또는 enough를 쓴 문장.",
+    "en": "Write 3 sentences comparing things: one with as … as, one with the more … the more, and one with too or enough."
+   },
+   "must_include": [
+    {
+     "label": "~ не такой ~, как ~",
+     "match": [
+      "не такой",
+      "не такая",
+      "не такое",
+      "не такие"
+     ]
+    },
+    {
+     "label": "Чем ~, тем ~",
+     "match": [
+      "чем больше",
+      "чем чаще",
+      "чем быстрее",
+      "чем меньше",
+      "чем раньше"
+     ]
+    },
+    {
+     "label": "~ слишком / достаточно ~",
+     "match": [
+      "слишком",
+      "достаточно"
+     ]
+    }
+   ],
+   "model": "Эта квартира не такая дорогая, как та. Чем больше практикуешься, тем лучше получается. Комната достаточно большая для всех нас.",
+   "model_trans": {
+    "ko": "이 아파트는 저 아파트만큼 비싸지 않아요. 더 연습할수록 더 잘하게 돼요. 그 방은 우리 모두가 쓰기에 충분히 커요.",
+    "en": "This flat isn't as expensive as that one. The more you practise, the better you get. The room is big enough for all of us."
+   }
+  }
+ }
+}

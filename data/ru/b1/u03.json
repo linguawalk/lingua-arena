@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "ru_b1_u03",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 3,
+  "concept": "B1.U03",
+  "status": "live",
+  "title": {
+   "target": "Истории и неожиданности",
+   "ko": "이야기와 끼어든 사건",
+   "en": "Stories and interruptions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "пока",
+   "pos": "conj",
+   "read": "poka",
+   "ko": "~하는 동안",
+   "en": "while",
+   "ex": {
+    "t": "Пока мы гуляли, начался дождь.",
+    "read": "Poka my gulyali, nachalsya dozhd.",
+    "ko": "제가 걷는 동안 비가 오기 시작했어요.",
+    "en": "While I was walking, it started to rain."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "когда",
+   "pos": "conj",
+   "read": "kogda",
+   "ko": "~했을 때",
+   "en": "when",
+   "ex": {
+    "t": "Я готовил, когда зазвонил телефон.",
+    "read": "Ya gotovil, kogda zazvonil telefon.",
+    "ko": "전화가 울렸을 때 저는 요리하고 있었어요.",
+    "en": "I was cooking when the phone rang."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "вдруг",
+   "pos": "adv",
+   "read": "vdrug",
+   "ko": "갑자기",
+   "en": "suddenly",
+   "ex": {
+    "t": "Вдруг через дорогу пробежала собака.",
+    "read": "Vdrug cherez dorogu probezhala sobaka.",
+    "ko": "갑자기 개 한 마리가 길을 가로질러 달려갔어요.",
+    "en": "Suddenly, a dog ran across the road."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "тем временем",
+   "pos": "adv",
+   "read": "tem vremenem",
+   "ko": "그동안 · 한편",
+   "en": "meanwhile",
+   "ex": {
+    "t": "Тем временем он ждал на улице.",
+    "read": "Tem vremenem on zhdal na ulitse.",
+    "ko": "저는 저녁을 만들었어요. 그동안 아이들은 숙제를 했어요.",
+    "en": "I made dinner. Meanwhile, the children did their homework."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "в то время",
+   "pos": "phrase",
+   "read": "v to vremya",
+   "ko": "그때",
+   "en": "at the time",
+   "ex": {
+    "t": "В то время я жил в Мадриде.",
+    "read": "V to vremya ya zhil v Madride.",
+    "ko": "그때 저는 서울에서 일하고 있었어요.",
+    "en": "At the time, I was working in Seoul."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "во время",
+   "pos": "prep",
+   "read": "vo vremya",
+   "ko": "~ 동안 (명사)",
+   "en": "during",
+   "ex": {
+    "t": "Во время поездки я потерял паспорт.",
+    "read": "Vo vremya poyezdki ya poteryal pasport.",
+    "ko": "영화가 상영되는 동안 누군가 전화를 받았어요.",
+    "en": "Someone answered a phone during the film."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "перебить",
+   "pos": "verb",
+   "read": "perebit",
+   "ko": "방해하다",
+   "en": "interrupt",
+   "ex": {
+    "t": "Не перебивай меня, пожалуйста.",
+    "read": "Ne perebivay menya, pozhaluysta.",
+    "ko": "미안해요, 말씀을 끊어서요.",
+    "en": "Sorry to interrupt you."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "заметить",
+   "pos": "verb",
+   "read": "zametit",
+   "ko": "알아차리다",
+   "en": "notice",
+   "ex": {
+    "t": "Я заметил дым над магазином.",
+    "read": "Ya zametil dym nad magazinom.",
+    "ko": "저는 지갑이 없어진 것을 알아차렸어요.",
+    "en": "I noticed that my wallet was missing."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "осознать",
+   "pos": "verb",
+   "read": "osoznat",
+   "ko": "깨닫다",
+   "en": "realise",
+   "ex": {
+    "t": "Я осознал, что паспорта нет.",
+    "read": "Ya osoznal, chto pasporta net.",
+    "ko": "저는 버스에 가방을 두고 내렸다는 걸 깨달았어요.",
+    "en": "I realised I had left my bag on the bus."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "случиться",
+   "pos": "verb",
+   "read": "sluchitsya",
+   "ko": "일어나다 · 발생하다",
+   "en": "happen",
+   "ex": {
+    "t": "Что случилось вчера?",
+    "read": "Chto sluchilos vchera?",
+    "ko": "어젯밤에 무슨 일이 있었어요?",
+    "en": "What happened last night?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "фон и событие: несов. вид · сов. вид · пока · когда · вдруг",
+   "en": "background and event: imperfective · perfective · пока · когда · вдруг"
+  },
+  "explain": {
+   "ko": "배경(진행 중이던 상황)은 불완료상 과거, 그 사이에 일어난 짧은 사건은 완료상 과거로 말합니다: Я готовил ужин, когда зазвонил телефон. 'пока'절은 진행 중인 동작에, 'когда'절은 사건에 자주 씁니다. 두 동작이 동시에 진행되면 둘 다 불완료상입니다: Пока я готовил, он смотрел телевизор. 갑작스러운 일은 'вдруг / неожиданно', 기간은 'во время + 생격'으로 나타냅니다.",
+   "en": "Background (a situation in progress) takes the imperfective past; a short event inside it takes the perfective past: Я готовил ужин, когда зазвонил телефон. A 'пока' clause often goes with an ongoing action, a 'когда' clause with an event. Two actions at the same time are both imperfective: Пока я готовил, он смотрел телевизор. Sudden events use 'вдруг / неожиданно'; a period 'во время + genitive'."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "형태 / Форма",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "배경 / Фон",
+     "불완료상 과거",
+     "Я готовил ужин, ..."
+    ],
+    [
+     "사건 / Событие",
+     "완료상 과거",
+     "..., когда зазвонил телефон."
+    ],
+    [
+     "동시 진행 / Одновременно",
+     "пока + 불완료상, 불완료상",
+     "Пока я готовил, он смотрел телевизор."
+    ],
+    [
+     "갑작스러움 / Внезапность",
+     "вдруг / неожиданно + 완료상",
+     "Вдруг на дорогу выбежала собака."
+    ],
+    [
+     "기간 / Период",
+     "во время + 생격",
+     "Во время поездки я потерял паспорт."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "배경은 불완료상, 일어난 사건은 완료상으로 구분합니다.",
+    "en": "Background is imperfective; the event that happened is perfective."
+   },
+   {
+    "ko": "'когда'절은 사건에, 'пока'절은 진행 중인 상황에 자주 씁니다.",
+    "en": "'когда' often goes with an event, 'пока' with an ongoing situation."
+   },
+   {
+    "ko": "'тем временем'은 '그 사이에'라는 뜻입니다.",
+    "en": "'тем временем' means 'meanwhile'."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Я готовил ужин, когда зазвонил телефон.",
+    "read": "Ya gotovil uzhin, kogda zazvonil telefon.",
+    "ko": "전화가 울렸을 때 저는 저녁을 만들고 있었어요.",
+    "en": "I was cooking dinner when the phone rang."
+   },
+   {
+    "t": "Пока мы гуляли в парке, начался дождь.",
+    "read": "Poka my gulyali v parke, nachalsya dozhd.",
+    "ko": "우리가 공원에서 걷는 동안 비가 오기 시작했어요.",
+    "en": "While we were walking in the park, it started to rain."
+   },
+   {
+    "t": "Вдруг через дорогу пробежала собака.",
+    "read": "Vdrug cherez dorogu probezhala sobaka.",
+    "ko": "갑자기 개 한 마리가 길을 가로질러 달려갔어요.",
+    "en": "Suddenly, a dog ran across the road."
+   },
+   {
+    "t": "Я не слышал тебя: я слушал музыку.",
+    "read": "Ya ne slyshal tebya: ya slushal muzyku.",
+    "ko": "어젯밤 열 시에 뭘 하고 있었어요?",
+    "en": "What were you doing at ten last night?"
+   },
+   {
+    "t": "Во время поездки я потерял паспорт.",
+    "read": "Vo vremya poyezdki ya poteryal pasport.",
+    "ko": "그녀가 책을 읽는 동안 그는 요리를 하고 있었어요.",
+    "en": "While she was reading, he was cooking."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Я ___ ужин, когда зазвонил телефон.",
+    "options": [
+     "готовил",
+     "приготовил",
+     "приготовлю"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ мы гуляли в парке, начался дождь.",
+    "options": [
+     "Пока",
+     "Вдруг",
+     "После"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Вдруг через дорогу ___ собака.",
+    "options": [
+     "пробежала",
+     "побежит",
+     "бегать"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Что вы ___ в десять часов вечера?",
+    "options": [
+     "делали",
+     "сделали",
+     "сделаете"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы делали, когда я позвонил?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 제가 전화했을 때 뭘 하고 있었어요?",
+     "en": "(Question) What were you doing when I called?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я готовил ужин.",
+       "Завтра утром.",
+       "В понедельник."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Почему вы опоздали?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 늦었어요?",
+     "en": "(Question) Why were you late?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я упустил автобус, пока разговаривал с другом.",
+       "Я приеду завтра.",
+       "Автобус красный."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты слышал об аварии на Дубовой улице?"
+      },
+      {
+       "s": "B",
+       "t": "Нет. Что случилось?"
+      },
+      {
+       "s": "A",
+       "t": "Велосипедист ехал домой, когда из переулка выехала машина. К счастью, он не сильно пострадал."
+      },
+      {
+       "s": "B",
+       "t": "Ой, нет. Шёл дождь?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 오크 스트리트 사고 소식 들었어?\nB: 아니, 무슨 일인데?\nA: 자전거 타고 집에 가던 사람이 있었는데 옆 골목에서 차가 튀어나왔대. 다행히 크게 다치진 않았어.\nB: 어머, 그때 비가 오고 있었어?",
+     "en": "A: Did you hear about the accident on Oak Street?\nB: No. What happened?\nA: A cyclist was riding home when a car pulled out of a side street. Luckily, he wasn't badly hurt.\nB: Oh no. Was it raining?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делал велосипедист в момент аварии?",
+      "options": [
+       "Ехал домой",
+       "Ждал автобус",
+       "Гулял с собакой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Спасибо, что пришли на сегодняшнюю лекцию. Прошлым летом я путешествовала по Южной Америке, когда потеряла паспорт. Я ждала автобус на остановке в маленьком городке, когда поняла, что паспорта нет. К счастью, местная семья помогла мне связаться с посольством, и через три дня у меня был новый."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘 강연에 와 주셔서 감사합니다. 지난여름 저는 남미를 여행하던 중 여권을 잃어버렸습니다. 작은 마을에서 버스를 기다리다가 여권이 없다는 걸 깨달았죠. 다행히 현지 가족이 대사관에 연락하는 것을 도와주었고, 사흘 뒤 저는 새 여권을 받았습니다.",
+     "en": "Thanks for coming to tonight's talk. Last summer I was travelling across South America when I lost my passport. I was waiting for a bus in a small town when I realised it was gone. Luckily, a local family helped me contact the embassy, and three days later I had a new one."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Где была рассказчица, когда заметила пропажу?",
+      "options": [
+       "На автобусной остановке",
+       "В отеле",
+       "В посольстве"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Расскажите, что произошло."
+      },
+      {
+       "s": "B",
+       "t": "Я гулял с собакой возле парка, когда услышал громкий шум."
+      },
+      {
+       "s": "A",
+       "t": "Во сколько это было?"
+      },
+      {
+       "s": "B",
+       "t": "Около половины седьмого. Красный фургон ехал очень быстро."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "경찰관: 무슨 일이 있었는지 설명해 주시겠어요?\n목격자: 공원 근처에서 개를 산책시키고 있었는데 큰 소리가 들렸어요.\n경찰관: 몇 시쯤이었죠?\n목격자: 여섯 시 반쯤이에요. 빨간 밴이 아주 빠르게 달리고 있었어요.",
+     "en": "Officer: Can you describe what happened?\nWitness: I was walking my dog near the park when I heard a loud noise.\nOfficer: What time was that?\nWitness: About half past six. A red van was driving very fast."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Время: около половины ______",
+      "answers": [
+       "седьмого"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Машина: красный ______",
+      "answers": [
+       "фургон"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Я ___ душ, когда зазвонил телефон.\n2) Мы обедали, когда ___ наш сосед.\n3) Извини, я тебя не слышал. Я ___ музыку.",
+    "trans": {
+     "ko": "1) 전화가 울렸을 때 저는 샤워를 하고 있었어요. 2) 우리가 점심을 먹고 있을 때 이웃이 도착했어요. 3) 미안해요, 못 들었어요. 음악을 듣고 있었거든요.",
+     "en": "1) I was taking a shower when the phone rang. 2) We were having lunch when our neighbour arrived. 3) Sorry, I didn't hear you. I was listening to music."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Я ___ душ, когда зазвонил телефон.",
+      "options": [
+       "принимал",
+       "принял",
+       "приму"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Мы обедали, когда ___ наш сосед.",
+      "options": [
+       "пришёл",
+       "приходил",
+       "придёт"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Извини, я тебя не слышал. Я ___ музыку.",
+      "options": [
+       "слушал",
+       "послушал",
+       "послушаю"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Привет, Джо! Ты не поверишь, что вчера случилось. Я (1) домой с работы, когда увидела дым из магазина. Люди (2) на улице, а женщина (3), звала на помощь. В конце концов приехали пожарные, и все были в безопасности.",
+    "trans": {
+     "ko": "안녕, 조! 어제 무슨 일이 있었는지 못 맞힐 거야. 퇴근해서 집에 걸어가고 있었는데 가게에서 연기가 나는 걸 봤어. 사람들은 밖에 서 있었고 한 여자는 도와 달라고 소리치고 있었어. 결국 소방대가 와서 모두 무사했어.",
+     "en": "Hi Jo, You'll never guess what happened yesterday. I was walking home from work when I saw smoke coming from a shop. People were standing outside and a woman was shouting for help. In the end, the fire brigade arrived and everyone was safe."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "шла",
+       "пошла",
+       "иду"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "стояли",
+       "постояли",
+       "стоять"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "кричала",
+       "закричит",
+       "кричать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ИЩЕМ СВИДЕТЕЛЕЙ\nПолиция просит помощи после ограбления ювелирного магазина «Грин» в пятницу в 16:00. Двое мужчин в тёмных куртках выбежали из магазина. Таксист, ожидавший неподалёку, видел белую машину, которая уезжала с улицы. Всех, у кого есть информация, просим позвонить по телефону 555-0182.",
+    "trans": {
+     "ko": "목격자를 찾습니다\n경찰은 금요일 오후 4시 그린 보석상에서 일어난 강도 사건과 관련해 도움을 요청하고 있습니다. 두 남자는 가게에서 달아날 때 어두운 재킷을 입고 있었습니다. 근처에서 기다리던 택시 기사가 거리를 떠나는 흰색 차를 보았습니다. 정보가 있으신 분은 555-0182로 연락해 주세요.",
+     "en": "WITNESSES WANTED\nPolice are asking for help after a robbery at Green's Jewellers on Friday at 4 p.m. Two men were wearing dark jackets when they ran from the shop. A taxi driver who was waiting nearby saw a white car leaving the street. Anyone with information should call 555-0182."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Кто видел белую машину?",
+      "options": [
+       "Таксист",
+       "Продавец",
+       "Полицейский"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Во что были одеты двое мужчин?",
+      "options": [
+       "В тёмные куртки",
+       "В белые рубашки",
+       "В красные пальто"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Карла ехала на велосипеде на работу, когда увидела маленькую собаку одну у дороги. Собака дрожала, поэтому Карла остановилась и завернула её в свою куртку. Ошейника не было, но ветеринар неподалёку просканировал собаку и нашёл её хозяина.",
+    "trans": {
+     "ko": "카를라는 자전거로 출근하던 중 길가에 혼자 있는 작은 개를 보았어요. 개가 떨고 있어서 그녀는 멈춰 서서 재킷으로 감싸 주었어요. 목줄은 없었지만 근처 수의사가 개를 스캔해서 주인을 찾아냈어요.",
+     "en": "Carla was cycling to work when she saw a small dog alone by the road. It was shivering, so she stopped and wrapped it in her jacket. There was no collar, but a vet nearby scanned the dog and found its owner."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Карла остановилась, потому что увидела собаку.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "У собаки был ошейник.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Карла опоздала на работу.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что вы делали, когда я позвонил?",
+    "read": "Chto vy delali, kogda ya pozvonil?",
+    "ko": "제가 전화했을 때 뭘 하고 있었어요?",
+    "en": "What were you doing when I called?",
+    "situation": {
+     "ko": "진행 중이던 일을 물을 때",
+     "en": "Asking what someone was doing"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Я готовил ужин, когда зазвонил телефон.",
+    "read": "Ya gotovil uzhin, kogda zazvonil telefon.",
+    "ko": "저는 저녁을 만들고 있었어요.",
+    "en": "I was cooking dinner.",
+    "situation": {
+     "ko": "그때 하던 일을 말할 때",
+     "en": "Saying what you were doing"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Пока я шёл домой, начался дождь.",
+    "read": "Poka ya shyol domoy, nachalsya dozhd.",
+    "ko": "걷고 있는데 비가 오기 시작했어요.",
+    "en": "I was walking when it started to rain.",
+    "situation": {
+     "ko": "중간에 일어난 일을 말할 때",
+     "en": "Describing an interruption"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Вдруг машина остановилась рядом со мной.",
+    "read": "Vdrug mashina ostanovilas ryadom so mnoy.",
+    "ko": "제가 우산을 찾는 동안 전화가 울렸어요.",
+    "en": "While I was looking for my umbrella, my phone rang.",
+    "situation": {
+     "ko": "동시 상황을 말할 때",
+     "en": "Describing two things at once"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Почему вы опоздали?",
+    "read": "Pochemu vy opozdali?",
+    "ko": "갑자기 차 한 대가 멈췄어요.",
+    "en": "Suddenly, a car stopped.",
+    "situation": {
+     "ko": "갑작스러운 사건을 말할 때",
+     "en": "Telling a sudden event"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Я не слышал, потому что слушал музыку.",
+    "read": "Ya ne slyshal, potomu chto slushal muzyku.",
+    "ko": "왜 늦었어요?",
+    "en": "Why were you late?",
+    "situation": {
+     "ko": "이유를 물을 때",
+     "en": "Asking for a reason"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Что случилось?",
+    "read": "Chto sluchilos?",
+    "ko": "그때 저는 파리에서 살고 있었어요.",
+    "en": "At the time, I was living in Paris.",
+    "situation": {
+     "ko": "배경을 말할 때",
+     "en": "Giving background"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Во время поездки я потерял паспорт.",
+    "read": "Vo vremya poyezdki ya poteryal pasport.",
+    "ko": "그동안 아이들은 놀고 있었어요.",
+    "en": "Meanwhile, the children were playing.",
+    "situation": {
+     "ko": "동시에 일어난 일을 말할 때",
+     "en": "Describing what happened at the same time"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Я ~ (несов.), когда ~ (сов.).",
+    "read": "Ya ~ (nesov.), kogda ~ (sov.).",
+    "ko": "저는 ~하고 있었는데 ~했어요.",
+    "en": "I was ~ing when ~."
+   },
+   {
+    "id": "w2",
+    "t": "Пока я ~, ~.",
+    "read": "Poka ya ~, ~.",
+    "ko": "제가 ~하는 동안 ~했어요.",
+    "en": "While I was ~ing, ~."
+   },
+   {
+    "id": "w3",
+    "t": "Вдруг ~.",
+    "read": "Vdrug ~.",
+    "ko": "갑자기 ~했어요.",
+    "en": "Suddenly, ~."
+   },
+   {
+    "id": "w4",
+    "t": "Что вы делали, когда ~?",
+    "read": "Chto vy delali, kogda ~?",
+    "ko": "그때 저는 ~하고 있었어요.",
+    "en": "At the time I was ~ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "놀랐던 일을 3문장으로 써 보세요: 무엇을 하고 있었는지, 무슨 일이 일어났는지, 어떻게 끝났는지.",
+    "en": "Write 3 sentences about a surprising event: what you were doing, what happened, and how it ended."
+   },
+   "must_include": [
+    {
+     "label": "Я ~, когда ~",
+     "match": [
+      "когда"
+     ]
+    },
+    {
+     "label": "Пока я ~, ~",
+     "match": [
+      "пока"
+     ]
+    },
+    {
+     "label": "Вдруг ~",
+     "match": [
+      "вдруг"
+     ]
+    }
+   ],
+   "model": "Я шёл домой, когда начался дождь. Пока я искал зонт, зазвонил телефон. Вдруг рядом остановилась машина.",
+   "model_trans": {
+    "ko": "저는 집에 걸어가고 있었는데 비가 오기 시작했어요. 우산을 찾는 동안 전화가 울렸어요. 갑자기 차 한 대가 제 옆에 멈췄어요.",
+    "en": "I was walking home when it started to rain. While I was looking for my umbrella, my phone rang. Suddenly, a car stopped next to me."
+   }
+  }
+ }
+}

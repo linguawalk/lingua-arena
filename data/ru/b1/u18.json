@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_b1_u18",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 18,
+  "concept": "B1.U18",
+  "status": "live",
+  "title": {
+   "target": "Вежливые и косвенные вопросы",
+   "ko": "정중하게 묻기",
+   "en": "Polite and indirect questions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "не могли бы вы сказать",
+   "pos": "phrase",
+   "read": "ne mogli by vy skazat",
+   "ko": "~인지 알려 주시겠어요?",
+   "en": "could you tell me",
+   "ex": {
+    "t": "Не могли бы вы сказать, где почта?",
+    "read": "Ne mogli by vy skazat, gde pochta?",
+    "ko": "우체국이 어디에 있는지 알려 주시겠어요?",
+    "en": "Could you tell me where the post office is?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "вы не знаете",
+   "pos": "phrase",
+   "read": "vy ne znayete",
+   "ko": "~인지 아세요?",
+   "en": "do you know",
+   "ex": {
+    "t": "Вы не знаете, во сколько он начинается?",
+    "read": "Vy ne znayete, vo skolko on nachinayetsya?",
+    "ko": "몇 시에 시작하는지 아세요?",
+    "en": "Do you know what time it starts?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "вы не против",
+   "pos": "phrase",
+   "read": "vy ne protiv",
+   "ko": "~해도 될까요?",
+   "en": "would you mind",
+   "ex": {
+    "t": "Вы не против, если я открою окно?",
+    "read": "Vy ne protiv, yesli ya otkroyu okno?",
+    "ko": "창문을 열어도 괜찮을까요?",
+    "en": "Would you mind if I opened the window?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "я хотел бы узнать",
+   "pos": "phrase",
+   "read": "ya khotel by uznat",
+   "ko": "~인지 궁금해요",
+   "en": "I was wondering",
+   "ex": {
+    "t": "Я хотел бы узнать, есть ли парковка.",
+    "read": "Ya khotel by uznat, yest li parkovka.",
+    "ko": "혹시 도와주실 수 있을까 해서요.",
+    "en": "I was wondering if you could help me."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "ли",
+   "pos": "conj",
+   "read": "li",
+   "ko": "~인지 아닌지",
+   "en": "if",
+   "ex": {
+    "t": "Вы не знаете, есть ли здесь аптека?",
+    "read": "Vy ne znayete, yest li zdes apteka?",
+    "ko": "그가 올지 모르겠어요.",
+    "en": "I don't know if he'll come."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "не так ли",
+   "pos": "phrase",
+   "read": "ne tak li",
+   "ko": "그렇죠?",
+   "en": "isn't it",
+   "ex": {
+    "t": "Сегодня холодно, не так ли?",
+    "read": "Segodnya kholodno, ne tak li?",
+    "ko": "오늘 춥네요, 그렇죠?",
+    "en": "It's cold today, isn't it?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "правда",
+   "pos": "phrase",
+   "read": "pravda",
+   "ko": "그렇지 않나요?",
+   "en": "don't you",
+   "ex": {
+    "t": "Вы ведь студент, правда?",
+    "read": "Vy ved student, pravda?",
+    "ko": "당신은 서울에 사시죠, 그렇지 않나요?",
+    "en": "You live in Seoul, don't you?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "подтвердить",
+   "pos": "verb",
+   "read": "podtverdit",
+   "ko": "확인하다",
+   "en": "confirm",
+   "ex": {
+    "t": "Подтвердите, пожалуйста, бронь.",
+    "read": "Podtverdite, pozhaluysta, bron.",
+    "ko": "제 예약을 확인해 주실 수 있나요?",
+    "en": "Can you confirm my reservation?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "вежливый",
+   "pos": "adj",
+   "read": "vezhlivyy",
+   "ko": "정중한",
+   "en": "polite",
+   "ex": {
+    "t": "Он очень вежливый человек.",
+    "read": "On ochen vezhlivyy chelovek.",
+    "ko": "그는 항상 정중하게 말해요.",
+    "en": "He always speaks politely."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "извините",
+   "pos": "phrase",
+   "read": "izvinite",
+   "ko": "실례합니다",
+   "en": "excuse me",
+   "ex": {
+    "t": "Извините, вы не подскажете время?",
+    "read": "Izvinite, vy ne podskazhete vremya?",
+    "ko": "실례합니다, 이 자리 비어 있나요?",
+    "en": "Excuse me, is this seat free?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "вы не подскажете, … · вы не против, если … · не так ли",
+   "en": "вы не подскажете, … · вы не против, если … · не так ли"
+  },
+  "explain": {
+   "ko": "직접 질문보다 부정형이나 가정형('не')을 쓰면 더 공손합니다: Вы не подскажете, где находится почта? 간접 질문은 어순을 그대로 두고 의문사나 'ли'로 이어집니다: Вы не знаете, во сколько он начинается? 허락을 구할 때는 'Вы не против, если я открою окно?'라고 하고 승낙은 'Нет, пожалуйста.'입니다. 확인은 문장 끝에 'не так ли? / правда?'를 붙입니다.",
+   "en": "A negative or conditional form ('не') sounds more polite than a direct question: Вы не подскажете, где находится почта? An indirect question keeps its word order and is joined by a question word or 'ли': Вы не знаете, во сколько он начинается? To ask permission: 'Вы не против, если я открою окно?' — the answer 'Нет, пожалуйста.' means yes. Confirm with 'не так ли? / правда?' at the end."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "형태 / Форма",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "정보 요청 / Сведения",
+     "вы не подскажете, + 의문사",
+     "Вы не подскажете, где библиотека?"
+    ],
+    [
+     "공손한 요청 / Вежливая просьба",
+     "не могли бы вы + 원형",
+     "Не могли бы вы открыть окно?"
+    ],
+    [
+     "허락 / Разрешение",
+     "вы не против, если + 동사",
+     "Вы не против, если я открою окно?"
+    ],
+    [
+     "예·아니오 / Да-нет",
+     "вы не знаете, + ли",
+     "Вы не знаете, есть ли здесь аптека?"
+    ],
+    [
+     "확인 / Подтверждение",
+     "~, не так ли? / правда?",
+     "Сегодня холодно, не так ли?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "부정형('не')을 붙이면 더 공손하게 들립니다.",
+    "en": "Adding 'не' makes the question sound more polite."
+   },
+   {
+    "ko": "'Вы не против, если я ~'에 대한 승낙은 'Нет, пожалуйста.'입니다.",
+    "en": "The polite yes to 'Вы не против, если я ~' is 'Нет, пожалуйста.'"
+   },
+   {
+    "ko": "'не так ли'는 문장 끝에 붙입니다.",
+    "en": "'не так ли' comes at the end of the sentence."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Вы не подскажете, где находится почта?",
+    "read": "Vy ne podskazhete, gde nakhoditsya pochta?",
+    "ko": "우체국이 어디에 있는지 알려 주시겠어요?",
+    "en": "Could you tell me where the post office is?"
+   },
+   {
+    "t": "Вы не знаете, во сколько он начинается?",
+    "read": "Vy ne znayete, vo skolko on nachinayetsya?",
+    "ko": "몇 시에 시작하는지 아세요?",
+    "en": "Do you know what time it starts?"
+   },
+   {
+    "t": "Вы не против, если я открою окно?",
+    "read": "Vy ne protiv, yesli ya otkroyu okno?",
+    "ko": "도와주실 수 있을까 해서요.",
+    "en": "I was wondering if you could help me."
+   },
+   {
+    "t": "Не могли бы вы открыть окно?",
+    "read": "Ne mogli by vy otkryt okno?",
+    "ko": "오늘 춥네요, 그렇죠?",
+    "en": "It's cold today, isn't it?"
+   },
+   {
+    "t": "Сегодня холодно, не так ли?",
+    "read": "Segodnya kholodno, ne tak li?",
+    "ko": "당신은 서울에 사시죠, 그렇지 않나요?",
+    "en": "You live in Seoul, don't you?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Вы не ___, где находится почта?",
+    "options": [
+     "подскажете",
+     "подсказали",
+     "подсказываете"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Вы не знаете, есть ___ здесь аптека?",
+    "options": [
+     "ли",
+     "бы",
+     "же"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Вы не против, если я ___ окно?",
+    "options": [
+     "открою",
+     "открыл",
+     "открывай"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Сегодня холодно, ___?",
+    "options": [
+     "не так ли",
+     "не так",
+     "так ли не"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Извините, вы не знаете, где библиотека?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 실례합니다, 도서관이 어디에 있는지 아세요?",
+     "en": "(Question) Excuse me, do you know where the library is?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, вон на том углу.",
+       "Нет, она читала.",
+       "Это книга."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы не против, если я открою окно?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 창문을 열어도 괜찮을까요?",
+     "en": "(Question) Would you mind if I opened the window?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Нисколько. Пожалуйста.",
+       "Да, я против.",
+       "Окно закрыто вчера."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Извините, вы не знаете, во сколько идёт автобус до музея?"
+      },
+      {
+       "s": "B",
+       "t": "Каждые пятнадцать минут. Садиться нужно вон на той остановке."
+      },
+      {
+       "s": "A",
+       "t": "Спасибо. Не подскажете, сколько стоит билет?"
+      },
+      {
+       "s": "B",
+       "t": "Два фунта, если платить наличными."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다, 박물관에 가는 버스가 몇 시에 오는지 아세요?\nB: 15분마다 와요. 저기 정류장에서 타세요.\nA: 감사합니다. 요금이 얼마인지도 알려 주시겠어요?\nB: 현금이면 2파운드예요.",
+     "en": "A: Excuse me, do you know what time the bus to the museum comes?\nB: Every fifteen minutes. You catch it at that stop over there.\nA: Thanks. Could you tell me how much the fare is?\nB: It's two pounds if you pay in cash."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Сколько стоит проезд наличными?",
+      "options": [
+       "Два фунта",
+       "Три фунта",
+       "Один фунт"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Здравствуйте, это справочная городской администрации. Перед визитом, пожалуйста, учтите, что приём открывается в девять и закрывается в пять. Если вы хотите припарковаться, спросите у входа, где находится подземная парковка. Документы можно сдать лично или отправить по почте."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요, 시청 안내 데스크입니다. 방문하시기 전에 알아 두세요. 사무실은 오전 9시에 열고 5시에 닫습니다. 주차를 하실 분은 지하 주차장이 어디에 있는지 입구에서 물어보세요. 서류는 직접 제출하셔도 되고 우편으로 보내셔도 됩니다.",
+     "en": "Hello, this is the City Hall information desk. Before you visit, please note that the office opens at nine and closes at five. If you want to park, ask at the entrance where the underground car park is. You can hand in your documents in person or send them by post."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Во сколько закрывается приём?",
+      "options": [
+       "В пять",
+       "В шесть",
+       "В четыре"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Извините, вы не знаете, есть ли здесь рядом аптека?"
+      },
+      {
+       "s": "B",
+       "t": "Да, сразу за углом."
+      },
+      {
+       "s": "A",
+       "t": "Вы не знаете, до скольки она работает?"
+      },
+      {
+       "s": "B",
+       "t": "Она открыта до семи."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "손님: 실례합니다, 이 근처에 약국이 있는지 아세요?\n행인: 네, 저쪽 모퉁이를 돌면 있어요.\n손님: 몇 시까지 여는지도 아세요?\n행인: 일곱 시까지 열 거예요.",
+     "en": "Customer: Excuse me, do you know if there's a pharmacy near here?\nPasser-by: Yes, just round the corner.\nCustomer: Do you know what time it closes?\nPasser-by: It stays open until seven."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Место: ______",
+      "answers": [
+       "аптека"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Работает до ______",
+      "answers": [
+       "семи"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Не могли бы вы сказать, ___ находится почта?\n2) Вы не знаете, во сколько он ___?\n3) Сегодня холодно, ___?",
+    "trans": {
+     "ko": "1) 우체국이 어디에 있는지 알려 주시겠어요? 2) 몇 시에 시작하는지 아세요? 3) 오늘 춥네요, 그렇죠?",
+     "en": "1) Could you tell me where the post office is? 2) Do you know what time it starts? 3) It's cold today, isn't it?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Не могли бы вы сказать, ___ находится почта?",
+      "options": [
+       "где",
+       "когда",
+       "куда"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Вы не знаете, во сколько он ___?",
+      "options": [
+       "начинается",
+       "начнись",
+       "начало"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Сегодня холодно, ___?",
+      "options": [
+       "не так ли",
+       "ли",
+       "же"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Уважаемые господа! Меня зовут Сара Ли, у меня бронь на следующий понедельник. Не могли бы вы сказать, во сколько (1) заселение? Я также хотела бы узнать, (2) ли у отеля парковка. Заранее (3) вас.",
+    "trans": {
+     "ko": "안녕하세요, 호텔 담당자님. 다음 주 월요일에 예약한 사라 리입니다. 체크인이 몇 시인지 알려 주실 수 있을까요? 그리고 호텔에 주차장이 있는지도 궁금합니다. 감사합니다.",
+     "en": "Dear Sir or Madam, I'm Sara Lee, and I have a booking for next Monday. Could you tell me what time check-in is? I was also wondering if the hotel has a car park. Thank you."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "начинается",
+       "начало",
+       "начался"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "есть",
+       "был",
+       "будь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "благодарю",
+       "благодарность",
+       "благодарен"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ИСКУССТВО ВЕЖЛИВЫХ ПРОСЬБ\nВ русском языке одна и та же просьба может звучать по-разному в зависимости от формулировки. «Откройте окно» звучит как приказ, а «Не могли бы вы открыть окно?» — вежливо. Ещё осторожнее можно сказать: «Вы не против, если я открою окно?» Косвенный вопрос вроде «Вы не подскажете, где …?» — ещё один хороший способ звучать вежливо.",
+    "trans": {
+     "ko": "정중한 부탁의 기술\n영어에서는 같은 부탁도 말투에 따라 느낌이 크게 다릅니다. 'Open the window.'는 명령처럼 들리지만 'Could you open the window?'는 정중합니다. 더 조심스럽게 말하려면 'Would you mind opening the window?'를 쓸 수 있습니다. 직접 묻는 대신 'Do you know where …?'처럼 간접 질문을 쓰는 것도 좋은 방법입니다.",
+     "en": "THE ART OF POLITE REQUESTS\nIn English, the same request can sound very different depending on the wording. 'Open the window.' sounds like an order, while 'Could you open the window?' is polite. To be even more careful you can say 'Would you mind opening the window?' Using an indirect question such as 'Do you know where …?' is another good way to sound polite."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какая фраза звучит как приказ?",
+      "options": [
+       "Откройте окно",
+       "Не могли бы вы открыть окно?",
+       "Вы не против, если я открою окно?"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что помогает звучать вежливо?",
+      "options": [
+       "Косвенный вопрос",
+       "Громкий голос",
+       "Короткая фраза"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Кевин заблудился в городе, где никогда раньше не был. Он подошёл к прохожему и спросил, где ближайшая станция метро. Мужчина любезно показал дорогу, и Кевин поблагодарил его.",
+    "trans": {
+     "ko": "케빈은 처음 간 도시에서 길을 잃었어요. 그는 행인에게 다가가 가장 가까운 지하철역이 어디에 있는지 물었어요. 그 사람은 친절하게 길을 알려 주었고, 케빈은 고맙다고 말했어요.",
+     "en": "Kevin got lost in a city he had never visited before. He went up to a passer-by and asked where the nearest underground station was. The man kindly gave him directions, and Kevin thanked him."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Кевин хорошо знал город.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Кевин спросил, где ближайшая станция.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Кевин поехал в отель на такси.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Извините, вы не знаете, где библиотека?",
+    "read": "Izvinite, vy ne znayete, gde biblioteka?",
+    "ko": "실례합니다, 도서관이 어디에 있는지 아세요?",
+    "en": "Excuse me, do you know where the library is?",
+    "situation": {
+     "ko": "길을 물을 때",
+     "en": "Asking for directions"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Не могли бы вы сказать, во сколько он начинается?",
+    "read": "Ne mogli by vy skazat, vo skolko on nachinayetsya?",
+    "ko": "저쪽 모퉁이에 있어요.",
+    "en": "It's on the corner over there.",
+    "situation": {
+     "ko": "길을 알려 줄 때",
+     "en": "Giving directions"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Вы не против, если я открою окно?",
+    "read": "Vy ne protiv, yesli ya otkroyu okno?",
+    "ko": "버스가 몇 시에 오는지 알려 주시겠어요?",
+    "en": "Could you tell me what time the bus comes?",
+    "situation": {
+     "ko": "정중하게 물을 때",
+     "en": "Asking politely"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Вы не подскажете, сколько стоит билет?",
+    "read": "Vy ne podskazhete, skolko stoit bilet?",
+    "ko": "도와주실 수 있을까 해서요.",
+    "en": "I was wondering if you could help me.",
+    "situation": {
+     "ko": "부탁할 때",
+     "en": "Asking for help"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Нисколько. Пожалуйста.",
+    "read": "Niskolko. Pozhaluysta.",
+    "ko": "창문을 열어도 괜찮을까요?",
+    "en": "Would you mind if I opened the window?",
+    "situation": {
+     "ko": "허락을 구할 때",
+     "en": "Asking for permission"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Сегодня холодно, не так ли?",
+    "read": "Segodnya kholodno, ne tak li?",
+    "ko": "괜찮아요. 열어도 돼요.",
+    "en": "Not at all. Go ahead.",
+    "situation": {
+     "ko": "허락할 때",
+     "en": "Giving permission"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Я хотел бы узнать, есть ли парковка.",
+    "read": "Ya khotel by uznat, yest li parkovka.",
+    "ko": "오늘 날씨 좋네요, 그렇죠?",
+    "en": "Lovely weather today, isn't it?",
+    "situation": {
+     "ko": "대화를 시작할 때",
+     "en": "Starting a conversation"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Вы ведь студент, правда?",
+    "read": "Vy ved student, pravda?",
+    "ko": "당신은 영어 선생님이시죠, 아닌가요?",
+    "en": "You're an English teacher, aren't you?",
+    "situation": {
+     "ko": "확인할 때",
+     "en": "Checking information"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Вы не подскажете, ~?",
+    "read": "Vy ne podskazhete, ~?",
+    "ko": "~가 어디에 있는지 알려 주시겠어요?",
+    "en": "Could you tell me where ~ is?"
+   },
+   {
+    "id": "w2",
+    "t": "Вы не знаете, ~ ли ~?",
+    "read": "Vy ne znayete, ~ li ~?",
+    "ko": "~인지 아세요?",
+    "en": "Do you know if ~?"
+   },
+   {
+    "id": "w3",
+    "t": "Вы не против, если я ~?",
+    "read": "Vy ne protiv, yesli ya ~?",
+    "ko": "~해도 괜찮을까요?",
+    "en": "Would you mind if I ~?"
+   },
+   {
+    "id": "w4",
+    "t": "~, не так ли?",
+    "read": "~, ne tak li?",
+    "ko": "~죠, 그렇지 않나요?",
+    "en": "~, isn't it? / ~, don't you?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "정중한 말로 3문장을 써 보세요: 길이나 시간을 묻는 간접 질문, 허락 구하기, 부가 의문문 하나.",
+    "en": "Write 3 polite sentences: an indirect question about directions or time, a request for permission, and a sentence with a question tag."
+   },
+   "must_include": [
+    {
+     "label": "Вы не подскажете, ~",
+     "match": [
+      "вы не подскажете",
+      "не могли бы вы",
+      "вы не знаете",
+      "я хотел бы узнать",
+      "я хотела бы узнать"
+     ]
+    },
+    {
+     "label": "Вы не против, если я ~",
+     "match": [
+      "вы не против"
+     ]
+    },
+    {
+     "label": "~, не так ли?",
+     "match": [
+      "не так ли",
+      "правда?",
+      "да?"
+     ]
+    }
+   ],
+   "model": "Извините, не могли бы вы сказать, где станция? Вы не против, если я открою окно? Сегодня очень жарко, не так ли?",
+   "model_trans": {
+    "ko": "실례합니다, 기차역이 어디에 있는지 알려 주시겠어요? 제가 창문을 열어도 괜찮을까요? 오늘 정말 덥네요, 그렇죠?",
+    "en": "Excuse me, could you tell me where the station is? Would you mind if I opened the window? It's really hot today, isn't it?"
+   }
+  }
+ }
+}

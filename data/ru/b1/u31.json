@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "id": "ru_b1_u31",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 31,
+  "concept": "B1.U31",
+  "status": "live",
+  "title": {
+   "target": "Проблемы в поездке",
+   "ko": "여행 중 문제 해결하기",
+   "en": "Travel problems and solutions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "задержан",
+   "pos": "adj",
+   "read": "zaderzhan",
+   "ko": "지연된",
+   "en": "delayed",
+   "ex": {
+    "t": "Рейс задержан на два часа.",
+    "read": "Reys zaderzhan na dva chasa.",
+    "ko": "비행기가 두 시간 지연되었어요.",
+    "en": "The flight was delayed by two hours."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "отменён",
+   "pos": "adj",
+   "read": "otmenyon",
+   "ko": "취소된",
+   "en": "cancelled",
+   "ex": {
+    "t": "Рейс отменён из-за бури.",
+    "read": "Reys otmenyon iz-za buri.",
+    "ko": "폭풍 때문에 기차가 취소되었어요.",
+    "en": "The train was cancelled because of the storm."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "перебронирован",
+   "pos": "adj",
+   "read": "perebronirovan",
+   "ko": "예약 초과",
+   "en": "overbooked",
+   "ex": {
+    "t": "Отель перебронирован.",
+    "read": "Otel perebronirovan.",
+    "ko": "호텔이 예약 초과여서 방이 없어요.",
+    "en": "The hotel is overbooked, so there are no rooms."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "пересадка",
+   "pos": "noun",
+   "read": "peresadka",
+   "ko": "환승",
+   "en": "connection",
+   "ex": {
+    "t": "Я опоздал на пересадку.",
+    "read": "Ya opozdal na peresadku.",
+    "ko": "나는 환승편을 놓쳤어요.",
+    "en": "I missed my connection."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "багаж",
+   "pos": "noun",
+   "read": "bagazh",
+   "ko": "수하물",
+   "en": "luggage",
+   "ex": {
+    "t": "Мой багаж не прибыл.",
+    "read": "Moy bagazh ne pribyl.",
+    "ko": "제 수하물이 도착하지 않았어요.",
+    "en": "My luggage hasn't arrived."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "регистрация",
+   "pos": "noun",
+   "read": "registratsiya",
+   "ko": "탑승 수속",
+   "en": "check-in",
+   "ex": {
+    "t": "Регистрация начинается в шесть.",
+    "read": "Registratsiya nachinayetsya v shest.",
+    "ko": "탑승 수속은 출발 두 시간 전에 시작돼요.",
+    "en": "Check-in opens two hours before departure."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "компенсация",
+   "pos": "noun",
+   "read": "kompensatsiya",
+   "ko": "보상",
+   "en": "compensation",
+   "ex": {
+    "t": "Я хотел бы получить компенсацию.",
+    "read": "Ya khotel by poluchit kompensatsiyu.",
+    "ko": "항공사는 승객들에게 보상을 해 주었어요.",
+    "en": "The airline gave the passengers compensation."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "альтернатива",
+   "pos": "noun",
+   "read": "alternativa",
+   "ko": "대체",
+   "en": "alternative",
+   "ex": {
+    "t": "Есть ли другой вариант?",
+    "read": "Yest li drugoy variant?",
+    "ko": "다른 방법을 제안해 주시겠어요?",
+    "en": "Could you suggest an alternative?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "паспорт",
+   "pos": "noun",
+   "read": "pasport",
+   "ko": "여권",
+   "en": "passport",
+   "ex": {
+    "t": "Предъявите, пожалуйста, паспорт.",
+    "read": "Predyavite, pozhaluysta, pasport.",
+    "ko": "여권이 만료되기 전에 갱신해야 해요.",
+    "en": "You must renew your passport before it expires."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "неудобство",
+   "pos": "noun",
+   "read": "neudobstvo",
+   "ko": "불편",
+   "en": "inconvenience",
+   "ex": {
+    "t": "Приносим извинения за неудобства.",
+    "read": "Prinosim izvineniya za neudobstva.",
+    "ko": "불편을 드려 죄송합니다.",
+    "en": "We apologise for the inconvenience."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "задержан · отменён · перебронирован · не прибыл · не могли бы вы…",
+   "en": "задержан · отменён · перебронирован · не прибыл · не могли бы вы…"
+  },
+  "explain": {
+   "ko": "여행 중 문제는 짧은 피동형 분사(рейс задержан / отменён)와 과거형(багаж не прибыл)으로 설명합니다. 해결 요청은 'Не могли бы вы + 원형?' 또는 'Можно ли + 원형?'으로 정중하게 말합니다. 직원은 'Приносим извинения за неудобства', 'Мы организуем …', 'Вам положена компенсация'로 답합니다. компенсация(보상), возврат денег(환불), альтернатива(대안)를 구별하세요.",
+   "en": "Travel problems are described with short passive participles (рейс задержан / отменён) and the past (багаж не прибыл). Ask for a solution politely with 'Не могли бы вы + infinitive?' or 'Можно ли + infinitive?'. Staff answer with 'Приносим извинения за неудобства', 'Мы организуем …', 'Вам положена компенсация'. Tell compensation, refund and alternative apart."
+  },
+  "table": {
+   "head": [
+    "구조 / Структура",
+    "표현 / Выражения",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "문제 / Проблема",
+     "задержан · отменён · не прибыл",
+     "Мой рейс задержан на два часа."
+    ],
+    [
+     "요청 / Просьба",
+     "Не могли бы вы …? · Можно ли …?",
+     "Не могли бы вы посадить меня на следующий рейс?"
+    ],
+    [
+     "대응 / Ответ",
+     "Мы организуем … · Вам положена …",
+     "Мы организуем для вас отель."
+    ],
+    [
+     "사과 / Извинение",
+     "Приносим извинения за …",
+     "Приносим извинения за неудобства."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "рейс는 задержан(지연), отменён(취소), перебронирован(초과 예약)로 구분합니다.",
+    "en": "Distinguish задержан, отменён and перебронирован."
+   },
+   {
+    "ko": "불만을 말할 때도 정중함('Не могли бы вы…')을 유지하면 해결이 빠릅니다.",
+    "en": "Staying polite ('Не могли бы вы…') usually gets faster results."
+   },
+   {
+    "ko": "'Вам положена + 주격'은 '~를 받을 권리가 있다'입니다.",
+    "en": "'Вам положена + nominative' means you are entitled to something."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Мой рейс задержан на два часа.",
+    "read": "Moy reys zaderzhan na dva chasa.",
+    "ko": "비행기가 두 시간 지연되었어요.",
+    "en": "The flight was delayed by two hours."
+   },
+   {
+    "t": "Не могли бы вы посадить меня на следующий рейс?",
+    "read": "Ne mogli by vy posadit menya na sleduyushchiy reys?",
+    "ko": "호텔이 예약 초과여서 방이 없어요.",
+    "en": "The hotel is overbooked, so there are no rooms."
+   },
+   {
+    "t": "Мой багаж не прибыл.",
+    "read": "Moy bagazh ne pribyl.",
+    "ko": "제 수하물이 도착하지 않았어요.",
+    "en": "My luggage hasn't arrived."
+   },
+   {
+    "t": "Приносим извинения за неудобства.",
+    "read": "Prinosim izvineniya za neudobstva.",
+    "ko": "항공사는 승객들에게 보상을 해 주었어요.",
+    "en": "The airline gave the passengers compensation."
+   },
+   {
+    "t": "Мы организуем для вас отель.",
+    "read": "My organizuyem dlya vas otel.",
+    "ko": "불편을 드려 죄송합니다.",
+    "en": "We apologise for the inconvenience."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Мой рейс ___ на два часа.",
+    "options": [
+     "задержан",
+     "задерживать",
+     "задержка"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Мой багаж не ___.",
+    "options": [
+     "прибыл",
+     "прибывает",
+     "прибыть"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Не ___ бы вы посадить меня на следующий рейс?",
+    "options": [
+     "могли",
+     "можно",
+     "можете"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Приносим извинения ___ неудобства.",
+    "options": [
+     "за",
+     "от",
+     "на"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В чём проблема?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무슨 문제가 있으세요?",
+     "en": "(Question) What seems to be the problem?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Мой рейс задержан.",
+       "Я задержал рейс.",
+       "Рейс задерживаюсь."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Во сколько следующий рейс?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 다음 비행기는 몇 시예요?",
+     "en": "(Question) What time is the next flight?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Завтра в восемь.",
+       "Вчера в восемь.",
+       "В восемь рейс."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Извините. Я слышал, что мой рейс отменили."
+      },
+      {
+       "s": "B",
+       "t": "Да, его отменили из-за бури. Приносим извинения за неудобства."
+      },
+      {
+       "s": "A",
+       "t": "Не могли бы вы посадить меня на следующий рейс?"
+      },
+      {
+       "s": "B",
+       "t": "Есть рейс завтра в восемь утра. Мы также предоставим отель."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다. 제 비행기가 취소됐다고 들었어요.\nB: 네, 폭풍 때문에 취소되었습니다. 불편을 드려 죄송합니다.\nA: 다음 비행기로 바꿔 주시겠어요?\nB: 내일 아침 8시 비행기가 있습니다. 호텔도 제공해 드립니다.",
+     "en": "A: Excuse me. I heard my flight has been cancelled.\nB: Yes, it was cancelled because of the storm. We apologise for the inconvenience.\nA: Could you put me on the next flight?\nB: There's one at eight tomorrow morning. We'll also provide a hotel."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему отменили рейс?",
+      "options": [
+       "Из-за бури",
+       "Из-за тумана",
+       "Из-за забастовки"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Внимание, пассажиры. Из-за сильного тумана все рейсы задерживаются примерно на два часа. Приносим извинения за неудобства. Пока вы ждёте, мы выдадим вам талоны на питание. Дополнительную информацию можно получить в справочном бюро."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "승객 여러분께 안내 말씀드립니다. 짙은 안개 때문에 모든 비행기가 두 시간 정도 지연되고 있습니다. 불편을 드려 죄송합니다. 기다리시는 동안 식사권을 드립니다. 자세한 안내는 안내 데스크에서 받으실 수 있습니다.",
+     "en": "Attention, passengers. Because of heavy fog, all flights are delayed by about two hours. We apologise for the inconvenience. We'll give you a meal voucher while you wait. You can get more information at the information desk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что получат пассажиры?",
+      "options": [
+       "Талон на питание",
+       "Билет в отель",
+       "Деньги"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Служба багажа."
+      },
+      {
+       "s": "B",
+       "t": "Мой багаж не прибыл."
+      },
+      {
+       "s": "A",
+       "t": "Назовите, пожалуйста, ваше имя и номер рейса."
+      },
+      {
+       "s": "B",
+       "t": "Ева Ли, рейс из Сеула в Париж."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 분실물 센터입니다.\n손님: 제 수하물이 도착하지 않았어요.\n직원: 성함과 항공편을 알려 주세요.\n손님: 에바 리, 서울에서 파리로 오는 비행기였어요.",
+     "en": "Agent: Baggage services.\nGuest: My luggage hasn't arrived.\nAgent: May I have your name and flight number?\nGuest: Eva Lee, the flight from Seoul to Paris."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Багаж пассажирки не ______",
+      "answers": [
+       "прибыл"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Рейс из Сеула в ______",
+      "answers": [
+       "Париж"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Рейс был ___ на два часа.\n2) Отель перебронирован, поэтому свободных номеров ___.\n3) Мой багаж не ___.",
+    "trans": {
+     "ko": "1) 비행기가 두 시간 지연되었어요. 2) 호텔이 예약 초과여서 방이 없어요. 3) 제 수하물이 도착하지 않았어요.",
+     "en": "1) The flight was delayed by two hours. 2) The hotel is overbooked, so there are no rooms. 3) My luggage hasn't arrived."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Рейс был ___ на два часа.",
+      "options": [
+       "задержан",
+       "задержка",
+       "задерживать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Отель перебронирован, поэтому свободных номеров ___.",
+      "options": [
+       "нет",
+       "не",
+       "ни"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Мой багаж не ___.",
+      "options": [
+       "прибыл",
+       "прибывает",
+       "прибыть"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Внимание, пассажиры. Из-за сильного тумана все рейсы (1) примерно на два часа. Мы (2) извинения за неудобства. Пока вы ждёте, мы выдадим талоны на питание. (3) информацию можно получить в справочном бюро.",
+    "trans": {
+     "ko": "승객 여러분께 안내 말씀드립니다. 짙은 안개 때문에 모든 비행기가 두 시간 정도 지연되고 있습니다. 불편을 드려 죄송합니다. 기다리시는 동안 식사권을 드립니다. 자세한 안내는 안내 데스크에서 받으실 수 있습니다.",
+     "en": "Attention, passengers. Because of heavy fog, all flights are delayed by about two hours. We apologise for the inconvenience. We'll give you a meal voucher while you wait. You can get more information at the information desk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "задерживаются",
+       "задержали",
+       "задержка"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "приносим",
+       "принесём",
+       "принесли"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "Дополнительную",
+       "Дополнительный",
+       "Дополнительно"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ПИСЬМО\nУважаемые господа! В прошлую пятницу мой рейс в Париж отменили, и я прилетел на день позже. В результате я потерял бронь отеля на первую ночь. Прошу выплатить компенсацию. Квитанцию прилагаю. Жду вашего ответа.",
+    "trans": {
+     "ko": "이메일\n담당자님께. 지난 금요일 파리행 비행기가 취소되어 저는 하루 늦게 도착했습니다. 이로 인해 호텔 첫날 예약비를 잃었습니다. 보상을 요청드립니다. 영수증을 첨부합니다. 답변 기다리겠습니다.",
+     "en": "EMAIL\nDear Sir or Madam, Last Friday my flight to Paris was cancelled and I arrived a day late. As a result I lost the first night's hotel booking. I would like to request compensation. I attach the receipt. I look forward to hearing from you."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему автор прилетел позже?",
+      "options": [
+       "Рейс отменили",
+       "Он проспал",
+       "Он потерял паспорт"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "О чём просит автор?",
+      "options": [
+       "О компенсации",
+       "О скидке",
+       "О билете"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Сью приехала в отель, но он был перебронирован, и свободных номеров не было. Сотрудники извинились и бесплатно предложили соседний отель. Сью осталась довольна.",
+    "trans": {
+     "ko": "수는 호텔에 도착했지만 객실이 예약 초과여서 방이 없었어요. 직원은 사과하고 근처의 다른 호텔을 무료로 제공했어요. 수는 만족했어요.",
+     "en": "Sue arrived at the hotel but it was overbooked and there was no room. The staff apologised and offered a nearby hotel for free. Sue was satisfied."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Отель был перебронирован.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Сотрудники отказались помочь.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Сью ехала с подругой.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "В чём проблема?",
+    "read": "V chyom problema?",
+    "ko": "무슨 문제가 있으세요?",
+    "en": "What seems to be the problem?",
+    "situation": {
+     "ko": "문제를 물을 때",
+     "en": "Asking about the problem"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Мой рейс задержан.",
+    "read": "Moy reys zaderzhan.",
+    "ko": "제 비행기가 지연되었어요.",
+    "en": "My flight has been delayed.",
+    "situation": {
+     "ko": "문제를 설명할 때",
+     "en": "Explaining the problem"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Не могли бы вы посадить меня на следующий рейс?",
+    "read": "Ne mogli by vy posadit menya na sleduyushchiy reys?",
+    "ko": "제 수하물이 도착하지 않았어요.",
+    "en": "My luggage hasn't arrived.",
+    "situation": {
+     "ko": "분실을 알릴 때",
+     "en": "Reporting missing luggage"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Мой багаж не прибыл.",
+    "read": "Moy bagazh ne pribyl.",
+    "ko": "다른 방법이 있을까요?",
+    "en": "Is there an alternative?",
+    "situation": {
+     "ko": "대안을 물을 때",
+     "en": "Asking for an alternative"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Приносим извинения за неудобства.",
+    "read": "Prinosim izvineniya za neudobstva.",
+    "ko": "다음 비행기로 바꿔 주시겠어요?",
+    "en": "Could you put me on the next flight?",
+    "situation": {
+     "ko": "변경을 요청할 때",
+     "en": "Requesting a change"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Я хотел бы получить компенсацию.",
+    "read": "Ya khotel by poluchit kompensatsiyu.",
+    "ko": "보상을 받을 수 있나요?",
+    "en": "Am I entitled to compensation?",
+    "situation": {
+     "ko": "권리를 물을 때",
+     "en": "Asking about your rights"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Есть ли другой вариант?",
+    "read": "Yest li drugoy variant?",
+    "ko": "불편을 드려 죄송합니다.",
+    "en": "We apologise for the inconvenience.",
+    "situation": {
+     "ko": "사과할 때",
+     "en": "Apologising"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Отель перебронирован.",
+    "read": "Otel perebronirovan.",
+    "ko": "기다리는 동안 식사를 제공해 드립니다.",
+    "en": "We'll give you a meal voucher while you wait.",
+    "situation": {
+     "ko": "해결책을 제시할 때",
+     "en": "Offering a solution"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Мой рейс был ~.",
+    "read": "Moy reys byl ~.",
+    "ko": "~가 지연되었어요 / 취소되었어요.",
+    "en": "My ~ has been delayed / cancelled."
+   },
+   {
+    "id": "w2",
+    "t": "Мой багаж не ~.",
+    "read": "Moy bagazh ne ~.",
+    "ko": "~가 도착하지 않았어요.",
+    "en": "My ~ hasn't arrived."
+   },
+   {
+    "id": "w3",
+    "t": "Не могли бы вы ~?",
+    "read": "Ne mogli by vy ~?",
+    "ko": "~로 바꿔 주시겠어요?",
+    "en": "Could you put me on ~?"
+   },
+   {
+    "id": "w4",
+    "t": "Я хотел бы получить ~.",
+    "read": "Ya khotel by poluchit ~.",
+    "ko": "~를 받을 수 있나요?",
+    "en": "Am I entitled to ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "공항이나 호텔에서 문제를 겪었다고 가정하고, 문제를 설명하고 해결을 요청하는 4문장을 써 보세요.",
+    "en": "Imagine a problem at an airport or hotel and write 4 sentences explaining it and asking for a solution."
+   },
+   "must_include": [
+    {
+     "label": "рейс задержан / отменён",
+     "match": [
+      "задержан",
+      "отменён"
+     ]
+    },
+    {
+     "label": "багаж не прибыл",
+     "match": [
+      "не прибыл"
+     ]
+    },
+    {
+     "label": "Не могли бы вы ~?",
+     "match": [
+      "не могли бы вы"
+     ]
+    },
+    {
+     "label": "компенсация / извинения",
+     "match": [
+      "компенсац",
+      "извинени",
+      "извиня"
+     ]
+    }
+   ],
+   "model": "Мой рейс был задержан на два часа, поэтому я опоздал на пересадку. Мой багаж тоже не прибыл. Не могли бы вы посадить меня на следующий рейс? Вы приносите извинения за неудобства, но я хотел бы узнать, положена ли мне компенсация.",
+   "model_trans": {
+    "ko": "제 비행기가 두 시간 지연되어서 환승편을 놓쳤어요. 제 수하물도 아직 도착하지 않았어요. 다음 비행기로 바꿔 주시겠어요? 불편을 드려 죄송하다는 말을 들었지만 보상을 받을 수 있는지 알고 싶어요.",
+    "en": "My flight was delayed by two hours, so I missed my connection. My luggage hasn't arrived either. Could you put me on the next flight? I was told you apologise for the inconvenience, but I'd like to know if I am entitled to compensation."
+   }
+  }
+ }
+}

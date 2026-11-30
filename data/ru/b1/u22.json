@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_b1_u22",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 22,
+  "concept": "B1.U22",
+  "status": "live",
+  "title": {
+   "target": "Будущее в процессе и к сроку",
+   "ko": "미래진행형과 미래완료형",
+   "en": "Future continuous and future perfect"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "к этому времени",
+   "pos": "phrase",
+   "read": "k etomu vremeni",
+   "ko": "이때쯤",
+   "en": "by this time",
+   "ex": {
+    "t": "К этому времени я уже закончу.",
+    "read": "K etomu vremeni ya uzhe zakonchu.",
+    "ko": "내일 이때쯤이면 나는 비행기를 타고 있을 거예요.",
+    "en": "By this time tomorrow I'll be flying."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "к тому времени, как",
+   "pos": "phrase",
+   "read": "k tomu vremeni, kak",
+   "ko": "~할 때까지",
+   "en": "by the time",
+   "ex": {
+    "t": "К тому времени, как ты приедешь, собрание закончится.",
+    "read": "K tomu vremeni, kak ty priyedesh, sobraniye zakonchitsya.",
+    "ko": "네가 도착할 때쯤이면 회의는 끝났을 거예요.",
+    "en": "By the time you arrive, the meeting will have finished."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "закончить",
+   "pos": "verb",
+   "read": "zakonchit",
+   "ko": "끝내다",
+   "en": "finish",
+   "ex": {
+    "t": "Я закончу отчёт к пятнице.",
+    "read": "Ya zakonchu otchyot k pyatnitse.",
+    "ko": "금요일까지는 보고서를 끝낼 거예요.",
+    "en": "I'll have finished the report by Friday."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "окончить",
+   "pos": "verb",
+   "read": "okonchit",
+   "ko": "졸업하다",
+   "en": "graduate",
+   "ex": {
+    "t": "Через год я окончу университет.",
+    "read": "Cherez god ya okonchu universitet.",
+    "ko": "내년이면 그는 대학을 졸업했을 거예요.",
+    "en": "By next year he will have graduated."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "приехать",
+   "pos": "verb",
+   "read": "priyekhat",
+   "ko": "도착하다",
+   "en": "arrive",
+   "ex": {
+    "t": "Когда ты приедешь, я уйду.",
+    "read": "Kogda ty priyedesh, ya uydu.",
+    "ko": "우리는 8시쯤 도착해 있을 거예요.",
+    "en": "We'll have arrived by eight."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "работать",
+   "pos": "verb",
+   "read": "rabotat",
+   "ko": "일하다",
+   "en": "work",
+   "ex": {
+    "t": "Я буду работать в Париже.",
+    "read": "Ya budu rabotat v Parizhe.",
+    "ko": "내년 이맘때 나는 새 회사에서 일하고 있을 거예요.",
+    "en": "This time next year I'll be working for a new company."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "жить",
+   "pos": "verb",
+   "read": "zhit",
+   "ko": "살다",
+   "en": "live",
+   "ex": {
+    "t": "Через год я буду жить в другом городе.",
+    "read": "Cherez god ya budu zhit v drugom gorode.",
+    "ko": "10년 후에 그녀는 어디에 살고 있을까요?",
+    "en": "Where will she be living in ten years?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "около",
+   "pos": "adv",
+   "read": "okolo",
+   "ko": "~쯤",
+   "en": "around",
+   "ex": {
+    "t": "Я прилечу около четырёх.",
+    "read": "Ya prilechu okolo chetyryokh.",
+    "ko": "7시쯤이면 저녁을 먹고 있을 거예요.",
+    "en": "Around seven we'll be having dinner."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ожидать",
+   "pos": "verb",
+   "read": "ozhidat",
+   "ko": "기대하다",
+   "en": "expect",
+   "ex": {
+    "t": "Я ожидаю хорошей погоды.",
+    "read": "Ya ozhidayu khoroshey pogody.",
+    "ko": "나는 곧 소식이 오기를 기대하고 있어요.",
+    "en": "I expect to hear from them soon."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "накопить",
+   "pos": "verb",
+   "read": "nakopit",
+   "ko": "저축하다",
+   "en": "save up",
+   "ex": {
+    "t": "К лету я накоплю денег.",
+    "read": "K letu ya nakoplyu deneg.",
+    "ko": "다음 여름까지 충분히 저축해 놓을 거예요.",
+    "en": "I'll have saved enough money by next summer."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "буду + несов. вид (процесс) · к + дат. + сов. будущее (результат)",
+   "en": "буду + imperfective (process) · к + dative + perfective future (result)"
+  },
+  "explain": {
+   "ko": "미래의 특정 순간에 진행 중일 동작은 'буду + 불완료상 원형'으로 말합니다: Завтра в это время я буду лететь. 미래의 어떤 시점까지 끝나 있을 일은 완료상 미래형에 'к + 여격'(к пятнице)을 붙입니다: Я закончу отчёт к пятнице. 'К тому времени, как + 완료상 미래'도 같은 뜻입니다: К тому времени, как ты приедешь, собрание уже закончится. 공손한 질문은 'Вы будете пользоваться машиной?'입니다.",
+   "en": "An action in progress at a future moment is 'буду + imperfective infinitive': Завтра в это время я буду лететь. Something finished by a future moment takes the perfective future plus 'к + dative' (к пятнице): Я закончу отчёт к пятнице. 'К тому времени, как + perfective future' works the same way: К тому времени, как ты приедешь, собрание уже закончится. A polite question: 'Вы будете пользоваться машиной?'"
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "형태 / Форма",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "진행 중 / Процесс",
+     "буду + 불완료상 원형",
+     "Завтра в это время я буду лететь."
+    ],
+    [
+     "~까지 끝남 / Результат к сроку",
+     "완료상 미래 + к + 여격",
+     "Я закончу отчёт к пятнице."
+    ],
+    [
+     "~할 때쯤 / К тому времени",
+     "к тому времени, как + 완료상 미래",
+     "К тому времени, как ты приедешь, собрание закончится."
+    ],
+    [
+     "공손한 질문 / Вежливый вопрос",
+     "Вы будете + 불완료상 원형?",
+     "Вы будете пользоваться машиной?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'буду'는 불완료상 원형하고만 함께 씁니다.",
+    "en": "'буду' goes only with an imperfective infinitive."
+   },
+   {
+    "ko": "'к + 여격'은 마감 시점(к пятнице)을 나타냅니다.",
+    "en": "'к + dative' marks a deadline (к пятнице)."
+   },
+   {
+    "ko": "'к тому времени, как' 뒤에도 미래형을 씁니다.",
+    "en": "After 'к тому времени, как' the future is used too."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Завтра в это время я буду лететь.",
+    "read": "Zavtra v eto vremya ya budu letet.",
+    "ko": "내일 이때쯤이면 나는 비행기를 타고 있을 거예요.",
+    "en": "By this time tomorrow I'll be flying."
+   },
+   {
+    "t": "К тому времени, как ты приедешь, собрание уже закончится.",
+    "read": "K tomu vremeni, kak ty priyedesh, sobraniye uzhe zakonchitsya.",
+    "ko": "네가 도착할 때쯤이면 회의는 끝났을 거예요.",
+    "en": "By the time you arrive, the meeting will have finished."
+   },
+   {
+    "t": "Я закончу отчёт к пятнице.",
+    "read": "Ya zakonchu otchyot k pyatnitse.",
+    "ko": "금요일까지는 보고서를 끝낼 거예요.",
+    "en": "I'll have finished the report by Friday."
+   },
+   {
+    "t": "Через десять лет я буду работать в Париже.",
+    "read": "Cherez desyat let ya budu rabotat v Parizhe.",
+    "ko": "내년 이맘때 나는 새 회사에서 일하고 있을 거예요.",
+    "en": "This time next year I'll be working for a new company."
+   },
+   {
+    "t": "К тому времени я выучу французский.",
+    "read": "K tomu vremeni ya vyuchu frantsuzskiy.",
+    "ko": "다음 여름까지 충분히 저축해 놓을 거예요.",
+    "en": "I'll have saved enough money by next summer."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Завтра в это время я ___ лететь.",
+    "options": [
+     "буду",
+     "был",
+     "будет"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "К тому времени, как ты приедешь, собрание уже ___.",
+    "options": [
+     "закончится",
+     "заканчивалось",
+     "закончилось"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Я закончу отчёт ___ пятнице.",
+    "options": [
+     "к",
+     "в",
+     "за"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Через десять лет я ___ работать в Париже.",
+    "options": [
+     "буду",
+     "был",
+     "бывает"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы будете делать завтра в это время?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 내일 이 시간에 뭐 하고 있을 거예요?",
+     "en": "(Question) What will you be doing at this time tomorrow?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я буду лететь в Рим.",
+       "Я летал в Рим.",
+       "Это Рим."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы закончите отчёт к пятнице?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 금요일까지 보고서를 끝낼 수 있어요?",
+     "en": "(Question) Will you have finished the report by Friday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, к тому времени я его закончу.",
+       "Да, он был длинный.",
+       "Отчёт не нужен вчера."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты свободен завтра днём?"
+      },
+      {
+       "s": "B",
+       "t": "В три часа я буду лететь. У меня командировка."
+      },
+      {
+       "s": "A",
+       "t": "А как же отчёт?"
+      },
+      {
+       "s": "B",
+       "t": "Не волнуйся. Я закончу его до отъезда."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 내일 오후에 시간 돼?\nB: 3시쯤이면 비행기를 타고 있을 거야. 출장이 있거든.\nA: 그럼 보고서는 어떻게 해?\nB: 걱정 마. 떠나기 전에 다 끝내 놓을게.",
+     "en": "A: Are you free tomorrow afternoon?\nB: At three I'll be flying. I have a business trip.\nA: What about the report?\nB: Don't worry. I'll have finished it before I leave."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что будет делать мужчина в три часа?",
+      "options": [
+       "Лететь",
+       "Работать",
+       "Спать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Где я буду через десять лет? Наверное, буду работать в Париже. К тому времени я свободно выучу французский. Надеюсь, я также опубликую первую книгу. Мне бы хотелось каждое утро писать в кафе."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "10년 후에 저는 어디에 있을까요? 아마 파리에서 일하고 있을 거예요. 그때쯤이면 프랑스어를 유창하게 배웠을 거예요. 또 첫 번째 책을 출판했기를 바라요. 매일 아침 카페에서 글을 쓰고 있다면 좋겠어요.",
+     "en": "Where will I be in ten years? I'll probably be working in Paris. By then I'll have learnt French fluently. I also hope I'll have published my first book. I'd love to be writing in a café every morning."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что говорящий сделает к тому времени?",
+      "options": [
+       "Выучит французский",
+       "Купит дом",
+       "Женится"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Служба поддержки авиакомпании."
+      },
+      {
+       "s": "B",
+       "t": "Во сколько мы завтра прилетим?"
+      },
+      {
+       "s": "A",
+       "t": "Вы прилетите около четырёх часов дня."
+      },
+      {
+       "s": "B",
+       "t": "В пять часов водитель отеля будет ждать в аэропорту?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 항공사 고객 센터입니다.\n손님: 내일 몇 시에 도착해요?\n직원: 오후 4시쯤 도착해 있을 겁니다.\n손님: 그럼 5시에 호텔 직원이 공항에서 기다리고 있을까요?",
+     "en": "Agent: Airline customer service.\nGuest: What time will we arrive tomorrow?\nAgent: You'll have arrived by around four in the afternoon.\nGuest: Will the hotel driver be waiting at the airport at five?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Прилёт около ______ часов",
+      "answers": [
+       "четырёх"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Пассажир спрашивает про ______ отеля",
+      "answers": [
+       "водитель"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Завтра в это время я ___ лететь.\n2) К тому времени, как ты приедешь, собрание ___.\n3) Я ___ отчёт к пятнице.",
+    "trans": {
+     "ko": "1) 내일 이때쯤이면 나는 비행기를 타고 있을 거예요. 2) 네가 도착할 때쯤이면 회의는 끝났을 거예요. 3) 금요일까지는 보고서를 끝낼 거예요.",
+     "en": "1) By this time tomorrow I'll be flying. 2) By the time you arrive, the meeting will have finished. 3) I'll have finished the report by Friday."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Завтра в это время я ___ лететь.",
+      "options": [
+       "буду",
+       "был",
+       "будет"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "К тому времени, как ты приедешь, собрание ___.",
+      "options": [
+       "закончится",
+       "заканчивалось",
+       "закончилось"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Я ___ отчёт к пятнице.",
+      "options": [
+       "закончу",
+       "заканчиваю",
+       "закончил бы"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Через год я (1) университет. Сейчас я каждый день занимаюсь в библиотеке, но тогда я (2) на новой работе. Когда получу зарплату, поеду путешествовать. К тому времени я, наверное, (3) довольно много.",
+    "trans": {
+     "ko": "내년 이맘때 나는 대학을 졸업했을 거예요. 지금은 도서관에서 매일 공부하고 있지만 그때는 새 직장에서 일하고 있을 거예요. 월급을 받으면 여행을 다닐 거예요. 아마 그때쯤이면 저축도 꽤 해 놓았을 거예요.",
+     "en": "This time next year I'll have graduated. At the moment I study in the library every day, but then I'll be working at a new job. When I get paid I'll travel. By then I'll probably have saved quite a lot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "закончу",
+       "заканчиваю",
+       "закончил"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "буду работать",
+       "работал",
+       "работаю"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "накоплю",
+       "накопил",
+       "копил"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ПРИГЛАШЕНИЕ\nПриходите на мою вечеринку по случаю выпуска!\n20 июня, 18:00\nК тому времени у меня закончатся все экзамены. Мы будем ужинать в саду и слушать музыку.",
+    "trans": {
+     "ko": "초대장\n제 졸업 파티에 오세요!\n6월 20일 오후 6시\n그때쯤이면 시험이 모두 끝나 있을 거예요. 우리는 정원에서 저녁을 먹으면서 음악을 듣고 있을 거예요.",
+     "en": "INVITATION\nCome to my graduation party!\n20 June, 6 p.m.\nBy then all my exams will have finished. We'll be having dinner in the garden and listening to music."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что закончится к 20 июня?",
+      "options": [
+       "Все экзамены",
+       "Семестр",
+       "Ремонт"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что будут делать гости?",
+      "options": [
+       "Ужинать и слушать музыку",
+       "Танцевать",
+       "Играть в игры"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В следующем месяце Мэй меняет работу. Перед переездом она уберёт квартиру. В день переезда она будет разбирать вещи в новом доме.",
+    "trans": {
+     "ko": "메이는 다음 달에 회사를 옮겨요. 이사하기 전에 지금 집을 청소해 놓을 거예요. 이사 날 오후에는 새 집에서 짐을 풀고 있을 거예요.",
+     "en": "May is changing jobs next month. Before she moves she'll have cleaned the flat. On moving day she'll be unpacking in her new home."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "В следующем месяце Мэй меняет работу.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "В день переезда Мэй будет разбирать вещи.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Мэй продаст свою квартиру.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что вы будете делать завтра в это время?",
+    "read": "Chto vy budete delat zavtra v eto vremya?",
+    "ko": "내일 이 시간에 뭐 하고 있을 거예요?",
+    "en": "What will you be doing at this time tomorrow?",
+    "situation": {
+     "ko": "미래의 한 시점의 활동을 물을 때",
+     "en": "Asking about a future moment"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Завтра в это время я буду лететь.",
+    "read": "Zavtra v eto vremya ya budu letet.",
+    "ko": "내일 이때쯤이면 비행기를 타고 있을 거예요.",
+    "en": "By this time tomorrow I'll be flying.",
+    "situation": {
+     "ko": "그 시점에 진행 중일 일을 말할 때",
+     "en": "Saying what will be in progress"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Вы закончите отчёт к пятнице?",
+    "read": "Vy zakonchite otchyot k pyatnitse?",
+    "ko": "금요일까지는 보고서를 끝낼 거예요.",
+    "en": "I'll have finished the report by Friday.",
+    "situation": {
+     "ko": "그때까지 끝나 있을 일을 말할 때",
+     "en": "Saying what will be finished"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "К тому времени я его закончу.",
+    "read": "K tomu vremeni ya yego zakonchu.",
+    "ko": "네가 도착할 때쯤이면 회의는 끝났을 거예요.",
+    "en": "By the time you arrive, the meeting will have finished.",
+    "situation": {
+     "ko": "시간 관계를 설명할 때",
+     "en": "Explaining timing"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Через десять лет я буду работать в Париже.",
+    "read": "Cherez desyat let ya budu rabotat v Parizhe.",
+    "ko": "내년이면 대학을 졸업했을 거예요.",
+    "en": "By next year I'll have graduated.",
+    "situation": {
+     "ko": "목표를 말할 때",
+     "en": "Talking about a goal"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "К тому времени я выучу французский.",
+    "read": "K tomu vremeni ya vyuchu frantsuzskiy.",
+    "ko": "10년 후에는 어디에 살고 있을까요?",
+    "en": "Where do you think you'll be living in ten years?",
+    "situation": {
+     "ko": "먼 미래를 물을 때",
+     "en": "Asking about the far future"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Каждое утро я буду читать книгу в кафе.",
+    "read": "Kazhdoye utro ya budu chitat knigu v kafe.",
+    "ko": "그때쯤이면 충분히 저축해 놓을 거예요.",
+    "en": "I'll have saved enough by then.",
+    "situation": {
+     "ko": "계획을 말할 때",
+     "en": "Talking about a plan"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "К тому времени, как ты приедешь, я уйду.",
+    "read": "K tomu vremeni, kak ty priyedesh, ya uydu.",
+    "ko": "오늘 저녁에 차를 쓰실 건가요?",
+    "en": "Will you be using the car this evening?",
+    "situation": {
+     "ko": "정중하게 계획을 물을 때",
+     "en": "Politely asking about plans"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Я буду ~ (несов.).",
+    "read": "Ya budu ~ (nesov.).",
+    "ko": "~쯤이면 ~하고 있을 거예요.",
+    "en": "By this time ~ I'll be ~ing."
+   },
+   {
+    "id": "w2",
+    "t": "Я ~ (сов. будущее) к ~.",
+    "read": "Ya ~ (sov. budushcheye) k ~.",
+    "ko": "~까지는 ~해 놓을 거예요.",
+    "en": "I'll have + past participle by ~."
+   },
+   {
+    "id": "w3",
+    "t": "К тому времени, как ~, я уже ~.",
+    "read": "K tomu vremeni, kak ~, ya uzhe ~.",
+    "ko": "~할 때쯤이면 ~했을 거예요.",
+    "en": "By the time ~, ~ will have + p.p."
+   },
+   {
+    "id": "w4",
+    "t": "Через ~ лет я ~.",
+    "read": "Cherez ~ let ya ~.",
+    "ko": "~하고 있을 거예요?",
+    "en": "Will you be ~ing?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "10년 후의 자신을 상상하며 미래진행형과 미래완료형을 사용해 4문장으로 써 보세요.",
+    "en": "Imagine yourself in ten years and write 4 sentences using the future continuous and the future perfect."
+   },
+   "must_include": [
+    {
+     "label": "Я буду ~",
+     "match": [
+      "буду"
+     ]
+    },
+    {
+     "label": "Я ~ к ~ (완료상 미래)",
+     "match": [
+      "выучу",
+      "закончу",
+      "опубликую",
+      "накоплю",
+      "сделаю",
+      "куплю"
+     ]
+    },
+    {
+     "label": "к + 시점",
+     "match": [
+      " к "
+     ]
+    },
+    {
+     "label": "к тому времени, как ~",
+     "match": [
+      "к тому времени"
+     ]
+    }
+   ],
+   "model": "Через десять лет я буду работать в Париже. К тому времени, как я перееду, я прекрасно выучу французский. Каждое утро я буду читать книгу в кафе. К тому времени я также опубликую первую книгу.",
+   "model_trans": {
+    "ko": "10년 후에 나는 파리에서 일하고 있을 거예요. 이사할 때쯤이면 프랑스어를 완벽하게 배웠을 거예요. 매일 아침 나는 카페에서 책을 읽고 있을 거예요. 또한 첫 번째 책을 출판했을 거예요.",
+    "en": "In ten years I'll be working in Paris. By the time I move, I'll have learnt French perfectly. Every morning I'll be reading a book in a café. I'll also have published my first book."
+   }
+  }
+ }
+}

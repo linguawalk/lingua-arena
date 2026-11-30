@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "ru_b1_u47",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b1",
+  "unit": 47,
+  "concept": "B1.U47",
+  "status": "live",
+  "title": {
+   "target": "Официальное и неформальное письмо",
+   "ko": "격식체와 일상 표현: 이메일 쓰기",
+   "en": "Formal and informal language: writing emails"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "Уважаемые господа",
+   "pos": "phrase",
+   "read": "Uvazhayemyye gospoda",
+   "ko": "담당자께",
+   "en": "Dear Sir or Madam",
+   "ex": {
+    "t": "Уважаемые господа, пишу вам по поводу курса.",
+    "read": "Uvazhayemyye gospoda, pishu vam po povodu kursa.",
+    "ko": "격식 있는 편지는 Dear Sir or Madam으로 시작해요.",
+    "en": "A formal letter starts with Dear Sir or Madam."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "Привет",
+   "pos": "interj",
+   "read": "Privet",
+   "ko": "안녕",
+   "en": "Hi",
+   "ex": {
+    "t": "Привет, как дела?",
+    "read": "Privet, kak dela?",
+    "ko": "친구에게는 Hi로 시작해도 돼요.",
+    "en": "You can start an email to a friend with Hi."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "обращаюсь к вам",
+   "pos": "phrase",
+   "read": "obrashchayus k vam",
+   "ko": "~에 관해 쓰다",
+   "en": "I am writing to",
+   "ex": {
+    "t": "Обращаюсь к вам с запросом.",
+    "read": "Obrashchayus k vam s zaprosom.",
+    "ko": "저는 불만을 말씀드리려고 씁니다.",
+    "en": "I am writing to complain."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "был бы признателен",
+   "pos": "phrase",
+   "read": "byl by priznatelen",
+   "ko": "~해 주시겠습니까",
+   "en": "I would be grateful if you could",
+   "ex": {
+    "t": "Я был бы признателен за ответ.",
+    "read": "Ya byl by priznatelen za otvet.",
+    "ko": "답변해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could reply."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "прилагаю",
+   "pos": "verb",
+   "read": "prilagayu",
+   "ko": "첨부하다",
+   "en": "attach",
+   "ex": {
+    "t": "Прилагаю моё резюме.",
+    "read": "Prilagayu moyo rezyume.",
+    "ko": "이력서를 첨부합니다.",
+    "en": "I attach my CV."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "С уважением",
+   "pos": "phrase",
+   "read": "S uvazheniyem",
+   "ko": "~에게 보냄",
+   "en": "Best regards",
+   "ex": {
+    "t": "С уважением, Ева Ли.",
+    "read": "S uvazheniyem, Yeva Li.",
+    "ko": "격식 있는 이메일은 Best regards로 끝내요.",
+    "en": "End a formal email with Best regards."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "До встречи",
+   "pos": "phrase",
+   "read": "Do vstrechi",
+   "ko": "친구에게 쓸 때 끝인사",
+   "en": "See you soon",
+   "ex": {
+    "t": "До скорой встречи!",
+    "read": "Do skoroy vstrechi!",
+    "ko": "친구에게는 See you soon으로 끝내도 돼요.",
+    "en": "You can end an email to a friend with See you soon."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "запрос",
+   "pos": "noun",
+   "read": "zapros",
+   "ko": "문의",
+   "en": "enquiry",
+   "ex": {
+    "t": "Я отправил запрос по почте.",
+    "read": "Ya otpravil zapros po pochte.",
+    "ko": "저는 가격에 대해 문의하고 싶어요.",
+    "en": "I'd like to make an enquiry about the price."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ответ",
+   "pos": "noun",
+   "read": "otvet",
+   "ko": "회신",
+   "en": "reply",
+   "ex": {
+    "t": "Жду вашего ответа.",
+    "read": "Zhdu vashego otveta.",
+    "ko": "빠른 회신을 기다리겠습니다.",
+    "en": "I look forward to your prompt reply."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "приношу извинения за",
+   "pos": "phrase",
+   "read": "prinoshu izvineniya za",
+   "ko": "사과드립니다",
+   "en": "I apologise for",
+   "ex": {
+    "t": "Приношу извинения за неудобства.",
+    "read": "Prinoshu izvineniya za neudobstva.",
+    "ko": "불편을 드려 사과드립니다.",
+    "en": "I apologise for the inconvenience."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "Уважаемые господа · Привет · Обращаюсь к вам · Буду признателен, если вы … · С уважением · До встречи",
+   "en": "Уважаемые господа · Привет · Обращаюсь к вам · Буду признателен, если вы … · С уважением · До встречи"
+  },
+  "explain": {
+   "ko": "이메일의 격식은 받는 사람과의 관계에 따라 달라집니다. 회사·학교에는 'Уважаемые господа / Уважаемый г-н Ли'로 시작하고, 'Обращаюсь к вам по поводу …'로 목적을 밝히며, 'Буду признателен, если вы …', 'Не могли бы вы …'로 정중히 부탁하고 'С уважением'으로 끝맺습니다. 친구에게는 'Привет'로 시작하고 'До скорой встречи!'로 맺습니다. 격식체는 'вы'와 완전한 문장, 비격식체는 'ты'와 축약을 씁니다. 첨부는 'Прилагаю …', 기대는 'Жду вашего ответа'입니다.",
+   "en": "The formality of an email depends on your relationship with the reader. To a company or school start with 'Уважаемые господа / Уважаемый г-н Ли', state the purpose with 'Обращаюсь к вам по поводу …', ask politely with 'Буду признателен, если вы …' or 'Не могли бы вы …', and end with 'С уважением'. To a friend start with 'Привет' and end with 'До скорой встречи!'. Formal writing uses 'вы' and full sentences, informal uses 'ты' and contractions. Attach with 'Прилагаю …', expect a reply with 'Жду вашего ответа'."
+  },
+  "table": {
+   "head": [
+    "구조 / Структура",
+    "표현 / Выражения",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "격식 / Формально",
+     "Уважаемые господа · С уважением",
+     "Уважаемые господа, обращаюсь к вам по поводу курса."
+    ],
+    [
+     "부탁 / Просьба",
+     "Буду признателен, если вы … · Не могли бы вы …",
+     "Буду признателен, если вы пришлёте расписание."
+    ],
+    [
+     "비격식 / Неформально",
+     "Привет · До скорой встречи",
+     "Привет, Том! До скорой встречи!"
+    ],
+    [
+     "첨부·기대 / Приложение",
+     "Прилагаю … · Жду ответа",
+     "Прилагаю резюме. Жду вашего ответа."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "격식체에서는 'вы'를 대문자(Вы) 또는 소문자로 일관되게 씁니다.",
+    "en": "In formal writing keep 'вы' consistent."
+   },
+   {
+    "ko": "'Буду признателен, если вы + 과거형'은 정중한 부탁의 정형입니다.",
+    "en": "'Буду признателен, если вы + past' is the polite request formula."
+   },
+   {
+    "ko": "친구에게는 'ты'를 쓰고 인사와 맺음말을 가볍게 합니다.",
+    "en": "To a friend use 'ты' and light greetings."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Уважаемые господа, обращаюсь к вам по поводу вечернего курса английского.",
+    "read": "Uvazhayemyye gospoda, obrashchayus k vam po povodu vechernego kursa angliyskogo.",
+    "ko": "격식 있는 편지는 Dear Sir or Madam으로 시작해요.",
+    "en": "A formal letter starts with Dear Sir or Madam."
+   },
+   {
+    "t": "Буду признателен, если вы пришлёте расписание и стоимость.",
+    "read": "Budu priznatelen, yesli vy prishlyote raspisaniye i stoimost.",
+    "ko": "저는 불만을 말씀드리려고 씁니다.",
+    "en": "I am writing to complain."
+   },
+   {
+    "t": "Прилагаю моё резюме.",
+    "read": "Prilagayu moyo rezyume.",
+    "ko": "답변해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could reply."
+   },
+   {
+    "t": "Жду вашего ответа. С уважением, Ева Ли.",
+    "read": "Zhdu vashego otveta. S uvazheniyem, Yeva Li.",
+    "ko": "이력서를 첨부합니다.",
+    "en": "I attach my CV."
+   },
+   {
+    "t": "Привет, Том! До скорой встречи!",
+    "read": "Privet, Tom! Do skoroy vstrechi!",
+    "ko": "불편을 드려 사과드립니다.",
+    "en": "I apologise for the inconvenience."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Уважаемые господа, ___ к вам по поводу курса.",
+    "options": [
+     "обращаюсь",
+     "обращай",
+     "обращаясь"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Я ___ признателен, если вы ответите.",
+    "options": [
+     "был бы",
+     "буду бы",
+     "был"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Жду вашего ___.",
+    "options": [
+     "ответа",
+     "ответ",
+     "отвечал"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ уважением, Ева Ли.",
+    "options": [
+     "С",
+     "В",
+     "На"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "С чего начать письмо?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이메일을 어떻게 시작할까요?",
+     "en": "(Question) How should I begin the email?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Начните с «Уважаемые господа».",
+       "Начал вчера.",
+       "Это письмо."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Нужно ли писать формально и другу?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 친구에게도 격식 있게 써야 하나요?",
+     "en": "(Question) Do I have to be formal with a friend too?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Нет, можно писать непринуждённо.",
+       "Нет, письмо было вчера.",
+       "Это друг."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Я собираюсь написать письмо в школу. С чего начать?"
+      },
+      {
+       "s": "B",
+       "t": "Начни с «Уважаемые господа», потом напиши «Обращаюсь к вам по поводу …»."
+      },
+      {
+       "s": "A",
+       "t": "А как закончить?"
+      },
+      {
+       "s": "B",
+       "t": "«С уважением». Другу можно написать «До скорой встречи»."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 학원에 문의 이메일을 쓰려고 해. 어떻게 시작할까?\nB: Dear Sir or Madam으로 시작해. 그다음에 I am writing to enquire about ... 라고 써.\nA: 끝인사는?\nB: Best regards. 친구에게는 See you soon이라고 써도 돼.",
+     "en": "A: I'm going to write an email enquiring about this school. How should I start?\nB: Start with Dear Sir or Madam, then write I am writing to enquire about ...\nA: And how do I end?\nB: Best regards. With a friend you can write See you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Как мужчина советует закончить официальное письмо?",
+      "options": [
+       "С уважением",
+       "Привет",
+       "До встречи"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Тон письма зависит от того, кому вы пишете. Если вы пишете в компанию или школу, начните с «Уважаемые господа», пишите официально и закончите словами «С уважением». Другу можно начать с «Привет», писать непринуждённо и закончить словами «До скорой встречи»."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이메일은 읽는 사람에 따라 말투가 다릅니다. 회사나 학교에 쓸 때는 Dear Sir or Madam으로 시작해 격식 있게 쓰고 Best regards로 끝냅니다. 친구에게는 Hi로 시작해 편하게 쓰고 See you soon으로 끝낼 수 있습니다.",
+     "en": "The tone of an email depends on who you are writing to. When you write to a company or school, start with Dear Sir or Madam, write formally and end with Best regards. With a friend you can start with Hi, write casually and end with See you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "С чего начать официальное письмо?",
+      "options": [
+       "С «Уважаемые господа»",
+       "С «Привет»",
+       "С «Здорово»"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Приёмная школы."
+      },
+      {
+       "s": "B",
+       "t": "Я отправил запрос по электронной почте, но ответа не получил."
+      },
+      {
+       "s": "A",
+       "t": "Приношу извинения за неудобства. Как вас зовут?"
+      },
+      {
+       "s": "B",
+       "t": "Ева Ли."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 학원 접수처입니다.\n손님: 이메일로 문의했는데 답을 못 받았어요.\n직원: 불편을 드려 사과드립니다. 성함을 알려 주시겠어요?\n손님: 에바 리입니다.",
+     "en": "Clerk: School reception.\nGuest: I sent an enquiry by email but haven't had a reply.\nClerk: I apologise for the inconvenience. May I have your name?\nGuest: Eva Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Посетитель не получил ______",
+      "answers": [
+       "ответа"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Посетительницу зовут Ева ______",
+      "answers": [
+       "Ли"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Официальное письмо начинается со слов «___ господа».\n2) ___ к вам по поводу жалобы.\n3) ___ моё резюме.",
+    "trans": {
+     "ko": "1) 격식 있는 편지는 Dear Sir or Madam으로 시작해요. 2) 저는 불만을 말씀드리려고 씁니다. 3) 이력서를 첨부합니다.",
+     "en": "1) A formal letter starts with Dear Sir or Madam. 2) I am writing to complain. 3) I attach my CV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Официальное письмо начинается со слов «___ господа».",
+      "options": [
+       "Уважаемые",
+       "Дорогие",
+       "Привет"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ к вам по поводу жалобы.",
+      "options": [
+       "Обращаюсь",
+       "Обращая",
+       "Обращение"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ моё резюме.",
+      "options": [
+       "Прилагаю",
+       "Прилагая",
+       "Приложение бы"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Тон письма зависит от того, кому вы пишете. В компанию или школу пишите (1) и закончите словами «С уважением». Другу можно начать с (2), писать непринуждённо и закончить словами «До (3) встречи».",
+    "trans": {
+     "ko": "이메일은 읽는 사람에 따라 말투가 다릅니다. 회사나 학교에 쓸 때는 Dear Sir or Madam으로 시작해 격식 있게 쓰고 Best regards로 끝냅니다. 친구에게는 Hi로 시작해 편하게 쓰고 See you soon으로 끝낼 수 있습니다.",
+     "en": "The tone of an email depends on who you are writing to. When you write to a company or school, start with Dear Sir or Madam, write formally and end with Best regards. With a friend you can start with Hi, write casually and end with See you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "официально",
+       "небрежно",
+       "громко"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "«Привет»",
+       "«Уважаемые господа»",
+       "«С уважением»"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "скорой",
+       "медленной",
+       "прошлой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ПИСЬМО\nУважаемые господа! Обращаюсь к вам по поводу вечернего курса английского языка. Не могли бы вы прислать расписание и стоимость? Буду признателен за ответ до пятницы. С уважением, Ева Ли",
+    "trans": {
+     "ko": "이메일\nDear Sir or Madam, I am writing to enquire about your evening English course. Could you send me the timetable and the price? I would be grateful for a reply by Friday. Best regards, Eva Lee",
+     "en": "EMAIL\nDear Sir or Madam, I am writing to enquire about your evening English course. Could you send me the timetable and the price? I would be grateful for a reply by Friday. Best regards, Eva Lee"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "О чём письмо?",
+      "options": [
+       "О вечернем курсе английского",
+       "О работе",
+       "О квартире"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "К какому сроку нужен ответ?",
+      "options": [
+       "К пятнице",
+       "К понедельнику",
+       "К среде"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Мэй написала письмо другу Тому. Она начала со слова «Привет» и непринуждённо спросила о его планах на выходные. Закончила она словами «До скорой встречи».",
+    "trans": {
+     "ko": "메이는 친구 톰에게 이메일을 썼어요. 그녀는 Hi로 시작해서 주말 계획을 편하게 물었어요. 마지막은 See you soon으로 끝냈어요.",
+     "en": "May wrote an email to her friend Tom. She began with Hi and casually asked about his weekend plans. She finished with See you soon."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Мэй написала другу Тому.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Письмо Мэй было очень официальным.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Том живёт за границей.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "С чего начать письмо?",
+    "read": "S chego nachat pismo?",
+    "ko": "이메일을 어떻게 시작할까요?",
+    "en": "How should I begin the email?",
+    "situation": {
+     "ko": "형식을 물을 때",
+     "en": "Asking about format"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Начните с «Уважаемые господа».",
+    "read": "Nachnite s «Uvazhayemyye gospoda».",
+    "ko": "저는 문의하려고 이메일을 씁니다.",
+    "en": "I am writing to enquire about the course.",
+    "situation": {
+     "ko": "격식 있는 시작",
+     "en": "A formal opening"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Нужно ли писать формально другу?",
+    "read": "Nuzhno li pisat formalno drugu?",
+    "ko": "안녕, 잘 지내?",
+    "en": "Hi, how are you?",
+    "situation": {
+     "ko": "일상적인 시작",
+     "en": "An informal opening"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Обращаюсь к вам по поводу курса.",
+    "read": "Obrashchayus k vam po povodu kursa.",
+    "ko": "답변해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could reply.",
+    "situation": {
+     "ko": "격식 있는 요청",
+     "en": "A formal request"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Буду признателен, если вы ответите.",
+    "read": "Budu priznatelen, yesli vy otvetite.",
+    "ko": "답장해 줄래?",
+    "en": "Could you write back?",
+    "situation": {
+     "ko": "일상적인 요청",
+     "en": "An informal request"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Прилагаю моё резюме.",
+    "read": "Prilagayu moyo rezyume.",
+    "ko": "이력서를 첨부합니다.",
+    "en": "I attach my CV.",
+    "situation": {
+     "ko": "첨부 파일을 말할 때",
+     "en": "Mentioning an attachment"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "С уважением, Ева Ли.",
+    "read": "S uvazheniyem, Yeva Li.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to your reply.",
+    "situation": {
+     "ko": "격식 있는 마무리",
+     "en": "A formal closing"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "До скорой встречи!",
+    "read": "Do skoroy vstrechi!",
+    "ko": "곧 또 연락해!",
+    "en": "Write soon!",
+    "situation": {
+     "ko": "일상적인 마무리",
+     "en": "An informal closing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Уважаемые господа, ~.",
+    "read": "Uvazhayemyye gospoda, ~.",
+    "ko": "~하려고 씁니다.",
+    "en": "I am writing to ~."
+   },
+   {
+    "id": "w2",
+    "t": "Обращаюсь к вам по поводу ~.",
+    "read": "Obrashchayus k vam po povodu ~.",
+    "ko": "~해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could ~."
+   },
+   {
+    "id": "w3",
+    "t": "Буду признателен, если вы ~.",
+    "read": "Budu priznatelen, yesli vy ~.",
+    "ko": "~를 첨부합니다.",
+    "en": "I attach ~."
+   },
+   {
+    "id": "w4",
+    "t": "Жду ~.",
+    "read": "Zhdu ~.",
+    "ko": "~를 기다리겠습니다.",
+    "en": "I look forward to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "학원에 등록 문의를 하는 격식 있는 이메일을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences of a formal email enquiring about a course."
+   },
+   "must_include": [
+    {
+     "label": "Уважаемые господа",
+     "match": [
+      "уважаемые господа",
+      "уважаемый господин",
+      "уважаемая госпожа"
+     ]
+    },
+    {
+     "label": "Обращаюсь к вам по поводу ~",
+     "match": [
+      "обращаюсь к вам",
+      "пишу вам"
+     ]
+    },
+    {
+     "label": "Буду признателен, если вы ~",
+     "match": [
+      "буду признателен, если вы",
+      "был бы признателен, если вы",
+      "буду признательна, если вы",
+      "была бы признательна, если вы"
+     ]
+    },
+    {
+     "label": "Жду ~",
+     "match": [
+      "жду "
+     ]
+    }
+   ],
+   "model": "Уважаемые господа! Обращаюсь к вам по поводу вашего курса английского языка. Буду признателен, если вы сообщите расписание и стоимость. Прилагаю моё резюме. Жду вашего ответа.",
+   "model_trans": {
+    "ko": "담당자님께. 저는 귀 학원의 영어 과정에 대해 문의하려고 이메일을 씁니다. 수업 일정과 수강료를 알려 주시면 감사하겠습니다. 이력서를 첨부합니다. 빠른 회신을 기다리겠습니다.",
+    "en": "Dear Sir or Madam, I am writing to enquire about your English course. I would be grateful if you could tell me the schedule and the fee. I attach my CV. I look forward to your reply."
+   }
+  }
+ }
+}
