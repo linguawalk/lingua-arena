@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "id": "ru_a2_u17",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 17,
+  "concept": "A2.U17",
+  "status": "live",
+  "title": {
+   "target": "Договариваемся о встрече",
+   "ko": "약속 정하기",
+   "en": "Making arrangements"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "пригласить",
+   "pos": "verb",
+   "read": "priglasit",
+   "ko": "초대하다",
+   "en": "invite",
+   "ex": {
+    "t": "Я хочу пригласить вас на ужин.",
+    "read": "Ya khochu priglasit vas na uzhin.",
+    "ko": "저는 친구들을 파티에 초대했어요.",
+    "en": "I invited my friends to the party."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "договориться",
+   "pos": "verb",
+   "read": "dogovoritsya",
+   "ko": "약속을 정하다",
+   "en": "arrange",
+   "ex": {
+    "t": "Мы договорились встретиться в пятницу.",
+    "read": "My dogovorilis vstretitsya v pyatnitsu.",
+    "ko": "우리는 금요일에 만나기로 했어요.",
+    "en": "We arranged to meet on Friday."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "не хотите ли",
+   "pos": "phrase",
+   "read": "ne khotite li",
+   "ko": "~하고 싶으세요?",
+   "en": "would you like to",
+   "ex": {
+    "t": "Не хотите ли посмотреть фильм?",
+    "read": "Ne khotite li posmotret film?",
+    "ko": "영화 보러 갈래요?",
+    "en": "Would you like to see a film?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "давайте",
+   "pos": "phrase",
+   "read": "davayte",
+   "ko": "~하자",
+   "en": "let's",
+   "ex": {
+    "t": "Давайте выпьем кофе.",
+    "read": "Davayte vypyem kofe.",
+    "ko": "커피 마시러 가요.",
+    "en": "Let's go for a coffee."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "свободен",
+   "pos": "adj",
+   "read": "svoboden",
+   "ko": "시간이 되는 · 한가한",
+   "en": "free",
+   "ex": {
+    "t": "Вы свободны в субботу?",
+    "read": "Vy svobodny v subbotu?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "кинотеатр",
+   "pos": "noun",
+   "read": "kinoteatr",
+   "ko": "영화관",
+   "en": "cinema",
+   "ex": {
+    "t": "Мы встречаемся у кинотеатра.",
+    "read": "My vstrechayemsya u kinoteatra.",
+    "ko": "우리는 영화관에서 만나요.",
+    "en": "We're meeting at the cinema."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "почему бы и нет",
+   "pos": "phrase",
+   "read": "pochemu by i net",
+   "ko": "그럼요 · 좋아요",
+   "en": "why not",
+   "ex": {
+    "t": "Почему бы и нет? Пойдёмте!",
+    "read": "Pochemu by i net? Poydyomte!",
+    "ko": "좋아요, 가요!",
+    "en": "Why not? Let's go!"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "к сожалению",
+   "pos": "phrase",
+   "read": "k sozhaleniyu",
+   "ko": "유감이지만",
+   "en": "I'm afraid",
+   "ex": {
+    "t": "К сожалению, в субботу я не смогу прийти.",
+    "read": "K sozhaleniyu, v subbotu ya ne smogu priyti.",
+    "ko": "유감이지만 토요일에는 못 가요.",
+    "en": "I'm afraid I can't come on Saturday."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "заехать за",
+   "pos": "phrase",
+   "read": "zayekhat za",
+   "ko": "데리러 가다",
+   "en": "pick you up",
+   "ex": {
+    "t": "Я заеду за вами в семь.",
+    "read": "Ya zayedu za vami v sem.",
+    "ko": "제가 7시에 데리러 갈게요.",
+    "en": "I'll pick you up at seven."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "до встречи",
+   "pos": "phrase",
+   "read": "do vstrechi",
+   "ko": "또 봐요",
+   "en": "see you",
+   "ex": {
+    "t": "До встречи завтра!",
+    "read": "Do vstrechi zavtra!",
+    "ko": "내일 봐요!",
+    "en": "See you tomorrow!"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "приглашение: не хотите ли ~? · давайте ~ · я встречаюсь (현재형)",
+   "en": "Invitations: не хотите ли ~? · давайте ~ · я встречаюсь (present)"
+  },
+  "explain": {
+   "ko": "초대는 'Не хотите ли + 원형?'(~하시겠어요?)로, 친구에게는 'Хочешь + 원형?'을 씁니다. 제안은 'Давайте + 완료상 1인칭 복수'(Давайте встретимся)입니다. 이미 정해진 약속은 현재형으로 말합니다: Завтра я встречаюсь с другом. 거절은 'К сожалению, я не смогу + 원형'이며, 약속 시간은 'Во сколько встретимся?'로 묻습니다.",
+   "en": "Invite with 'Не хотите ли + infinitive?' (or 'Хочешь + infinitive?' to a friend). Suggest with 'Давайте + perfective we-form' (Давайте встретимся). A fixed arrangement uses the present: Завтра я встречаюсь с другом. Decline with 'К сожалению, я не смогу + infinitive'; ask the time with 'Во сколько встретимся?'"
+  },
+  "table": {
+   "head": [
+    "기능 / Функция",
+    "표현 / Выражение",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "초대 / Приглашение",
+     "Не хотите ли ~?",
+     "Не хотите ли посмотреть фильм?"
+    ],
+    [
+     "제안 / Предложение",
+     "Давайте ~",
+     "Давайте встретимся в семь."
+    ],
+    [
+     "약속 / Договорённость",
+     "현재형",
+     "Завтра я встречаюсь с другом."
+    ],
+    [
+     "수락 / Согласие",
+     "Почему бы и нет?",
+     "Почему бы и нет? Пойдёмте!"
+    ],
+    [
+     "거절 / Отказ",
+     "К сожалению, ~",
+     "К сожалению, я не смогу."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "친구에게는 'Давай встретимся', 존댓말에는 'Давайте встретимся'입니다.",
+    "en": "To a friend: 'Давай встретимся'; polite: 'Давайте встретимся'."
+   },
+   {
+    "ko": "'К сожалению' 뒤에는 쉼표를 찍습니다.",
+    "en": "A comma follows 'К сожалению'."
+   },
+   {
+    "ko": "'Во сколько?'는 시각을 묻는 질문입니다.",
+    "en": "'Во сколько?' asks for a clock time."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Вы свободны в субботу?",
+    "read": "Vy svobodny v subbotu?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?"
+   },
+   {
+    "t": "Не хотите ли посмотреть фильм?",
+    "read": "Ne khotite li posmotret film?",
+    "ko": "영화 보러 갈래요?",
+    "en": "Would you like to see a film?"
+   },
+   {
+    "t": "Давайте выпьем кофе.",
+    "read": "Davayte vypyem kofe.",
+    "ko": "커피 마시러 가요.",
+    "en": "Let's go for a coffee."
+   },
+   {
+    "t": "Завтра я встречаюсь с другом.",
+    "read": "Zavtra ya vstrechayus s drugom.",
+    "ko": "저는 내일 친구를 만나요.",
+    "en": "I'm meeting a friend tomorrow."
+   },
+   {
+    "t": "К сожалению, в субботу я не смогу прийти.",
+    "read": "K sozhaleniyu, v subbotu ya ne smogu priyti.",
+    "ko": "유감이지만 토요일에는 못 가요.",
+    "en": "I'm afraid I can't come on Saturday."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Не ___ ли посмотреть фильм?",
+    "options": [
+     "хотите",
+     "хотят",
+     "хочет"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ встретимся в семь.",
+    "options": [
+     "Давайте",
+     "Давали",
+     "Дал"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Завтра я ___ с другом.",
+    "options": [
+     "встречаюсь",
+     "встретил",
+     "встречать"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "К ___, я не смогу прийти.",
+    "options": [
+     "сожалению",
+     "сожаление",
+     "сожалением"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы свободны в субботу?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 토요일에 시간 돼요?",
+     "en": "(Question) Are you free on Saturday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, а что?",
+       "Это суббота.",
+       "Мне пять лет."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Не хотите ли посмотреть фильм?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 영화 보러 갈래요?",
+     "en": "(Question) Would you like to see a film?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "С удовольствием.",
+       "Это фильм.",
+       "В субботу."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты свободен в субботу?"
+      },
+      {
+       "s": "B",
+       "t": "Да. А что?"
+      },
+      {
+       "s": "A",
+       "t": "Не хочешь посмотреть со мной фильм?"
+      },
+      {
+       "s": "B",
+       "t": "Почему бы и нет? Во сколько встретимся?"
+      },
+      {
+       "s": "A",
+       "t": "Давай в семь у кинотеатра."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 토요일에 시간 돼?\nB: 응, 왜?\nA: 같이 영화 보러 갈래?\nB: 좋아! 몇 시에 만날까?\nA: 일곱 시에 영화관 앞에서 보자.",
+     "en": "A: Are you free on Saturday?\nB: Yes. Why?\nA: Would you like to see a film with me?\nB: Why not? What time shall we meet?\nA: Let's meet at seven in front of the cinema."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Где они встретятся?",
+      "options": [
+       "У кинотеатра",
+       "Дома",
+       "В парке"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Здравствуйте, это Том. В субботу я устраиваю вечеринку у себя дома. Она начнётся в восемь вечера. Пожалуйста, скажите, сможете ли вы прийти."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요, 톰이에요. 토요일에 제 집에서 파티를 해요. 저녁 여덟 시에 시작해요. 올 수 있으면 알려 주세요.",
+     "en": "Hello, it's Tom. I'm having a party at my house on Saturday. It starts at eight in the evening. Please tell me if you can come."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Во сколько начинается вечеринка?",
+      "options": [
+       "В восемь",
+       "В семь",
+       "В девять"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "На когда вы хотите посмотреть фильм?"
+      },
+      {
+       "s": "B",
+       "t": "В субботу вечером."
+      },
+      {
+       "s": "A",
+       "t": "Есть сеансы в семь и в девять."
+      },
+      {
+       "s": "B",
+       "t": "В семь, пожалуйста."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 영화는 언제 보실래요?\n손님: 토요일 저녁이요.\n직원: 일곱 시와 아홉 시가 있어요.\n손님: 일곱 시로 할게요.",
+     "en": "Clerk: When would you like to see the film?\nCustomer: Saturday evening.\nClerk: There are shows at seven and nine.\nCustomer: Seven, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "День: в субботу ______",
+      "answers": [
+       "вечером"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Сеанс: в ______",
+      "answers": [
+       "семь"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Вы ___ в субботу?\n2) Не ___ ли посмотреть фильм?\n3) Завтра я ___ с другом.",
+    "trans": {
+     "ko": "1) 토요일에 시간 돼요? 2) 영화 보러 갈래요? 3) 저는 내일 친구를 만나요.",
+     "en": "1) Are you free on Saturday? 2) Would you like to see a film? 3) I'm meeting a friend tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Вы ___ в субботу?",
+      "options": [
+       "свободны",
+       "свободный",
+       "свобода"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Не ___ ли посмотреть фильм?",
+      "options": [
+       "хотите",
+       "хотят",
+       "хочет"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Завтра я ___ с другом.",
+      "options": [
+       "встречаюсь",
+       "встретил",
+       "встречать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Привет, Катя! Ты (1) в субботу? Не хочешь пообедать со мной? (2) встретимся в кафе в двенадцать. До (3) в субботу!",
+    "trans": {
+     "ko": "안녕, 케이트! 토요일에 시간 돼? 같이 점심 먹을래? 열두 시에 카페에서 만나자. 그럼 토요일에 봐!",
+     "en": "Hi Kate! Are you free on Saturday? Would you like to have lunch with me? Let's meet at the cafe at twelve. See you on Saturday!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "свободна",
+       "свободный",
+       "свобода"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "Давай",
+       "Давали",
+       "Дал"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "встречи",
+       "встреча",
+       "встречу"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "СООБЩЕНИЯ\nДжина: Ты свободен в воскресенье?\nТом: Прости, в воскресенье я встречаюсь с бабушкой.\nДжина: А как насчёт субботы?",
+    "trans": {
+     "ko": "메시지\n지나: 일요일에 시간 돼?\n톰: 미안, 일요일엔 할머니를 만나.\n지나: 그럼 토요일은?",
+     "en": "MESSAGES\nGina: Are you free on Sunday?\nTom: Sorry, I'm seeing my grandmother on Sunday.\nGina: What about Saturday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему Том не может в воскресенье?",
+      "options": [
+       "Он встречается с бабушкой.",
+       "Он работает.",
+       "Он болен."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что предлагает Джина?",
+      "options": [
+       "Субботу",
+       "Понедельник",
+       "Пятницу"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Сью в пятницу встречается с подругой. Они встречаются в семь в кинотеатре. После фильма они собираются поужинать.",
+    "trans": {
+     "ko": "수는 금요일에 친구를 만나요. 그들은 일곱 시에 영화관에서 만나요. 영화가 끝나면 저녁을 먹을 거예요.",
+     "en": "Sue is meeting a friend on Friday. They are meeting at seven at the cinema. They are going to have dinner after the film."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Сью встречается с подругой в пятницу.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Они идут в кинотеатр в девять.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Они поужинают пиццей.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Вы свободны в субботу?",
+    "read": "Vy svobodny v subbotu?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking if someone is free"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Не хотите ли посмотреть фильм?",
+    "read": "Ne khotite li posmotret film?",
+    "ko": "영화 보러 갈래요?",
+    "en": "Would you like to see a film?",
+    "situation": {
+     "ko": "초대할 때",
+     "en": "Inviting someone"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Почему бы и нет? Пойдёмте!",
+    "read": "Pochemu by i net? Poydyomte!",
+    "ko": "좋아요, 그럼 가요!",
+    "en": "Why not? Let's go!",
+    "situation": {
+     "ko": "수락할 때",
+     "en": "Accepting"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "К сожалению, я не смогу прийти.",
+    "read": "K sozhaleniyu, ya ne smogu priyti.",
+    "ko": "유감이지만 못 가요.",
+    "en": "I'm afraid I can't come.",
+    "situation": {
+     "ko": "정중하게 거절할 때",
+     "en": "Politely refusing"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Во сколько встретимся?",
+    "read": "Vo skolko vstretimsya?",
+    "ko": "몇 시에 만날까요?",
+    "en": "What time shall we meet?",
+    "situation": {
+     "ko": "시간을 정할 때",
+     "en": "Fixing a time"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Давайте встретимся у кинотеатра.",
+    "read": "Davayte vstretimsya u kinoteatra.",
+    "ko": "영화관 앞에서 만나요.",
+    "en": "Let's meet in front of the cinema.",
+    "situation": {
+     "ko": "장소를 정할 때",
+     "en": "Fixing a place"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Я заеду за вами в семь.",
+    "read": "Ya zayedu za vami v sem.",
+    "ko": "제가 7시에 데리러 갈게요.",
+    "en": "I'll pick you up at seven.",
+    "situation": {
+     "ko": "데리러 간다고 할 때",
+     "en": "Offering to pick someone up"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "До завтра!",
+    "read": "Do zavtra!",
+    "ko": "내일 봐요!",
+    "en": "See you tomorrow!",
+    "situation": {
+     "ko": "헤어질 때",
+     "en": "Saying goodbye for now"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Не хотите ли ~?",
+    "read": "Ne khotite li ~?",
+    "ko": "~할래요?",
+    "en": "Would you like to ~?"
+   },
+   {
+    "id": "w2",
+    "t": "Давайте ~.",
+    "read": "Davayte ~.",
+    "ko": "~하러 가요.",
+    "en": "Let's ~."
+   },
+   {
+    "id": "w3",
+    "t": "Я встречаюсь с ~ в ~.",
+    "read": "Ya vstrechayus s ~ v ~.",
+    "ko": "저는 ~에 ~를 만나요.",
+    "en": "I'm meeting ~ on ~."
+   },
+   {
+    "id": "w4",
+    "t": "К сожалению, я не смогу ~.",
+    "read": "K sozhaleniyu, ya ne smogu ~.",
+    "ko": "유감이지만 ~할 수 없어요.",
+    "en": "I'm afraid I can't ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 주말에 함께 하자고 초대하는 문자를 3문장으로 쓰세요: 시간 확인, 초대, 만날 시간.",
+    "en": "Write a 3-sentence text inviting a friend for the weekend: ask if they're free, invite them, fix a time."
+   },
+   "must_include": [
+    {
+     "label": "Вы свободны в ~?",
+     "match": [
+      "вы свободны"
+     ]
+    },
+    {
+     "label": "Не хотите ли ~?",
+     "match": [
+      "не хотите ли"
+     ]
+    },
+    {
+     "label": "Давайте встретимся ~",
+     "match": [
+      "давайте встретимся"
+     ]
+    }
+   ],
+   "model": "Вы свободны в субботу? Не хотите ли посмотреть со мной фильм? Давайте встретимся у кинотеатра в семь.",
+   "model_trans": {
+    "ko": "토요일에 시간 돼요? 같이 영화 보러 갈래요? 영화관 앞에서 일곱 시에 만나요.",
+    "en": "Are you free on Saturday? Would you like to see a film with me? Let's meet in front of the cinema at seven."
+   }
+  }
+ }
+}

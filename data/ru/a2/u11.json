@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "ru_a2_u11",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 11,
+  "concept": "A2.U11",
+  "status": "live",
+  "title": {
+   "target": "Еда и количество",
+   "ko": "음식과 양",
+   "en": "Food and quantities"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "немного",
+   "pos": "det",
+   "read": "nemnogo",
+   "ko": "약간 · 조금 (긍정문)",
+   "en": "some",
+   "ex": {
+    "t": "Я купил немного молока.",
+    "read": "Ya kupil nemnogo moloka.",
+    "ko": "저는 우유를 조금 샀어요.",
+    "en": "I bought some milk."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "нет (+ род. п.)",
+   "pos": "det",
+   "read": "net (+ rod. p.)",
+   "ko": "하나도 · 조금도 (부정·의문)",
+   "en": "any",
+   "ex": {
+    "t": "У нас нет молока.",
+    "read": "U nas net moloka.",
+    "ko": "우유가 하나도 없어요.",
+    "en": "We haven't got any milk."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "много (молока)",
+   "pos": "det",
+   "read": "mnogo (moloka)",
+   "ko": "많은 (셀 수 없는)",
+   "en": "much",
+   "ex": {
+    "t": "У меня мало времени, а молока много.",
+    "read": "U menya malo vremeni, a moloka mnogo.",
+    "ko": "우리는 시간이 많지 않아요.",
+    "en": "We don't have much time."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "много (яблок)",
+   "pos": "det",
+   "read": "mnogo (yablok)",
+   "ko": "많은 (셀 수 있는)",
+   "en": "many",
+   "ex": {
+    "t": "Там много яблок?",
+    "read": "Tam mnogo yablok?",
+    "ko": "사과가 많이 있어요?",
+    "en": "Are there many apples?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "очень много",
+   "pos": "det",
+   "read": "ochen mnogo",
+   "ko": "많은",
+   "en": "a lot of",
+   "ex": {
+    "t": "У нас очень много яиц.",
+    "read": "U nas ochen mnogo yaits.",
+    "ko": "그는 물을 많이 마셔요.",
+    "en": "He drinks a lot of water."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "несколько",
+   "pos": "det",
+   "read": "neskolko",
+   "ko": "몇 개 (셀 수 있는)",
+   "en": "a few",
+   "ex": {
+    "t": "Там несколько яиц.",
+    "read": "Tam neskolko yaits.",
+    "ko": "달걀이 몇 개 있어요.",
+    "en": "There are a few eggs."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "чуть-чуть",
+   "pos": "det",
+   "read": "chut-chut",
+   "ko": "조금 (셀 수 없는)",
+   "en": "a little",
+   "ex": {
+    "t": "Мне нужно чуть-чуть сахара.",
+    "read": "Mne nuzhno chut-chut sakhara.",
+    "ko": "설탕을 조금 주세요.",
+    "en": "I'd like a little sugar."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "бутылка",
+   "pos": "noun",
+   "read": "butylka",
+   "ko": "병",
+   "en": "bottle",
+   "ex": {
+    "t": "Бутылку воды, пожалуйста.",
+    "read": "Butylku vody, pozhaluysta.",
+    "ko": "물 한 병 주세요.",
+    "en": "A bottle of water, please."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "пакет",
+   "pos": "noun",
+   "read": "paket",
+   "ko": "봉지",
+   "en": "bag",
+   "ex": {
+    "t": "Мне нужен пакет риса.",
+    "read": "Mne nuzhen paket risa.",
+    "ko": "쌀 한 봉지를 샀어요.",
+    "en": "I bought a bag of rice."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "достаточно",
+   "pos": "det",
+   "read": "dostatochno",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "У нас достаточно хлеба.",
+    "read": "U nas dostatochno khleba.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "количество: немного · много · несколько · нет + родительный падеж",
+   "en": "Quantity: немного · много · несколько · нет + genitive"
+  },
+  "explain": {
+   "ko": "러시아어에서는 수량 표현 뒤에 명사가 생격으로 옵니다: немного молока, много яблок, несколько яиц, бутылка воды, пакет риса. 없다는 'нет + 생격'(нет молока)입니다. 셀 수 있는 것은 'Сколько яблок?', 셀 수 없는 것은 'Сколько молока?'로 묻습니다. 두 경우 모두 생격입니다.",
+   "en": "After quantity words the noun goes into the genitive: немного молока, много яблок, несколько яиц, бутылка воды, пакет риса. 'There isn't any' is 'нет + genitive' (нет молока). Ask 'Сколько яблок?' or 'Сколько молока?': both take the genitive."
+  },
+  "table": {
+   "head": [
+    "표현 / Выражение",
+    "의미 / Значение",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "немного + 생격",
+     "약간",
+     "немного молока"
+    ],
+    [
+     "нет + 생격",
+     "~이(가) 없다",
+     "нет молока"
+    ],
+    [
+     "много + 생격",
+     "많은",
+     "много яблок"
+    ],
+    [
+     "несколько + 생격",
+     "몇 개",
+     "несколько яиц"
+    ],
+    [
+     "бутылка / пакет + 생격",
+     "~ 한 병 / 한 봉지",
+     "бутылка воды"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'сколько'는 가산·불가산 모두에 쓰고 뒤에 생격이 옵니다.",
+    "en": "'сколько' works for both countable and uncountable nouns and takes the genitive."
+   },
+   {
+    "ko": "'Есть ли ~?'는 '~이(가) 있어요?'입니다.",
+    "en": "'Есть ли ~?' means 'Is there ~?'"
+   },
+   {
+    "ko": "'мало'는 '적다', 'достаточно'는 '충분하다'입니다.",
+    "en": "'мало' means 'too little'; 'достаточно' means 'enough'."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Я купил немного молока.",
+    "read": "Ya kupil nemnogo moloka.",
+    "ko": "저는 우유를 조금 샀어요.",
+    "en": "I bought some milk."
+   },
+   {
+    "t": "У нас нет молока.",
+    "read": "U nas net moloka.",
+    "ko": "우리는 우유가 하나도 없어요.",
+    "en": "We haven't got any milk."
+   },
+   {
+    "t": "Там много яблок?",
+    "read": "Tam mnogo yablok?",
+    "ko": "사과가 많이 있어요?",
+    "en": "Are there many apples?"
+   },
+   {
+    "t": "Я выпил чуть-чуть воды.",
+    "read": "Ya vypil chut-chut vody.",
+    "ko": "저는 물을 조금 마셨어요.",
+    "en": "I drank a little water."
+   },
+   {
+    "t": "У нас достаточно хлеба.",
+    "read": "U nas dostatochno khleba.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Я купил ___ молока.",
+    "options": [
+     "немного",
+     "нет",
+     "ни"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "У нас ___ яиц.",
+    "options": [
+     "нет",
+     "не",
+     "ни"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Сколько ___ нужно?",
+    "options": [
+     "яблок",
+     "яблоки",
+     "яблоко"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Мне нужна бутылка ___.",
+    "options": [
+     "воды",
+     "вода",
+     "воду"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Есть ли молоко?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 우유가 좀 있어요?",
+     "en": "(Question) Is there any milk?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, немного.",
+       "Это молоко.",
+       "Мне шесть лет."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Сколько яиц вам нужно?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 달걀이 몇 개 필요해요?",
+     "en": "(Question) How many eggs do you need?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Шесть, пожалуйста.",
+       "Это яйца.",
+       "Нет молока."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Есть хлеб?"
+      },
+      {
+       "s": "B",
+       "t": "Да, немного. Но молока нет."
+      },
+      {
+       "s": "A",
+       "t": "Тогда куплю две бутылки молока и несколько яиц."
+      },
+      {
+       "s": "B",
+       "t": "Спасибо!"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 빵이 좀 있어?\nB: 응, 조금 있어. 그런데 우유는 하나도 없어.\nA: 그럼 우유 두 병이랑 달걀 몇 개 사 올게.\nB: 고마워!",
+     "en": "A: Is there any bread?\nB: Yes, there is a little. But there isn't any milk.\nA: Then I'll buy two bottles of milk and a few eggs.\nB: Thanks!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что купит мужчина?",
+      "options": [
+       "Молоко и яйца",
+       "Хлеб и сахар",
+       "Рис и воду"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Сегодня вечером придут шесть друзей. У нас мало риса, нужно купить пакет. Яиц у нас много, но молока нет."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘 저녁에는 친구 여섯 명이 와요. 쌀이 충분하지 않아서 한 봉지 사야 해요. 달걀은 많이 있지만 우유는 하나도 없어요.",
+     "en": "Six friends are coming this evening. We haven't got enough rice, so I need to buy a bag. We have a lot of eggs but we haven't got any milk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что им нужно купить?",
+      "options": [
+       "Пакет риса",
+       "Бутылку молока",
+       "Десяток яиц"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы хотите?"
+      },
+      {
+       "s": "B",
+       "t": "Две бутылки воды и несколько яблок, пожалуйста."
+      },
+      {
+       "s": "A",
+       "t": "Сколько яблок?"
+      },
+      {
+       "s": "B",
+       "t": "Пять."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 무엇을 드릴까요?\n손님: 물 두 병과 사과 몇 개 주세요.\n직원: 사과는 몇 개요?\n손님: 다섯 개요.",
+     "en": "Clerk: What would you like?\nCustomer: Two bottles of water and a few apples, please.\nClerk: How many apples?\nCustomer: Five."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Вода: две ______",
+      "answers": [
+       "бутылки"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Яблоки: ______",
+      "answers": [
+       "пять"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Я купил ___ молока.\n2) У нас ___ молока.\n3) Там ___ яблок?",
+    "trans": {
+     "ko": "1) 저는 우유를 조금 샀어요. 2) 우리는 우유가 하나도 없어요. 3) 사과가 많이 있어요?",
+     "en": "1) I bought some milk. 2) We haven't got any milk. 3) Are there many apples?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Я купил ___ молока.",
+      "options": [
+       "немного",
+       "нет",
+       "ни"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "У нас ___ молока.",
+      "options": [
+       "нет",
+       "не",
+       "ни"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Там ___ яблок?",
+      "options": [
+       "много",
+       "большой",
+       "больше"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Привет, мама! Сегодня я иду в магазин. У нас нет (1). Нужны яйца и (2) риса. У меня мало (3)!",
+    "trans": {
+     "ko": "안녕, 엄마! 오늘 쇼핑하러 갈게요. 우유는 하나도 없어요. 달걀이랑 쌀 한 봉지가 필요해요. 시간은 많지 않아요!",
+     "en": "Hi Mum! I'm going shopping today. We haven't got any milk. We need some eggs and a bag of rice. I haven't got much time!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "молока",
+       "молоко",
+       "молоком"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "пакет",
+       "пакета",
+       "пакете"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "времени",
+       "время",
+       "временем"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "СПИСОК ПОКУПОК\nМолоко: 2 бутылки\nЯйца: 6\nРис: 1 пакет\nЯблоки: 5",
+    "trans": {
+     "ko": "쇼핑 목록\n우유: 2병\n달걀: 6개\n쌀: 1봉지\n사과: 5개",
+     "en": "SHOPPING LIST\nMilk: 2 bottles\nEggs: 6\nRice: 1 bag\nApples: 5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Сколько яиц в списке?",
+      "options": [
+       "6",
+       "5",
+       "2"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Сколько молока в списке?",
+      "options": [
+       "Две бутылки",
+       "Одна бутылка",
+       "Один пакет"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Дома много яблок. Апельсинов только несколько. Молока нет.",
+    "trans": {
+     "ko": "집에는 사과가 많이 있어요. 오렌지는 몇 개뿐이에요. 우유는 하나도 없어요.",
+     "en": "There are a lot of apples at home. There are only a few oranges. There isn't any milk."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Дома много яблок.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Молока много.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Есть несколько бананов.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Есть ли молоко?",
+    "read": "Yest li moloko?",
+    "ko": "우유가 좀 있어요?",
+    "en": "Is there any milk?",
+    "situation": {
+     "ko": "있는지 물을 때",
+     "en": "Asking if something is available"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "У нас нет молока.",
+    "read": "U nas net moloka.",
+    "ko": "달걀이 몇 개 있어요.",
+    "en": "There are a few eggs.",
+    "situation": {
+     "ko": "수가 적다고 말할 때",
+     "en": "Saying there are a few"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Сколько яиц вам нужно?",
+    "read": "Skolko yaits vam nuzhno?",
+    "ko": "설탕을 조금 주세요.",
+    "en": "I'd like a little sugar.",
+    "situation": {
+     "ko": "조금 요청할 때",
+     "en": "Asking for a small amount"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Мне нужно немного сахара.",
+    "read": "Mne nuzhno nemnogo sakhara.",
+    "ko": "사과는 몇 개 있어요?",
+    "en": "How many apples are there?",
+    "situation": {
+     "ko": "수를 물을 때",
+     "en": "Asking how many"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Две бутылки воды, пожалуйста.",
+    "read": "Dve butylki vody, pozhaluysta.",
+    "ko": "우유는 얼마나 필요해요?",
+    "en": "How much milk do you need?",
+    "situation": {
+     "ko": "양을 물을 때",
+     "en": "Asking how much"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "У нас достаточно хлеба.",
+    "read": "U nas dostatochno khleba.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread.",
+    "situation": {
+     "ko": "충분하다고 말할 때",
+     "en": "Saying it is enough"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "У меня мало времени.",
+    "read": "U menya malo vremeni.",
+    "ko": "물 한 병 주세요.",
+    "en": "A bottle of water, please.",
+    "situation": {
+     "ko": "병 단위로 주문할 때",
+     "en": "Ordering by the bottle"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Сколько там яблок?",
+    "read": "Skolko tam yablok?",
+    "ko": "저는 시간이 많지 않아요.",
+    "en": "I don't have much time.",
+    "situation": {
+     "ko": "부족하다고 말할 때",
+     "en": "Saying there is not much"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "У меня есть немного ~.",
+    "read": "U menya yest nemnogo ~.",
+    "ko": "~가 좀 있어요.",
+    "en": "I have some ~."
+   },
+   {
+    "id": "w2",
+    "t": "У нас нет ~.",
+    "read": "U nas net ~.",
+    "ko": "~가 하나도 없어요.",
+    "en": "There isn't any ~."
+   },
+   {
+    "id": "w3",
+    "t": "Сколько ~ там?",
+    "read": "Skolko ~ tam?",
+    "ko": "~는 얼마나 있어요?",
+    "en": "How much ~ is there?"
+   },
+   {
+    "id": "w4",
+    "t": "Там много ~.",
+    "read": "Tam mnogo ~.",
+    "ko": "~는 몇 개 있어요?",
+    "en": "How many ~ are there?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "냉장고에 있는 것과 없는 것을 3문장으로 쓰세요. some, any, a lot of를 쓰세요.",
+    "en": "Write 3 sentences about what is and isn't in your fridge. Use some, any and a lot of."
+   },
+   "must_include": [
+    {
+     "label": "В холодильнике есть немного ~",
+     "match": [
+      "есть немного"
+     ]
+    },
+    {
+     "label": "У нас нет ~",
+     "match": [
+      "нет"
+     ]
+    },
+    {
+     "label": "Там много ~",
+     "match": [
+      "много"
+     ]
+    }
+   ],
+   "model": "В холодильнике есть немного молока. Яиц нет. Яблок много.",
+   "model_trans": {
+    "ko": "냉장고에 우유가 조금 있어요. 달걀은 하나도 없어요. 사과는 많이 있어요.",
+    "en": "There is some milk in the fridge. There aren't any eggs. There are a lot of apples."
+   }
+  }
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "ru_a2_u41",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 41,
+  "concept": "A2.U41",
+  "status": "live",
+  "title": {
+   "target": "Если бы…",
+   "ko": "가정해 보기: 제2 조건문 (If I had...)",
+   "en": "If I had...: imaginary situations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "лотерея",
+   "pos": "noun",
+   "read": "lotereya",
+   "ko": "복권",
+   "en": "lottery",
+   "ex": {
+    "t": "Если бы я выиграл в лотерею, я бы путешествовал.",
+    "read": "Yesli by ya vyigral v lotereyu, ya by puteshestvoval.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "богатый",
+   "pos": "adj",
+   "read": "bogatyy",
+   "ko": "부자인",
+   "en": "rich",
+   "ex": {
+    "t": "Если бы я был богатым, я бы купил дом.",
+    "read": "Yesli by ya byl bogatym, ya by kupil dom.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "больше времени",
+   "pos": "phrase",
+   "read": "bolshe vremeni",
+   "ko": "시간이 더 있다면",
+   "en": "more time",
+   "ex": {
+    "t": "Если бы у меня было больше времени, я бы занимался спортом.",
+    "read": "Yesli by u menya bylo bolshe vremeni, ya by zanimalsya sportom.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "купить",
+   "pos": "verb",
+   "read": "kupit",
+   "ko": "살다",
+   "en": "buy",
+   "ex": {
+    "t": "Я бы купил большой дом.",
+    "read": "Ya by kupil bolshoy dom.",
+    "ko": "차를 살 거예요.",
+    "en": "I would buy a car."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "путешествовать",
+   "pos": "verb",
+   "read": "puteshestvovat",
+   "ko": "여행하다",
+   "en": "travel",
+   "ex": {
+    "t": "Я бы поехал путешествовать.",
+    "read": "Ya by poyekhal puteshestvovat.",
+    "ko": "세계를 여행할 거예요.",
+    "en": "I would travel around the world."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "помогать",
+   "pos": "verb",
+   "read": "pomogat",
+   "ko": "도와주다",
+   "en": "help",
+   "ex": {
+    "t": "Я бы помогал бедным.",
+    "read": "Ya by pomogal bednym.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "на вашем месте",
+   "pos": "phrase",
+   "read": "na vashem meste",
+   "ko": "만약 내가 너라면",
+   "en": "if I were you",
+   "ex": {
+    "t": "На вашем месте я бы сходил к врачу.",
+    "read": "Na vashem meste ya by skhodil k vrachu.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "мечта",
+   "pos": "noun",
+   "read": "mechta",
+   "ko": "꿈",
+   "en": "dream",
+   "ex": {
+    "t": "Моя мечта — стать писателем.",
+    "read": "Moya mechta — stat pisatelem.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "бросить",
+   "pos": "verb",
+   "read": "brosit",
+   "ko": "그만두다",
+   "en": "quit",
+   "ex": {
+    "t": "Я бы не бросил работу.",
+    "read": "Ya by ne brosil rabotu.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "может быть",
+   "pos": "adv",
+   "read": "mozhet byt",
+   "ko": "아마",
+   "en": "maybe",
+   "ex": {
+    "t": "Может быть, я бы переехал.",
+    "read": "Mozhet byt, ya by pereyekhal.",
+    "ko": "아마 파리에 갈 거예요.",
+    "en": "Maybe I would go to Paris."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "условное: если бы + прошедшее, ... бы + прошедшее",
+   "en": "Conditional: если бы + past, ... бы + past"
+  },
+  "explain": {
+   "ko": "현실적이지 않은 가정은 'Если бы + 과거형, ... бы + 과거형'으로 말합니다: Если бы я выиграл в лотерею, я бы поехал путешествовать. 과거형은 시간이 아니라 가정을 나타내며, 'бы'가 두 절에 모두 들어갑니다. 충고는 'На вашем месте я бы + 과거형', 부정은 'я бы не + 과거형'입니다. 질문은 'Что бы вы сделали, если бы ~?'입니다.",
+   "en": "An unreal condition is 'Если бы + past, ... бы + past': Если бы я выиграл в лотерею, я бы поехал путешествовать. The past form marks unreality, not time, and 'бы' appears in both clauses. Advice: 'На вашем месте я бы + past'; negative: 'я бы не + past'. Ask 'Что бы вы сделали, если бы ~?'"
+  },
+  "table": {
+   "head": [
+    "표현 / Выражение",
+    "구조 / Конструкция",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "가정 / Условие",
+     "если бы + 과거형",
+     "Если бы я выиграл в лотерею, ..."
+    ],
+    [
+     "결과 / Результат",
+     "я бы + 과거형",
+     "..., я бы поехал путешествовать."
+    ],
+    [
+     "충고 / Совет",
+     "на вашем месте я бы ~",
+     "На вашем месте я бы сходил к врачу."
+    ],
+    [
+     "부정 / Отрицание",
+     "я бы не + 과거형",
+     "Я бы не бросил работу."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'бы'는 동사 바로 뒤나 앞에 놓입니다.",
+    "en": "'бы' sits right before or after the verb."
+   },
+   {
+    "ko": "'если бы'와 'бы'를 모두 써야 합니다.",
+    "en": "Both 'если бы' and the main-clause 'бы' are required."
+   },
+   {
+    "ko": "'быть'는 'был / была / было / были'로 변합니다.",
+    "en": "'быть' gives был / была / было / были."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Если бы я выиграл в лотерею, я бы поехал путешествовать.",
+    "read": "Yesli by ya vyigral v lotereyu, ya by poyekhal puteshestvovat.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   },
+   {
+    "t": "Если бы я был богатым, я бы купил большой дом.",
+    "read": "Yesli by ya byl bogatym, ya by kupil bolshoy dom.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   },
+   {
+    "t": "Если бы у меня было больше времени, я бы занимался спортом.",
+    "read": "Yesli by u menya bylo bolshe vremeni, ya by zanimalsya sportom.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   },
+   {
+    "t": "На вашем месте я бы сходил к врачу.",
+    "read": "Na vashem meste ya by skhodil k vrachu.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   },
+   {
+    "t": "Я бы не бросил работу.",
+    "read": "Ya by ne brosil rabotu.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Если ___ я выиграл в лотерею, я бы путешествовал.",
+    "options": [
+     "бы",
+     "ли",
+     "же"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Если бы я был богатым, я ___ купил дом.",
+    "options": [
+     "бы",
+     "ли",
+     "же"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Если бы у меня ___ больше времени, я бы занимался спортом.",
+    "options": [
+     "было",
+     "будет",
+     "есть"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "На вашем ___ я бы сходил к врачу.",
+    "options": [
+     "месте",
+     "место",
+     "места"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что бы вы сделали, если бы выиграли в лотерею?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 복권에 당첨되면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you won the lottery?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я бы поехал путешествовать.",
+       "Это лотерея.",
+       "Мне двадцать."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что бы вы сделали, если бы у вас было больше времени?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 시간이 더 있다면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you had more time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я бы занимался спортом.",
+       "Это время.",
+       "Я занят."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что бы ты сделал, если бы выиграл в лотерею?"
+      },
+      {
+       "s": "B",
+       "t": "Я бы поехал путешествовать по миру. А ты?"
+      },
+      {
+       "s": "A",
+       "t": "Я бы купил большой дом и помогал бедным."
+      },
+      {
+       "s": "B",
+       "t": "Отличная идея."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 복권에 당첨되면 뭘 할래?\nB: 세계를 여행할 거야. 너는?\nA: 나는 큰 집을 사고 가난한 사람들을 도울 거야.\nB: 정말 좋은 생각이야.",
+     "en": "A: What would you do if you won the lottery?\nB: I would travel around the world. What about you?\nA: I would buy a big house and help poor people.\nB: That's a really good idea."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что бы сделал А?",
+      "options": [
+       "Купил бы большой дом",
+       "Поехал бы путешествовать",
+       "Бросил бы работу"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Моя мечта — стать писателем. Если бы у меня было больше времени, я бы писал каждый день. Если бы у меня было больше денег, я бы меньше работал и жил в Париже. Но сейчас мне нужно ходить в школу."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요. 하지만 지금은 학교에 가야 해요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris. But now I have to go to school."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Где бы жил говорящий?",
+      "options": [
+       "В Париже",
+       "В Сеуле",
+       "В деревне"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что бы вы сделали, если бы выиграли в лотерею?"
+      },
+      {
+       "s": "B",
+       "t": "Я бы купил большой дом."
+      },
+      {
+       "s": "A",
+       "t": "Вы бы бросили работу?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, не бросил бы."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 복권에 당첨되면 뭘 하실 거예요?\n손님: 큰 집을 살 거예요.\n직원: 일은 그만두실 거예요?\n손님: 아니요, 그만두지 않을 거예요.",
+     "en": "Interviewer: What would you do if you won the lottery?\nGuest: I would buy a big house.\nInterviewer: Would you quit your job?\nGuest: No, I wouldn't quit."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Гость бы купил большой ______",
+      "answers": [
+       "дом"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Гость: Нет, ______ бы",
+      "answers": [
+       "не бросил"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Если бы я ___ в лотерею, я бы путешествовал.\n2) Если бы я был богатым, я ___ купил дом.\n3) На вашем ___ я бы сходил к врачу.",
+    "trans": {
+     "ko": "1) 복권에 당첨되면 여행할 거예요. 2) 내가 부자라면 큰 집을 살 거예요. 3) 내가 너라면 의사에게 갈 거예요.",
+     "en": "1) If I won the lottery, I would travel. 2) If I were rich, I would buy a big house. 3) If I were you, I would see a doctor."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Если бы я ___ в лотерею, я бы путешествовал.",
+      "options": [
+       "выиграл",
+       "выиграю",
+       "выигрываю"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Если бы я был богатым, я ___ купил дом.",
+      "options": [
+       "бы",
+       "ли",
+       "же"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "На вашем ___ я бы сходил к врачу.",
+      "options": [
+       "месте",
+       "место",
+       "места"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Моя мечта — стать писателем. Если бы у меня (1) больше времени, я (2) писал каждый день. Если бы у меня было больше денег, я бы (3) меньше и жил в Париже.",
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "было",
+       "будет",
+       "есть"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "бы",
+       "ли",
+       "же"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "работал",
+       "работаю",
+       "работать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ВИКТОРИНА\nЧто бы вы сделали, если бы выиграли в лотерею?\nA поехал бы путешествовать\nB купил бы дом\nC отложил бы деньги",
+    "trans": {
+     "ko": "퀴즈\n복권에 당첨되면 뭘 할래요?\nA 여행하기\nB 집 사기\nC 저금하기",
+     "en": "QUIZ\nWhat would you do if you won the lottery?\nA travel\nB buy a house\nC save the money"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой вопрос?",
+      "options": [
+       "Что бы вы сделали, если бы выиграли в лотерею?",
+       "Что вы делаете в выходные?",
+       "Где вы живёте?"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Сколько вариантов ответа?",
+      "options": [
+       "Три",
+       "Два",
+       "Четыре"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Мечта Евы — стать писательницей. Если бы у неё было больше времени, она бы писала каждый день. Она хотела бы жить в Париже.",
+    "trans": {
+     "ko": "에바의 꿈은 작가가 되는 거예요. 시간이 더 있다면 그녀는 매일 글을 쓸 거예요. 그녀는 파리에서 살고 싶어요.",
+     "en": "Eva's dream is to be a writer. If she had more time, she would write every day. She would like to live in Paris."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Ева хочет стать писательницей.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Ева сейчас живёт в Париже.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "У Евы два брата.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что бы вы сделали, если бы выиграли в лотерею?",
+    "read": "Chto by vy sdelali, yesli by vyigrali v lotereyu?",
+    "ko": "복권에 당첨되면 뭘 할 거예요?",
+    "en": "What would you do if you won the lottery?",
+    "situation": {
+     "ko": "가정 질문을 할 때",
+     "en": "Asking an imaginary question"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Я бы поехал путешествовать.",
+    "read": "Ya by poyekhal puteshestvovat.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel.",
+    "situation": {
+     "ko": "상상을 말할 때",
+     "en": "Describing an imaginary situation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Если бы я был богатым, я бы купил большой дом.",
+    "read": "Yesli by ya byl bogatym, ya by kupil bolshoy dom.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house.",
+    "situation": {
+     "ko": "부자라고 가정할 때",
+     "en": "Imagining being rich"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Если бы у меня было больше времени, я бы занимался спортом.",
+    "read": "Yesli by u menya bylo bolshe vremeni, ya by zanimalsya sportom.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise.",
+    "situation": {
+     "ko": "소망을 말할 때",
+     "en": "Saying what you wish"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "На вашем месте я бы сходил к врачу.",
+    "read": "Na vashem meste ya by skhodil k vrachu.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Я бы не бросил работу.",
+    "read": "Ya by ne brosil rabotu.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job.",
+    "situation": {
+     "ko": "부정 가정을 말할 때",
+     "en": "Saying what you wouldn't do"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Что бы вы сделали на моём месте?",
+    "read": "Chto by vy sdelali na moyom meste?",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people.",
+    "situation": {
+     "ko": "좋은 계획을 말할 때",
+     "en": "Saying a kind plan"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Это моя мечта.",
+    "read": "Eto moya mechta.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer.",
+    "situation": {
+     "ko": "꿈을 말할 때",
+     "en": "Talking about a dream"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Если бы я ~ (прош.), я бы ~.",
+    "read": "Yesli by ya ~ (prosh.), ya by ~.",
+    "ko": "만약 ~라면 …할 거예요.",
+    "en": "If I ~ (past), I would ~."
+   },
+   {
+    "id": "w2",
+    "t": "На вашем месте я бы ~.",
+    "read": "Na vashem meste ya by ~.",
+    "ko": "내가 너라면 ~할 거예요.",
+    "en": "If I were you, I would ~."
+   },
+   {
+    "id": "w3",
+    "t": "Я бы не ~.",
+    "read": "Ya by ne ~.",
+    "ko": "~하지 않을 거예요.",
+    "en": "I wouldn't ~."
+   },
+   {
+    "id": "w4",
+    "t": "Что бы вы сделали, если бы ~?",
+    "read": "Chto by vy sdelali, yesli by ~?",
+    "ko": "너라면 뭘 할래요?",
+    "en": "What would you do if ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "제2 조건문으로 상상하는 문장 3개를 써 보세요 (복권, 시간, 조언).",
+    "en": "Write 3 second-conditional sentences (lottery, time, advice)."
+   },
+   "must_include": [
+    {
+     "label": "Если бы я ~",
+     "match": [
+      "если бы я"
+     ]
+    },
+    {
+     "label": "я бы ~",
+     "match": [
+      "я бы"
+     ]
+    },
+    {
+     "label": "На вашем месте ~",
+     "match": [
+      "на вашем месте"
+     ]
+    }
+   ],
+   "model": "Если бы я выиграл в лотерею, я бы поехал путешествовать по миру. Если бы у меня было больше времени, я бы занимался спортом. На вашем месте я бы сходил к врачу.",
+   "model_trans": {
+    "ko": "복권에 당첨되면 세계를 여행할 거예요. 시간이 더 있다면 운동할 거예요. 내가 너라면 의사에게 갈 거예요.",
+    "en": "If I won the lottery, I would travel around the world. If I had more time, I would exercise. If I were you, I would see a doctor."
+   }
+  }
+ }
+}

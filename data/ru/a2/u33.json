@@ -1,0 +1,837 @@
+{
+ "meta": {
+  "id": "ru_a2_u33",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 33,
+  "concept": "A2.U33",
+  "status": "live",
+  "title": {
+   "target": "Который и кто",
+   "ko": "who, which, that: 관계대명사로 설명하기",
+   "en": "Who, which and that"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "который (о человеке)",
+   "pos": "pron",
+   "read": "kotoryy (o cheloveke)",
+   "ko": "~하는 사람",
+   "en": "who",
+   "ex": {
+    "t": "Он человек, который живёт рядом.",
+    "read": "On chelovek, kotoryy zhivyot ryadom.",
+    "ko": "저 사람은 제 옆집에 사는 남자예요.",
+    "en": "He is the man who lives next door."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "который (о вещи)",
+   "pos": "pron",
+   "read": "kotoryy (o veshchi)",
+   "ko": "~하는 것",
+   "en": "which",
+   "ex": {
+    "t": "Это ключ, который открывает дверь.",
+    "read": "Eto klyuch, kotoryy otkryvayet dver.",
+    "ko": "이건 매일 쓰는 가방이에요.",
+    "en": "This is a bag which I use every day."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "тот, кто",
+   "pos": "pron",
+   "read": "tot, kto",
+   "ko": "~하는 것 (사람/사물)",
+   "en": "that",
+   "ex": {
+    "t": "Я люблю тех, кто добр.",
+    "read": "Ya lyublyu tekh, kto dobr.",
+    "ko": "이건 방을 청소하는 로봇이에요.",
+    "en": "It's a robot that cleans the room."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "сосед",
+   "pos": "noun",
+   "read": "sosed",
+   "ko": "이웃",
+   "en": "neighbour",
+   "ex": {
+    "t": "Мой сосед — повар.",
+    "read": "Moy sosed — povar.",
+    "ko": "제 이웃은 친절한 사람이에요.",
+    "en": "My neighbour is a kind person."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "повар",
+   "pos": "noun",
+   "read": "povar",
+   "ko": "요리사",
+   "en": "chef",
+   "ex": {
+    "t": "Он повар, который готовит итальянскую еду.",
+    "read": "On povar, kotoryy gotovit italyanskuyu yedu.",
+    "ko": "그는 이탈리아 음식을 만드는 요리사예요.",
+    "en": "He is a chef who makes Italian food."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "ключ",
+   "pos": "noun",
+   "read": "klyuch",
+   "ko": "열쇠",
+   "en": "key",
+   "ex": {
+    "t": "Это ключ от двери.",
+    "read": "Eto klyuch ot dveri.",
+    "ko": "이건 문을 여는 열쇠예요.",
+    "en": "This is the key that opens the door."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "аппарат",
+   "pos": "noun",
+   "read": "apparat",
+   "ko": "기계",
+   "en": "machine",
+   "ex": {
+    "t": "Это аппарат, который делает кофе.",
+    "read": "Eto apparat, kotoryy delayet kofe.",
+    "ko": "이건 커피를 만드는 기계예요.",
+    "en": "It's a machine that makes coffee."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "певец",
+   "pos": "noun",
+   "read": "pevets",
+   "ko": "가수",
+   "en": "singer",
+   "ex": {
+    "t": "Она певица, которая известна в Корее.",
+    "read": "Ona pevitsa, kotoraya izvestna v Koreye.",
+    "ko": "그녀는 한국에서 유명한 가수예요.",
+    "en": "She is a singer who is famous in Korea."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "выбрать",
+   "pos": "verb",
+   "read": "vybrat",
+   "ko": "고르다",
+   "en": "choose",
+   "ex": {
+    "t": "Я выбрал сумку, которая мне нравится.",
+    "read": "Ya vybral sumku, kotoraya mne nravitsya.",
+    "ko": "나는 가장 싼 걸 골랐어요.",
+    "en": "I chose the one which was cheapest."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "описать",
+   "pos": "verb",
+   "read": "opisat",
+   "ko": "설명하다",
+   "en": "describe",
+   "ex": {
+    "t": "Опишите человека, который вам нравится.",
+    "read": "Opishite cheloveka, kotoryy vam nravitsya.",
+    "ko": "친구를 설명해 보세요.",
+    "en": "Describe your friend."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "который · тот, кто: описание человека и вещи",
+   "en": "который · тот, кто: describing a person or thing"
+  },
+  "explain": {
+   "ko": "'который'는 앞의 명사를 설명하는 관계사로, 선행사의 성·수에 맞추고 격은 관계절 안의 역할에 따라 정해집니다: человек, который живёт (주격), сумка, которой я пользуюсь (조격), пицца, которую он делает (대격). 앞에 쉼표를 찍습니다. '~하는 사람'은 'тот, кто'로도 말합니다.",
+   "en": "'который' adds information about a noun. It agrees with the noun in gender and number, and its case follows its role inside the clause: человек, который живёт (nominative), сумка, которой я пользуюсь (instrumental), пицца, которую он делает (accusative). A comma comes before it. 'The one who' can be 'тот, кто'."
+  },
+  "table": {
+   "head": [
+    "성·수 / Род",
+    "который",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "남성 / Муж.",
+     "который",
+     "человек, который живёт рядом"
+    ],
+    [
+     "여성 / Жен.",
+     "которая",
+     "певица, которая известна в Корее"
+    ],
+    [
+     "중성 / Ср.",
+     "которое",
+     "платье, которое я купил"
+    ],
+    [
+     "복수 / Мн.",
+     "которые",
+     "люди, которые добры"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "격은 관계절 안에서 정해집니다: пицца, которую он делает.",
+    "en": "The case is set inside the clause: пицца, которую он делает."
+   },
+   {
+    "ko": "'который' 앞에는 반드시 쉼표를 찍습니다.",
+    "en": "Always put a comma before 'который'."
+   },
+   {
+    "ko": "사람과 사물 모두 같은 'который'를 씁니다.",
+    "en": "The same 'который' serves for people and things."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Он человек, который живёт по соседству.",
+    "read": "On chelovek, kotoryy zhivyot po sosedstvu.",
+    "ko": "저 사람은 제 옆집에 사는 남자예요.",
+    "en": "He is the man who lives next door."
+   },
+   {
+    "t": "Это сумка, которой я пользуюсь каждый день.",
+    "read": "Eto sumka, kotoroy ya polzuyus kazhdyy den.",
+    "ko": "이건 매일 쓰는 가방이에요.",
+    "en": "This is a bag which I use every day."
+   },
+   {
+    "t": "Это робот, который убирает комнату.",
+    "read": "Eto robot, kotoryy ubirayet komnatu.",
+    "ko": "이건 방을 청소하는 로봇이에요.",
+    "en": "It's a robot that cleans the room."
+   },
+   {
+    "t": "Он повар, который готовит итальянскую еду.",
+    "read": "On povar, kotoryy gotovit italyanskuyu yedu.",
+    "ko": "그는 이탈리아 음식을 만드는 요리사예요.",
+    "en": "He is a chef who makes Italian food."
+   },
+   {
+    "t": "Это ключ, который открывает дверь.",
+    "read": "Eto klyuch, kotoryy otkryvayet dver.",
+    "ko": "이건 문을 여는 열쇠예요.",
+    "en": "This is the key that opens the door."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Он человек, ___ живёт по соседству.",
+    "options": [
+     "который",
+     "которая",
+     "которое"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Она певица, ___ известна в Корее.",
+    "options": [
+     "которая",
+     "который",
+     "которые"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Это робот, ___ убирает комнату.",
+    "options": [
+     "который",
+     "которая",
+     "которого"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Я люблю людей, ___ добры.",
+    "options": [
+     "которые",
+     "который",
+     "которая"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Кто этот человек?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 사람이 누구예요?",
+     "en": "(Question) Who is that man?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Это повар, который живёт рядом.",
+       "Это кофе.",
+       "Мне двадцать."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что это?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이게 뭐예요?",
+     "en": "(Question) What is this?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Это аппарат, который делает кофе.",
+       "Это повар.",
+       "Это сосед."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Кто этот мужчина?"
+      },
+      {
+       "s": "B",
+       "t": "Это повар, который живёт по соседству. Он готовит итальянскую еду."
+      },
+      {
+       "s": "A",
+       "t": "А что это?"
+      },
+      {
+       "s": "B",
+       "t": "Это аппарат, который делает кофе. Я пользуюсь им каждый день."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 저 사람이 누구야?\nB: 우리 옆집에 사는 요리사야. 이탈리아 음식을 만들어.\nA: 이건 뭐야?\nB: 커피를 만드는 기계야. 내가 매일 써.",
+     "en": "A: Who is that man?\nB: He's a chef who lives next door. He makes Italian food.\nA: What's this?\nB: It's a machine that makes coffee. I use it every day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что готовит повар?",
+      "options": [
+       "Итальянскую еду",
+       "Корейскую еду",
+       "Французскую еду"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Мой сосед — добрый человек. Он повар, который готовит итальянскую еду. В его магазине есть большой аппарат, который делает кофе. Мне очень нравится пицца, которую он делает."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 이웃은 친절한 사람이에요. 그는 이탈리아 음식을 만드는 요리사예요. 그의 가게에는 커피를 만드는 큰 기계가 있어요. 저는 그가 만든 피자를 아주 좋아해요.",
+     "en": "My neighbour is a kind person. He is a chef who makes Italian food. His shop has a big machine that makes coffee. I really like the pizza which he makes."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делает большой аппарат в магазине?",
+      "options": [
+       "Кофе",
+       "Пиццу",
+       "Чай"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какую сумку вы ищете?"
+      },
+      {
+       "s": "B",
+       "t": "Большую сумку, в которую помещается ноутбук."
+      },
+      {
+       "s": "A",
+       "t": "Как вам эта?"
+      },
+      {
+       "s": "B",
+       "t": "Хорошая. Беру."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 어떤 가방을 찾으세요?\n손님: 큰 가방이요. 노트북이 들어가는 가방이요.\n직원: 이건 어때요?\n손님: 좋네요. 이걸로 할게요.",
+     "en": "Clerk: What kind of bag are you looking for?\nGuest: A big bag that holds a laptop.\nClerk: How about this one?\nGuest: It's nice. I'll take it."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Сумка, в которую помещается ______",
+      "answers": [
+       "ноутбук"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Гость говорит: «______»",
+      "answers": [
+       "беру"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Он человек, ___ живёт по соседству.\n2) Это сумка, ___ я пользуюсь каждый день.\n3) Это ключ, ___ открывает дверь.",
+    "trans": {
+     "ko": "1) 저 사람은 제 옆집에 사는 남자예요. 2) 이건 매일 쓰는 가방이에요. 3) 이건 문을 여는 열쇠예요.",
+     "en": "1) He is the man who lives next door. 2) This is a bag which I use every day. 3) This is the key that opens the door."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Он человек, ___ живёт по соседству.",
+      "options": [
+       "который",
+       "которая",
+       "которое"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Это сумка, ___ я пользуюсь каждый день.",
+      "options": [
+       "которой",
+       "который",
+       "которая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Это ключ, ___ открывает дверь.",
+      "options": [
+       "который",
+       "которая",
+       "которой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Мой сосед — добрый человек. Он повар, (1) готовит итальянскую еду. В его магазине есть большой аппарат, (2) делает кофе. Мне нравится пицца, (3) он делает.",
+    "trans": {
+     "ko": "제 이웃은 친절한 사람이에요. 그는 이탈리아 음식을 만드는 요리사예요. 그의 가게에는 커피를 만드는 큰 기계가 있어요.",
+     "en": "My neighbour is a kind person. He is a chef who makes Italian food. His shop has a big machine that makes coffee."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "который",
+       "которая",
+       "которое"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "который",
+       "которая",
+       "которой"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "которую",
+       "который",
+       "которая"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОБЪЯВЛЕНИЕ\nИщу большую сумку, в которую помещается ноутбук\nТелефон: 010-1234-5678",
+    "trans": {
+     "ko": "광고\n찾습니다: 노트북이 들어가는 큰 가방\n연락처: 010-1234-5678",
+     "en": "NOTICE\nWanted: a big bag that holds a laptop\nPhone: 010-1234-5678"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что нужно?",
+      "options": [
+       "Большая сумка",
+       "Маленький ноутбук",
+       "Новый телефон"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что должна вмещать сумка?",
+      "options": [
+       "Ноутбук",
+       "Книги",
+       "Одежду"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Сосед Тома — повар. Он готовит итальянскую еду. Тому нравится пицца, которую он делает.",
+    "trans": {
+     "ko": "톰의 이웃은 요리사예요. 그는 이탈리아 음식을 만들어요. 톰은 그가 만든 피자를 좋아해요.",
+     "en": "Tom's neighbour is a chef. He makes Italian food. Tom likes the pizza which he makes."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Сосед Тома — повар.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Сосед Тома готовит корейскую еду.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Том живёт рядом с вокзалом.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Кто этот человек?",
+    "read": "Kto etot chelovek?",
+    "ko": "저 사람은 제 옆집에 사는 남자예요.",
+    "en": "He is the man who lives next door.",
+    "situation": {
+     "ko": "사람을 설명할 때",
+     "en": "Describing a person"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Он человек, который живёт по соседству.",
+    "read": "On chelovek, kotoryy zhivyot po sosedstvu.",
+    "ko": "이건 매일 쓰는 가방이에요.",
+    "en": "This is a bag which I use every day.",
+    "situation": {
+     "ko": "물건을 설명할 때",
+     "en": "Describing a thing"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Это сумка, которой я пользуюсь каждый день.",
+    "read": "Eto sumka, kotoroy ya polzuyus kazhdyy den.",
+    "ko": "이건 방을 청소하는 로봇이에요.",
+    "en": "It's a robot that cleans the room.",
+    "situation": {
+     "ko": "기계를 설명할 때",
+     "en": "Describing a machine"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Это робот, который убирает комнату.",
+    "read": "Eto robot, kotoryy ubirayet komnatu.",
+    "ko": "그는 이탈리아 음식을 만드는 요리사예요.",
+    "en": "He is a chef who makes Italian food.",
+    "situation": {
+     "ko": "직업을 설명할 때",
+     "en": "Describing a job"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Он повар, который готовит итальянскую еду.",
+    "read": "On povar, kotoryy gotovit italyanskuyu yedu.",
+    "ko": "이건 문을 여는 열쇠예요.",
+    "en": "This is the key that opens the door.",
+    "situation": {
+     "ko": "쓰임새를 설명할 때",
+     "en": "Describing a use"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Она певица, которая известна в Корее.",
+    "read": "Ona pevitsa, kotoraya izvestna v Koreye.",
+    "ko": "그녀는 한국에서 유명한 가수예요.",
+    "en": "She is a singer who is famous in Korea.",
+    "situation": {
+     "ko": "인물을 소개할 때",
+     "en": "Introducing a person"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Это ключ, который открывает дверь.",
+    "read": "Eto klyuch, kotoryy otkryvayet dver.",
+    "ko": "가장 싼 걸 골랐어요.",
+    "en": "I chose the one which was cheapest.",
+    "situation": {
+     "ko": "고른 것을 말할 때",
+     "en": "Saying what you chose"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Я люблю людей, которые добры.",
+    "read": "Ya lyublyu lyudey, kotoryye dobry.",
+    "ko": "저는 친절한 사람이 좋아요.",
+    "en": "I like people who are kind.",
+    "situation": {
+     "ko": "좋아하는 사람을 말할 때",
+     "en": "Saying what kind of people you like"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Кто-то, кто ~ / ~, который ~.",
+    "read": "Kto-to, kto ~ / ~, kotoryy ~.",
+    "ko": "~하는 사람",
+    "en": "someone who ~"
+   },
+   {
+    "id": "w2",
+    "t": "Что-то, что ~ / ~, которое ~.",
+    "read": "Chto-to, chto ~ / ~, kotoroye ~.",
+    "ko": "~하는 것",
+    "en": "something which / that ~"
+   },
+   {
+    "id": "w3",
+    "t": "Это ~, который ~.",
+    "read": "Eto ~, kotoryy ~.",
+    "ko": "이건 ~하는 …예요.",
+    "en": "It's a ... that ~."
+   },
+   {
+    "id": "w4",
+    "t": "Я люблю людей, которые ~.",
+    "read": "Ya lyublyu lyudey, kotoryye ~.",
+    "ko": "저는 ~한 사람이 좋아요.",
+    "en": "I like people who ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "who, which, that을 써서 사람 한 명과 물건 한 개를 3문장으로 설명해 보세요.",
+    "en": "Describe one person and one thing in 3 sentences using who, which or that."
+   },
+   "must_include": [
+    {
+     "label": "человек, который ~",
+     "match": [
+      "который"
+     ]
+    },
+    {
+     "label": "вещь, которая / который ~",
+     "match": [
+      "которая",
+      "который",
+      "которое",
+      "которой"
+     ]
+    },
+    {
+     "label": "Это ~, который ~",
+     "match": [
+      "который",
+      "которая"
+     ]
+    }
+   ],
+   "model": "Он человек, который живёт по соседству. Это аппарат, который делает кофе. Это сумка, которой я пользуюсь каждый день.",
+   "model_trans": {
+    "ko": "그는 제 옆집에 사는 남자예요. 이건 커피를 만드는 기계예요. 이건 제가 매일 쓰는 가방이에요.",
+    "en": "He is the man who lives next door. It's a machine that makes coffee. This is a bag which I use every day."
+   }
+  }
+ }
+}

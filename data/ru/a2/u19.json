@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "ru_a2_u19",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 19,
+  "concept": "A2.U19",
+  "status": "live",
+  "title": {
+   "target": "Если и когда",
+   "ko": "만약 ~라면",
+   "en": "If and when"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "если",
+   "pos": "conj",
+   "read": "yesli",
+   "ko": "만약 ~라면",
+   "en": "if",
+   "ex": {
+    "t": "Если пойдёт дождь, я останусь дома.",
+    "read": "Yesli poydyot dozhd, ya ostanus doma.",
+    "ko": "비가 오면 집에 있을 거예요.",
+    "en": "If it rains, I'll stay at home."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "когда",
+   "pos": "conj",
+   "read": "kogda",
+   "ko": "~할 때",
+   "en": "when",
+   "ex": {
+    "t": "Я позвоню, когда приеду.",
+    "read": "Ya pozvonyu, kogda priyedu.",
+    "ko": "집에 도착하면 전화할게요.",
+    "en": "I'll call you when I get home."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "если не",
+   "pos": "conj",
+   "read": "yesli ne",
+   "ko": "~하지 않으면",
+   "en": "unless",
+   "ex": {
+    "t": "Если мы не поспешим, мы опоздаем.",
+    "read": "Yesli my ne pospeshim, my opozdayem.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless we hurry, we'll be late."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "возможно",
+   "pos": "modal",
+   "read": "vozmozhno",
+   "ko": "~할지도 모른다",
+   "en": "might",
+   "ex": {
+    "t": "Возможно, пойдёт дождь.",
+    "read": "Vozmozhno, poydyot dozhd.",
+    "ko": "비가 올지도 몰라요.",
+    "en": "It might rain."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "как только",
+   "pos": "phrase",
+   "read": "kak tolko",
+   "ko": "~하자마자",
+   "en": "as soon as",
+   "ex": {
+    "t": "Я позвоню, как только приеду.",
+    "read": "Ya pozvonyu, kak tolko priyedu.",
+    "ko": "도착하자마자 전화할게요.",
+    "en": "I'll call you as soon as I arrive."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "прежде чем",
+   "pos": "conj",
+   "read": "prezhde chem",
+   "ko": "~하기 전에",
+   "en": "before",
+   "ex": {
+    "t": "Закройте дверь, прежде чем уйти.",
+    "read": "Zakroyte dver, prezhde chem uyti.",
+    "ko": "나가기 전에 문을 잠가요.",
+    "en": "Lock the door before you leave."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "после того как",
+   "pos": "conj",
+   "read": "posle togo kak",
+   "ko": "~한 후에",
+   "en": "after",
+   "ex": {
+    "t": "Я буду учиться после того, как поужинаю.",
+    "read": "Ya budu uchitsya posle togo, kak pouzhinayu.",
+    "ko": "저녁을 먹은 후에 숙제를 할 거예요.",
+    "en": "I'll do my homework after I have dinner."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "солнечно",
+   "pos": "adj",
+   "read": "solnechno",
+   "ko": "맑은",
+   "en": "sunny",
+   "ex": {
+    "t": "Завтра будет солнечно.",
+    "read": "Zavtra budet solnechno.",
+    "ko": "내일 맑으면 해변에 갈 거예요.",
+    "en": "If it's sunny tomorrow, we'll go to the beach."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "зонт",
+   "pos": "noun",
+   "read": "zont",
+   "ko": "우산",
+   "en": "umbrella",
+   "ex": {
+    "t": "Возьмите зонт.",
+    "read": "Vozmite zont.",
+    "ko": "비가 오면 우산을 가져가세요.",
+    "en": "Take an umbrella if it rains."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "билет",
+   "pos": "noun",
+   "read": "bilet",
+   "ko": "표",
+   "en": "ticket",
+   "ex": {
+    "t": "Я куплю билет.",
+    "read": "Ya kuplyu bilet.",
+    "ko": "표를 사지 않으면 들어갈 수 없어요.",
+    "en": "You can't go in unless you buy a ticket."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "условие: если + будущее · когда · как только · если не",
+   "en": "Condition: если + future · когда · как только · если не"
+  },
+  "explain": {
+   "ko": "조건문은 'Если + 미래, 미래'입니다. 영어와 달리 종속절에도 미래형을 씁니다: Если пойдёт дождь, я останусь дома. 'когда'(~할 때)와 'как только'(~하자마자)도 미래 일을 말하면 미래형이 옵니다: Я позвоню, как только приеду. 부정 조건은 'если не'이고 가능성은 'возможно'로 말합니다.",
+   "en": "A condition is 'Если + future, future'. Unlike English, the if-clause also takes the future: Если пойдёт дождь, я останусь дома. 'когда' (when) and 'как только' (as soon as) take the future for future events: Я позвоню, как только приеду. The negative is 'если не'; possibility is 'возможно'."
+  },
+  "table": {
+   "head": [
+    "표현 / Выражение",
+    "의미 / Значение",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "если + 미래",
+     "만약 ~하면",
+     "Если пойдёт дождь, я останусь дома."
+    ],
+    [
+     "если не + 미래",
+     "~하지 않으면",
+     "Если мы не поспешим, мы опоздаем."
+    ],
+    [
+     "когда + 미래",
+     "~할 때",
+     "Я позвоню, когда приеду."
+    ],
+    [
+     "как только + 미래",
+     "~하자마자",
+     "Я позвоню, как только приеду."
+    ],
+    [
+     "возможно",
+     "~할지도 모른다",
+     "Возможно, пойдёт дождь."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'пойдёт дождь'는 '비가 올 것이다'입니다.",
+    "en": "'пойдёт дождь' means 'it will rain'."
+   },
+   {
+    "ko": "완료상 동사의 현재형 변화가 미래를 나타냅니다: приеду, поспешим.",
+    "en": "Perfective present forms express the future: приеду, поспешим."
+   },
+   {
+    "ko": "조건절과 주절 사이에는 쉼표를 찍습니다.",
+    "en": "Put a comma between the clauses."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Если пойдёт дождь, я останусь дома.",
+    "read": "Yesli poydyot dozhd, ya ostanus doma.",
+    "ko": "비가 오면 집에 있을 거예요.",
+    "en": "If it rains, I'll stay at home."
+   },
+   {
+    "t": "Если завтра будет солнечно, мы пойдём на пляж.",
+    "read": "Yesli zavtra budet solnechno, my poydyom na plyazh.",
+    "ko": "내일 맑으면 우리는 해변에 갈 거예요.",
+    "en": "If it's sunny tomorrow, we'll go to the beach."
+   },
+   {
+    "t": "Если мы не поспешим, мы опоздаем.",
+    "read": "Yesli my ne pospeshim, my opozdayem.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "If we don't hurry, we'll be late."
+   },
+   {
+    "t": "Я позвоню вам, как только приеду.",
+    "read": "Ya pozvonyu vam, kak tolko priyedu.",
+    "ko": "도착하자마자 전화할게요.",
+    "en": "I'll call you as soon as I arrive."
+   },
+   {
+    "t": "Я буду учиться после того, как поужинаю.",
+    "read": "Ya budu uchitsya posle togo, kak pouzhinayu.",
+    "ko": "저녁을 먹은 후에 공부할 거예요.",
+    "en": "I'll study after I have dinner."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Если ___ дождь, я останусь дома.",
+    "options": [
+     "пойдёт",
+     "идёт",
+     "шёл"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Если мы не ___, мы опоздаем.",
+    "options": [
+     "поспешим",
+     "спешили",
+     "спешим"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Я позвоню, ___ приеду.",
+    "options": [
+     "как только",
+     "если не",
+     "потому что"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ мы не поспешим, мы опоздаем.",
+    "options": [
+     "Если",
+     "Когда",
+     "Пока"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы будете делать, если пойдёт дождь?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 비가 오면 뭐 할 거예요?",
+     "en": "(Question) What will you do if it rains?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Останусь дома.",
+       "Это дождь.",
+       "Мне двадцать."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы позвоните мне, когда приедете?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 도착하면 전화해 줄래요?",
+     "en": "(Question) Will you call me when you arrive?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, позвоню, как только приеду.",
+       "Нет, это дождь.",
+       "В восемь."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какая завтра будет погода?"
+      },
+      {
+       "s": "B",
+       "t": "Если будет солнечно, пойдём на пляж. Если пойдёт дождь, посмотрим фильм."
+      },
+      {
+       "s": "A",
+       "t": "Хорошо. Если мы не выедем рано, будут пробки."
+      },
+      {
+       "s": "B",
+       "t": "Тогда выедем в восемь."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 내일 날씨가 어떨까?\nB: 맑으면 해변에 가자. 비가 오면 영화를 보러 가자.\nA: 좋아. 일찍 출발하지 않으면 길이 막힐 거야.\nB: 그럼 여덟 시에 출발하자.",
+     "en": "A: What will the weather be like tomorrow?\nB: If it's sunny, let's go to the beach. If it rains, let's see a film.\nA: OK. If we don't leave early, the traffic will be bad.\nB: Then let's leave at eight."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что они будут делать, если пойдёт дождь?",
+      "options": [
+       "Посмотрят фильм",
+       "Пойдут на пляж",
+       "Останутся дома"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Завтра, наверное, будет солнечно. Если будет солнечно, мы пообедаем в парке. Но если пойдёт дождь, останемся дома. После обеда мы покатаемся на велосипедах."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "내일은 맑을 것 같아요. 맑으면 우리는 공원에서 점심을 먹을 거예요. 하지만 비가 오면 집에 있을 거예요. 점심을 먹은 후에는 자전거를 탈 거예요.",
+     "en": "Tomorrow will probably be sunny. If it's sunny, we'll have lunch in the park. But if it rains, we'll stay at home. After lunch we'll ride our bikes."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что они будут делать после обеда?",
+      "options": [
+       "Кататься на велосипедах",
+       "Смотреть фильм",
+       "Спать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Хотите купить билеты?"
+      },
+      {
+       "s": "B",
+       "t": "Если пойдёт дождь, мне вернут деньги?"
+      },
+      {
+       "s": "A",
+       "t": "Да, если пойдёт дождь, мы вернём деньги."
+      },
+      {
+       "s": "B",
+       "t": "Тогда два билета, пожалуйста."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 표를 사시겠어요?\n손님: 비가 오면 환불이 되나요?\n직원: 네, 비가 오면 환불해 드려요.\n손님: 그럼 두 장 주세요.",
+     "en": "Clerk: Would you like to buy tickets?\nCustomer: If it rains, can I get my money back?\nClerk: Yes, if it rains we'll give you a refund.\nCustomer: Then two tickets, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Если пойдёт дождь: мы ______ деньги",
+      "answers": [
+       "вернём"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Билеты: ______",
+      "answers": [
+       "два"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Если ___ дождь, я останусь дома.\n2) Если мы не поспешим, мы ___.\n3) Я буду учиться после того, как ___.",
+    "trans": {
+     "ko": "1) 비가 오면 집에 있을 거예요. 2) 서두르지 않으면 늦을 거예요. 3) 저녁을 먹은 후에 공부할 거예요.",
+     "en": "1) If it rains, I'll stay at home. 2) If we don't hurry, we'll be late. 3) I'll study after I have dinner."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Если ___ дождь, я останусь дома.",
+      "options": [
+       "пойдёт",
+       "идёт",
+       "шёл"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Если мы не поспешим, мы ___.",
+      "options": [
+       "опоздаем",
+       "опоздали",
+       "опаздывали"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Я буду учиться после того, как ___.",
+      "options": [
+       "поужинаю",
+       "ужинать",
+       "поужинай"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Привет, Сэм! Если завтра (1) солнечно, мы поедем на пляж. Если (2) дождь, мы посмотрим фильм. Я позвоню тебе, как только (3). Хочешь поехать?",
+    "trans": {
+     "ko": "안녕, 샘! 내일 맑으면 우리는 해변에 갈 거야. 비가 오면 영화를 볼 거야. 도착하면 전화할게. 같이 갈래?",
+     "en": "Hi Sam! If it's sunny tomorrow, we'll go to the beach. If it rains, we'll see a film. I'll call you when I get there. Do you want to come?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "будет",
+       "был",
+       "есть"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "пойдёт",
+       "шёл",
+       "идёт"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "приеду",
+       "приезжал",
+       "приезжаю"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОБЪЯВЛЕНИЕ\nСолнечно: пикник на пляже\nДождь: кино\nОтправление: 8 утра",
+    "trans": {
+     "ko": "안내\n맑음: 해변 소풍\n비: 영화\n출발: 오전 8시",
+     "en": "NOTICE\nSunny: beach picnic\nRain: film\nDeparture: 8 am"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что будет, если солнечно?",
+      "options": [
+       "Пикник на пляже",
+       "Кино",
+       "Остаться дома"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Во сколько отправление?",
+      "options": [
+       "В 8 утра",
+       "В 9 утра",
+       "В 7 утра"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Если пойдёт дождь, концерт на улице отменят. Те, кто уже купил билет, получат деньги обратно. Без билета войти нельзя.",
+    "trans": {
+     "ko": "비가 오면 야외 콘서트는 취소돼요. 표를 이미 산 사람은 돈을 돌려받아요. 표를 사지 않으면 입장할 수 없어요.",
+     "en": "If it rains, the outdoor concert will be cancelled. People who have already bought a ticket will get their money back. You can't go in unless you buy a ticket."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Если пойдёт дождь, концерт отменят.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Без билета можно войти.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Концерт начинается в восемь.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что вы будете делать, если пойдёт дождь?",
+    "read": "Chto vy budete delat, yesli poydyot dozhd?",
+    "ko": "비가 오면 뭐 할 거예요?",
+    "en": "What will you do if it rains?",
+    "situation": {
+     "ko": "조건을 물을 때",
+     "en": "Asking about a condition"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Если пойдёт дождь, я останусь дома.",
+    "read": "Yesli poydyot dozhd, ya ostanus doma.",
+    "ko": "비가 오면 집에 있을 거예요.",
+    "en": "If it rains, I'll stay at home.",
+    "situation": {
+     "ko": "조건과 결과를 말할 때",
+     "en": "Saying condition and result"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Если вы свободны завтра, давайте встретимся.",
+    "read": "Yesli vy svobodny zavtra, davayte vstretimsya.",
+    "ko": "내일 시간이 되면 만나요.",
+    "en": "If you're free tomorrow, let's meet.",
+    "situation": {
+     "ko": "조건부로 제안할 때",
+     "en": "Making a conditional suggestion"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Если мы не поспешим, мы опоздаем.",
+    "read": "Yesli my ne pospeshim, my opozdayem.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "If we don't hurry, we'll be late.",
+    "situation": {
+     "ko": "경고할 때",
+     "en": "Giving a warning"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Я позвоню вам, как только приеду.",
+    "read": "Ya pozvonyu vam, kak tolko priyedu.",
+    "ko": "도착하면 전화할게요.",
+    "en": "I'll call you when I arrive.",
+    "situation": {
+     "ko": "약속할 때",
+     "en": "Making a promise"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Возможно, пойдёт дождь.",
+    "read": "Vozmozhno, poydyot dozhd.",
+    "ko": "비가 올지도 몰라요.",
+    "en": "It might rain.",
+    "situation": {
+     "ko": "가능성을 말할 때",
+     "en": "Saying something is possible"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Закройте дверь, прежде чем уйти.",
+    "read": "Zakroyte dver, prezhde chem uyti.",
+    "ko": "나가기 전에 문을 잠그세요.",
+    "en": "Lock the door before you leave.",
+    "situation": {
+     "ko": "순서를 알려 줄 때",
+     "en": "Giving a sequence"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Возьмите зонт на случай дождя.",
+    "read": "Vozmite zont na sluchay dozhdya.",
+    "ko": "우산을 가져가는 게 좋아요, 비가 오면요.",
+    "en": "Take an umbrella in case it rains.",
+    "situation": {
+     "ko": "대비하라고 할 때",
+     "en": "Telling someone to be prepared"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Если ~, я ~.",
+    "read": "Yesli ~, ya ~.",
+    "ko": "만약 ~라면 ~할 거예요.",
+    "en": "If ~, I'll ~."
+   },
+   {
+    "id": "w2",
+    "t": "Я ~, как только ~.",
+    "read": "Ya ~, kak tolko ~.",
+    "ko": "~하면 ~할게요.",
+    "en": "I'll ~ when ~."
+   },
+   {
+    "id": "w3",
+    "t": "Если мы не ~, мы ~.",
+    "read": "Yesli my ne ~, my ~.",
+    "ko": "~하지 않으면 ~할 거예요.",
+    "en": "If we don't ~, we'll ~."
+   },
+   {
+    "id": "w4",
+    "t": "Возможно, ~.",
+    "read": "Vozmozhno, ~.",
+    "ko": "~할지도 몰라요.",
+    "en": "It might ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "날씨에 따라 달라지는 주말 계획을 3문장으로 쓰세요. If를 쓰세요.",
+    "en": "Write 3 sentences about weekend plans that depend on the weather. Use 'if'."
+   },
+   "must_include": [
+    {
+     "label": "Если завтра будет солнечно, ~",
+     "match": [
+      "если завтра будет солнечно"
+     ]
+    },
+    {
+     "label": "Если пойдёт дождь, ~",
+     "match": [
+      "если пойдёт дождь"
+     ]
+    },
+    {
+     "label": "Я ~, как только ~",
+     "match": [
+      "как только"
+     ]
+    }
+   ],
+   "model": "Если завтра будет солнечно, мы пойдём на пляж. Если пойдёт дождь, мы останемся дома. Я позвоню вам, как только приеду.",
+   "model_trans": {
+    "ko": "내일 맑으면 우리는 해변에 갈 거예요. 비가 오면 집에 있을 거예요. 도착하자마자 전화할게요.",
+    "en": "If it's sunny tomorrow, we'll go to the beach. If it rains, we'll stay at home. I'll call you as soon as I arrive."
+   }
+  }
+ }
+}

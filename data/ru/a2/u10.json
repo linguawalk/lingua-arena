@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_a2_u10",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 10,
+  "concept": "A2.U10",
+  "status": "live",
+  "title": {
+   "target": "Самый лучший и самый худший",
+   "ko": "최고와 최악",
+   "en": "The best and the worst"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "самый большой",
+   "pos": "adj",
+   "read": "samyy bolshoy",
+   "ko": "가장 큰",
+   "en": "the biggest",
+   "ex": {
+    "t": "Это самый большой парк в городе.",
+    "read": "Eto samyy bolshoy park v gorode.",
+    "ko": "이곳은 도시에서 가장 큰 공원이에요.",
+    "en": "This is the biggest park in the city."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "самый маленький",
+   "pos": "adj",
+   "read": "samyy malenkiy",
+   "ko": "가장 작은",
+   "en": "the smallest",
+   "ex": {
+    "t": "Это самый маленький отель.",
+    "read": "Eto samyy malenkiy otel.",
+    "ko": "그것이 가장 작은 방이에요.",
+    "en": "That is the smallest room."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "самый дешёвый",
+   "pos": "adj",
+   "read": "samyy deshyovyy",
+   "ko": "가장 싼",
+   "en": "the cheapest",
+   "ex": {
+    "t": "Эта гостиница самая дешёвая.",
+    "read": "Eta gostinitsa samaya deshyovaya.",
+    "ko": "이 호텔이 가장 싸요.",
+    "en": "This hotel is the cheapest."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "самый дорогой",
+   "pos": "adj",
+   "read": "samyy dorogoy",
+   "ko": "가장 비싼",
+   "en": "the most expensive",
+   "ex": {
+    "t": "Это самая дорогая сумка.",
+    "read": "Eto samaya dorogaya sumka.",
+    "ko": "그것이 가장 비싼 가방이에요.",
+    "en": "That is the most expensive bag."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "лучший",
+   "pos": "adj",
+   "read": "luchshiy",
+   "ko": "가장 좋은",
+   "en": "the best",
+   "ex": {
+    "t": "Какой здесь лучший ресторан?",
+    "read": "Kakoy zdes luchshiy restoran?",
+    "ko": "이곳이 최고의 식당이에요.",
+    "en": "This is the best restaurant."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "худший",
+   "pos": "adj",
+   "read": "khudshiy",
+   "ko": "가장 나쁜",
+   "en": "the worst",
+   "ex": {
+    "t": "Вчера был худший день.",
+    "read": "Vchera byl khudshiy den.",
+    "ko": "어제가 최악의 날이었어요.",
+    "en": "Yesterday was the worst day."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "самый быстрый",
+   "pos": "adj",
+   "read": "samyy bystryy",
+   "ko": "가장 빠른",
+   "en": "the fastest",
+   "ex": {
+    "t": "Он самый быстрый в классе.",
+    "read": "On samyy bystryy v klasse.",
+    "ko": "그는 반에서 가장 빨라요.",
+    "en": "He is the fastest in the class."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "самый старый",
+   "pos": "adj",
+   "read": "samyy staryy",
+   "ko": "가장 나이 많은",
+   "en": "the oldest",
+   "ex": {
+    "t": "Мой дедушка самый старый в семье.",
+    "read": "Moy dedushka samyy staryy v semye.",
+    "ko": "우리 할아버지가 가장 연세가 많으세요.",
+    "en": "My grandfather is the oldest in my family."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "в мире",
+   "pos": "phrase",
+   "read": "v mire",
+   "ko": "세계에서",
+   "en": "in the world",
+   "ex": {
+    "t": "Это самая высокая башня в мире.",
+    "read": "Eto samaya vysokaya bashnya v mire.",
+    "ko": "그것은 세계에서 가장 높은 건물이에요.",
+    "en": "It is the tallest building in the world."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "из всех",
+   "pos": "phrase",
+   "read": "iz vsekh",
+   "ko": "~ 중에서",
+   "en": "of all",
+   "ex": {
+    "t": "Это лучший фильм из всех.",
+    "read": "Eto luchshiy film iz vsekh.",
+    "ko": "그녀는 모든 학생 중에서 가장 키가 커요.",
+    "en": "She is the tallest of all the students."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "превосходная степень: самый + 형용사 · лучший · худший",
+   "en": "Superlatives: самый + adjective · лучший · худший"
+  },
+  "explain": {
+   "ko": "최상급은 'самый + 형용사'로 만들며 형용사는 명사의 성·수·격에 맞춥니다: самый большой парк, самая дорогая сумка, самое дешёвое место. 'лучший'(가장 좋은), 'худший'(가장 나쁜)는 따로 쓰입니다. 범위는 'в + 전치격'(в городе, в мире) 또는 'из + 생격'(из всех)로 나타냅니다.",
+   "en": "The superlative is 'самый + adjective', agreeing with the noun in gender, number and case: самый большой парк, самая дорогая сумка, самое дешёвое место. 'лучший' (best) and 'худший' (worst) stand alone. The range is 'в + prepositional' (в городе, в мире) or 'из + genitive' (из всех)."
+  },
+  "table": {
+   "head": [
+    "성 / Род",
+    "самый ~",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "남성 / Муж.",
+     "самый большой",
+     "самый большой парк"
+    ],
+    [
+     "여성 / Жен.",
+     "самая дорогая",
+     "самая дорогая сумка"
+    ],
+    [
+     "중성 / Ср.",
+     "самое дешёвое",
+     "самое дешёвое место"
+    ],
+    [
+     "복수 / Мн.",
+     "самые быстрые",
+     "самые быстрые поезда"
+    ],
+    [
+     "불규칙 / Особые",
+     "лучший · худший",
+     "лучший ресторан"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'самый'는 뒤 형용사와 같은 성으로 바뀝니다.",
+    "en": "'самый' changes to match the adjective's gender."
+   },
+   {
+    "ko": "'лучший'는 형용사이므로 성·수에 맞춥니다: лучшая книга.",
+    "en": "'лучший' is an adjective and agrees: лучшая книга."
+   },
+   {
+    "ko": "'в мире'와 'в городе'는 전치격입니다.",
+    "en": "'в мире' and 'в городе' are prepositional."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Это самый большой парк в городе.",
+    "read": "Eto samyy bolshoy park v gorode.",
+    "ko": "이곳은 도시에서 가장 큰 공원이에요.",
+    "en": "This is the biggest park in the city."
+   },
+   {
+    "t": "Эта гостиница самая дешёвая.",
+    "read": "Eta gostinitsa samaya deshyovaya.",
+    "ko": "이 호텔이 가장 싸요.",
+    "en": "This hotel is the cheapest."
+   },
+   {
+    "t": "Вчера был худший день.",
+    "read": "Vchera byl khudshiy den.",
+    "ko": "어제가 최악의 날이었어요.",
+    "en": "Yesterday was the worst day."
+   },
+   {
+    "t": "Он самый быстрый в классе.",
+    "read": "On samyy bystryy v klasse.",
+    "ko": "그는 반에서 가장 빨라요.",
+    "en": "He is the fastest in the class."
+   },
+   {
+    "t": "Мой дедушка самый старый в семье.",
+    "read": "Moy dedushka samyy staryy v semye.",
+    "ko": "우리 할아버지가 가장 연세가 많으세요.",
+    "en": "My grandfather is the oldest in my family."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Это ___ большой парк в городе.",
+    "options": [
+     "самый",
+     "самая",
+     "самое"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Это ___ дорогая сумка.",
+    "options": [
+     "самая",
+     "самый",
+     "самое"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Вчера был ___ день.",
+    "options": [
+     "худший",
+     "лучший",
+     "хороший"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Он самый быстрый ___ классе.",
+    "options": [
+     "в",
+     "на",
+     "из"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какой здесь лучший ресторан?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이곳에서 가장 좋은 식당이 어디예요?",
+     "en": "(Question) What is the best restaurant here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Лучший — «Синяя дверь».",
+       "Я студент.",
+       "Это среда."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Это самый дешёвый?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이게 가장 싼 거예요?",
+     "en": "(Question) Is this the cheapest one?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Да, он самый дешёвый.",
+       "Это парк.",
+       "В девять часов."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какой самый большой парк в этом городе?"
+      },
+      {
+       "s": "B",
+       "t": "Центральный парк. Он самый большой и самый красивый."
+      },
+      {
+       "s": "A",
+       "t": "Он рядом?"
+      },
+      {
+       "s": "B",
+       "t": "Да, пять минут пешком."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 도시에서 가장 큰 공원이 어디예요?\nB: 센트럴 공원이에요. 도시에서 가장 크고 가장 아름다워요.\nA: 가까워요?\nB: 네, 걸어서 오 분이에요.",
+     "en": "A: Which is the biggest park in this city?\nB: Central Park. It is the biggest and the most beautiful.\nA: Is it near?\nB: Yes, it's five minutes on foot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Как далеко Центральный парк?",
+      "options": [
+       "Пять минут пешком",
+       "Час на автобусе",
+       "Десять минут на метро"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Наша гостиница — самая старая в городе. Номера не самые дешёвые, но обслуживание лучшее. Ресторан самый популярный в районе."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저희 호텔은 도시에서 가장 오래된 호텔이에요. 방은 가장 싸지는 않지만 서비스는 최고예요. 식당은 이 지역에서 가장 인기가 많아요.",
+     "en": "Our hotel is the oldest hotel in the city. The rooms aren't the cheapest but the service is the best. The restaurant is the most popular in the area."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что лучшее в гостинице?",
+      "options": [
+       "Обслуживание",
+       "Цена",
+       "Номера"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какой номер вы хотите?"
+      },
+      {
+       "s": "B",
+       "t": "Я возьму самый дешёвый."
+      },
+      {
+       "s": "A",
+       "t": "Он стоит шестьдесят долларов за ночь."
+      },
+      {
+       "s": "B",
+       "t": "Хорошо. Я останусь на четыре ночи."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 어떤 방을 원하세요?\n손님: 가장 싼 방으로 주세요.\n직원: 한 박에 육십 달러입니다.\n손님: 좋아요, 사 일 묵을게요.",
+     "en": "Clerk: Which room would you like?\nCustomer: I'll take the cheapest room.\nClerk: It is sixty dollars a night.\nCustomer: Good. I'll stay for four nights."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Номер: самый ______",
+      "answers": [
+       "дешёвый"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Ночей: ______",
+      "answers": [
+       "четыре"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Это ___ большой парк в городе.\n2) Эта гостиница ___ дешёвая.\n3) Вчера был ___ день.",
+    "trans": {
+     "ko": "1) 이곳은 도시에서 가장 큰 공원이에요. 2) 이 호텔이 가장 싸요. 3) 어제가 최악의 날이었어요.",
+     "en": "1) This is the biggest park in the city. 2) This hotel is the cheapest. 3) Yesterday was the worst day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Это ___ большой парк в городе.",
+      "options": [
+       "самый",
+       "самая",
+       "самое"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Эта гостиница ___ дешёвая.",
+      "options": [
+       "самая",
+       "самый",
+       "самое"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Вчера был ___ день.",
+      "options": [
+       "худший",
+       "лучший",
+       "хороший"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Привет, Ник! Добро пожаловать в Сеул! Это отличный город. Здесь (1) рестораны и (2) рынок. Я расскажу тебе и про самую дешёвую гостиницу (3)!",
+    "trans": {
+     "ko": "안녕, 닉! 서울에 온 걸 환영해! 이곳은 정말 멋져. 가장 좋은 식당과 가장 큰 시장이 있어. 가장 싼 호텔도 알려 줄게!",
+     "en": "Hi Nick! Welcome to Seoul! It's a great city. It has the best restaurants and the biggest market. I'll tell you about the cheapest hotel too!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "лучшие",
+       "лучший",
+       "лучше"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "самый большой",
+       "самая большая",
+       "больше"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "тоже",
+       "потому",
+       "если"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "РЕЙТИНГ\n1 место: Центральный парк (самый большой)\n2 место: Городской парк\n3 место: Речной парк (самый маленький)",
+    "trans": {
+     "ko": "순위\n1위: 센트럴 공원(가장 큼)\n2위: 시청 공원\n3위: 강변 공원(가장 작음)",
+     "en": "RANKING\n1st: Central Park (the biggest)\n2nd: City Hall Park\n3rd: River Park (the smallest)"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой парк самый маленький?",
+      "options": [
+       "Речной парк",
+       "Центральный парк",
+       "Городской парк"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Какой парк самый большой?",
+      "options": [
+       "Центральный парк",
+       "Речной парк",
+       "Городской парк"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Фильм — лучший в этом году. История самая интересная, актёры самые известные. Но билеты самые дорогие.",
+    "trans": {
+     "ko": "그 영화는 올해 최고의 영화예요. 이야기가 가장 재미있고 배우들이 가장 유명해요. 하지만 표가 가장 비싸요.",
+     "en": "The film is the best of the year. The story is the most interesting and the actors are the most famous. But the tickets are the most expensive."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Фильм — лучший в этом году.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Билеты самые дешёвые.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Фильм идёт два часа.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Это самый дешёвый?",
+    "read": "Eto samyy deshyovyy?",
+    "ko": "이게 가장 싸요?",
+    "en": "Is this the cheapest?",
+    "situation": {
+     "ko": "가장 싼 것을 확인할 때",
+     "en": "Checking the lowest price"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Это самый большой парк в городе.",
+    "read": "Eto samyy bolshoy park v gorode.",
+    "ko": "이곳이 도시에서 가장 큰 공원이에요.",
+    "en": "This is the biggest park in the city.",
+    "situation": {
+     "ko": "장소를 소개할 때",
+     "en": "Introducing a place"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Какой здесь лучший ресторан?",
+    "read": "Kakoy zdes luchshiy restoran?",
+    "ko": "제일 좋아하는 식당이 어디예요?",
+    "en": "What's the best restaurant?",
+    "situation": {
+     "ko": "추천을 물을 때",
+     "en": "Asking for a recommendation"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Это был худший фильм.",
+    "read": "Eto byl khudshiy film.",
+    "ko": "그건 최악의 영화였어요.",
+    "en": "That was the worst film.",
+    "situation": {
+     "ko": "나쁜 평가를 말할 때",
+     "en": "Giving a bad opinion"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Он самый быстрый в нашем классе.",
+    "read": "On samyy bystryy v nashem klasse.",
+    "ko": "그는 우리 반에서 가장 빨라요.",
+    "en": "He is the fastest in our class.",
+    "situation": {
+     "ko": "사람을 비교할 때",
+     "en": "Comparing people"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Это самая высокая башня в мире.",
+    "read": "Eto samaya vysokaya bashnya v mire.",
+    "ko": "이게 세계에서 가장 높아요.",
+    "en": "It is the tallest in the world.",
+    "situation": {
+     "ko": "기록을 말할 때",
+     "en": "Talking about a record"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Я возьму самый дешёвый.",
+    "read": "Ya vozmu samyy deshyovyy.",
+    "ko": "가장 싼 것으로 주세요.",
+    "en": "I'll take the cheapest one.",
+    "situation": {
+     "ko": "가게에서 고를 때",
+     "en": "Choosing in a shop"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Какой путь лучше?",
+    "read": "Kakoy put luchshe?",
+    "ko": "가장 좋은 방법이 뭐예요?",
+    "en": "What is the best way?",
+    "situation": {
+     "ko": "방법을 물을 때",
+     "en": "Asking for the best way"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Это самый ~ ~ в ~.",
+    "read": "Eto samyy ~ ~ v ~.",
+    "ko": "이것이 ~에서 가장 ~해요.",
+    "en": "This is the ~est in ~."
+   },
+   {
+    "id": "w2",
+    "t": "Это был самый ~.",
+    "read": "Eto byl samyy ~.",
+    "ko": "그것이 가장 ~했어요.",
+    "en": "It was the ~est."
+   },
+   {
+    "id": "w3",
+    "t": "~ самый ~ из всех.",
+    "read": "~ samyy ~ iz vsekh.",
+    "ko": "~는 가장 ~해요.",
+    "en": "~ is the most ~."
+   },
+   {
+    "id": "w4",
+    "t": "Я возьму самый ~.",
+    "read": "Ya vozmu samyy ~.",
+    "ko": "가장 ~한 것으로 주세요.",
+    "en": "I'll take the ~est one."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "우리 도시(또는 학교)에서 가장 좋은 곳, 가장 큰 곳, 가장 싼 곳을 한 문장씩 쓰세요.",
+    "en": "Write one sentence each about the best, the biggest and the cheapest place in your town."
+   },
+   "must_include": [
+    {
+     "label": "Это самый ~ ... в ~",
+     "match": [
+      "самый",
+      "самая",
+      "самое"
+     ]
+    },
+    {
+     "label": "Я знаю лучший ~",
+     "match": [
+      "лучший",
+      "лучшую",
+      "лучшее"
+     ]
+    },
+    {
+     "label": "самый дешёвый ~",
+     "match": [
+      "самый дешёвый",
+      "самая дешёвая",
+      "самое дешёвое"
+     ]
+    }
+   ],
+   "model": "Это самый большой парк в городе. Я знаю лучший ресторан. Эта гостиница самая дешёвая.",
+   "model_trans": {
+    "ko": "이곳이 도시에서 가장 큰 공원이에요. 저는 가장 좋은 식당을 알아요. 이 호텔이 가장 싸요.",
+    "en": "This is the biggest park in the city. I know the best restaurant. This hotel is the cheapest."
+   }
+  }
+ }
+}

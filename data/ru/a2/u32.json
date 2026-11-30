@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "ru_a2_u32",
+  "lang": "ru",
+  "family": "europe",
+  "level": "a2",
+  "unit": 32,
+  "concept": "A2.U32",
+  "status": "live",
+  "title": {
+   "target": "У врача",
+   "ko": "병원에서",
+   "en": "At the doctor's"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "болит голова",
+   "pos": "noun",
+   "read": "bolit golova",
+   "ko": "두통",
+   "en": "headache",
+   "ex": {
+    "t": "У меня болит голова.",
+    "read": "U menya bolit golova.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "кашель",
+   "pos": "noun",
+   "read": "kashel",
+   "ko": "기침",
+   "en": "cough",
+   "ex": {
+    "t": "У меня кашель.",
+    "read": "U menya kashel.",
+    "ko": "나는 기침이 나요.",
+    "en": "I have a cough."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "температура",
+   "pos": "noun",
+   "read": "temperatura",
+   "ko": "열",
+   "en": "fever",
+   "ex": {
+    "t": "У меня температура.",
+    "read": "U menya temperatura.",
+    "ko": "아이는 열이 있어요.",
+    "en": "The child has a fever."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "живот",
+   "pos": "noun",
+   "read": "zhivot",
+   "ko": "배",
+   "en": "stomach",
+   "ex": {
+    "t": "У меня болит живот.",
+    "read": "U menya bolit zhivot.",
+    "ko": "배가 아파요.",
+    "en": "I have a stomach ache."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "врач",
+   "pos": "noun",
+   "read": "vrach",
+   "ko": "의사",
+   "en": "doctor",
+   "ex": {
+    "t": "Вам стоит сходить к врачу.",
+    "read": "Vam stoit skhodit k vrachu.",
+    "ko": "의사에게 가야 해요.",
+    "en": "You should see a doctor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "лекарство",
+   "pos": "noun",
+   "read": "lekarstvo",
+   "ko": "약",
+   "en": "medicine",
+   "ex": {
+    "t": "Принимайте это лекарство.",
+    "read": "Prinimayte eto lekarstvo.",
+    "ko": "이 약을 드세요.",
+    "en": "Take this medicine."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "отдыхать",
+   "pos": "verb",
+   "read": "otdykhat",
+   "ko": "쉬다",
+   "en": "rest",
+   "ex": {
+    "t": "Вам нужно отдыхать дома.",
+    "read": "Vam nuzhno otdykhat doma.",
+    "ko": "집에서 쉬세요.",
+    "en": "Rest at home."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "вода",
+   "pos": "noun",
+   "read": "voda",
+   "ko": "물",
+   "en": "water",
+   "ex": {
+    "t": "Пейте много воды.",
+    "read": "Peyte mnogo vody.",
+    "ko": "물을 많이 마시세요.",
+    "en": "Drink plenty of water."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "больной",
+   "pos": "adj",
+   "read": "bolnoy",
+   "ko": "아픈",
+   "en": "ill",
+   "ex": {
+    "t": "Я болен уже два дня.",
+    "read": "Ya bolen uzhe dva dnya.",
+    "ko": "저는 아파서 학교에 못 갔어요.",
+    "en": "I was ill, so I didn't go to school."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "запись",
+   "pos": "noun",
+   "read": "zapis",
+   "ko": "예약",
+   "en": "appointment",
+   "ex": {
+    "t": "У меня запись к врачу.",
+    "read": "U menya zapis k vrachu.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "жалобы: у меня болит ~ · у меня + симптом · вам нужно ~ · принимайте",
+   "en": "Complaints: у меня болит ~ · у меня + symptom · вам нужно ~ · принимайте"
+  },
+  "explain": {
+   "ko": "증상은 'У меня болит + 주어'(болит голова / болит живот)나 'У меня + 증상'(температура, кашель)으로 말합니다. 충고는 'Вам стоит + 원형', 필요는 'Вам нужно + 원형', 복용 지시는 명령형 'Принимайте это лекарство два раза в день'입니다. 금지는 'Не + 불완료상 명령형'(Не ешьте)이며, 병원 예약은 'У меня запись на три часа'입니다.",
+   "en": "Symptoms: 'У меня болит + subject' (болит голова / живот) or 'У меня + symptom' (температура, кашель). Advice: 'Вам стоит + infinitive'; necessity: 'Вам нужно + infinitive'; medicine instructions use the imperative: 'Принимайте это лекарство два раза в день'. A ban is 'Не + imperfective imperative' (Не ешьте); an appointment is 'У меня запись на три часа'."
+  },
+  "table": {
+   "head": [
+    "표현 / Выражение",
+    "의미 / Значение",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "У меня болит ~",
+     "~이(가) 아프다",
+     "У меня болит голова."
+    ],
+    [
+     "У меня + 증상",
+     "~이(가) 있다",
+     "У меня температура и кашель."
+    ],
+    [
+     "Вам стоит / нужно ~",
+     "~하는 게 좋다 / 해야 한다",
+     "Вам нужно отдыхать дома."
+    ],
+    [
+     "Принимайте ~",
+     "~을(를) 복용하세요",
+     "Принимайте лекарство два раза в день."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'болит'는 아픈 부위(голова)가 단수일 때, 'болят'는 복수일 때 씁니다.",
+    "en": "'болит' goes with a singular body part, 'болят' with plural."
+   },
+   {
+    "ko": "'два раза в день'는 하루 두 번입니다.",
+    "en": "'два раза в день' means twice a day."
+   },
+   {
+    "ko": "'Не ешьте'처럼 부정 명령형은 불완료상을 씁니다.",
+    "en": "A negative imperative uses the imperfective: 'Не ешьте'."
+   }
+  ],
+  "examples": [
+   {
+    "t": "У меня болит голова.",
+    "read": "U menya bolit golova.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   },
+   {
+    "t": "У меня температура и кашель.",
+    "read": "U menya temperatura i kashel.",
+    "ko": "나는 열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough."
+   },
+   {
+    "t": "Вам стоит сходить к врачу.",
+    "read": "Vam stoit skhodit k vrachu.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor."
+   },
+   {
+    "t": "Принимайте это лекарство два раза в день.",
+    "read": "Prinimayte eto lekarstvo dva raza v den.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day."
+   },
+   {
+    "t": "Вам нужно отдыхать дома.",
+    "read": "Vam nuzhno otdykhat doma.",
+    "ko": "집에서 쉬어야 해요.",
+    "en": "You have to rest at home."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "У меня ___ голова.",
+    "options": [
+     "болит",
+     "болят",
+     "боль"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Вам ___ сходить к врачу.",
+    "options": [
+     "стоит",
+     "стою",
+     "стоял"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Принимайте лекарство два раза в ___.",
+    "options": [
+     "день",
+     "дня",
+     "дней"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Вам ___ отдыхать дома.",
+    "options": [
+     "нужно",
+     "нужна",
+     "нужны"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что случилось?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어디가 아파요?",
+     "en": "(Question) What's the matter?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "У меня болит голова.",
+       "Это врач.",
+       "Мне двадцать."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как принимать это лекарство?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 약은 어떻게 먹어요?",
+     "en": "(Question) How do I take this medicine?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Два раза в день.",
+       "Это лекарство.",
+       "В три часа."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что случилось?"
+      },
+      {
+       "s": "B",
+       "t": "У меня болит голова и температура."
+      },
+      {
+       "s": "A",
+       "t": "Как давно?"
+      },
+      {
+       "s": "B",
+       "t": "Два дня. И ещё кашель."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어디가 아프세요?\nB: 머리가 아프고 열이 있어요.\nA: 언제부터 그랬어요?\nB: 이틀 전부터요. 기침도 해요.",
+     "en": "A: What's the matter?\nB: I have a headache and a fever.\nA: How long have you had them?\nB: For two days. I have a cough too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Как давно болит голова?",
+      "options": [
+       "Два дня",
+       "Три дня",
+       "Неделю"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Врач сказал: «Отдыхайте дома. Пейте много воды. Принимайте это лекарство два раза в день. Если через три дня не станет лучше, приходите снова»."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что нужно пить?",
+      "options": [
+       "Много воды",
+       "Кофе",
+       "Молоко"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "У вас есть запись?"
+      },
+      {
+       "s": "B",
+       "t": "Да, на три часа."
+      },
+      {
+       "s": "A",
+       "t": "Как ваша фамилия?"
+      },
+      {
+       "s": "B",
+       "t": "Ева Ли."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 예약하셨어요?\n손님: 네, 3시에 예약했어요.\n직원: 성함이 어떻게 되세요?\n손님: 에바 리예요.",
+     "en": "Receptionist: Do you have an appointment?\nGuest: Yes, at three o'clock.\nReceptionist: What's your name?\nGuest: Eva Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Запись на ______ часа",
+      "answers": [
+       "три"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Фамилия: Ева ______",
+      "answers": [
+       "ли"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) У меня ___ голова.\n2) Вам ___ сходить к врачу.\n3) Принимайте это лекарство два раза в ___.",
+    "trans": {
+     "ko": "1) 나는 머리가 아파요. 2) 의사에게 가는 게 좋겠어요. 3) 이 약을 하루에 두 번 드세요.",
+     "en": "1) I have a headache. 2) You should see a doctor. 3) Take this medicine twice a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "У меня ___ голова.",
+      "options": [
+       "болит",
+       "болят",
+       "боль"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Вам ___ сходить к врачу.",
+      "options": [
+       "стоит",
+       "стою",
+       "стоял"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Принимайте это лекарство два раза в ___.",
+      "options": [
+       "день",
+       "дня",
+       "дней"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Врач сказал: «Отдыхайте дома. Пейте (1) воды. Принимайте это лекарство (2) раза в день. Если через три дня не станет лучше, (3) снова».",
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "много",
+       "мало",
+       "пять"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "два",
+       "двух",
+       "второй"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "приходите",
+       "пришёл",
+       "приходить"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "КАРТА ПАЦИЕНТА\nИмя: Ева Ли\nСимптомы: головная боль, температура\nЛечение: лекарство два раза в день",
+    "trans": {
+     "ko": "진료 카드\n환자: 에바 리\n증상: 두통, 열\n처방: 약 하루 2회",
+     "en": "PATIENT CARD\nName: Eva Lee\nSymptoms: headache, fever\nTreatment: medicine twice a day"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какие симптомы?",
+      "options": [
+       "Головная боль и температура",
+       "Кашель и боль в животе",
+       "Только кашель"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Как часто принимать лекарство?",
+      "options": [
+       "Два раза в день",
+       "Раз в день",
+       "Три раза в день"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "У Тома температура и кашель. Он пошёл к врачу. Врач велел ему отдыхать дома.",
+    "trans": {
+     "ko": "톰은 열이 나고 기침을 해요. 그는 의사에게 갔어요. 의사는 그에게 집에서 쉬라고 했어요.",
+     "en": "Tom has a fever and a cough. He went to the doctor. The doctor told him to rest at home."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Том ходил к врачу.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "У Тома болит живот.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Том студент.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что случилось?",
+    "read": "Chto sluchilos?",
+    "ko": "어디가 아파요?",
+    "en": "What's the matter?",
+    "situation": {
+     "ko": "증상을 물을 때",
+     "en": "Asking what is wrong"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "У меня болит голова.",
+    "read": "U menya bolit golova.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache.",
+    "situation": {
+     "ko": "증상을 말할 때",
+     "en": "Saying a symptom"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "У меня температура и кашель.",
+    "read": "U menya temperatura i kashel.",
+    "ko": "열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough.",
+    "situation": {
+     "ko": "여러 증상을 말할 때",
+     "en": "Saying more symptoms"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Как давно вы болеете?",
+    "read": "Kak davno vy boleyete?",
+    "ko": "언제부터 아팠어요?",
+    "en": "How long have you felt ill?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Вам стоит сходить к врачу.",
+    "read": "Vam stoit skhodit k vrachu.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Принимайте это лекарство два раза в день.",
+    "read": "Prinimayte eto lekarstvo dva raza v den.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day.",
+    "situation": {
+     "ko": "약 복용법을 말할 때",
+     "en": "Saying how to take medicine"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Вам нужно пить много воды.",
+    "read": "Vam nuzhno pit mnogo vody.",
+    "ko": "물을 많이 마셔야 해요.",
+    "en": "You have to drink plenty of water.",
+    "situation": {
+     "ko": "필요한 일을 말할 때",
+     "en": "Saying what is necessary"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "У меня запись к врачу.",
+    "read": "U menya zapis k vrachu.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Talking about an appointment"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "У меня болит ~.",
+    "read": "U menya bolit ~.",
+    "ko": "나는 ~이 아파요.",
+    "en": "I have a ~."
+   },
+   {
+    "id": "w2",
+    "t": "Вам стоит ~.",
+    "read": "Vam stoit ~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "You should ~."
+   },
+   {
+    "id": "w3",
+    "t": "Вам нужно ~.",
+    "read": "Vam nuzhno ~.",
+    "ko": "~해야 해요.",
+    "en": "You have to ~."
+   },
+   {
+    "id": "w4",
+    "t": "Не ~ (명령형).",
+    "read": "Ne ~ (명령형).",
+    "ko": "~하지 마세요.",
+    "en": "Don't ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "아플 때 하는 말을 3문장으로 써 보세요: 증상, 의사의 조언, 약 복용법.",
+    "en": "Write 3 sentences: your symptom, the doctor's advice and how to take the medicine."
+   },
+   "must_include": [
+    {
+     "label": "У меня болит ~",
+     "match": [
+      "у меня болит"
+     ]
+    },
+    {
+     "label": "Вам стоит ~",
+     "match": [
+      "стоит"
+     ]
+    },
+    {
+     "label": "~ два раза в день",
+     "match": [
+      "два раза в день"
+     ]
+    }
+   ],
+   "model": "У меня болит голова. Врач говорит, что мне стоит отдохнуть дома. Я принимаю это лекарство два раза в день.",
+   "model_trans": {
+    "ko": "나는 머리가 아파요. 의사가 집에서 쉬라고 했어요. 이 약을 하루에 두 번 먹어요.",
+    "en": "I have a headache. The doctor says I should rest at home. I take this medicine twice a day."
+   }
+  }
+ }
+}
