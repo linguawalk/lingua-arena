@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "id": "ru_b2_u21",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b2",
+  "unit": 21,
+  "concept": "B2.U21",
+  "status": "live",
+  "title": {
+   "target": "Структура сочинения",
+   "ko": "에세이의 구조",
+   "en": "Essay structure"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "введение",
+   "pos": "noun",
+   "read": "vvedeniye",
+   "ko": "서론",
+   "en": "introduction",
+   "ex": {
+    "t": "Во введении вы представляете тему.",
+    "read": "Vo vvedenii vy predstavlyayete temu.",
+    "ko": "서론에서 주제를 소개하세요.",
+    "en": "Introduce the topic in the introduction."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "основная часть",
+   "pos": "noun",
+   "read": "osnovnaya chast",
+   "ko": "본론",
+   "en": "main body",
+   "ex": {
+    "t": "В основной части каждый абзац — один довод.",
+    "read": "V osnovnoy chasti kazhdyy abzats — odin dovod.",
+    "ko": "본론은 세 단락으로 구성돼요.",
+    "en": "The main body has three paragraphs."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "заключение",
+   "pos": "noun",
+   "read": "zaklyucheniye",
+   "ko": "결론",
+   "en": "conclusion",
+   "ex": {
+    "t": "В заключении подведите итог.",
+    "read": "V zaklyuchenii podvedite itog.",
+    "ko": "결론에서 요점을 정리해요.",
+    "en": "Sum up the main points in the conclusion."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "тезис",
+   "pos": "noun",
+   "read": "tezis",
+   "ko": "주제문",
+   "en": "topic sentence",
+   "ex": {
+    "t": "Сформулируйте тезис во введении.",
+    "read": "Sformuliruyte tezis vo vvedenii.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "довод",
+   "pos": "noun",
+   "read": "dovod",
+   "ko": "논점",
+   "en": "argument",
+   "ex": {
+    "t": "Каждый довод нужно подкрепить примером.",
+    "read": "Kazhdyy dovod nuzhno podkrepit primerom.",
+    "ko": "그의 논점은 분명했어요.",
+    "en": "His argument was clear."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "подкрепить",
+   "pos": "verb",
+   "read": "podkrepit",
+   "ko": "뒷받침하다",
+   "en": "support",
+   "ex": {
+    "t": "Подкрепите довод примером.",
+    "read": "Podkrepite dovod primerom.",
+    "ko": "예시로 주장을 뒷받침하세요.",
+    "en": "Support your claim with examples."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "во-первых",
+   "pos": "adv",
+   "read": "vo-pervykh",
+   "ko": "첫째로",
+   "en": "firstly",
+   "ex": {
+    "t": "Во-первых, рассмотрим стоимость.",
+    "read": "Vo-pervykh, rassmotrim stoimost.",
+    "ko": "첫째로 비용을 살펴보겠습니다.",
+    "en": "Firstly, let us look at the cost."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "кроме того",
+   "pos": "adv",
+   "read": "krome togo",
+   "ko": "게다가",
+   "en": "moreover",
+   "ex": {
+    "t": "Кроме того, метод безопасен.",
+    "read": "Krome togo, metod bezopasen.",
+    "ko": "게다가 그 방법은 안전해요.",
+    "en": "Moreover, the method is safe."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "подводя итог",
+   "pos": "phrase",
+   "read": "podvodya itog",
+   "ko": "요약하면",
+   "en": "to sum up",
+   "ex": {
+    "t": "Подводя итог, план осуществим.",
+    "read": "Podvodya itog, plan osushchestvim.",
+    "ko": "요약하면 그 계획은 실현 가능해요.",
+    "en": "To sum up, the plan is feasible."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "абзац",
+   "pos": "noun",
+   "read": "abzats",
+   "ko": "논제",
+   "en": "thesis",
+   "ex": {
+    "t": "Каждый абзац начинается с тезисного предложения.",
+    "read": "Kazhdyy abzats nachinayetsya s tezisnogo predlozheniya.",
+    "ko": "논제는 서론의 마지막에 써요.",
+    "en": "State your thesis at the end of the introduction."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "введение · основная часть · заключение · тезисное предложение · связки: во-первых, кроме того, подводя итог",
+   "en": "introduction · body · conclusion · topic sentence · linking phrases"
+  },
+  "explain": {
+   "ko": "좋은 글은 세 부분으로 이루어집니다. 서론에서 주제를 소개하고 주장(тезис)을 밝히며, 본론의 각 문단은 하나의 논점을 다루고 '주제문'으로 시작하여 근거와 예로 뒷받침합니다. 결론에서는 핵심을 요약하고 의견을 다시 밝힙니다. 연결어로 흐름을 만듭니다: во-первых, во-вторых, кроме того, однако, например, подводя итог, таким образом. 주제문 예: Во-первых, форма уменьшает неравенство между учениками.",
+   "en": "A good piece of writing has three parts. The introduction presents the topic and states the thesis; each body paragraph deals with one point, begins with a topic sentence and is supported by reasons and examples; the conclusion sums up and restates your opinion. Linkers create flow: во-первых, во-вторых, кроме того, однако, например, подводя итог, таким образом. Topic sentence example: Во-первых, форма уменьшает неравенство между учениками."
+  },
+  "table": {
+   "head": [
+    "부분 / Часть",
+    "내용 / Содержание",
+    "연결어 / Связки"
+   ],
+   "rows": [
+    [
+     "서론 / Введение",
+     "주제 소개 + 주장",
+     "в наше время · сегодня"
+    ],
+    [
+     "본론 / Основная часть",
+     "주제문 + 근거 + 예",
+     "во-первых · во-вторых · кроме того"
+    ],
+    [
+     "예시 / Пример",
+     "예를 들어",
+     "например · к примеру"
+    ],
+    [
+     "결론 / Заключение",
+     "요약 + 의견",
+     "подводя итог · таким образом"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "각 본론 문단은 하나의 논점과 하나의 주제문을 가집니다.",
+    "en": "Each body paragraph has one point and one topic sentence."
+   },
+   {
+    "ko": "연결어 뒤에는 쉼표를 둡니다.",
+    "en": "A comma follows a linker."
+   },
+   {
+    "ko": "결론에는 새 논점을 넣지 않습니다.",
+    "en": "Do not add new arguments in the conclusion."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Во введении вы представляете тему и формулируете тезис.",
+    "read": "Vo vvedenii vy predstavlyayete temu i formuliruyete tezis.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence."
+   },
+   {
+    "t": "Во-первых, школьная форма уменьшает неравенство между учениками.",
+    "read": "Vo-pervykh, shkolnaya forma umenshayet neravenstvo mezhdu uchenikami.",
+    "ko": "첫째로 비용을 살펴보겠습니다.",
+    "en": "Firstly, let us look at the cost."
+   },
+   {
+    "t": "Например, никому не нужно носить дорогую одежду.",
+    "read": "Naprimer, nikomu ne nuzhno nosit doroguyu odezhdu.",
+    "ko": "게다가 그 방법은 안전해요.",
+    "en": "Moreover, the method is safe."
+   },
+   {
+    "t": "Кроме того, форма экономит время по утрам.",
+    "read": "Krome togo, forma ekonomit vremya po utram.",
+    "ko": "예시로 주장을 뒷받침하세요.",
+    "en": "Support your claim with examples."
+   },
+   {
+    "t": "Подводя итог, я считаю школьную форму необходимой.",
+    "read": "Podvodya itog, ya schitayu shkolnuyu formu neobkhodimoy.",
+    "ko": "요약하면 그 계획은 실현 가능해요.",
+    "en": "To sum up, the plan is feasible."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Каждый абзац начинается с ___ предложения.",
+    "options": [
+     "тезисного",
+     "тезисный",
+     "тезисом"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___, рассмотрим стоимость.",
+    "options": [
+     "Во-первых",
+     "В конце",
+     "Потому"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ итог, план осуществим.",
+    "options": [
+     "Подводя",
+     "Подведя бы",
+     "Подвёл"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ , никому не нужна дорогая одежда.",
+    "options": [
+     "Например",
+     "Но",
+     "Или"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "С чего должно начинаться сочинение?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 에세이는 어떻게 시작해야 해요?",
+     "en": "(Question) How should an essay begin?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "С введения, в котором представлена тема.",
+       "С заключения вчера.",
+       "Это сочинение."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что писать в заключении?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 결론에는 무엇을 써야 해요?",
+     "en": "(Question) What should I write in the conclusion?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Подвести итог и повторить мнение.",
+       "Добавить новый довод.",
+       "Ничего."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Я не знаю, как построить сочинение."
+      },
+      {
+       "s": "B",
+       "t": "Раздели его на введение, основную часть и заключение. Во введении представь тему и сформулируй тезис."
+      },
+      {
+       "s": "A",
+       "t": "А основная часть?"
+      },
+      {
+       "s": "B",
+       "t": "Каждый абзац начинай с тезисного предложения и подкрепляй его примерами."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 에세이 구조를 모르겠어.\nB: 서론, 본론, 결론으로 나눠. 서론에서 주제를 소개하고 논제를 써.\nA: 본론은?\nB: 각 단락은 주제문으로 시작하고 예시로 뒷받침해.",
+     "en": "A: I don't know how to structure my essay.\nB: Split it into introduction, body and conclusion. Introduce the topic and state your thesis in the introduction.\nA: And the body?\nB: Start each paragraph with a topic sentence and support it with examples."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "С чего начинается каждый абзац?",
+      "options": [
+       "С тезисного предложения",
+       "С примера",
+       "С вопроса"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В хорошем сочинении три части. Во введении вы представляете тему. В основной части каждый абзац посвящён одному доводу. В заключении вы подводите итог главным мыслям и повторяете своё мнение."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "좋은 에세이는 세 부분으로 이루어집니다. 서론에서는 주제를 소개합니다. 본론에서는 각 단락마다 하나의 논점을 다룹니다. 결론에서는 요점을 요약하고 자신의 의견을 다시 말합니다.",
+     "en": "A good essay has three parts. In the introduction you present the topic. In the body each paragraph deals with one argument. In the conclusion you sum up the main points and restate your opinion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Чему посвящён каждый абзац основной части?",
+      "options": [
+       "Одному доводу",
+       "Двум доводам",
+       "Заключению"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Урок письма."
+      },
+      {
+       "s": "B",
+       "t": "Сколько абзацев в основной части лучше всего?"
+      },
+      {
+       "s": "A",
+       "t": "Обычно три. В каждом абзаце нужно тезисное предложение."
+      },
+      {
+       "s": "B",
+       "t": "Понятно."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "선생님: 작문 수업입니다.\n학생: 본론은 몇 단락이 좋을까요?\n선생님: 보통 세 단락이 좋아요. 각 단락에는 주제문이 필요해요.\n학생: 알겠습니다.",
+     "en": "Teacher: Writing class.\nStudent: How many body paragraphs are best?\nTeacher: Usually three. Each paragraph needs a topic sentence.\nStudent: I see."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "В основной части обычно ______ абзаца",
+      "answers": [
+       "три"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "В каждом абзаце нужно тезисное ______",
+      "answers": [
+       "предложение"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Каждый абзац начинается с тезисного ___.\n2) ___, рассмотрим стоимость.\n3) Подводя ___, план осуществим.",
+    "trans": {
+     "ko": "1) 각 단락은 주제문으로 시작해요. 2) 첫째로 비용을 살펴보겠습니다. 3) 요약하면 그 계획은 실현 가능해요.",
+     "en": "1) Each paragraph begins with a topic sentence. 2) Firstly, let us look at the cost. 3) To sum up, the plan is feasible."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Каждый абзац начинается с тезисного ___.",
+      "options": [
+       "предложения",
+       "предложение",
+       "предлагая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___, рассмотрим стоимость.",
+      "options": [
+       "Во-первых",
+       "В конце",
+       "Потому"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Подводя ___, план осуществим.",
+      "options": [
+       "итог",
+       "итога",
+       "итоги"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "В хорошем сочинении три части. Во введении вы (1) тему. В основной части каждый абзац посвящён одному доводу. В заключении вы (2) итог главным мыслям и (3) своё мнение.",
+    "trans": {
+     "ko": "좋은 에세이는 세 부분으로 이루어집니다. 서론에서는 주제를 소개합니다. 본론에서는 각 단락마다 하나의 논점을 다룹니다. 결론에서는 요점을 요약하고 자신의 의견을 다시 말합니다.",
+     "en": "A good essay has three parts. In the introduction you present the topic. In the body each paragraph deals with one argument. In the conclusion you sum up the main points and restate your opinion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "представляете",
+       "представляли",
+       "представить бы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "подводите",
+       "подвели",
+       "подводя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "повторяете",
+       "повторите бы",
+       "повторяя"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОБРАЗЕЦ СОЧИНЕНИЯ\nСегодня многие пользуются соцсетями. Во-первых, они связывают людей. Во-вторых, информацией можно быстро обмениваться. Однако есть и проблемы с приватностью. В заключение: преимущества перевешивают недостатки.",
+    "trans": {
+     "ko": "에세이 예시\n오늘날 많은 사람이 소셜 미디어를 사용합니다. 첫째로 소셜 미디어는 사람들을 연결해 줍니다. 둘째로 정보를 빠르게 공유할 수 있습니다. 그러나 개인 정보 문제도 있습니다. 결론적으로 장점이 단점보다 큽니다.",
+     "en": "SAMPLE ESSAY\nToday many people use social media. Firstly, it connects people. Secondly, information can be shared quickly. However, there are privacy problems too. In conclusion, the advantages outweigh the disadvantages."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делают соцсети?",
+      "options": [
+       "Связывают людей",
+       "Разделяют людей",
+       "Заменяют школы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Каков вывод?",
+      "options": [
+       "Преимущества перевешивают недостатки",
+       "Недостатки перевешивают",
+       "Нужно запретить"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Когда Чжимин пишет сочинение, она сначала составляет план. Потом она придумывает тезисное предложение для каждого абзаца. В конце она перечитывает текст и исправляет ошибки.",
+    "trans": {
+     "ko": "지민은 에세이를 쓸 때 먼저 개요를 만들어요. 그다음 각 단락의 주제문을 정해요. 마지막으로 다시 읽으며 오류를 고쳐요.",
+     "en": "When Jimin writes an essay she first makes an outline. Then she decides the topic sentence for each paragraph. Finally she reads it again and corrects errors."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Чжимин сначала составляет план.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Чжимин никогда не перечитывает.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Чжимин пишет заключение первым.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "С чего должно начинаться сочинение?",
+    "read": "S chego dolzhno nachinatsya sochineniye?",
+    "ko": "에세이는 어떻게 시작해야 해요?",
+    "en": "How should an essay begin?",
+    "situation": {
+     "ko": "구조를 물을 때",
+     "en": "Asking about structure"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Школьная форма — давняя традиция во многих школах.",
+    "read": "Shkolnaya forma — davnyaya traditsiya vo mnogikh shkolakh.",
+    "ko": "서론에서 주제를 소개하고 논제를 쓰세요.",
+    "en": "Introduce the topic and state your thesis in the introduction.",
+    "situation": {
+     "ko": "서론을 쓸 때",
+     "en": "Writing an introduction"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Во-первых, форма уменьшает неравенство.",
+    "read": "Vo-pervykh, forma umenshayet neravenstvo.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence.",
+    "situation": {
+     "ko": "단락을 구성할 때",
+     "en": "Building a paragraph"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Например, никому не нужна дорогая одежда.",
+    "read": "Naprimer, nikomu ne nuzhna dorogaya odezhda.",
+    "ko": "첫째로 비용을 살펴보겠습니다.",
+    "en": "Firstly, let us look at the cost.",
+    "situation": {
+     "ko": "순서를 나타낼 때",
+     "en": "Ordering points"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Кроме того, форма экономит время.",
+    "read": "Krome togo, forma ekonomit vremya.",
+    "ko": "게다가 그 방법은 안전해요.",
+    "en": "Moreover, the method is safe.",
+    "situation": {
+     "ko": "점을 추가할 때",
+     "en": "Adding a point"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Однако есть и недостатки.",
+    "read": "Odnako yest i nedostatki.",
+    "ko": "예시로 주장을 뒷받침하세요.",
+    "en": "Support your claim with examples.",
+    "situation": {
+     "ko": "근거를 들 때",
+     "en": "Giving evidence"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Подводя итог, я считаю форму необходимой.",
+    "read": "Podvodya itog, ya schitayu formu neobkhodimoy.",
+    "ko": "요약하면 그 계획은 실현 가능해요.",
+    "en": "To sum up, the plan is feasible.",
+    "situation": {
+     "ko": "결론을 쓸 때",
+     "en": "Concluding"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Таким образом, преимущества перевешивают.",
+    "read": "Takim obrazom, preimushchestva pereveshivayut.",
+    "ko": "마지막으로 다시 읽고 고치세요.",
+    "en": "Finally, read it again and correct it.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Finishing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Введение: Школьная форма ~.",
+    "read": "Vvedeniye: Shkolnaya forma ~.",
+    "ko": "첫째로, 둘째로 …",
+    "en": "Firstly, … Secondly, … Finally, …"
+   },
+   {
+    "id": "w2",
+    "t": "Во-первых, ~.",
+    "read": "Vo-pervykh, ~.",
+    "ko": "게다가 / 또한",
+    "en": "Moreover, / In addition, / Furthermore, …"
+   },
+   {
+    "id": "w3",
+    "t": "Например, ~.",
+    "read": "Naprimer, ~.",
+    "ko": "예를 들어",
+    "en": "For example, / For instance, …"
+   },
+   {
+    "id": "w4",
+    "t": "Подводя итог, ~.",
+    "read": "Podvodya itog, ~.",
+    "ko": "요약하면",
+    "en": "To sum up, / In conclusion, …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "‘교복은 필요한가?’에 대한 에세이의 서론, 본론 한 단락, 결론을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences: an introduction, one body paragraph and a conclusion for the essay 'Are school uniforms necessary?'"
+   },
+   "must_include": [
+    {
+     "label": "Во-первых",
+     "match": [
+      "во-первых"
+     ]
+    },
+    {
+     "label": "Например",
+     "match": [
+      "например"
+     ]
+    },
+    {
+     "label": "Подводя итог",
+     "match": [
+      "подводя итог",
+      "таким образом"
+     ]
+    },
+    {
+     "label": "введение: школьная форма",
+     "match": [
+      "школьная форма",
+      "школьной формы",
+      "форма"
+     ]
+    }
+   ],
+   "model": "Школьная форма — давняя традиция во многих школах. Во-первых, форма уменьшает неравенство между учениками. Например, никому не нужно носить дорогую одежду. Подводя итог, я считаю школьную форму необходимой.",
+   "model_trans": {
+    "ko": "교복은 많은 학교에서 오랫동안 이어져 온 제도입니다. 첫째로 교복은 학생들 사이의 불평등을 줄여 줍니다. 예를 들어 비싼 옷을 입을 필요가 없습니다. 요약하면 저는 교복이 필요하다고 생각합니다.",
+    "en": "School uniforms have been a long tradition in many schools. Firstly, uniforms reduce inequality between students. For example, nobody needs to wear expensive clothes. To sum up, I believe uniforms are necessary."
+   }
+  }
+ }
+}

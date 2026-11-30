@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "id": "ru_b2_u24",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b2",
+  "unit": 24,
+  "concept": "B2.U24",
+  "status": "live",
+  "title": {
+   "target": "Как написать отчёт",
+   "ko": "보고서 쓰기",
+   "en": "Writing a report"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "вывод",
+   "pos": "noun",
+   "read": "vyvod",
+   "ko": "조사 결과",
+   "en": "finding",
+   "ex": {
+    "t": "Из опроса можно сделать вывод.",
+    "read": "Iz oprosa mozhno sdelat vyvod.",
+    "ko": "조사 결과 직원 만족도는 높았어요.",
+    "en": "The findings show that staff satisfaction was high."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "рекомендация",
+   "pos": "noun",
+   "read": "rekomendatsiya",
+   "ko": "권고",
+   "en": "recommendation",
+   "ex": {
+    "t": "Основная рекомендация — установить вторую кассу.",
+    "read": "Osnovnaya rekomendatsiya — ustanovit vtoruyu kassu.",
+    "ko": "아래에 몇 가지 권고를 드립니다.",
+    "en": "Some recommendations are given below."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "цель",
+   "pos": "noun",
+   "read": "tsel",
+   "ko": "목적",
+   "en": "purpose",
+   "ex": {
+    "t": "Цель отчёта — оценить ситуацию.",
+    "read": "Tsel otchyota — otsenit situatsiyu.",
+    "ko": "이 보고서의 목적은 상황을 평가하는 것입니다.",
+    "en": "The purpose of this report is to assess the situation."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "опрос",
+   "pos": "noun",
+   "read": "opros",
+   "ko": "설문 조사",
+   "en": "survey",
+   "ex": {
+    "t": "Опрос показал недовольство.",
+    "read": "Opros pokazal nedovolstvo.",
+    "ko": "설문 조사에는 100명이 참여했어요.",
+    "en": "One hundred people took part in the survey."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "предложить",
+   "pos": "verb",
+   "read": "predlozhit",
+   "ko": "제안하다",
+   "en": "propose",
+   "ex": {
+    "t": "Предлагается установить новую систему.",
+    "read": "Predlagayetsya ustanovit novuyu sistemu.",
+    "ko": "새 시스템 도입을 제안합니다.",
+    "en": "I propose introducing a new system."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "улучшение",
+   "pos": "noun",
+   "read": "uluchsheniye",
+   "ko": "개선",
+   "en": "improvement",
+   "ex": {
+    "t": "Нужны улучшения.",
+    "read": "Nuzhny uluchsheniya.",
+    "ko": "서비스 개선이 필요해요.",
+    "en": "An improvement in service is needed."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "слабая сторона",
+   "pos": "noun",
+   "read": "slabaya storona",
+   "ko": "약점",
+   "en": "weakness",
+   "ex": {
+    "t": "Главная слабость — нехватка мест.",
+    "read": "Glavnaya slabost — nekhvatka mest.",
+    "ko": "가장 큰 약점은 대기 시간이에요.",
+    "en": "The main weakness is the waiting time."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "сильная сторона",
+   "pos": "noun",
+   "read": "silnaya storona",
+   "ko": "강점",
+   "en": "strength",
+   "ex": {
+    "t": "Сильная сторона — тишина.",
+    "read": "Silnaya storona — tishina.",
+    "ko": "강점은 직원의 친절함이에요.",
+    "en": "A strength is the friendliness of staff."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "согласно",
+   "pos": "phrase",
+   "read": "soglasno",
+   "ko": "~에 따르면",
+   "en": "according to",
+   "ex": {
+    "t": "Согласно опросу, 60% довольны.",
+    "read": "Soglasno oprosu, 60% dovolny.",
+    "ko": "설문 조사에 따르면 60%가 만족해요.",
+    "en": "According to the survey, 60% are satisfied."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "заключить",
+   "pos": "verb",
+   "read": "zaklyuchit",
+   "ko": "결론짓다",
+   "en": "conclude",
+   "ex": {
+    "t": "Можно заключить, что нужны изменения.",
+    "read": "Mozhno zaklyuchit, chto nuzhny izmeneniya.",
+    "ko": "결론적으로 개선이 필요합니다.",
+    "en": "It can be concluded that improvement is needed."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "заголовки · введение · выводы · рекомендации · безличные конструкции: рекомендуется, чтобы …",
+   "en": "headings · introduction · findings · recommendations · impersonal language"
+  },
+  "explain": {
+   "ko": "보고서는 사실을 객관적으로 제시하고 개선안을 제안합니다. 보통 제목, 서론, 조사 결과, 결론, 권고로 구성합니다. 서두에는 'Цель настоящего отчёта — + 원형'으로 목적을 밝힙니다. 비인칭 구문을 씁니다: Рекомендуется, чтобы …; Можно сделать вывод, что …; Предлагается + 원형. 출처는 'Согласно опросу, …', 'По данным опроса, …'로 인용합니다: Согласно опросу, 70% студентов недовольны временем ожидания. 소제목마다 짧고 명확하게 씁니다.",
+   "en": "A report presents facts objectively and proposes improvements. It usually has a title, introduction, findings, conclusion and recommendations. State the aim at the start with 'Цель настоящего отчёта — + infinitive'. Use impersonal structures: Рекомендуется, чтобы …; Можно сделать вывод, что …; Предлагается + infinitive. Cite evidence with 'Согласно опросу, …', 'По данным опроса, …': Согласно опросу, 70% студентов недовольны временем ожидания. Keep each section short and clear."
+  },
+  "table": {
+   "head": [
+    "부분 / Раздел",
+    "표현 / Выражения",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "목적 / Цель",
+     "Цель отчёта — + 원형",
+     "Цель отчёта — оценить обслуживание в столовой."
+    ],
+    [
+     "결과 / Результаты",
+     "Согласно опросу · По данным",
+     "Согласно опросу, 70% недовольны."
+    ],
+    [
+     "약점 / Слабая сторона",
+     "главная слабость — …",
+     "Главная слабость — одна касса."
+    ],
+    [
+     "권고 / Рекомендация",
+     "рекомендуется, чтобы + 과거",
+     "Рекомендуется установить вторую кассу."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'рекомендуется, чтобы + 과거형'은 비인칭 권고입니다.",
+    "en": "'рекомендуется, чтобы + past' is an impersonal recommendation."
+   },
+   {
+    "ko": "'согласно + 여격'은 출처를 인용합니다.",
+    "en": "'согласно + dative' cites a source."
+   },
+   {
+    "ko": "1인칭 대신 수동·비인칭 구문을 씁니다.",
+    "en": "Use passive/impersonal forms instead of the first person."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Цель настоящего отчёта — оценить обслуживание в студенческой столовой.",
+    "read": "Tsel nastoyashchego otchyota — otsenit obsluzhivaniye v studencheskoy stolovoy.",
+    "ko": "이 보고서의 목적은 상황을 평가하는 것입니다.",
+    "en": "The purpose of this report is to assess the situation."
+   },
+   {
+    "t": "Согласно опросу, 70% студентов недовольны временем ожидания.",
+    "read": "Soglasno oprosu, 70% studentov nedovolny vremenem ozhidaniya.",
+    "ko": "설문 조사에 따르면 60%가 만족해요.",
+    "en": "According to the survey, 60% are satisfied."
+   },
+   {
+    "t": "Главная слабость — наличие только одной кассы.",
+    "read": "Glavnaya slabost — nalichiye tolko odnoy kassy.",
+    "ko": "가장 큰 약점은 대기 시간이에요.",
+    "en": "The main weakness is the waiting time."
+   },
+   {
+    "t": "Поэтому рекомендуется установить вторую кассу.",
+    "read": "Poetomu rekomenduyetsya ustanovit vtoruyu kassu.",
+    "ko": "새 시스템 도입을 제안합니다.",
+    "en": "I propose introducing a new system."
+   },
+   {
+    "t": "Можно сделать вывод, что необходимы улучшения.",
+    "read": "Mozhno sdelat vyvod, chto neobkhodimy uluchsheniya.",
+    "ko": "결론적으로 개선이 필요합니다.",
+    "en": "It can be concluded that improvement is needed."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Цель отчёта — ___ ситуацию.",
+    "options": [
+     "оценить",
+     "оценил",
+     "оценка бы"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ опросу, 60% довольны.",
+    "options": [
+     "Согласно",
+     "Несмотря",
+     "Благодаря"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Рекомендуется, ___ установили вторую кассу.",
+    "options": [
+     "чтобы",
+     "что",
+     "как"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Можно сделать ___, что нужны улучшения.",
+    "options": [
+     "вывод",
+     "выводить",
+     "выводом"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "С чего начать отчёт?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 보고서는 어떻게 시작해요?",
+     "en": "(Question) How should the report begin?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "С цели отчёта.",
+       "С конца отчёта.",
+       "Это отчёт."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что показал опрос?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 조사 결과는 어땠어요?",
+     "en": "(Question) What did the survey show?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "70% недовольны временем ожидания.",
+       "Все довольны.",
+       "Это опрос."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Какова цель отчёта?"
+      },
+      {
+       "s": "B",
+       "t": "Оценить обслуживание в столовой. Согласно опросу, 70% недовольны временем ожидания."
+      },
+      {
+       "s": "A",
+       "t": "А ваша рекомендация?"
+      },
+      {
+       "s": "B",
+       "t": "Рекомендую установить вторую кассу."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 보고서의 목적이 뭐예요?\nB: 학생 식당의 서비스를 평가하는 거예요. 설문 조사에 따르면 70%가 대기 시간에 불만이에요.\nA: 권고는요?\nB: 계산대를 한 개 더 설치하는 것을 권고합니다.",
+     "en": "A: What is the purpose of the report?\nB: To evaluate the service in the canteen. According to the survey, 70% are dissatisfied with the waiting time.\nA: And your recommendation?\nB: I recommend installing a second till."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что рекомендуется?",
+      "options": [
+       "Вторая касса",
+       "Новая столовая",
+       "Больше столов"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В этом отчёте рассматривается, как используется библиотека. В опросе приняли участие сто студентов. Главная сильная сторона — тихая обстановка, а слабая — нехватка мест. Рекомендуется расширить читальный зал."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 보고서는 도서관 이용 현황을 조사한 것입니다. 100명의 학생이 설문 조사에 참여했습니다. 가장 큰 강점은 조용한 환경이고 약점은 좌석 부족입니다. 열람실을 확장할 것을 권고합니다.",
+     "en": "This report looks at how the library is used. One hundred students took part in the survey. The main strength is the quiet environment and the weakness is the shortage of seats. It is recommended that the reading room be extended."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "В чём слабость библиотеки?",
+      "options": [
+       "Нехватка мест",
+       "Шум",
+       "Мало книг"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Студенческий офис."
+      },
+      {
+       "s": "B",
+       "t": "Я хотел бы узнать рекомендации отчёта."
+      },
+      {
+       "s": "A",
+       "t": "Установить вторую кассу."
+      },
+      {
+       "s": "B",
+       "t": "Спасибо."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 학생처입니다.\n학생: 보고서의 권고 사항을 알고 싶어요.\n직원: 계산대를 한 개 더 설치하는 것입니다.\n학생: 감사합니다.",
+     "en": "Staff: Student office.\nStudent: I'd like to know the report's recommendations.\nStaff: To install a second till.\nStudent: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Рекомендация — установить вторую ______",
+      "answers": [
+       "кассу"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Студент хочет узнать ______ отчёта",
+      "answers": [
+       "рекомендации"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Цель отчёта — ___ ситуацию.\n2) ___ опросу, 60% довольны.\n3) Предлагаю ___ новую систему.",
+    "trans": {
+     "ko": "1) 이 보고서의 목적은 상황을 평가하는 것입니다. 2) 설문 조사에 따르면 60%가 만족해요. 3) 새 시스템 도입을 제안합니다.",
+     "en": "1) The purpose of this report is to assess the situation. 2) According to the survey, 60% are satisfied. 3) I propose introducing a new system."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Цель отчёта — ___ ситуацию.",
+      "options": [
+       "оценить",
+       "оценил",
+       "оценка бы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ опросу, 60% довольны.",
+      "options": [
+       "Согласно",
+       "Несмотря",
+       "Благодаря"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Предлагаю ___ новую систему.",
+      "options": [
+       "ввести",
+       "ввёл",
+       "введение бы"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "В этом отчёте (1), как используется библиотека. В опросе приняли участие сто студентов. Главная сильная сторона — тихая обстановка, а слабая — (2) мест. Рекомендуется, чтобы читальный зал (3) расширен.",
+    "trans": {
+     "ko": "이 보고서는 도서관 이용 현황을 조사한 것입니다. 100명의 학생이 설문 조사에 참여했습니다. 가장 큰 강점은 조용한 환경이고 약점은 좌석 부족입니다. 열람실을 확장할 것을 권고합니다.",
+     "en": "This report looks at how the library is used. One hundred students took part in the survey. The main strength is the quiet environment and the weakness is the shortage of seats. It is recommended that the reading room be extended."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "рассматривается",
+       "рассматривал",
+       "рассматривать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "нехватка",
+       "хватать",
+       "хватит"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "был",
+       "будет",
+       "бывает"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОТЧЁТ\n1. Введение\nВ этом отчёте рассматривается, как используется столовая для сотрудников.\n2. Результаты\n80% сотрудников считают, что обеденный перерыв слишком короткий.\n3. Рекомендация\nРекомендуется увеличить обеденный перерыв на тридцать минут.",
+    "trans": {
+     "ko": "보고서\n1. 소개\n이 보고서는 직원 식당의 이용 현황을 조사한 것입니다.\n2. 조사 결과\n직원의 80%가 점심시간이 너무 짧다고 응답했습니다.\n3. 권고\n점심시간을 30분 연장할 것을 권고합니다.",
+     "en": "REPORT\n1. Introduction\nThis report examines how the staff canteen is used.\n2. Findings\n80% of staff said lunchtime is too short.\n3. Recommendation\nIt is recommended that lunchtime be extended by thirty minutes."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Сколько сотрудников считают перерыв слишком коротким?",
+      "options": [
+       "80%",
+       "50%",
+       "20%"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что рекомендуется?",
+      "options": [
+       "Увеличить перерыв на тридцать минут",
+       "Закрыть столовую",
+       "Поднять цены"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Джиын написала отчёт о командном проекте. Она использовала заголовки и поместила результаты в таблицу. В конце она предложила два способа улучшения.",
+    "trans": {
+     "ko": "지은은 팀 프로젝트에 대한 보고서를 썼어요. 제목을 나누고 결과를 표로 정리했어요. 마지막에 개선 방법을 두 가지 권고했어요.",
+     "en": "Jieun wrote a report on the team project. She used headings and put the results in a table. At the end she recommended two ways to improve."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Джиын использовала заголовки.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Джиын написала рассказ.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Джиын не дала рекомендаций.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "С чего начать отчёт?",
+    "read": "S chego nachat otchyot?",
+    "ko": "보고서는 어떻게 시작해요?",
+    "en": "How should the report begin?",
+    "situation": {
+     "ko": "형식을 물을 때",
+     "en": "Asking about format"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Цель отчёта — оценить обслуживание.",
+    "read": "Tsel otchyota — otsenit obsluzhivaniye.",
+    "ko": "이 보고서의 목적은 상황을 평가하는 것입니다.",
+    "en": "The purpose of this report is to assess the situation.",
+    "situation": {
+     "ko": "목적을 밝힐 때",
+     "en": "Stating the purpose"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Согласно опросу, 70% недовольны.",
+    "read": "Soglasno oprosu, 70% nedovolny.",
+    "ko": "설문 조사에 따르면 60%가 만족해요.",
+    "en": "According to the survey, 60% are satisfied.",
+    "situation": {
+     "ko": "근거를 제시할 때",
+     "en": "Giving evidence"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Главная слабость — одна касса.",
+    "read": "Glavnaya slabost — odna kassa.",
+    "ko": "가장 큰 약점은 대기 시간이에요.",
+    "en": "The main weakness is the waiting time.",
+    "situation": {
+     "ko": "문제점을 말할 때",
+     "en": "Describing a problem"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Рекомендуется установить вторую кассу.",
+    "read": "Rekomenduyetsya ustanovit vtoruyu kassu.",
+    "ko": "강점은 직원의 친절함이에요.",
+    "en": "A strength is the friendliness of staff.",
+    "situation": {
+     "ko": "강점을 말할 때",
+     "en": "Describing a strength"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Можно сделать вывод, что нужны улучшения.",
+    "read": "Mozhno sdelat vyvod, chto nuzhny uluchsheniya.",
+    "ko": "새 시스템 도입을 제안합니다.",
+    "en": "I propose introducing a new system.",
+    "situation": {
+     "ko": "권고할 때",
+     "en": "Recommending"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Предлагаю ввести новую систему.",
+    "read": "Predlagayu vvesti novuyu sistemu.",
+    "ko": "결론적으로 개선이 필요합니다.",
+    "en": "It can be concluded that improvement is needed.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Отчёт содержит рекомендации.",
+    "read": "Otchyot soderzhit rekomendatsii.",
+    "ko": "아래에 자세한 내용이 있습니다.",
+    "en": "Details are given below.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Referring to details"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Цель отчёта — ~.",
+    "read": "Tsel otchyota — ~.",
+    "ko": "~할 목적으로",
+    "en": "The purpose of this report is to + verb."
+   },
+   {
+    "id": "w2",
+    "t": "Согласно опросу, ~.",
+    "read": "Soglasno oprosu, ~.",
+    "ko": "~에 따르면",
+    "en": "According to … / The survey shows that …"
+   },
+   {
+    "id": "w3",
+    "t": "Главная слабость — ~.",
+    "read": "Glavnaya slabost — ~.",
+    "ko": "~을 권고한다.",
+    "en": "It is recommended that + clause / I recommend + -ing."
+   },
+   {
+    "id": "w4",
+    "t": "Поэтому рекомендуется ~.",
+    "read": "Poetomu rekomenduyetsya ~.",
+    "ko": "~라고 결론지을 수 있다.",
+    "en": "It can be concluded that …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "카페 서비스에 대한 보고서의 목적, 조사 결과, 권고를 4문장으로 써 보세요.",
+    "en": "Write 4 sentences of a report on a café's service: purpose, findings and recommendation."
+   },
+   "must_include": [
+    {
+     "label": "Цель отчёта",
+     "match": [
+      "цель настоящего отчёта",
+      "цель отчёта"
+     ]
+    },
+    {
+     "label": "Согласно опросу",
+     "match": [
+      "согласно опросу",
+      "по данным опроса"
+     ]
+    },
+    {
+     "label": "главная слабость",
+     "match": [
+      "главная слабость",
+      "основная слабость"
+     ]
+    },
+    {
+     "label": "рекомендуется",
+     "match": [
+      "рекомендуется"
+     ]
+    }
+   ],
+   "model": "Цель настоящего отчёта — оценить обслуживание в студенческой столовой. Согласно опросу, 70% студентов недовольны временем ожидания. Главная слабость — наличие только одной кассы. Поэтому рекомендуется установить вторую кассу.",
+   "model_trans": {
+    "ko": "이 보고서의 목적은 학생 식당의 서비스를 평가하는 것입니다. 설문 조사에 따르면 학생의 70%가 대기 시간에 불만을 가지고 있습니다. 가장 큰 약점은 계산대가 하나뿐이라는 점입니다. 따라서 계산대를 한 개 더 설치할 것을 권고합니다.",
+    "en": "The purpose of this report is to evaluate the service in the student canteen. According to the survey, 70% of students are dissatisfied with the waiting time. The main weakness is that there is only one till. It is therefore recommended that a second till be installed."
+   }
+  }
+ }
+}

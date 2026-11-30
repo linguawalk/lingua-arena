@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_b2_u16",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b2",
+  "unit": 16,
+  "concept": "B2.U16",
+  "status": "live",
+  "title": {
+   "target": "Причина и следствие",
+   "ko": "원인과 결과의 연결어",
+   "en": "Cause and result"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "причина",
+   "pos": "noun",
+   "read": "prichina",
+   "ko": "원인",
+   "en": "cause",
+   "ex": {
+    "t": "Причина задержки — забастовка.",
+    "read": "Prichina zaderzhki — zabastovka.",
+    "ko": "사고의 원인은 아직 몰라요.",
+    "en": "The cause of the accident is still unknown."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "следствие",
+   "pos": "noun",
+   "read": "sledstviye",
+   "ko": "결과",
+   "en": "result",
+   "ex": {
+    "t": "Следствие — отмена рейсов.",
+    "read": "Sledstviye — otmena reysov.",
+    "ko": "그 결과 매출이 늘었어요.",
+    "en": "As a result, sales increased."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "вследствие",
+   "pos": "prep",
+   "read": "vsledstviye",
+   "ko": "~ 때문에",
+   "en": "owing to",
+   "ex": {
+    "t": "Вследствие снегопада аэропорт закрыли.",
+    "read": "Vsledstviye snegopada aeroport zakryli.",
+    "ko": "악천후 때문에 비행기가 지연됐어요.",
+    "en": "Owing to bad weather, the flight was delayed."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "следовательно",
+   "pos": "adv",
+   "read": "sledovatelno",
+   "ko": "따라서",
+   "en": "consequently",
+   "ex": {
+    "t": "Следовательно, рейсы отменили.",
+    "read": "Sledovatelno, reysy otmenili.",
+    "ko": "따라서 우리는 계획을 바꿨어요.",
+    "en": "Consequently, we changed the plan."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "приводить к",
+   "pos": "phrase",
+   "read": "privodit k",
+   "ko": "~로 이어지다",
+   "en": "lead to",
+   "ex": {
+    "t": "Это приводит к проблемам.",
+    "read": "Eto privodit k problemam.",
+    "ko": "스트레스는 건강 문제로 이어질 수 있어요.",
+    "en": "Stress can lead to health problems."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "в результате",
+   "pos": "phrase",
+   "read": "v rezultate",
+   "ko": "초래하다",
+   "en": "result in",
+   "ex": {
+    "t": "В результате я пропустил презентацию.",
+    "read": "V rezultate ya propustil prezentatsiyu.",
+    "ko": "그 실수는 큰 손실을 초래했어요.",
+    "en": "The mistake resulted in a big loss."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "быть вызванным",
+   "pos": "phrase",
+   "read": "byt vyzvannym",
+   "ko": "~ 때문이다",
+   "en": "be due to",
+   "ex": {
+    "t": "Задержка вызвана забастовкой.",
+    "read": "Zaderzhka vyzvana zabastovkoy.",
+    "ko": "지연은 파업 때문이에요.",
+    "en": "The delay is due to a strike."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "поэтому",
+   "pos": "adv",
+   "read": "poetomu",
+   "ko": "그래서",
+   "en": "therefore",
+   "ex": {
+    "t": "Поэтому я опоздал.",
+    "read": "Poetomu ya opozdal.",
+    "ko": "그래서 우리는 일찍 출발했어요.",
+    "en": "Therefore we left early."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "эффект",
+   "pos": "noun",
+   "read": "effekt",
+   "ko": "영향",
+   "en": "effect",
+   "ex": {
+    "t": "Эффект был сильным.",
+    "read": "Effekt byl silnym.",
+    "ko": "약의 부작용이 있어요.",
+    "en": "The medicine has side effects."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "настолько … что",
+   "pos": "phrase",
+   "read": "nastolko … chto",
+   "ko": "매우 ~해서 …하다",
+   "en": "so … that",
+   "ex": {
+    "t": "Снег шёл настолько сильно, что дороги закрыли.",
+    "read": "Sneg shyol nastolko silno, chto dorogi zakryli.",
+    "ko": "너무 피곤해서 바로 잠들었어요.",
+    "en": "I was so tired that I fell asleep at once."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "из-за · вследствие · благодаря · в результате · поэтому · следовательно · так …, что",
+   "en": "because of · due to · owing to · as a result · consequently · so … that"
+  },
+  "explain": {
+   "ko": "원인과 결과를 나타내는 연결어는 문법이 다릅니다. 명사 앞에서는 'из-за + 생격'(부정적 원인), 'благодаря + 여격'(긍정적 원인), 'вследствие + 생격'(공식)을 씁니다: Вследствие сильного снегопада аэропорт закрыли. 절 앞에서는 'потому что, так как, поскольку'를 씁니다. 결과는 '(в) результате, поэтому, следовательно, таким образом'로 새 문장이나 절을 시작합니다: Многие рейсы отменили. В результате тысячи пассажиров провели ночь в аэропорту. 정도는 'такой / так(ой) …, что'로 말합니다: Снег шёл так сильно, что аэропорт закрыли.",
+   "en": "Cause and result linkers differ in grammar. Before a noun use 'из-за + genitive' (negative cause), 'благодаря + dative' (positive cause), 'вследствие + genitive' (formal): Вследствие сильного снегопада аэропорт закрыли. Before a clause use 'потому что, так как, поскольку'. Result is 'в результате, поэтому, следовательно, таким образом', beginning a new sentence or clause: Многие рейсы отменили. В результате тысячи пассажиров провели ночь в аэропорту. Degree is 'такой / так … что': Снег шёл так сильно, что аэропорт закрыли."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "형태 / Форма",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "명사 앞 원인 / Причина",
+     "из-за · вследствие + 생격 · благодаря + 여격",
+     "Из-за плохой погоды рейс задержали."
+    ],
+    [
+     "절 앞 원인 / Причина",
+     "потому что · так как · поскольку",
+     "Я опоздал, потому что шёл снег."
+    ],
+    [
+     "결과 / Следствие",
+     "в результате · поэтому · следовательно",
+     "В результате я пропустил презентацию."
+    ],
+    [
+     "정도 / Степень",
+     "так … что · настолько … что",
+     "Снег шёл так сильно, что аэропорт закрыли."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'из-за'는 부정적, 'благодаря'는 긍정적 원인에 씁니다.",
+    "en": "'из-за' is for negative causes, 'благодаря' for positive ones."
+   },
+   {
+    "ko": "'поэтому, в результате, следовательно'는 쉼표로 구분합니다.",
+    "en": "'поэтому, в результате, следовательно' are set off by commas."
+   },
+   {
+    "ko": "'так … что'에서 'что'는 결과절을 이끕니다.",
+    "en": "In 'так … что', 'что' introduces the result clause."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Из-за плохой погоды рейс задержали.",
+    "read": "Iz-za plokhoy pogody reys zaderzhali.",
+    "ko": "악천후 때문에 비행기가 지연됐어요.",
+    "en": "Owing to bad weather, the flight was delayed."
+   },
+   {
+    "t": "Вследствие сильного снегопада аэропорт закрыли.",
+    "read": "Vsledstviye silnogo snegopada aeroport zakryli.",
+    "ko": "지연은 파업 때문이에요.",
+    "en": "The delay is due to a strike."
+   },
+   {
+    "t": "Снег шёл так сильно, что дороги перекрыли.",
+    "read": "Sneg shyol tak silno, chto dorogi perekryli.",
+    "ko": "너무 피곤해서 바로 잠들었어요.",
+    "en": "I was so tired that I fell asleep at once."
+   },
+   {
+    "t": "В результате тысячи пассажиров провели ночь в аэропорту.",
+    "read": "V rezultate tysyachi passazhirov proveli noch v aeroportu.",
+    "ko": "그 결과 매출이 늘었어요.",
+    "en": "As a result, sales increased."
+   },
+   {
+    "t": "Следовательно, авиакомпания организовала дополнительные рейсы.",
+    "read": "Sledovatelno, aviakompaniya organizovala dopolnitelnyye reysy.",
+    "ko": "스트레스는 건강 문제로 이어질 수 있어요.",
+    "en": "Stress can lead to health problems."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ плохой погоды рейс задержали.",
+    "options": [
+     "Из-за",
+     "Благодаря",
+     "Хотя"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Снег шёл так сильно, ___ дороги перекрыли.",
+    "options": [
+     "что",
+     "чтобы",
+     "как"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Рейсы отменили. ___, пассажиры ждали.",
+    "options": [
+     "В результате",
+     "Потому что",
+     "Хотя"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ сильного снегопада аэропорт закрыли.",
+    "options": [
+     "Вследствие",
+     "Несмотря",
+     "Вместо"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Почему задержали рейс?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 비행기가 지연됐어요?",
+     "en": "(Question) Why was the flight delayed?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Задержали из-за сильного снегопада.",
+       "Задержали вчера.",
+       "Это рейс."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Каков был результат аварии?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 사고의 결과는 어땠어요?",
+     "en": "(Question) What was the result of the accident?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "В результате я пропустил презентацию.",
+       "В результате вчера.",
+       "Это авария."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Почему ты так опоздал?"
+      },
+      {
+       "s": "B",
+       "t": "Автобус задержали из-за сильного снегопада. Снег шёл так сильно, что дороги перекрыли."
+      },
+      {
+       "s": "A",
+       "t": "Значит, поэтому ты пропустил собрание."
+      },
+      {
+       "s": "B",
+       "t": "Да. В результате я пропустил важную презентацию."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 왜 이렇게 늦었어?\nB: 폭설 때문에 버스가 지연됐어. 눈이 너무 많이 와서 길이 막혔어.\nA: 그래서 회의에 못 왔구나.\nB: 응. 그 결과 중요한 발표를 놓쳤어.",
+     "en": "A: Why are you so late?\nB: The bus was delayed owing to heavy snow. It snowed so much that the roads were blocked.\nA: So that's why you missed the meeting.\nB: Yes. As a result, I missed the important presentation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему мужчина опоздал?",
+      "options": [
+       "Автобус задержали из-за снега",
+       "Он проспал",
+       "Он заблудился"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вчера вследствие сильного снегопада аэропорт закрыли. В результате многие рейсы отменили, и тысячи пассажиров провели ночь в аэропорту. Поэтому сегодня авиакомпания организовала дополнительные рейсы."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "어제 공항은 폭설 때문에 문을 닫았습니다. 그 결과 많은 항공편이 취소되었고 수천 명의 승객이 공항에서 밤을 보냈습니다. 따라서 항공사는 오늘 추가 편을 마련했습니다.",
+     "en": "The airport closed yesterday owing to heavy snow. As a result, many flights were cancelled and thousands of passengers spent the night there. Consequently, the airline has arranged extra flights today."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что сделала авиакомпания?",
+      "options": [
+       "Организовала дополнительные рейсы",
+       "Закрыла аэропорт",
+       "Вернула деньги"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Центр обслуживания авиакомпании."
+      },
+      {
+       "s": "B",
+       "t": "Почему отменили мой рейс?"
+      },
+      {
+       "s": "A",
+       "t": "Аэропорт закрыли из-за сильного снегопада."
+      },
+      {
+       "s": "B",
+       "t": "Тогда, пожалуйста, пересадите меня на завтрашний рейс."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 항공사 고객 센터입니다.\n손님: 제 비행기가 왜 취소됐나요?\n직원: 폭설 때문에 공항이 문을 닫았습니다.\n손님: 그럼 내일 비행기로 바꿔 주세요.",
+     "en": "Staff: Airline customer centre.\nGuest: Why was my flight cancelled?\nStaff: The airport closed owing to heavy snow.\nGuest: Then please change me to tomorrow's flight."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Аэропорт закрыли из-за сильного ______",
+      "answers": [
+       "снегопада"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Клиент хочет пересесть на ______ рейс",
+      "answers": [
+       "завтрашний"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ плохой погоды рейс задержали.\n2) Задержка ___ забастовкой.\n3) Я был ___ усталым, что сразу заснул.",
+    "trans": {
+     "ko": "1) 악천후 때문에 비행기가 지연됐어요. 2) 지연은 파업 때문이에요. 3) 너무 피곤해서 바로 잠들었어요.",
+     "en": "1) Owing to bad weather, the flight was delayed. 2) The delay is due to a strike. 3) I was so tired that I fell asleep at once."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ плохой погоды рейс задержали.",
+      "options": [
+       "Из-за",
+       "Благодаря",
+       "Хотя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Задержка ___ забастовкой.",
+      "options": [
+       "вызвана",
+       "вызвал",
+       "вызывать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Я был ___ усталым, что сразу заснул.",
+      "options": [
+       "так",
+       "тоже",
+       "же"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Вчера (1) сильного снегопада аэропорт закрыли. В (2) многие рейсы отменили, и тысячи пассажиров провели ночь в аэропорту. (3), сегодня авиакомпания организовала дополнительные рейсы.",
+    "trans": {
+     "ko": "어제 공항은 폭설 때문에 문을 닫았습니다. 그 결과 많은 항공편이 취소되었고 수천 명의 승객이 공항에서 밤을 보냈습니다. 따라서 항공사는 오늘 추가 편을 마련했습니다.",
+     "en": "The airport closed yesterday owing to heavy snow. As a result, many flights were cancelled and thousands of passengers spent the night there. Consequently, the airline has arranged extra flights today."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "вследствие",
+       "несмотря",
+       "вместо"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "результате",
+       "результат",
+       "результату"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "Поэтому",
+       "Хотя",
+       "Если"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "СТАТЬЯ\nВ прошлом году в городе ухудшился воздух, и число больных с проблемами дыхания выросло. Эксперты говорят, что это вызвано ростом числа автомобилей. В результате в центре ввели ограничения, и поэтому в этом году уровень загрязнения резко снизился.",
+    "trans": {
+     "ko": "기사\n지난해 도시의 대기 오염이 심해지면서 호흡기 질환 환자가 늘었다. 전문가들은 이것이 자동차 증가 때문이라고 말한다. 그 결과 시는 도심 운행 제한을 도입했고, 따라서 올해 오염 수치는 크게 낮아졌다.",
+     "en": "ARTICLE\nLast year air pollution worsened in the city and the number of patients with breathing problems rose. Experts say this is due to the increase in cars. As a result, the city introduced restrictions in the centre, and consequently pollution levels have fallen sharply this year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Чем эксперты объясняют загрязнение?",
+      "options": [
+       "Ростом числа автомобилей",
+       "Заводами",
+       "Погодой"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что ввёл город?",
+      "options": [
+       "Ограничения в центре",
+       "Новые налоги",
+       "Бесплатный транспорт"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Джиын так волновалась, что допускала ошибки на экзамене. В результате оценка была низкой. Поэтому она решила как следует отдохнуть перед следующим.",
+    "trans": {
+     "ko": "지은은 너무 긴장해서 시험에서 실수를 했어요. 그 결과 성적이 낮았어요. 따라서 다음에는 충분히 쉬고 가기로 했어요.",
+     "en": "Jieun was so nervous that she made mistakes in the exam. As a result her grade was low. Therefore she decided to rest well before the next one."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Джиын волновалась на экзамене.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Джиын получила высокую оценку.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Джиын пропустит следующий экзамен.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Почему задержали рейс?",
+    "read": "Pochemu zaderzhali reys?",
+    "ko": "왜 비행기가 지연됐어요?",
+    "en": "Why was the flight delayed?",
+    "situation": {
+     "ko": "원인을 물을 때",
+     "en": "Asking for a cause"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Из-за сильного снегопада.",
+    "read": "Iz-za silnogo snegopada.",
+    "ko": "악천후 때문에 지연됐어요.",
+    "en": "It was delayed owing to bad weather.",
+    "situation": {
+     "ko": "원인을 밝힐 때",
+     "en": "Giving a cause"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "В результате я пропустил презентацию.",
+    "read": "V rezultate ya propustil prezentatsiyu.",
+    "ko": "지연은 파업 때문이에요.",
+    "en": "The delay is due to a strike.",
+    "situation": {
+     "ko": "공식적으로 원인을 말할 때",
+     "en": "A formal cause"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Снег шёл так сильно, что дороги перекрыли.",
+    "read": "Sneg shyol tak silno, chto dorogi perekryli.",
+    "ko": "너무 피곤해서 바로 잠들었어요.",
+    "en": "I was so tired that I fell asleep at once.",
+    "situation": {
+     "ko": "정도와 결과를 말할 때",
+     "en": "Degree and result"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Следовательно, нужны дополнительные рейсы.",
+    "read": "Sledovatelno, nuzhny dopolnitelnyye reysy.",
+    "ko": "그 결과 매출이 늘었어요.",
+    "en": "As a result, sales increased.",
+    "situation": {
+     "ko": "결과를 말할 때",
+     "en": "Stating a result"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Задержка вызвана забастовкой.",
+    "read": "Zaderzhka vyzvana zabastovkoy.",
+    "ko": "따라서 우리는 계획을 바꿨어요.",
+    "en": "Consequently, we changed the plan.",
+    "situation": {
+     "ko": "격식 있는 결론",
+     "en": "A formal consequence"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Поэтому я опоздал.",
+    "read": "Poetomu ya opozdal.",
+    "ko": "스트레스는 건강 문제로 이어질 수 있어요.",
+    "en": "Stress can lead to health problems.",
+    "situation": {
+     "ko": "일반적 인과를 말할 때",
+     "en": "A general link"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Это привело к проблемам.",
+    "read": "Eto privelo k problemam.",
+    "ko": "그래서 일찍 출발하기로 했어요.",
+    "en": "That's why we decided to leave early.",
+    "situation": {
+     "ko": "결과를 마무리할 때",
+     "en": "Wrapping up"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Вследствие ~, ~.",
+    "read": "Vsledstviye ~, ~.",
+    "ko": "~ 때문에 (명사)",
+    "en": "because of / due to / owing to + noun."
+   },
+   {
+    "id": "w2",
+    "t": "~ так ~, что ~.",
+    "read": "~ tak ~, chto ~.",
+    "ko": "~ 때문에 (절)",
+    "en": "because / since / as + clause."
+   },
+   {
+    "id": "w3",
+    "t": "В результате ~.",
+    "read": "V rezultate ~.",
+    "ko": "그 결과",
+    "en": "As a result, / Consequently, / Therefore, + clause."
+   },
+   {
+    "id": "w4",
+    "t": "Поэтому / Следовательно, ~.",
+    "read": "Poetomu / Sledovatelno, ~.",
+    "ko": "너무 ~해서 …",
+    "en": "so + adj + that / such + noun + that."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "원인과 결과를 연결하는 표현을 써서 어떤 사건을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about an event, linking causes and results."
+   },
+   "must_include": [
+    {
+     "label": "из-за / вследствие",
+     "match": [
+      "вследствие",
+      "из-за"
+     ]
+    },
+    {
+     "label": "так …, что",
+     "match": [
+      "так сильно, что",
+      "так много, что",
+      "так сильно что",
+      "настолько"
+     ]
+    },
+    {
+     "label": "в результате",
+     "match": [
+      "в результате"
+     ]
+    },
+    {
+     "label": "поэтому / следовательно",
+     "match": [
+      "поэтому",
+      "следовательно"
+     ]
+    }
+   ],
+   "model": "Вследствие сильного снегопада вчера отменили много рейсов. Снег шёл так сильно, что аэропорт закрыли. В результате тысячи пассажиров провели ночь в аэропорту. Поэтому сегодня авиакомпания организовала дополнительные рейсы.",
+   "model_trans": {
+    "ko": "폭설 때문에 어제 많은 항공편이 취소되었습니다. 눈이 너무 많이 와서 공항이 문을 닫았습니다. 그 결과 수천 명의 승객이 공항에서 밤을 보냈습니다. 따라서 항공사는 오늘 추가 편을 마련했습니다.",
+    "en": "Owing to heavy snow, many flights were cancelled yesterday. It snowed so much that the airport closed. As a result, thousands of passengers spent the night at the airport. Consequently, the airline has arranged extra flights today."
+   }
+  }
+ }
+}

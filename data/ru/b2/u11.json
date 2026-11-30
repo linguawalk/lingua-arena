@@ -1,0 +1,849 @@
+{
+ "meta": {
+  "id": "ru_b2_u11",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b2",
+  "unit": 11,
+  "concept": "B2.U11",
+  "status": "live",
+  "title": {
+   "target": "Будущее: сложные формы",
+   "ko": "미래 표현 심화",
+   "en": "Advanced future forms"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "расписание",
+   "pos": "noun",
+   "read": "raspisaniye",
+   "ko": "일정",
+   "en": "schedule",
+   "ex": {
+    "t": "Расписание уже составлено.",
+    "read": "Raspisaniye uzhe sostavleno.",
+    "ko": "내일 일정이 꽉 차 있어요.",
+    "en": "Tomorrow's schedule is full."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "крайний срок",
+   "pos": "noun",
+   "read": "krayniy srok",
+   "ko": "마감",
+   "en": "deadline",
+   "ex": {
+    "t": "Крайний срок — в пятницу.",
+    "read": "Krayniy srok — v pyatnitsu.",
+    "ko": "마감은 금요일이에요.",
+    "en": "The deadline is on Friday."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "должен прибыть",
+   "pos": "phrase",
+   "read": "dolzhen pribyt",
+   "ko": "도착 예정이다",
+   "en": "be due to arrive",
+   "ex": {
+    "t": "Поезд должен прибыть в шесть.",
+    "read": "Poyezd dolzhen pribyt v shest.",
+    "ko": "기차는 6시에 도착할 예정이에요.",
+    "en": "The train is due to arrive at six."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "вот-вот",
+   "pos": "phrase",
+   "read": "vot-vot",
+   "ko": "막 ~하려던 참이다",
+   "en": "be about to",
+   "ex": {
+    "t": "Фильм вот-вот начнётся.",
+    "read": "Film vot-vot nachnyotsya.",
+    "ko": "저는 막 나가려던 참이었어요.",
+    "en": "I was just about to leave."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "к тому времени",
+   "pos": "phrase",
+   "read": "k tomu vremeni",
+   "ko": "그때쯤이면",
+   "en": "by then",
+   "ex": {
+    "t": "К тому времени я уже вернусь.",
+    "read": "K tomu vremeni ya uzhe vernus.",
+    "ko": "그때쯤이면 일이 끝나 있을 거예요.",
+    "en": "By then the work will have finished."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "перспектива",
+   "pos": "noun",
+   "read": "perspektiva",
+   "ko": "전망",
+   "en": "prospect",
+   "ex": {
+    "t": "Перспективы хорошие.",
+    "read": "Perspektivy khoroshiye.",
+    "ko": "취업 전망이 밝아요.",
+    "en": "The job prospects are bright."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "планировать",
+   "pos": "verb",
+   "read": "planirovat",
+   "ko": "계획하다",
+   "en": "plan",
+   "ex": {
+    "t": "Мы планируем переезд.",
+    "read": "My planiruyem pereyezd.",
+    "ko": "그들은 다음 달에 이사할 계획이에요.",
+    "en": "They plan to move next month."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "прогнозировать",
+   "pos": "verb",
+   "read": "prognozirovat",
+   "ko": "예측하다",
+   "en": "predict",
+   "ex": {
+    "t": "Эксперты прогнозируют рост.",
+    "read": "Eksperty prognoziruyut rost.",
+    "ko": "전문가들은 경기 회복을 예측해요.",
+    "en": "Experts predict an economic recovery."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "собираться",
+   "pos": "phrase",
+   "read": "sobiratsya",
+   "ko": "바로 ~할 것이다",
+   "en": "be on the point of",
+   "ex": {
+    "t": "Он собирается уходить.",
+    "read": "On sobirayetsya ukhodit.",
+    "ko": "그는 막 사임하려는 참이에요.",
+    "en": "He is on the point of resigning."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "в конечном счёте",
+   "pos": "phrase",
+   "read": "v konechnom schyote",
+   "ko": "장기적으로",
+   "en": "in the long run",
+   "ex": {
+    "t": "В конечном счёте этот план окупится.",
+    "read": "V konechnom schyote etot plan okupitsya.",
+    "ko": "장기적으로 그 투자는 이익이 될 거예요.",
+    "en": "In the long run the investment will pay off."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "буду + несов. вид · к тому времени + сов. будущее · должен прибыть · вот-вот · собирается",
+   "en": "will be -ing · will have + p.p. · due to · about to · on the point of"
+  },
+  "explain": {
+   "ko": "미래의 진행 중인 동작은 'буду + 불완료상 원형'으로 말합니다: Завтра в это время я буду лететь. 미래의 어느 시점까지 끝나는 일은 'к + 여격 / к тому времени' + 완료상 미래형입니다: К следующему месяцу я проработаю здесь пять лет. 예정은 'должен + 원형'(Поезд должен прибыть в шесть), 임박은 'вот-вот + 현재형'(Фильм вот-вот начнётся), 'собираться + 원형'입니다. 장기적 결과는 'в конечном счёте / в долгосрочной перспективе'로 말합니다.",
+   "en": "An action in progress at a future time is 'буду + imperfective infinitive': Завтра в это время я буду лететь. Something completed by a future time uses 'к + dative / к тому времени' + perfective future: К следующему месяцу я проработаю здесь пять лет. A schedule is 'должен + infinitive' (Поезд должен прибыть в шесть), imminence is 'вот-вот + present' (Фильм вот-вот начнётся) or 'собираться + infinitive'. Long-term results: 'в конечном счёте / в долгосрочной перспективе'."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "형태 / Форма",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "진행 / Процесс",
+     "буду + 불완료상 원형",
+     "Завтра в это время я буду лететь."
+    ],
+    [
+     "완료 / Результат к сроку",
+     "к … + 완료상 미래",
+     "К следующему месяцу я проработаю здесь пять лет."
+    ],
+    [
+     "예정 / По расписанию",
+     "должен + 원형",
+     "Поезд должен прибыть в шесть."
+    ],
+    [
+     "임박 / Вот-вот",
+     "вот-вот · собирается + 원형",
+     "Фильм вот-вот начнётся."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'буду'는 불완료상 원형과만 씁니다.",
+    "en": "'буду' goes only with an imperfective infinitive."
+   },
+   {
+    "ko": "'к тому времени'은 완료상 미래형과 호응합니다.",
+    "en": "'к тому времени' pairs with the perfective future."
+   },
+   {
+    "ko": "'должен'은 일정, 'вот-вот'은 곧 일어날 일입니다.",
+    "en": "'должен' is for schedules, 'вот-вот' for imminent events."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Завтра в это время я буду лететь.",
+    "read": "Zavtra v eto vremya ya budu letet.",
+    "ko": "내일 이 시간에 저는 비행기 안에 있을 거예요.",
+    "en": "This time tomorrow I will be flying."
+   },
+   {
+    "t": "К следующему месяцу я проработаю здесь пять лет.",
+    "read": "K sleduyushchemu mesyatsu ya prorabotayu zdes pyat let.",
+    "ko": "다음 달이면 저는 여기서 5년째 일하게 돼요.",
+    "en": "By next month I will have worked here for five years."
+   },
+   {
+    "t": "Поезд должен прибыть в шесть.",
+    "read": "Poyezd dolzhen pribyt v shest.",
+    "ko": "기차는 6시에 도착할 예정이에요.",
+    "en": "The train is due to arrive at six."
+   },
+   {
+    "t": "Фильм вот-вот начнётся.",
+    "read": "Film vot-vot nachnyotsya.",
+    "ko": "저는 막 나가려던 참이었어요.",
+    "en": "I was just about to leave."
+   },
+   {
+    "t": "В конечном счёте этот план окупится.",
+    "read": "V konechnom schyote etot plan okupitsya.",
+    "ko": "우리는 다음 주에 새 사무실로 이사할 거예요.",
+    "en": "We are moving to a new office next week."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Завтра в это время я ___ лететь.",
+    "options": [
+     "буду",
+     "был",
+     "будет"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "К следующему месяцу я ___ здесь пять лет.",
+    "options": [
+     "проработаю",
+     "работаю",
+     "проработал"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Поезд ___ прибыть в шесть.",
+    "options": [
+     "должен",
+     "должна",
+     "надо"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Фильм ___ начнётся.",
+    "options": [
+     "вот-вот",
+     "только",
+     "давно"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы будете делать завтра в это время?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 내일 이 시간에 뭘 하고 있을 것 같아요?",
+     "en": "(Question) What will you be doing this time tomorrow?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я буду лететь в Париж.",
+       "Я летал в Париж.",
+       "Это Париж."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Во сколько должен прибыть поезд?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 기차는 몇 시에 도착할 예정인가요?",
+     "en": "(Question) What time is the train due to arrive?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "В шесть.",
+       "Он был в шесть вчера.",
+       "Это поезд."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты свободен завтра днём?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, завтра в это время я буду лететь."
+      },
+      {
+       "s": "A",
+       "t": "А на следующей неделе?"
+      },
+      {
+       "s": "B",
+       "t": "К этому времени на следующей неделе я уже вернусь из командировки."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 내일 오후에 시간 있어?\nB: 아니, 이 시간에 나는 비행기를 타고 있을 거야.\nA: 그럼 다음 주는?\nB: 다음 주 이맘때면 이미 출장을 마치고 돌아와 있을 거야.",
+     "en": "A: Are you free tomorrow afternoon?\nB: No, this time tomorrow I'll be flying.\nA: What about next week?\nB: By this time next week I will have come back from the business trip."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что будет делать мужчина завтра днём?",
+      "options": [
+       "Лететь",
+       "Работать",
+       "Спать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Компания переезжает в новый офис в следующем месяце. Переезд должен начаться в пятницу днём и закончиться к воскресенью. В понедельник утром сотрудники уже будут работать в новом здании."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "회사는 다음 달에 새 사무실로 이사할 예정입니다. 이사는 금요일 오후에 시작되어 일요일까지는 끝나 있을 것입니다. 월요일 아침에 직원들은 새 건물에서 일하고 있을 것입니다.",
+     "en": "The company is moving to a new office next month. The move is due to begin on Friday afternoon and will have finished by Sunday. On Monday morning staff will be working in the new building."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "К какому дню переезд закончится?",
+      "options": [
+       "К воскресенью",
+       "К пятнице",
+       "К среде"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Справочная железной дороги."
+      },
+      {
+       "s": "B",
+       "t": "Во сколько должен прибыть парижский поезд?"
+      },
+      {
+       "s": "A",
+       "t": "Он должен прибыть в шесть. Но может опоздать минут на десять."
+      },
+      {
+       "s": "B",
+       "t": "Понятно."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 철도 안내입니다.\n손님: 파리행 기차는 몇 시에 도착할 예정인가요?\n직원: 6시에 도착할 예정입니다. 하지만 약 10분 늦을 수 있습니다.\n손님: 알겠습니다.",
+     "en": "Staff: Rail information.\nGuest: What time is the Paris train due to arrive?\nStaff: It is due at six. But it may be about ten minutes late.\nGuest: I see."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Поезд должен прибыть в ______",
+      "answers": [
+       "шесть"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Он может опоздать минут на ______",
+      "answers": [
+       "десять"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Завтра в это время я ___ лететь.\n2) К следующему месяцу я ___ здесь пять лет.\n3) Поезд ___ прибыть в шесть.",
+    "trans": {
+     "ko": "1) 내일 이 시간에 저는 비행기 안에 있을 거예요. 2) 다음 달이면 저는 여기서 5년째 일하게 돼요. 3) 기차는 6시에 도착할 예정이에요.",
+     "en": "1) This time tomorrow I will be flying. 2) By next month I will have worked here for five years. 3) The train is due to arrive at six."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Завтра в это время я ___ лететь.",
+      "options": [
+       "буду",
+       "был",
+       "будет"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "К следующему месяцу я ___ здесь пять лет.",
+      "options": [
+       "проработаю",
+       "работаю",
+       "проработал"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Поезд ___ прибыть в шесть.",
+      "options": [
+       "должен",
+       "должна",
+       "надо"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Компания переезжает в новый офис в следующем месяце. Переезд (1) начаться в пятницу днём и закончиться к воскресенью. В понедельник утром сотрудники уже (2) работать в новом (3).",
+    "trans": {
+     "ko": "회사는 다음 달에 새 사무실로 이사할 예정입니다. 이사는 금요일 오후에 시작되어 일요일까지는 끝나 있을 것입니다. 월요일 아침에 직원들은 새 건물에서 일하고 있을 것입니다.",
+     "en": "The company is moving to a new office next month. The move is due to begin on Friday afternoon and will have finished by Sunday. On Monday morning staff will be working in the new building."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "должен",
+       "должна",
+       "надо бы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "будут",
+       "были",
+       "будет"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "здании",
+       "здание",
+       "здания"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОБЪЯВЛЕНИЕ\nС понедельника библиотека перейдёт на новую систему. В пятницу вечером сервер проверят, и к субботе все данные будут перенесены. В понедельник пользователи будут входить в систему по-новому.",
+    "trans": {
+     "ko": "공지\n다음 주 월요일부터 도서관은 새로운 시스템을 사용할 예정입니다. 금요일 저녁에는 서버가 점검되고, 토요일까지는 모든 자료가 옮겨져 있을 것입니다. 이용자 여러분은 월요일에 새 로그인 방법을 사용하게 될 것입니다.",
+     "en": "NOTICE\nFrom next Monday the library will use a new system. The server will be checked on Friday evening, and by Saturday all the data will have been moved. On Monday users will be logging in in a new way."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что сделает библиотека с понедельника?",
+      "options": [
+       "Перейдёт на новую систему",
+       "Закроется",
+       "Сменит адрес"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "К какому дню данные будут перенесены?",
+      "options": [
+       "К субботе",
+       "К пятнице",
+       "К воскресенью"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Джимин оканчивает университет в следующем месяце. К этому времени она уже закончит четыре года учёбы. После выпуска она планирует работать в Париже.",
+    "trans": {
+     "ko": "지민은 다음 달에 대학을 졸업해요. 그때쯤이면 그녀는 4년 동안 공부를 마쳤을 거예요. 졸업 후에는 파리에서 일할 계획이에요.",
+     "en": "Jimin graduates next month. By then she will have finished four years of study. After graduation she plans to work in Paris."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Джимин оканчивает университет в следующем месяце.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Джимин уже нашла работу в Сеуле.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Джимин училась шесть лет.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что вы будете делать завтра в это время?",
+    "read": "Chto vy budete delat zavtra v eto vremya?",
+    "ko": "내일 이 시간에 뭘 하고 있을 것 같아요?",
+    "en": "What will you be doing this time tomorrow?",
+    "situation": {
+     "ko": "미래 진행을 물을 때",
+     "en": "Asking about a future activity"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Я буду лететь в Париж.",
+    "read": "Ya budu letet v Parizh.",
+    "ko": "내일 이 시간에 저는 비행기 안에 있을 거예요.",
+    "en": "This time tomorrow I will be flying.",
+    "situation": {
+     "ko": "미래의 한 시점의 진행",
+     "en": "An action in progress at a future time"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Во сколько должен прибыть поезд?",
+    "read": "Vo skolko dolzhen pribyt poyezd?",
+    "ko": "다음 달이면 저는 여기서 5년째 일하게 돼요.",
+    "en": "By next month I will have worked here for five years.",
+    "situation": {
+     "ko": "미래 시점까지의 완료",
+     "en": "Completion by a future time"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "К этому времени я уже вернусь.",
+    "read": "K etomu vremeni ya uzhe vernus.",
+    "ko": "기차는 6시에 도착할 예정이에요.",
+    "en": "The train is due to arrive at six.",
+    "situation": {
+     "ko": "공식 일정을 말할 때",
+     "en": "Talking about a timetable"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "К следующему месяцу я проработаю здесь пять лет.",
+    "read": "K sleduyushchemu mesyatsu ya prorabotayu zdes pyat let.",
+    "ko": "저는 막 나가려던 참이었어요.",
+    "en": "I was just about to leave.",
+    "situation": {
+     "ko": "임박한 행동을 말할 때",
+     "en": "An action about to happen"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Фильм вот-вот начнётся.",
+    "read": "Film vot-vot nachnyotsya.",
+    "ko": "우리는 다음 주에 새 사무실로 이사할 거예요.",
+    "en": "We are moving to a new office next week.",
+    "situation": {
+     "ko": "확정된 계획",
+     "en": "A fixed arrangement"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "В конечном счёте этот план окупится.",
+    "read": "V konechnom schyote etot plan okupitsya.",
+    "ko": "장기적으로 그 투자는 이익이 될 거예요.",
+    "en": "In the long run the investment will pay off.",
+    "situation": {
+     "ko": "예측을 말할 때",
+     "en": "Making a prediction"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Совещание должно начаться в три.",
+    "read": "Soveshchaniye dolzhno nachatsya v tri.",
+    "ko": "그때 다시 연락드릴게요.",
+    "en": "I'll get back to you by then.",
+    "situation": {
+     "ko": "대화를 마무리할 때",
+     "en": "Ending a call"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Завтра в это время я буду ~.",
+    "read": "Zavtra v eto vremya ya budu ~.",
+    "ko": "~하고 있을 것이다.",
+    "en": "will be + -ing."
+   },
+   {
+    "id": "w2",
+    "t": "К следующему месяцу я уже ~.",
+    "read": "K sleduyushchemu mesyatsu ya uzhe ~.",
+    "ko": "~해 있을 것이다.",
+    "en": "will have + p.p."
+   },
+   {
+    "id": "w3",
+    "t": "Совещание должно ~.",
+    "read": "Soveshchaniye dolzhno ~.",
+    "ko": "~할 예정이다.",
+    "en": "be due to / be to + verb."
+   },
+   {
+    "id": "w4",
+    "t": "В конечном счёте ~.",
+    "read": "V konechnom schyote ~.",
+    "ko": "막 ~하려 하다.",
+    "en": "be about to + verb."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "미래의 계획과 예측을 4문장으로 써 보세요. will be -ing와 will have + p.p.를 하나씩 쓰세요.",
+    "en": "Write 4 sentences about future plans and predictions. Use will be -ing and will have + past participle once each."
+   },
+   "must_include": [
+    {
+     "label": "буду + инф.",
+     "match": [
+      "буду лететь",
+      "буду работать",
+      "буду ехать",
+      "буду спать",
+      "буду"
+     ]
+    },
+    {
+     "label": "к … + сов. будущее",
+     "match": [
+      "к следующему",
+      "к концу",
+      "к тому времени",
+      "к этому времени"
+     ]
+    },
+    {
+     "label": "должен",
+     "match": [
+      "должно",
+      "должен",
+      "должна"
+     ]
+    },
+    {
+     "label": "в конечном счёте",
+     "match": [
+      "в конечном счёте",
+      "в долгосрочной"
+     ]
+    }
+   ],
+   "model": "Завтра в это время я буду лететь в Париж. К следующему месяцу этот проект уже закончится. Совещание должно начаться в три. В конечном счёте этот план окупится для компании.",
+   "model_trans": {
+    "ko": "내일 이 시간에 저는 파리행 비행기를 타고 있을 거예요. 다음 달이면 이 프로젝트는 끝나 있을 거예요. 회의는 3시에 시작할 예정이에요. 장기적으로는 이 계획이 회사에 이익이 될 거예요.",
+    "en": "This time tomorrow I will be flying to Paris. By next month this project will have finished. The meeting is due to start at three. In the long run this plan will pay off for the company."
+   }
+  }
+ }
+}

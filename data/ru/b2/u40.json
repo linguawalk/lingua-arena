@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "ru_b2_u40",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b2",
+  "unit": 40,
+  "concept": "B2.U40",
+  "status": "live",
+  "title": {
+   "target": "Здоровье и самочувствие",
+   "ko": "건강과 웰빙",
+   "en": "Health and wellbeing"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "сбалансированное питание",
+   "pos": "noun",
+   "read": "sbalansirovannoye pitaniye",
+   "ko": "균형 잡힌 식단",
+   "en": "balanced diet",
+   "ex": {
+    "t": "Нужно сбалансированное питание.",
+    "read": "Nuzhno sbalansirovannoye pitaniye.",
+    "ko": "균형 잡힌 식단이 중요해요.",
+    "en": "A balanced diet is important."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "стресс",
+   "pos": "noun",
+   "read": "stress",
+   "ko": "스트레스",
+   "en": "stress",
+   "ex": {
+    "t": "Стресс вредит здоровью.",
+    "read": "Stress vredit zdorovyu.",
+    "ko": "스트레스는 건강에 해로워요.",
+    "en": "Stress is harmful to health."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "сон",
+   "pos": "noun",
+   "read": "son",
+   "ko": "수면",
+   "en": "sleep",
+   "ex": {
+    "t": "Достаточный сон важен.",
+    "read": "Dostatochnyy son vazhen.",
+    "ko": "충분한 수면이 필요해요.",
+    "en": "You need enough sleep."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "упражнения",
+   "pos": "verb",
+   "read": "uprazhneniya",
+   "ko": "운동하다",
+   "en": "exercise",
+   "ex": {
+    "t": "Регулярные упражнения полезны.",
+    "read": "Regulyarnyye uprazhneniya polezny.",
+    "ko": "저는 주 3회 운동해요.",
+    "en": "I exercise three times a week."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "образ жизни",
+   "pos": "noun",
+   "read": "obraz zhizni",
+   "ko": "생활 습관",
+   "en": "lifestyle",
+   "ex": {
+    "t": "Здоровый образ жизни.",
+    "read": "Zdorovyy obraz zhizni.",
+    "ko": "생활 습관을 바꿔야 해요.",
+    "en": "You should change your lifestyle."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "восстановиться",
+   "pos": "verb",
+   "read": "vosstanovitsya",
+   "ko": "회복하다",
+   "en": "recover",
+   "ex": {
+    "t": "Он быстро восстановился после операции.",
+    "read": "On bystro vosstanovilsya posle operatsii.",
+    "ko": "그는 수술에서 회복했어요.",
+    "en": "He recovered from the operation."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "предотвращать",
+   "pos": "verb",
+   "read": "predotvrashchat",
+   "ko": "예방하다",
+   "en": "prevent",
+   "ex": {
+    "t": "Спорт помогает предотвращать болезни.",
+    "read": "Sport pomogayet predotvrashchat bolezni.",
+    "ko": "운동은 병을 예방해요.",
+    "en": "Exercise prevents illness."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "психическое здоровье",
+   "pos": "noun",
+   "read": "psikhicheskoye zdorovye",
+   "ko": "정신 건강",
+   "en": "mental health",
+   "ex": {
+    "t": "Психическое здоровье так же важно.",
+    "read": "Psikhicheskoye zdorovye tak zhe vazhno.",
+    "ko": "정신 건강도 중요해요.",
+    "en": "Mental health is important too."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "расслабиться",
+   "pos": "verb",
+   "read": "rasslabitsya",
+   "ko": "긴장을 풀다",
+   "en": "relax",
+   "ex": {
+    "t": "Нужно уметь расслабиться.",
+    "read": "Nuzhno umet rasslabitsya.",
+    "ko": "산책하면서 긴장을 풀어요.",
+    "en": "I relax by taking a walk."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "профилактический осмотр",
+   "pos": "noun",
+   "read": "profilakticheskiy osmotr",
+   "ko": "건강 검진",
+   "en": "check-up",
+   "ex": {
+    "t": "Раз в год стоит пройти осмотр.",
+    "read": "Raz v god stoit proyti osmotr.",
+    "ko": "일 년에 한 번 건강 검진을 받아요.",
+    "en": "I have a check-up once a year."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "образ жизни · советы · «уже … занимаюсь» · стоит, следует, лучше бы",
+   "en": "lifestyle · advice · present perfect continuous · should and ought to"
+  },
+  "explain": {
+   "ko": "건강 글은 생활 습관, 조언, 예방을 다룹니다. 지금까지 계속된 행동은 현재형과 'уже + 기간'으로 씁니다: Я уже шесть месяцев регулярно занимаюсь спортом. 조언은 'стоит, следует, нужно, лучше бы + 원형'으로 합니다: Вам следует высыпаться. Вам лучше бы проходить осмотр раз в год. 예방은 'предотвращать + 대격': Прогулки помогают предотвращать болезни сердца. 회복은 'восстановиться после + 생격'입니다.",
+   "en": "Texts on health cover lifestyle, advice and prevention. For actions continuing up to now use the present with 'уже + period': Я уже шесть месяцев регулярно занимаюсь спортом. Advice with 'стоит, следует, нужно, лучше бы + infinitive': Вам следует высыпаться. Вам лучше бы проходить осмотр раз в год. Prevention: 'предотвращать + accusative': Прогулки помогают предотвращать болезни сердца. Recovery: 'восстановиться после + genitive'."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "표현 / Выражения",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "지속 / Продолжается",
+     "уже + 기간 + 현재형",
+     "Я уже полгода занимаюсь спортом."
+    ],
+    [
+     "조언 / Совет",
+     "стоит · следует · лучше бы + 원형",
+     "Вам следует высыпаться."
+    ],
+    [
+     "예방 / Профилактика",
+     "предотвращать + 대격",
+     "Прогулки предотвращают болезни сердца."
+    ],
+    [
+     "회복 / Восстановление",
+     "восстановиться после + 생격",
+     "Он восстановился после операции."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'уже + 기간'은 지금까지 이어지는 행동을 나타냅니다.",
+    "en": "'уже + period' marks an action continuing to now."
+   },
+   {
+    "ko": "'следует'는 'стоит'보다 약간 격식적입니다.",
+    "en": "'следует' is slightly more formal than 'стоит'."
+   },
+   {
+    "ko": "'лучше бы'는 부드러운 충고입니다.",
+    "en": "'лучше бы' is a softer piece of advice."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Я уже шесть месяцев регулярно занимаюсь спортом.",
+    "read": "Ya uzhe shest mesyatsev regulyarno zanimayus sportom.",
+    "ko": "균형 잡힌 식단이 중요해요.",
+    "en": "A balanced diet is important."
+   },
+   {
+    "t": "Для здоровья важны сбалансированное питание и достаточный сон.",
+    "read": "Dlya zdorovya vazhny sbalansirovannoye pitaniye i dostatochnyy son.",
+    "ko": "저는 최근 몇 달 동안 규칙적으로 운동하고 있어요.",
+    "en": "I have been exercising regularly for the last few months."
+   },
+   {
+    "t": "Когда вы в стрессе, стоит расслабиться и погулять.",
+    "read": "Kogda vy v stresse, stoit rasslabitsya i pogulyat.",
+    "ko": "충분히 자야 해요.",
+    "en": "You should get enough sleep."
+   },
+   {
+    "t": "Вам лучше бы проходить осмотр раз в год.",
+    "read": "Vam luchshe by prokhodit osmotr raz v god.",
+    "ko": "운동은 병을 예방해요.",
+    "en": "Exercise prevents illness."
+   },
+   {
+    "t": "Регулярные прогулки помогают предотвращать болезни сердца.",
+    "read": "Regulyarnyye progulki pomogayut predotvrashchat bolezni serdtsa.",
+    "ko": "일 년에 한 번 건강 검진을 받아야 해요.",
+    "en": "You ought to have a check-up once a year."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Я ___ полгода занимаюсь спортом.",
+    "options": [
+     "уже",
+     "ещё",
+     "пока"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Вам ___ высыпаться.",
+    "options": [
+     "следует",
+     "следует бы",
+     "следуя"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Спорт помогает ___ болезни.",
+    "options": [
+     "предотвращать",
+     "предотвращение",
+     "предотвратив"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Он быстро ___ после операции.",
+    "options": [
+     "восстановился",
+     "восстановить",
+     "восстановление"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы делаете для здоровья?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 건강을 위해 뭘 하세요?",
+     "en": "(Question) What do you do for your health?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я уже полгода занимаюсь спортом.",
+       "Я занимаюсь вчера.",
+       "Это здоровье."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как вы справляетесь со стрессом?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 스트레스는 어떻게 푸세요?",
+     "en": "(Question) How do you deal with stress?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Я расслабляюсь на прогулке.",
+       "Я расслабляюсь вчера.",
+       "Это стресс."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как твоё здоровье в последнее время?"
+      },
+      {
+       "s": "B",
+       "t": "Я уже шесть месяцев регулярно занимаюсь спортом и чувствую себя намного лучше."
+      },
+      {
+       "s": "A",
+       "t": "А питание?"
+      },
+      {
+       "s": "B",
+       "t": "Я ем сбалансированно и стараюсь высыпаться."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 요즘 건강은 어때?\nB: 지난 6개월 동안 규칙적으로 운동해 왔더니 훨씬 좋아졌어.\nA: 식단은?\nB: 균형 잡힌 식단을 지키고 충분히 자려고 해.",
+     "en": "A: How is your health these days?\nB: I've been exercising regularly for six months and I feel much better.\nA: What about your diet?\nB: I eat a balanced diet and try to get enough sleep."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Как давно говорящий занимается спортом?",
+      "options": [
+       "Шесть месяцев",
+       "Шесть дней",
+       "Шесть лет"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Чтобы оставаться здоровым, нужно сбалансированное питание и регулярные упражнения. Также следует высыпаться и снимать стресс. Психическое здоровье так же важно, как и физическое. Раз в год стоит проходить профилактический осмотр."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "건강을 지키려면 균형 잡힌 식단과 규칙적인 운동이 필요합니다. 또한 충분히 자고 스트레스를 풀어야 합니다. 정신 건강도 몸 건강만큼 중요합니다. 일 년에 한 번은 건강 검진을 받는 것이 좋습니다.",
+     "en": "To stay healthy you need a balanced diet and regular exercise. You should also get enough sleep and relieve stress. Mental health is as important as physical health. It is a good idea to have a check-up once a year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Как часто стоит проходить осмотр?",
+      "options": [
+       "Раз в год",
+       "Раз в месяц",
+       "Раз в пять лет"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Советы по здоровью."
+      },
+      {
+       "s": "B",
+       "t": "В последнее время я очень переживаю."
+      },
+      {
+       "s": "A",
+       "t": "Попробуйте гулять по тридцать минут каждый день."
+      },
+      {
+       "s": "B",
+       "t": "Попробую."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사: 건강 상담입니다.\n손님: 요즘 스트레스를 많이 받아요.\n의사: 하루에 30분 정도 산책해 보세요.\n손님: 해 보겠습니다.",
+     "en": "Doctor: Health advice.\nGuest: I've been very stressed lately.\nDoctor: Try taking a walk for thirty minutes a day.\nGuest: I'll try."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Посетитель говорит: «В последнее время я очень ______»",
+      "answers": [
+       "переживаю"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Врач советует ______ каждый день",
+      "answers": [
+       "гулять"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Я ___ полгода занимаюсь спортом.\n2) Вам ___ высыпаться.\n3) Спорт помогает ___ болезни.",
+    "trans": {
+     "ko": "1) 균형 잡힌 식단이 중요해요. 2) 저는 최근 몇 달 동안 규칙적으로 운동하고 있어요. 3) 충분히 자야 해요.",
+     "en": "1) A balanced diet is important. 2) I have been exercising regularly for the last few months. 3) You should get enough sleep."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Я ___ полгода занимаюсь спортом.",
+      "options": [
+       "уже",
+       "ещё",
+       "пока"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Вам ___ высыпаться.",
+      "options": [
+       "следует",
+       "следуя",
+       "следовать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Спорт помогает ___ болезни.",
+      "options": [
+       "предотвращать",
+       "предотвращение",
+       "предотвратив"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Чтобы оставаться здоровым, нужно сбалансированное питание и регулярные упражнения. Также следует высыпаться и (1) стресс. Психическое здоровье так же (2), как и физическое. Раз в год стоит проходить профилактический (3).",
+    "trans": {
+     "ko": "건강을 지키려면 균형 잡힌 식단과 규칙적인 운동이 필요합니다. 또한 충분히 자고 스트레스를 풀어야 합니다. 정신 건강도 몸 건강만큼 중요합니다. 일 년에 한 번은 건강 검진을 받는 것이 좋습니다.",
+     "en": "To stay healthy you need a balanced diet and regular exercise. You should also get enough sleep and relieve stress. Mental health is as important as physical health. It is a good idea to have a check-up once a year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "снимать",
+       "снятие",
+       "снимая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "важно",
+       "важный",
+       "важность"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "осмотр",
+       "осмотра",
+       "осмотру"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "СТАТЬЯ О ЗДОРОВЬЕ\nЭксперты говорят, что ходьба по тридцать минут в день помогает предотвращать болезни сердца. Достаточный сон также повышает иммунитет и снижает стресс. Общение с друзьями тоже полезно для психического здоровья.",
+    "trans": {
+     "ko": "건강 기사\n전문가들은 하루 30분의 걷기가 심장병을 예방한다고 말한다. 또한 충분한 수면은 면역력을 높이고 스트레스를 줄여 준다. 정신 건강을 위해서는 친구와 시간을 보내는 것도 도움이 된다.",
+     "en": "HEALTH ARTICLE\nExperts say thirty minutes of walking a day helps prevent heart disease. Enough sleep also boosts immunity and reduces stress. Spending time with friends also helps mental health."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "От чего помогает ходьба по 30 минут в день?",
+      "options": [
+       "От болезней сердца",
+       "От простуды",
+       "От бессонницы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что повышает иммунитет?",
+      "options": [
+       "Достаточный сон",
+       "Диета",
+       "Кофе"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Чжуно последние три месяца бегает каждое утро. Сначала было тяжело, но теперь ему нравится. Благодаря этому результаты его осмотра улучшились.",
+    "trans": {
+     "ko": "준호는 지난 3개월 동안 매일 아침 달리기를 하고 있어요. 처음에는 힘들었지만 지금은 즐겁게 해요. 덕분에 건강 검진 결과도 좋아졌어요.",
+     "en": "Junho has been running every morning for the last three months. It was hard at first but now he enjoys it. Thanks to this his check-up results have improved."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Чжуно бегает уже три месяца.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Чжуно перестал бегать.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Результаты ухудшились.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Что вы делаете для здоровья?",
+    "read": "Chto vy delayete dlya zdorovya?",
+    "ko": "건강을 위해 뭘 하세요?",
+    "en": "What do you do for your health?",
+    "situation": {
+     "ko": "생활 습관을 물을 때",
+     "en": "Asking about habits"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Я уже полгода занимаюсь спортом.",
+    "read": "Ya uzhe polgoda zanimayus sportom.",
+    "ko": "저는 최근 몇 달 동안 규칙적으로 운동하고 있어요.",
+    "en": "I have been exercising regularly for the last few months.",
+    "situation": {
+     "ko": "지속되는 행동을 말할 때",
+     "en": "Describing an ongoing habit"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Я ем сбалансированно.",
+    "read": "Ya yem sbalansirovanno.",
+    "ko": "충분히 자야 해요.",
+    "en": "You should get enough sleep.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Я стараюсь высыпаться.",
+    "read": "Ya starayus vysypatsya.",
+    "ko": "스트레스는 건강에 해로워요.",
+    "en": "Stress is harmful to health.",
+    "situation": {
+     "ko": "일반적 사실을 말할 때",
+     "en": "Stating a general fact"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Вам следует расслабиться.",
+    "read": "Vam sleduyet rasslabitsya.",
+    "ko": "산책하면서 긴장을 풀어요.",
+    "en": "I relax by taking a walk.",
+    "situation": {
+     "ko": "방법을 말할 때",
+     "en": "Describing a method"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Лучше бы проходить осмотр раз в год.",
+    "read": "Luchshe by prokhodit osmotr raz v god.",
+    "ko": "정신 건강도 중요해요.",
+    "en": "Mental health is important too.",
+    "situation": {
+     "ko": "의견을 말할 때",
+     "en": "Giving an opinion"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Прогулки помогают предотвращать болезни.",
+    "read": "Progulki pomogayut predotvrashchat bolezni.",
+    "ko": "일 년에 한 번 건강 검진을 받아야 해요.",
+    "en": "You ought to have a check-up once a year.",
+    "situation": {
+     "ko": "권고할 때",
+     "en": "Recommending"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Психическое здоровье очень важно.",
+    "read": "Psikhicheskoye zdorovye ochen vazhno.",
+    "ko": "건강을 잃기 전에 돌보세요.",
+    "en": "Look after your health before you lose it.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Я уже ~ регулярно занимаюсь ~.",
+    "read": "Ya uzhe ~ regulyarno zanimayus ~.",
+    "ko": "~하고 있다 (최근까지)",
+    "en": "have been + -ing + for / since …"
+   },
+   {
+    "id": "w2",
+    "t": "Для здоровья важны ~ и ~.",
+    "read": "Dlya zdorovya vazhny ~ i ~.",
+    "ko": "~해야 한다",
+    "en": "should / ought to + verb."
+   },
+   {
+    "id": "w3",
+    "t": "Когда вы в стрессе, стоит ~.",
+    "read": "Kogda vy v stresse, stoit ~.",
+    "ko": "~하지 않는 편이 낫다",
+    "en": "had better not + verb."
+   },
+   {
+    "id": "w4",
+    "t": "Вам ~ проходить осмотр раз в год.",
+    "read": "Vam ~ prokhodit osmotr raz v god.",
+    "ko": "~을 예방하다",
+    "en": "prevent + noun / -ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "건강한 생활을 위한 습관과 조언을 4문장으로 써 보세요. 현재완료진행형을 하나 쓰세요.",
+    "en": "Write 4 sentences about healthy habits and advice, using one present perfect continuous."
+   },
+   "must_include": [
+    {
+     "label": "уже … занимаюсь",
+     "match": [
+      "уже шесть месяцев",
+      "уже полгода",
+      "последние шесть месяцев"
+     ]
+    },
+    {
+     "label": "сбалансированное питание",
+     "match": [
+      "сбалансированное питание"
+     ]
+    },
+    {
+     "label": "стоит / следует",
+     "match": [
+      "стоит",
+      "следует",
+      "нужно"
+     ]
+    },
+    {
+     "label": "лучше бы",
+     "match": [
+      "лучше бы",
+      "желательно",
+      "рекомендуется"
+     ]
+    }
+   ],
+   "model": "Я уже шесть месяцев регулярно занимаюсь спортом. Для здоровья важны также сбалансированное питание и достаточный сон. Когда вы в стрессе, стоит расслабиться и погулять. Вам лучше бы проходить осмотр раз в год.",
+   "model_trans": {
+    "ko": "저는 지난 6개월 동안 규칙적으로 운동하고 있어요. 균형 잡힌 식단과 충분한 수면도 건강에 중요합니다. 스트레스를 받을 때는 산책하며 긴장을 풀어야 합니다. 일 년에 한 번은 건강 검진을 받는 것이 좋습니다.",
+    "en": "I have been exercising regularly for the last six months. A balanced diet and enough sleep are also important for health. When you are stressed you should relax by taking a walk. You ought to have a check-up once a year."
+   }
+  }
+ }
+}

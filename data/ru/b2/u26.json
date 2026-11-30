@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_b2_u26",
+  "lang": "ru",
+  "family": "europe",
+  "level": "b2",
+  "unit": 26,
+  "concept": "B2.U26",
+  "status": "live",
+  "title": {
+   "target": "Резюме и перефразирование",
+   "ko": "요약과 바꿔 쓰기",
+   "en": "Summarising and paraphrasing"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "резюмировать",
+   "pos": "verb",
+   "read": "rezyumirovat",
+   "ko": "요약하다",
+   "en": "summarise",
+   "ex": {
+    "t": "Резюмируйте статью в трёх предложениях.",
+    "read": "Rezyumiruyte statyu v tryokh predlozheniyakh.",
+    "ko": "기사를 세 문장으로 요약하세요.",
+    "en": "Summarise the article in three sentences."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "перефразировать",
+   "pos": "verb",
+   "read": "perefrazirovat",
+   "ko": "바꿔 쓰다",
+   "en": "paraphrase",
+   "ex": {
+    "t": "Перефразируйте предложение своими словами.",
+    "read": "Perefraziruyte predlozheniye svoimi slovami.",
+    "ko": "문장을 자신의 말로 바꿔 쓰세요.",
+    "en": "Paraphrase the sentence in your own words."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "главная мысль",
+   "pos": "noun",
+   "read": "glavnaya mysl",
+   "ko": "핵심",
+   "en": "main idea",
+   "ex": {
+    "t": "Найдите главную мысль абзаца.",
+    "read": "Naydite glavnuyu mysl abzatsa.",
+    "ko": "각 단락의 핵심을 찾으세요.",
+    "en": "Find the main idea of each paragraph."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "деталь",
+   "pos": "noun",
+   "read": "detal",
+   "ko": "세부 사항",
+   "en": "detail",
+   "ex": {
+    "t": "Лишние детали опустите.",
+    "read": "Lishniye detali opustite.",
+    "ko": "불필요한 세부 사항은 빼세요.",
+    "en": "Leave out unnecessary details."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "синоним",
+   "pos": "noun",
+   "read": "sinonim",
+   "ko": "동의어",
+   "en": "synonym",
+   "ex": {
+    "t": "Подберите синоним.",
+    "read": "Podberite sinonim.",
+    "ko": "동의어를 사용하면 문장을 바꿀 수 있어요.",
+    "en": "Using synonyms lets you change the sentence."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "утверждать",
+   "pos": "verb",
+   "read": "utverzhdat",
+   "ko": "~라고 말하다",
+   "en": "state",
+   "ex": {
+    "t": "Автор утверждает, что проблема в стоимости.",
+    "read": "Avtor utverzhdayet, chto problema v stoimosti.",
+    "ko": "저자는 비용이 문제라고 말해요.",
+    "en": "The author states that cost is the problem."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "подчёркивать",
+   "pos": "verb",
+   "read": "podchyorkivat",
+   "ko": "강조하다",
+   "en": "stress",
+   "ex": {
+    "t": "Автор подчёркивает важность времени.",
+    "read": "Avtor podchyorkivayet vazhnost vremeni.",
+    "ko": "그는 안전을 강조해요.",
+    "en": "He stresses safety."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "суть",
+   "pos": "noun",
+   "read": "sut",
+   "ko": "요점",
+   "en": "gist",
+   "ex": {
+    "t": "В чём суть текста?",
+    "read": "V chyom sut teksta?",
+    "ko": "먼저 요점을 파악하세요.",
+    "en": "First get the gist."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "плагиат",
+   "pos": "noun",
+   "read": "plagiat",
+   "ko": "표절",
+   "en": "plagiarism",
+   "ex": {
+    "t": "Чтобы избежать плагиата, указывайте источник.",
+    "read": "Chtoby izbezhat plagiata, ukazyvayte istochnik.",
+    "ko": "표절은 엄격히 금지돼요.",
+    "en": "Plagiarism is strictly forbidden."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "кратко",
+   "pos": "adv",
+   "read": "kratko",
+   "ko": "간결하게",
+   "en": "concisely",
+   "ex": {
+    "t": "Пишите кратко.",
+    "read": "Pishite kratko.",
+    "ko": "간결하게 쓰세요.",
+    "en": "Write concisely."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "выделить главное · синонимы · изменить структуру · указать источник",
+   "en": "selecting main ideas · synonyms · changing structure · attributing sources"
+  },
+  "explain": {
+   "ko": "요약(резюме)은 글을 핵심으로 줄이고, 바꿔 쓰기(перефразирование)는 같은 뜻을 다른 말로 다시 씁니다. 요약은 문단마다 핵심 문장을 찾고 예와 세부 내용을 빼며 자기 의견을 넣지 않습니다. 바꿔 쓰기는 동의어(считать → полагать), 구조 변경(능동 ↔ 피동), 품사 변경을 씁니다. 소개 표현: 'Автор утверждает, что …', 'Согласно тексту, …', 'Другими словами, …', 'Подводя итог, …'. 끝에는 출처를 밝혀 표절을 피합니다.",
+   "en": "Summarising shortens a text to its main ideas; paraphrasing restates the same meaning in different words. To summarise, find the key sentence of each paragraph, leave out examples and details, and add no opinion. To paraphrase, use synonyms (считать → полагать), change the structure (active ↔ passive) and change word class. Reporting phrases: 'Автор утверждает, что …', 'Согласно тексту, …', 'Другими словами, …', 'Подводя итог, …'. Acknowledge the source to avoid plagiarism."
+  },
+  "table": {
+   "head": [
+    "용도 / Назначение",
+    "표현 / Выражения",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "출처 소개 / Автор",
+     "автор утверждает, что · согласно тексту",
+     "Автор утверждает, что проблема в стоимости."
+    ],
+    [
+     "바꿔 말하기 / Иначе",
+     "другими словами · иначе говоря",
+     "Другими словами, главная проблема — стоимость."
+    ],
+    [
+     "요약 / Итог",
+     "подводя итог · в итоге",
+     "В итоге: упражнения полезны для сна."
+    ],
+    [
+     "출처 / Источник",
+     "по данным · источник: …",
+     "Источник: исследование университета."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "요약에는 자기 의견을 넣지 않습니다.",
+    "en": "Add no opinion of your own in a summary."
+   },
+   {
+    "ko": "바꿔 쓸 때는 동의어와 구조를 함께 바꿉니다.",
+    "en": "When paraphrasing, change both vocabulary and structure."
+   },
+   {
+    "ko": "원문을 그대로 베끼지 말고 출처를 밝힙니다.",
+    "en": "Do not copy the original; acknowledge the source."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Автор утверждает, что главная проблема — стоимость.",
+    "read": "Avtor utverzhdayet, chto glavnaya problema — stoimost.",
+    "ko": "기사를 세 문장으로 요약하세요.",
+    "en": "Summarise the article in three sentences."
+   },
+   {
+    "t": "Согласно тексту, стоимость является основной проблемой.",
+    "read": "Soglasno tekstu, stoimost yavlyayetsya osnovnoy problemoy.",
+    "ko": "저자는 비용이 문제라고 말해요.",
+    "en": "The author states that cost is the problem."
+   },
+   {
+    "t": "Другими словами, всё упирается в деньги.",
+    "read": "Drugimi slovami, vsyo upirayetsya v dengi.",
+    "ko": "불필요한 세부 사항은 빼세요.",
+    "en": "Leave out unnecessary details."
+   },
+   {
+    "t": "Многие считают, что упражнения улучшают сон; иначе говоря, спорт помогает спать лучше.",
+    "read": "Mnogiye schitayut, chto uprazhneniya uluchshayut son; inache govorya, sport pomogayet spat luchshe.",
+    "ko": "동의어를 사용하면 문장을 바꿀 수 있어요.",
+    "en": "Using synonyms lets you change the sentence."
+   },
+   {
+    "t": "Подводя итог, упражнения полезны для сна.",
+    "read": "Podvodya itog, uprazhneniya polezny dlya sna.",
+    "ko": "표절은 엄격히 금지돼요.",
+    "en": "Plagiarism is strictly forbidden."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Автор ___, что стоимость — проблема.",
+    "options": [
+     "утверждает",
+     "утверждение",
+     "утверждая"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ тексту, стоимость — проблема.",
+    "options": [
+     "Согласно",
+     "Несмотря",
+     "Благодаря"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Другими ___, стоимость — проблема.",
+    "options": [
+     "словами",
+     "слова",
+     "словам"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Упражнения полезны. ___ итог, спорт улучшает сон.",
+    "options": [
+     "Подводя",
+     "Подводит",
+     "Подвёл"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В чём суть этого текста?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 글의 요점이 뭐예요?",
+     "en": "(Question) What is the gist of this text?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Главная проблема — стоимость.",
+       "Суть вчера.",
+       "Это текст."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как перефразировать предложение?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 문장을 어떻게 바꿔 쓸 수 있어요?",
+     "en": "(Question) How can I paraphrase a sentence?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Подобрать синонимы и изменить структуру.",
+       "Скопировать текст.",
+       "Ничего."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Мне надо резюмировать эту статью."
+      },
+      {
+       "s": "B",
+       "t": "Сначала найди главную мысль каждого абзаца. Лишние детали опусти."
+      },
+      {
+       "s": "A",
+       "t": "А как изменить предложения?"
+      },
+      {
+       "s": "B",
+       "t": "Подбери синонимы и измени структуру. В конце укажи источник."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 기사를 요약해야 해.\nB: 먼저 각 단락의 핵심을 찾아. 불필요한 세부 사항은 빼.\nA: 문장은 어떻게 바꿔?\nB: 동의어를 쓰고 문장 구조도 바꿔. 마지막에 출처를 밝혀.",
+     "en": "A: I have to summarise this article.\nB: First find the main idea of each paragraph. Leave out unnecessary details.\nA: How do I change the sentences?\nB: Use synonyms and change the structure. Acknowledge the source at the end."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что нужно опустить?",
+      "options": [
+       "Лишние детали",
+       "Главную мысль",
+       "Источник"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Резюме лучше делать примерно в треть длины оригинала. Пишите кратко только главное и не добавляйте своё мнение. При перефразировании не копируйте слова оригинала, используйте синонимы и другую структуру. В конце укажите источник."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "요약은 원문의 약 3분의 1 길이가 좋습니다. 핵심만 간결하게 쓰고 자신의 의견은 넣지 않습니다. 바꿔 쓸 때는 원문의 단어를 그대로 쓰지 않고 동의어와 다른 구조를 사용합니다. 마지막으로 출처를 밝힙니다.",
+     "en": "A summary is best about a third of the original's length. Write only the main points concisely and add no opinion of your own. When paraphrasing, don't copy the original words; use synonyms and a different structure. Finally, acknowledge the source."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой длины должно быть резюме?",
+      "options": [
+       "Примерно треть оригинала",
+       "Вдвое длиннее",
+       "Одно слово"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Урок письма."
+      },
+      {
+       "s": "B",
+       "t": "Мне нужно резюмировать статью. С чего начать?"
+      },
+      {
+       "s": "A",
+       "t": "Сначала найдите ключевые предложения."
+      },
+      {
+       "s": "B",
+       "t": "Как избежать плагиата?"
+      },
+      {
+       "s": "A",
+       "t": "Пишите своими словами и укажите источник."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "선생님: 작문 수업입니다.\n학생: 기사를 요약해야 하는데 어디서 시작해야 하나요?\n선생님: 먼저 핵심 문장을 찾으세요.\n학생: 표절하지 않으려면요?\n선생님: 자신의 말로 쓰고 출처를 밝히세요.",
+     "en": "Teacher: Writing class.\nStudent: I have to summarise an article. Where do I start?\nTeacher: First find the key sentences.\nStudent: How do I avoid plagiarism?\nTeacher: Use your own words and acknowledge the source."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Сначала найдите ключевые ______",
+      "answers": [
+       "предложения"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Чтобы избежать плагиата, укажите ______",
+      "answers": [
+       "источник"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Резюмируйте статью в трёх ___.\n2) Автор ___, что стоимость — проблема.\n3) Лишние ___ опустите.",
+    "trans": {
+     "ko": "1) 기사를 세 문장으로 요약하세요. 2) 저자는 비용이 문제라고 말해요. 3) 불필요한 세부 사항은 빼세요.",
+     "en": "1) Summarise the article in three sentences. 2) The author states that cost is the problem. 3) Leave out unnecessary details."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Резюмируйте статью в трёх ___.",
+      "options": [
+       "предложениях",
+       "предложение",
+       "предлагая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Автор ___, что стоимость — проблема.",
+      "options": [
+       "утверждает",
+       "утверждение",
+       "утверждая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Лишние ___ опустите.",
+      "options": [
+       "детали",
+       "деталь",
+       "деталью"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Резюме лучше делать примерно в (1) длины оригинала. Пишите кратко только главное и не добавляйте своё мнение. При перефразировании используйте синонимы и другую (2). В конце (3) источник.",
+    "trans": {
+     "ko": "요약은 원문의 약 3분의 1 길이가 좋습니다. 핵심만 간결하게 쓰고 자신의 의견은 넣지 않습니다. 바꿔 쓸 때는 원문의 단어를 그대로 쓰지 않고 동의어와 다른 구조를 사용합니다. 마지막으로 출처를 밝힙니다.",
+     "en": "A summary is best about a third of the original's length. Write only the main points concisely and add no opinion of your own. When paraphrasing, don't copy the original words; use synonyms and a different structure. Finally, acknowledge the source."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "треть",
+       "трети",
+       "третий"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "структуру",
+       "структура",
+       "структуры"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "укажите",
+       "указывать",
+       "указал"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ОРИГИНАЛ\nСогласно исследованиям, люди, которые гуляют по тридцать минут в день, реже страдают болезнями сердца, чем те, кто не гуляет.\nПЕРЕФРАЗИРОВАНИЕ\nПривычка ежедневно гулять полчаса, как считается, снижает риск болезней сердца.\nРЕЗЮМЕ\nПрогулки полезны для сердца.",
+    "trans": {
+     "ko": "원문\n연구에 따르면 매일 30분씩 걷는 사람은 그렇지 않은 사람보다 심장병에 걸릴 확률이 낮다.\n바꿔 쓴 문장\n하루 30분씩 걷는 습관은 심장 질환의 위험을 줄여 준다고 한다.\n요약\n걷기는 심장 건강에 좋다.",
+     "en": "ORIGINAL\nAccording to research, people who walk for thirty minutes a day are less likely to develop heart disease than people who don't.\nPARAPHRASE\nA habit of walking half an hour daily is said to reduce the risk of heart disease.\nSUMMARY\nWalking is good for the heart."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что снижается у людей, которые гуляют каждый день?",
+      "options": [
+       "Риск болезней сердца",
+       "Вес",
+       "Давление в семье"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Каково резюме?",
+      "options": [
+       "Прогулки полезны для сердца",
+       "Прогулки вредны",
+       "Сердце не важно"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Минсу прочитал статью и отметил три главных пункта. Затем он резюмировал её в одном абзаце своими словами. В конце он записал источник статьи.",
+    "trans": {
+     "ko": "민수는 기사를 읽고 핵심을 세 가지로 정리했어요. 그다음 자신의 말로 한 문단으로 요약했어요. 마지막에 기사 출처를 적어 두었어요.",
+     "en": "Minsu read the article and noted three main points. Then he summarised it in one paragraph in his own words. At the end he wrote down the source of the article."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Минсу отметил три главных пункта.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Минсу скопировал статью.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Минсу забыл указать источник.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "В чём суть текста?",
+    "read": "V chyom sut teksta?",
+    "ko": "이 글의 요점이 뭐예요?",
+    "en": "What is the gist of this text?",
+    "situation": {
+     "ko": "요점을 물을 때",
+     "en": "Asking for the gist"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Главная проблема — стоимость.",
+    "read": "Glavnaya problema — stoimost.",
+    "ko": "저자는 비용이 문제라고 말해요.",
+    "en": "The author states that cost is the problem.",
+    "situation": {
+     "ko": "저자의 의견을 전할 때",
+     "en": "Reporting the author's view"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Автор утверждает, что стоимость — проблема.",
+    "read": "Avtor utverzhdayet, chto stoimost — problema.",
+    "ko": "기사를 세 문장으로 요약하세요.",
+    "en": "Summarise the article in three sentences.",
+    "situation": {
+     "ko": "과제를 줄 때",
+     "en": "Setting a task"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Другими словами, всё упирается в деньги.",
+    "read": "Drugimi slovami, vsyo upirayetsya v dengi.",
+    "ko": "불필요한 세부 사항은 빼세요.",
+    "en": "Leave out unnecessary details.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Многие считают, что упражнения улучшают сон.",
+    "read": "Mnogiye schitayut, chto uprazhneniya uluchshayut son.",
+    "ko": "동의어를 사용하면 문장을 바꿀 수 있어요.",
+    "en": "Using synonyms lets you change the sentence.",
+    "situation": {
+     "ko": "바꿔 쓰는 방법",
+     "en": "How to paraphrase"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Подводя итог, спорт помогает спать лучше.",
+    "read": "Podvodya itog, sport pomogayet spat luchshe.",
+    "ko": "저는 이 문장을 이렇게 바꿔 쓰겠어요.",
+    "en": "I would paraphrase this sentence like this.",
+    "situation": {
+     "ko": "예를 보여 줄 때",
+     "en": "Showing an example"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Автор приводит доказательства.",
+    "read": "Avtor privodit dokazatelstva.",
+    "ko": "표절은 엄격히 금지돼요.",
+    "en": "Plagiarism is strictly forbidden.",
+    "situation": {
+     "ko": "규칙을 말할 때",
+     "en": "Stating a rule"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Чтобы избежать плагиата, указывайте источник.",
+    "read": "Chtoby izbezhat plagiata, ukazyvayte istochnik.",
+    "ko": "출처를 반드시 밝히세요.",
+    "en": "Always acknowledge your source.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Ending"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Перефразирование: Многие ~.",
+    "read": "Perefrazirovaniye: Mnogiye ~.",
+    "ko": "저자는 ~라고 말한다.",
+    "en": "The author states / argues / points out that …"
+   },
+   {
+    "id": "w2",
+    "t": "Подводя итог, ~.",
+    "read": "Podvodya itog, ~.",
+    "ko": "~에 따르면",
+    "en": "According to the text, …"
+   },
+   {
+    "id": "w3",
+    "t": "Автор ~.",
+    "read": "Avtor ~.",
+    "ko": "다른 말로 하면",
+    "en": "In other words, … / That is to say, …"
+   },
+   {
+    "id": "w4",
+    "t": "Чтобы избежать плагиата, ~.",
+    "read": "Chtoby izbezhat plagiata, ~.",
+    "ko": "요약하면",
+    "en": "In short, / In summary, …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "아래 문장을 바꿔 쓰고 한 문장으로 요약해 보세요. ‘Many people believe that exercise helps them sleep better.’",
+    "en": "Paraphrase and summarise the sentence: 'Many people believe that exercise helps them sleep better.'"
+   },
+   "must_include": [
+    {
+     "label": "перефразирование",
+     "match": [
+      "перефразирование"
+     ]
+    },
+    {
+     "label": "подводя итог",
+     "match": [
+      "подводя итог",
+      "в итоге"
+     ]
+    },
+    {
+     "label": "автор",
+     "match": [
+      "автор"
+     ]
+    },
+    {
+     "label": "источник",
+     "match": [
+      "источник"
+     ]
+    }
+   ],
+   "model": "Перефразирование: Многие полагают, что спорт улучшает качество сна. Подводя итог, упражнения помогают спать лучше. Автор также приводит доказательства. Чтобы избежать плагиата, нужно указать источник.",
+   "model_trans": {
+    "ko": "바꿔 쓰기: 많은 사람이 운동이 수면의 질을 높인다고 생각합니다. 요약하면, 운동은 잠을 더 잘 자게 해 줍니다. 저자는 이를 뒷받침할 근거도 제시합니다. 그러므로 표절을 피하려면 출처를 밝혀야 합니다.",
+    "en": "Paraphrase: Many people think that exercise improves the quality of their sleep. In summary, exercise helps you sleep better. The author also provides evidence for this. Therefore, to avoid plagiarism you should acknowledge the source."
+   }
+  }
+ }
+}
