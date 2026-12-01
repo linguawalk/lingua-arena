@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ru_c2_u26",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 26,
+  "concept": "C2.U26",
+  "status": "live",
+  "title": {
+   "target": "Метафора и концептуальная метафора",
+   "ko": "은유와 개념적 은유",
+   "en": "Metaphor and conceptual metaphor"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "метафора",
+   "pos": "noun",
+   "read": "metafora",
+   "ko": "은유",
+   "en": "metaphor",
+   "ex": {
+    "t": "Поэт использует богатые метафоры.",
+    "read": "Poet ispolzuyet bogatyye metafory.",
+    "ko": "시인은 풍부한 은유를 썼어요.",
+    "en": "The poet used rich metaphors."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "сравнение",
+   "pos": "noun",
+   "read": "sravneniye",
+   "ko": "직유",
+   "en": "simile",
+   "ex": {
+    "t": "Сравнение вводится словом «как».",
+    "read": "Sravneniye vvoditsya slovom «kak».",
+    "ko": "'장미 같은'은 직유예요.",
+    "en": "'Like a rose' is a simile."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "предмет",
+   "pos": "noun",
+   "read": "predmet",
+   "ko": "비유의 본뜻",
+   "en": "tenor",
+   "ex": {
+    "t": "Предмет метафоры — жизнь.",
+    "read": "Predmet metafory — zhizn.",
+    "ko": "본뜻과 매개를 구분하세요.",
+    "en": "Distinguish the tenor from the vehicle."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "образ",
+   "pos": "noun",
+   "read": "obraz",
+   "ko": "비유의 매개",
+   "en": "vehicle",
+   "ex": {
+    "t": "Образ метафоры — река.",
+    "read": "Obraz metafory — reka.",
+    "ko": "이 은유의 매개는 여행이에요.",
+    "en": "The vehicle of this metaphor is a journey."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "стёртая метафора",
+   "pos": "phrase",
+   "read": "styortaya metafora",
+   "ko": "죽은 은유",
+   "en": "dead metaphor",
+   "ex": {
+    "t": "«Ножка стола» — стёртая метафора.",
+    "read": "«Nozhka stola» — styortaya metafora.",
+    "ko": "'table leg'는 죽은 은유예요.",
+    "en": "'Table leg' is a dead metaphor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "концептуальная метафора",
+   "pos": "phrase",
+   "read": "kontseptualnaya metafora",
+   "ko": "개념적 은유",
+   "en": "conceptual metaphor",
+   "ex": {
+    "t": "«Время — деньги» — концептуальная метафора.",
+    "read": "«Vremya — dengi» — kontseptualnaya metafora.",
+    "ko": "'시간은 돈이다'는 개념적 은유예요.",
+    "en": "'Time is money' is a conceptual metaphor."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "смешанная метафора",
+   "pos": "phrase",
+   "read": "smeshannaya metafora",
+   "ko": "혼합 은유",
+   "en": "mixed metaphor",
+   "ex": {
+    "t": "Речь полна смешанных метафор.",
+    "read": "Rech polna smeshannykh metafor.",
+    "ko": "그 연설은 혼합 은유로 가득했어요.",
+    "en": "The speech was full of mixed metaphors."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "банальный",
+   "pos": "adj",
+   "read": "banalnyy",
+   "ko": "상투적인",
+   "en": "clichéd",
+   "ex": {
+    "t": "Это банальное выражение.",
+    "read": "Eto banalnoye vyrazheniye.",
+    "ko": "그 표현은 상투적이에요.",
+    "en": "That expression is clichéd."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "вызывать",
+   "pos": "verb",
+   "read": "vyzyvat",
+   "ko": "함축하다",
+   "en": "evoke",
+   "ex": {
+    "t": "Образ вызывает ощущение перемен.",
+    "read": "Obraz vyzyvayet oshchushcheniye peremen.",
+    "ko": "그 이미지는 향수를 불러일으켜요.",
+    "en": "The image evokes nostalgia."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "в переносном смысле",
+   "pos": "adv",
+   "read": "v perenosnom smysle",
+   "ko": "비유적으로",
+   "en": "figuratively",
+   "ex": {
+    "t": "Слово употреблено в переносном смысле.",
+    "read": "Slovo upotrebleno v perenosnom smysle.",
+    "ko": "그 말은 비유적으로 쓰였어요.",
+    "en": "The word was used figuratively."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "время — деньги · спор — война · предмет и образ · стёртая метафора · смешанная метафора",
+   "en": "metaphor and conceptual metaphor: time is money, argument is war, journey, vehicle and tenor, dead metaphor"
+  },
+  "explain": {
+   "ko": "은유(метафора)는 한 대상을 다른 것으로 말하는 비유이며, '대상(предмет, tenor)'과 '이미지(образ, vehicle)'로 분석합니다. 직유(сравнение)는 'как, словно'로 비교를 드러냅니다. 개념적 은유 이론은 은유가 단순한 장식이 아니라 사고 방식이라고 봅니다: 'Время — деньги'(시간을 쓰고 아끼다), 'Спор — война'(논점을 공격하고 방어하다), 'Жизнь — путешествие'. 이런 은유는 일상어에 깊이 박혀 대부분 알아채지 못합니다. 'ножка стола' 같은 '죽은 은유'와 서로 어울리지 않는 '혼합 은유'도 구별하세요.",
+   "en": "Metaphor speaks of one thing as another and is analysed as tenor ('предмет') and vehicle ('образ'). A simile ('сравнение') makes the comparison explicit with 'как, словно'. Conceptual metaphor theory holds that metaphor is a way of thinking, not mere decoration: 'Время — деньги' (spend, save time), 'Спор — война' (attack, defend positions), 'Жизнь — путешествие'. Such metaphors are so embedded we mostly miss them. Distinguish dead metaphors ('ножка стола') and mixed metaphors."
+  },
+  "table": {
+   "head": [
+    "개념 / Понятие",
+    "뜻 / Значение",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "предмет / tenor",
+     "비유되는 대상",
+     "жизнь"
+    ],
+    [
+     "образ / vehicle",
+     "비유하는 이미지",
+     "река"
+    ],
+    [
+     "сравнение",
+     "как·словно로 비교",
+     "храбрый, как лев"
+    ],
+    [
+     "стёртая метафора",
+     "죽은 은유",
+     "ножка стола"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "은유는 사고 방식입니다.",
+    "en": "Metaphor is a way of thinking."
+   },
+   {
+    "ko": "죽은 은유는 의식되지 않습니다.",
+    "en": "Dead metaphors go unnoticed."
+   },
+   {
+    "ko": "혼합 은유는 이미지가 흐려집니다.",
+    "en": "Mixed metaphors blur the image."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Жизнь — длинное путешествие.",
+    "read": "Zhizn — dlinnoye puteshestviye.",
+    "ko": "시인은 풍부한 은유를 썼어요.",
+    "en": "The poet used rich metaphors."
+   },
+   {
+    "t": "Мы то теряем дорогу, то находим короткий путь.",
+    "read": "My to teryayem dorogu, to nakhodim korotkiy put.",
+    "ko": "'시간은 돈이다'는 개념적 은유예요.",
+    "en": "'Time is money' is a conceptual metaphor."
+   },
+   {
+    "t": "Образ вызывает жизнь, ищущую направление.",
+    "read": "Obraz vyzyvayet zhizn, ishchushchuyu napravleniye.",
+    "ko": "'장미 같은'은 직유예요.",
+    "en": "'Like a rose' is a simile."
+   },
+   {
+    "t": "В этой метафоре предмет — жизнь, а образ — путешествие.",
+    "read": "V etoy metafore predmet — zhizn, a obraz — puteshestviye.",
+    "ko": "그 표현은 상투적이에요.",
+    "en": "That expression is clichéd."
+   },
+   {
+    "t": "«Время — деньги» — концептуальная метафора.",
+    "read": "«Vremya — dengi» — kontseptualnaya metafora.",
+    "ko": "그 말은 비유적으로 쓰였어요.",
+    "en": "The word was used figuratively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ этой метафоры — жизнь.",
+    "options": [
+     "Предмет",
+     "Предмета",
+     "Предметом"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "«Ножка стола» — ___ метафора.",
+    "options": [
+     "стёртая",
+     "стереть",
+     "стирая"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "«Храбрый, как лев» — это ___.",
+    "options": [
+     "сравнение",
+     "сравнить",
+     "сравнивая"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Речь полна ___ метафор.",
+    "options": [
+     "смешанных",
+     "смешать",
+     "смешав"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "К какому типу метафор относится «время — деньги»?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) '시간은 돈이다'는 어떤 은유인가요?",
+     "en": "(Question) What kind of metaphor is 'time is money'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Концептуальная метафора.",
+       "Метафора вчера.",
+       "Это деньги."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что такое предмет и образ метафоры?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 은유의 본뜻과 매개란 무엇인가요?",
+     "en": "(Question) What are the tenor and vehicle of a metaphor?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Предмет — тема, образ — картина.",
+       "Предмет вчера.",
+       "Это метафора."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что значит «спор — война»?"
+      },
+      {
+       "s": "B",
+       "t": "Мы говорим о споре так, будто это война."
+      },
+      {
+       "s": "A",
+       "t": "Например?"
+      },
+      {
+       "s": "B",
+       "t": "Мы говорим, что атакуем и защищаем позиции."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: '논쟁은 전쟁이다'가 무슨 뜻이야?\nB: 우리가 논쟁을 전쟁처럼 말한다는 뜻이야.\nA: 예를 들면?\nB: 입장을 공격하고 방어한다고 하지.",
+     "en": "A: What does 'argument is war' mean?\nB: It means we talk about argument as if it were war.\nA: For example?\nB: We say we attack and defend positions."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что атакуют и защищают в споре?",
+      "options": [
+       "Позиции",
+       "Города",
+       "Границы"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "По теории концептуальной метафоры, метафора — не просто украшение, а способ мышления. Мы понимаем время как деньги, а спор как войну. Такие метафоры так глубоко встроены в повседневный язык, что мы их почти не замечаем."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "개념적 은유 이론에 따르면 은유는 단순한 장식이 아니라 사고의 방식입니다. 우리는 시간을 돈처럼, 논쟁을 전쟁처럼 이해합니다. 이런 은유는 일상 언어에 깊이 스며들어 있어서 대부분 의식하지 못합니다.",
+     "en": "According to conceptual metaphor theory, metaphor is not mere decoration but a way of thinking. We understand time as money and argument as war. Such metaphors are so deeply embedded in everyday language that we mostly do not notice them."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Чем является метафора по теории?",
+      "options": [
+       "Способом мышления",
+       "Украшением",
+       "Ошибкой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Разберём метафору в этом стихотворении."
+      },
+      {
+       "s": "B",
+       "t": "Предмет — жизнь, а образ — река."
+      },
+      {
+       "s": "A",
+       "t": "Что вызывает этот образ?"
+      },
+      {
+       "s": "B",
+       "t": "Он вызывает ощущение течения и перемен."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교사: 이 시의 은유를 분석해 봅시다.\n학생: 본뜻은 삶이고 매개는 강입니다.\n교사: 그 이미지는 무엇을 불러일으키나요?\n학생: 흐름과 변화를 불러일으킵니다.",
+     "en": "Teacher: Let's analyse the metaphor in this poem.\nStudent: The tenor is life and the vehicle is a river.\nTeacher: What does the image evoke?\nStudent: It evokes flow and change."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Предмет — жизнь, а образ — ______",
+      "answers": [
+       "река"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Он вызывает ощущение течения и ______",
+      "answers": [
+       "перемен"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Поэт использовал богатые ___.\n2) «Время — деньги» — ___ метафора.\n3) Это выражение ___.",
+    "trans": {
+     "ko": "1) 시인은 풍부한 은유를 썼어요. 2) '시간은 돈이다'는 개념적 은유예요. 3) 그 표현은 상투적이에요.",
+     "en": "1) The poet used rich metaphors. 2) 'Time is money' is a conceptual metaphor. 3) That expression is clichéd."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Поэт использовал богатые ___.",
+      "options": [
+       "метафоры",
+       "метафора",
+       "метафорой"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "«Время — деньги» — ___ метафора.",
+      "options": [
+       "концептуальная",
+       "концепт",
+       "концептуально"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Это выражение ___.",
+      "options": [
+       "банально",
+       "банал",
+       "банализировать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Речь была полна (1) метафор. Политик заявил, что будет одновременно (2) корабль и тушить пожары. Слушатели почувствовали, что (3) размыт.",
+    "trans": {
+     "ko": "연설은 혼합 은유로 가득했다. 정치인은 배를 이끌면서 동시에 불을 끄겠다고 말했다. 청중은 이미지가 흐려졌다고 느꼈다.",
+     "en": "The speech was full of mixed metaphors. The politician said he would steer the ship and put out fires at the same time. The audience felt the image was blurred."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "смешанных",
+       "смешать",
+       "смешав"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "управлять",
+       "управление",
+       "управляя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "образ",
+       "образа",
+       "образом"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "КОЛОНКА О ЯЗЫКЕ\nМыслить метафорами\nМы тратим и экономим время так, будто это деньги. Такие метафоры так глубоко встроены в повседневный язык, что мы их почти не замечаем. Но заметив метафору, мы можем критически рассмотреть рамки мышления.",
+    "trans": {
+     "ko": "언어 칼럼\n은유로 생각하기\n우리는 시간을 돈처럼 쓰고 아낀다. 이런 은유는 일상 언어에 너무 깊이 스며 있어 대부분 의식하지 못한다. 그러나 은유를 의식하면 사고의 틀을 비판적으로 살필 수 있다.",
+     "en": "LANGUAGE COLUMN\nThinking in metaphor\nWe spend and save time as if it were money. Such metaphors are so deeply embedded in daily language that we mostly fail to notice them. But once we notice metaphor, we can examine our frames of thought critically."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что мы делаем со временем, по словам колонки?",
+      "options": [
+       "Тратим и экономим как деньги",
+       "Теряем",
+       "Дарим"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что позволяет заметить метафору?",
+      "options": [
+       "Критически рассмотреть рамки мышления",
+       "Забыть о ней",
+       "Заменить её"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В колонке сказано, что мы тратим и экономим время как деньги. Мы всегда замечаем метафоры. Заметив метафору, мы можем рассмотреть рамки мышления.",
+    "trans": {
+     "ko": "칼럼은 우리가 시간을 돈처럼 쓰고 아낀다고 본다. 칼럼은 우리가 은유를 항상 의식한다고 본다. 칼럼은 은유를 의식하면 사고의 틀을 살필 수 있다고 본다.",
+     "en": "The column says we spend and save time as if it were money. The column says we always notice metaphors. The column says noticing metaphor lets us examine frames of thought."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Мы тратим и экономим время как деньги.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Мы всегда замечаем метафоры.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Колонку написал когнитивист.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Жизнь — длинное путешествие.",
+    "read": "Zhizn — dlinnoye puteshestviye.",
+    "ko": "우리는 시간을 돈처럼 쓰고 아끼고 낭비합니다.",
+    "en": "We spend, save and waste time as if it were money.",
+    "situation": {
+     "ko": "개념적 은유를 설명할 때",
+     "en": "Explaining a conceptual metaphor"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Время — деньги.",
+    "read": "Vremya — dengi.",
+    "ko": "논쟁에서 우리는 입장을 공격하고 방어합니다.",
+    "en": "In an argument we attack and defend positions.",
+    "situation": {
+     "ko": "논쟁은 전쟁이라는 은유",
+     "en": "The argument-is-war metaphor"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Это стёртая метафора.",
+    "read": "Eto styortaya metafora.",
+    "ko": "은유의 본뜻과 매개를 구분해야 합니다.",
+    "en": "One must distinguish the tenor of a metaphor from its vehicle.",
+    "situation": {
+     "ko": "분석할 때",
+     "en": "Analysing a metaphor"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Предмет — жизнь.",
+    "read": "Predmet — zhizn.",
+    "ko": "table leg는 이미 죽은 은유가 되었습니다.",
+    "en": "'Table leg' has become a dead metaphor.",
+    "situation": {
+     "ko": "죽은 은유를 말할 때",
+     "en": "Speaking of dead metaphors"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Образ — река.",
+    "read": "Obraz — reka.",
+    "ko": "혼합 은유는 이미지를 흐리게 합니다.",
+    "en": "Mixed metaphors blur the image.",
+    "situation": {
+     "ko": "문체를 비판할 때",
+     "en": "Criticising style"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Это банальное выражение.",
+    "read": "Eto banalnoye vyrazheniye.",
+    "ko": "그 상투적인 은유는 더 이상 효과가 없습니다.",
+    "en": "That clichéd metaphor no longer has any effect.",
+    "situation": {
+     "ko": "상투성을 비판할 때",
+     "en": "Criticising cliché"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Образ вызывает ощущение перемен.",
+    "read": "Obraz vyzyvayet oshchushcheniye peremen.",
+    "ko": "그 이미지는 상실감을 불러일으킵니다.",
+    "en": "The image evokes a sense of loss.",
+    "situation": {
+     "ko": "효과를 말할 때",
+     "en": "Describing effect"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Спор — война.",
+    "read": "Spor — voyna.",
+    "ko": "은유는 단순한 장식이 아니라 사고의 방식입니다.",
+    "en": "Metaphor is not mere decoration but a way of thinking.",
+    "situation": {
+     "ko": "핵심 주장을 말할 때",
+     "en": "Stating a key claim"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Жизнь — длинное путешествие, и это ~.",
+    "read": "Zhizn — dlinnoye puteshestviye, i eto ~.",
+    "ko": "A는 B이다.",
+    "en": "A is B"
+   },
+   {
+    "id": "w2",
+    "t": "Мы теряем дорогу, но находим короткий путь.",
+    "read": "My teryayem dorogu, no nakhodim korotkiy put.",
+    "ko": "본뜻과 매개.",
+    "en": "tenor and vehicle"
+   },
+   {
+    "id": "w3",
+    "t": "Образ ~ жизнь, ищущую направление.",
+    "read": "Obraz ~ zhizn, ishchushchuyu napravleniye.",
+    "ko": "죽은 은유.",
+    "en": "dead metaphor"
+   },
+   {
+    "id": "w4",
+    "t": "В этой метафоре ~ — жизнь, а образ — путешествие.",
+    "read": "V etoy metafore ~ — zhizn, a obraz — puteshestviye.",
+    "ko": "비유적으로 쓰이다.",
+    "en": "be used figuratively"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "은유를 사용해 4문장을 쓰고, 마지막 문장에서 본뜻과 매개를 밝혀 보세요.",
+    "en": "Write four sentences using a metaphor and identify its tenor and vehicle in the last sentence."
+   },
+   "must_include": [
+    {
+     "label": "метафора",
+     "match": [
+      "метафор"
+     ]
+    },
+    {
+     "label": "предмет",
+     "match": [
+      "предмет"
+     ]
+    },
+    {
+     "label": "образ",
+     "match": [
+      "образ"
+     ]
+    },
+    {
+     "label": "вызывает",
+     "match": [
+      "вызывает"
+     ]
+    }
+   ],
+   "model": "Жизнь — длинное путешествие, и это метафора. Мы теряем дорогу и порой находим короткий путь. Образ вызывает жизнь, ищущую направление. В этой метафоре предмет — жизнь, а образ — путешествие.",
+   "model_trans": {
+    "ko": "인생은 긴 여행이에요. 우리는 길을 잃기도 하고 지름길을 찾기도 해요. 그 이미지는 방향을 찾는 삶을 불러일으켜요. 이 은유에서 본뜻은 인생이고 매개는 여행이에요.",
+    "en": "Life is a long journey. We lose our way and sometimes find shortcuts. The image evokes a life searching for direction. In this metaphor the tenor is life and the vehicle is the journey."
+   }
+  }
+ }
+}

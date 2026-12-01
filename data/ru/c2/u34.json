@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ru_c2_u34",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 34,
+  "concept": "C2.U34",
+  "status": "live",
+  "title": {
+   "target": "Критическое чтение: предвзятость, тон, подтекст",
+   "ko": "비판적 읽기: 편향·어조·함축",
+   "en": "Critical reading: bias, tone, implication"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "предвзятость",
+   "pos": "noun",
+   "read": "predvzyatost",
+   "ko": "편향",
+   "en": "bias",
+   "ex": {
+    "t": "В статье видна предвзятость.",
+    "read": "V statye vidna predvzyatost.",
+    "ko": "그 기사에는 편향이 있어요.",
+    "en": "The article shows bias."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "тон",
+   "pos": "noun",
+   "read": "ton",
+   "ko": "어조",
+   "en": "tone",
+   "ex": {
+    "t": "Тон статьи нейтральный.",
+    "read": "Ton stati neytralnyy.",
+    "ko": "글의 어조는 비판적이에요.",
+    "en": "The tone of the text is critical."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "оценочная лексика",
+   "pos": "phrase",
+   "read": "otsenochnaya leksika",
+   "ko": "감정적 어휘",
+   "en": "loaded language",
+   "ex": {
+    "t": "Оценочная лексика направляет читателя.",
+    "read": "Otsenochnaya leksika napravlyayet chitatelya.",
+    "ko": "감정적 어휘는 독자를 유도해요.",
+    "en": "Loaded language steers the reader."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "подразумевать",
+   "pos": "verb",
+   "read": "podrazumevat",
+   "ko": "암시하다",
+   "en": "imply",
+   "ex": {
+    "t": "Автор подразумевает, что правительство лжёт.",
+    "read": "Avtor podrazumevayet, chto pravitelstvo lzhyot.",
+    "ko": "필자는 정부가 거짓말한다고 암시해요.",
+    "en": "The writer implies the government is lying."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "делать вывод",
+   "pos": "verb",
+   "read": "delat vyvod",
+   "ko": "추론하다",
+   "en": "infer",
+   "ex": {
+    "t": "Читатель делает вывод о намерении.",
+    "read": "Chitatel delayet vyvod o namerenii.",
+    "ko": "독자는 의도를 추론해요.",
+    "en": "The reader infers the intention."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "умолчание",
+   "pos": "noun",
+   "read": "umolchaniye",
+   "ko": "누락",
+   "en": "omission",
+   "ex": {
+    "t": "Умолчание о фактах создаёт предвзятость.",
+    "read": "Umolchaniye o faktakh sozdayot predvzyatost.",
+    "ko": "중요한 사실의 누락이 편향을 만들어요.",
+    "en": "The omission of key facts creates bias."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "объективный",
+   "pos": "adj",
+   "read": "obyektivnyy",
+   "ko": "객관적인",
+   "en": "objective",
+   "ex": {
+    "t": "Источник объективен.",
+    "read": "Istochnik obyektiven.",
+    "ko": "그 보도는 객관적이었어요.",
+    "en": "The report was objective."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "выборочный",
+   "pos": "adj",
+   "read": "vyborochnyy",
+   "ko": "선택적인",
+   "en": "selective",
+   "ex": {
+    "t": "Выборочное цитирование.",
+    "read": "Vyborochnoye tsitirovaniye.",
+    "ko": "그는 선택적으로 인용했어요.",
+    "en": "He quoted selectively."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "подтекст",
+   "pos": "noun",
+   "read": "podtekst",
+   "ko": "속뜻",
+   "en": "undertone",
+   "ex": {
+    "t": "Подтекст ясен.",
+    "read": "Podtekst yasen.",
+    "ko": "그의 말에는 비난의 속뜻이 있어요.",
+    "en": "His words carry an undertone of blame."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "источник",
+   "pos": "noun",
+   "read": "istochnik",
+   "ko": "출처",
+   "en": "provenance",
+   "ex": {
+    "t": "Проверьте источник.",
+    "read": "Proverte istochnik.",
+    "ko": "자료의 출처를 확인하세요.",
+    "en": "Check the provenance of the source."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "предвзятость · тон · оценочная лексика · подразумевать · делать вывод · умолчание",
+   "en": "critical reading: bias, tone, loaded language, imply, infer, omission"
+  },
+  "explain": {
+   "ko": "비판적 읽기는 글이 무엇을 말하는지뿐 아니라 어떻게, 왜 말하는지를 살핍니다. 편향(предвзятость), 어조(тон), 평가적 어휘('оценочная лексика'), 선택적 인용, 생략('умолчание')을 분석하면 필자가 직접 밝히지 않은 함의를 추론할 수 있습니다. 필자는 '암시하고(подразумевать)', 독자는 '추론합니다(делать вывод)'. 출처와 목적을 확인하는 것이 출발점입니다. 뉴스는 완전히 객관적이지 않을 수 있으니 여러 매체를 비교하세요.",
+   "en": "Critical reading examines not only what a text says but how and why. By analysing bias ('предвзятость'), tone ('тон'), loaded language ('оценочная лексика'), selective quotation and omission ('умолчание'), you can infer implications the writer did not state. Writers imply ('подразумевать'); readers infer ('делать вывод'). Checking the source and purpose is the starting point. News may not be perfectly objective, so compare several outlets."
+  },
+  "table": {
+   "head": [
+    "개념 / Понятие",
+    "뜻 / Значение",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "предвзятость",
+     "편향 / bias",
+     "Видна только одна сторона."
+    ],
+    [
+     "оценочная лексика",
+     "평가적 어휘",
+     "«Позорное решение»."
+    ],
+    [
+     "умолчание",
+     "생략 / omission",
+     "О ключевых данных не сказано."
+    ],
+    [
+     "подразумевать · вывод",
+     "암시·추론",
+     "Автор подразумевает; читатель делает вывод."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "필자는 암시하고 독자는 추론합니다.",
+    "en": "Writers imply; readers infer."
+   },
+   {
+    "ko": "출처와 목적을 먼저 확인하세요.",
+    "en": "Check source and purpose first."
+   },
+   {
+    "ko": "여러 매체를 비교하세요.",
+    "en": "Compare several outlets."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Статья показывает лишь одну сторону и потому выдаёт предвзятость.",
+    "read": "Statya pokazyvayet lish odnu storonu i potomu vydayot predvzyatost.",
+    "ko": "그 기사에는 편향이 있어요.",
+    "en": "The article shows bias."
+   },
+   {
+    "t": "Она использует оценочную лексику, чтобы направлять читателя.",
+    "read": "Ona ispolzuyet otsenochnuyu leksiku, chtoby napravlyat chitatelya.",
+    "ko": "감정적 어휘는 독자를 유도해요.",
+    "en": "Loaded language steers the reader."
+   },
+   {
+    "t": "Умалчивая о ключевой статистике, она искажает впечатление.",
+    "read": "Umalchivaya o klyuchevoy statistike, ona iskazhayet vpechatleniye.",
+    "ko": "필자는 정부가 거짓말한다고 암시해요.",
+    "en": "The writer implies the government is lying."
+   },
+   {
+    "t": "Критичному читателю сначала стоит проверить источник.",
+    "read": "Kritichnomu chitatelyu snachala stoit proverit istochnik.",
+    "ko": "중요한 사실의 누락이 편향을 만들어요.",
+    "en": "The omission of key facts creates bias."
+   },
+   {
+    "t": "Автор подразумевает, что правительство лжёт.",
+    "read": "Avtor podrazumevayet, chto pravitelstvo lzhyot.",
+    "ko": "그는 선택적으로 인용했어요.",
+    "en": "He quoted selectively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Автор ___, что правительство лжёт.",
+    "options": [
+     "подразумевает",
+     "подразумевать",
+     "подразумевая"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Читатель ___ вывод о намерении.",
+    "options": [
+     "делает",
+     "делать",
+     "делая"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ лексика направляет читателя.",
+    "options": [
+     "Оценочная",
+     "Оценка",
+     "Оценить"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ о ключевых фактах создаёт предвзятость.",
+    "options": [
+     "Умолчание",
+     "Умалчивать",
+     "Умолчать"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что такое оценочная лексика?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 감정적 어휘란 무엇인가요?",
+     "en": "(Question) What is loaded language?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Слова, выбранные, чтобы направлять чувства.",
+       "Лексика вчера.",
+       "Это слова."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Чем различаются «подразумевать» и «делать вывод»?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) imply와 infer의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between imply and infer?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Автор подразумевает, читатель делает вывод.",
+       "Вывод вчера.",
+       "Это автор."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Эта статья объективна?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, она представляет лишь одну сторону и использует оценочную лексику."
+      },
+      {
+       "s": "A",
+       "t": "Какие-то факты опущены?"
+      },
+      {
+       "s": "B",
+       "t": "Да, не хватает ключевой статистики."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 기사는 객관적일까?\nB: 아니, 한쪽 입장만 소개하고 감정적 어휘를 써.\nA: 누락된 사실도 있어?\nB: 응, 중요한 통계가 빠져 있어.",
+     "en": "A: Is this article objective?\nB: No, it introduces only one side and uses loaded language.\nA: Are any facts omitted?\nB: Yes, key statistics are missing."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Чего не хватает статье?",
+      "options": [
+       "Ключевой статистики",
+       "Заголовка",
+       "Автора"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Критическое чтение — это изучение не только того, что говорит текст, но и как и зачем он это говорит. Анализируя предвзятость, тон, оценочную лексику и умолчания, можно сделать вывод о том, что автор прямо не сказал."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "비판적 읽기는 글이 무엇을 말하는지뿐 아니라 어떻게, 왜 말하는지를 살피는 일입니다. 편향, 어조, 감정적 어휘, 누락을 분석하면 필자가 직접 말하지 않은 함축까지 추론할 수 있습니다. 출처와 목적을 확인하는 것이 출발점입니다.",
+     "en": "Critical reading is examining not only what a text says but how and why it says it. By analysing bias, tone, loaded language and omission, you can infer implications the writer did not state directly. Checking the source and purpose is the starting point."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "С чего надо начинать?",
+      "options": [
+       "С проверки источника и цели",
+       "С чтения заголовка",
+       "С выводов"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как вы читаете тон этого текста?"
+      },
+      {
+       "s": "B",
+       "t": "Внешне он нейтральный, но критичный."
+      },
+      {
+       "s": "A",
+       "t": "Какие у вас доказательства?"
+      },
+      {
+       "s": "B",
+       "t": "Оценочная лексика и выборочное цитирование."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교사: 이 글의 어조를 어떻게 보나요?\n학생: 겉으로는 중립이지만 비판적입니다.\n교사: 그 근거는요?\n학생: 감정적 어휘와 선택적 인용입니다.",
+     "en": "Teacher: How do you read the tone of this text?\nStudent: It is outwardly neutral but critical.\nTeacher: What is your evidence?\nStudent: The loaded language and selective quotation."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Внешне он нейтральный, но ______",
+      "answers": [
+       "критичный"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Оценочная лексика и выборочное ______",
+      "answers": [
+       "цитирование"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) В статье видна ___.\n2) ___ лексика направляет читателя.\n3) ___ о ключевых фактах создаёт предвзятость.",
+    "trans": {
+     "ko": "1) 그 기사에는 편향이 있어요. 2) 감정적 어휘는 독자를 유도해요. 3) 중요한 사실의 누락이 편향을 만들어요.",
+     "en": "1) The article shows bias. 2) Loaded language steers the reader. 3) The omission of key facts creates bias."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "В статье видна ___.",
+      "options": [
+       "предвзятость",
+       "предвзятый",
+       "предвзято"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ лексика направляет читателя.",
+      "options": [
+       "Оценочная",
+       "Оценка",
+       "Оценить"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ о ключевых фактах создаёт предвзятость.",
+      "options": [
+       "Умолчание",
+       "Умалчивать",
+       "Умолчать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Автор не говорит об этом прямо, а (1). Он цитирует (2) только те части, которые выгодны ему. Читатель должен (3) вывод о намерении автора.",
+    "trans": {
+     "ko": "필자는 직접 말하지 않고 암시한다. 그는 자신에게 유리한 부분만 선택적으로 인용한다. 독자는 필자의 의도를 추론해야 한다.",
+     "en": "The writer does not say it directly but implies it. He quotes selectively only the parts that favour him. The reader must infer the writer's intention."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "подразумевает",
+       "подразумевать",
+       "подразумевая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "выборочно",
+       "выбор",
+       "выбирать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "сделать",
+       "делать",
+       "сделав"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "МЕДИАГРАМОТНОСТЬ\nКритическое чтение новостей\nНовости могут быть не вполне объективны. Одно и то же событие производит разное впечатление в зависимости от выбранных слов и того, что опущено. Проверяйте источник и цель и сравнивайте несколько изданий.",
+    "trans": {
+     "ko": "미디어 리터러시\n뉴스를 비판적으로 읽기\n뉴스는 완전히 객관적이지 않을 수 있습니다. 같은 사건도 어떤 단어를 쓰고 무엇을 빼느냐에 따라 다른 인상을 줍니다. 출처와 목적을 확인하고 여러 매체를 비교하세요.",
+     "en": "MEDIA LITERACY\nReading the news critically\nNews may not be perfectly objective. The same event gives different impressions depending on which words are used and what is left out. Check the source and purpose, and compare several outlets."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какими могут быть новости?",
+      "options": [
+       "Не вполне объективными",
+       "Всегда точными",
+       "Всегда лживыми"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что надо делать?",
+      "options": [
+       "Сравнивать несколько изданий",
+       "Доверять одному изданию",
+       "Не читать новости"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В тексте сказано, что новости могут быть не вполне объективны. Текст советует доверять только одному изданию. Текст советует сравнивать несколько изданий.",
+    "trans": {
+     "ko": "글은 뉴스가 완전히 객관적이지 않을 수 있다고 본다. 글은 한 매체만 믿으라고 권한다. 글은 여러 매체를 비교하라고 한다.",
+     "en": "The text says news may not be perfectly objective. The text advises trusting one outlet only. The text says to compare several outlets."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Новости могут быть не вполне объективны.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Текст советует доверять только одному изданию.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Текст опубликован в газете.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "В статье видна предвзятость.",
+    "read": "V statye vidna predvzyatost.",
+    "ko": "그 기사는 한쪽 입장만 소개해 편향을 드러냅니다.",
+    "en": "The article introduces only one side and so reveals bias.",
+    "situation": {
+     "ko": "편향을 지적할 때",
+     "en": "Pointing out bias"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Оценочная лексика направляет читателя.",
+    "read": "Otsenochnaya leksika napravlyayet chitatelya.",
+    "ko": "'폭도'와 '시위대'는 같은 사람들을 다르게 부릅니다.",
+    "en": "'Mob' and 'protesters' name the same people differently.",
+    "situation": {
+     "ko": "감정적 어휘",
+     "en": "Loaded language"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Автор подразумевает вывод.",
+    "read": "Avtor podrazumevayet vyvod.",
+    "ko": "필자는 직접 말하지 않고 암시합니다.",
+    "en": "The writer does not say it directly but implies it.",
+    "situation": {
+     "ko": "암시를 설명할 때",
+     "en": "Explaining implication"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Читатель делает вывод.",
+    "read": "Chitatel delayet vyvod.",
+    "ko": "독자는 글에서 필자의 의도를 추론합니다.",
+    "en": "The reader infers the writer's intention from the text.",
+    "situation": {
+     "ko": "추론을 설명할 때",
+     "en": "Explaining inference"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "О ключевых фактах умолчано.",
+    "read": "O klyuchevykh faktakh umolchano.",
+    "ko": "중요한 사실이 누락되면 인상이 왜곡됩니다.",
+    "en": "When key facts are omitted, the impression is distorted.",
+    "situation": {
+     "ko": "누락을 지적할 때",
+     "en": "Pointing out omission"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Тон статьи нейтральный.",
+    "read": "Ton stati neytralnyy.",
+    "ko": "그는 자신의 입장에 유리한 부분만 선택적으로 인용했습니다.",
+    "en": "He quoted only the parts that favoured his position.",
+    "situation": {
+     "ko": "선택적 인용",
+     "en": "Selective quotation"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Проверьте источник.",
+    "read": "Proverte istochnik.",
+    "ko": "글의 어조는 비판적이지만 겉으로는 중립을 가장합니다.",
+    "en": "The tone of the text is critical but outwardly feigns neutrality.",
+    "situation": {
+     "ko": "어조를 분석할 때",
+     "en": "Analysing tone"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Цитирование выборочное.",
+    "read": "Tsitirovaniye vyborochnoye.",
+    "ko": "비판적 독자는 출처와 목적을 먼저 확인합니다.",
+    "en": "A critical reader first checks the source and purpose.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Статья показывает лишь одну сторону и потому выдаёт ~.",
+    "read": "Statya pokazyvayet lish odnu storonu i potomu vydayot ~.",
+    "ko": "직접 말하지 않고 암시하다.",
+    "en": "imply rather than state"
+   },
+   {
+    "id": "w2",
+    "t": "Она использует ~, чтобы направлять читателя.",
+    "read": "Ona ispolzuyet ~, chtoby napravlyat chitatelya.",
+    "ko": "~에서 ~을 추론하다.",
+    "en": "infer ... from ..."
+   },
+   {
+    "id": "w3",
+    "t": "~ о ключевой статистике, она искажает впечатление.",
+    "read": "~ o klyuchevoy statistike, ona iskazhayet vpechatleniye.",
+    "ko": "선택적으로 인용하다.",
+    "en": "quote selectively"
+   },
+   {
+    "id": "w4",
+    "t": "Критичному читателю сначала стоит проверить ~.",
+    "read": "Kritichnomu chitatelyu snachala stoit proverit ~.",
+    "ko": "출처를 확인하다.",
+    "en": "check the source"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 기사의 편향, 어조, 누락을 분석하는 4문장을 써 보세요.",
+    "en": "Write four sentences analysing the bias, tone and omissions of an imaginary article."
+   },
+   "must_include": [
+    {
+     "label": "предвзятость",
+     "match": [
+      "предвзятост"
+     ]
+    },
+    {
+     "label": "оценочная лексика",
+     "match": [
+      "оценочную лексику",
+      "оценочная лексика"
+     ]
+    },
+    {
+     "label": "умалчивая",
+     "match": [
+      "умалчивая"
+     ]
+    },
+    {
+     "label": "источник",
+     "match": [
+      "источник"
+     ]
+    }
+   ],
+   "model": "Статья показывает лишь одну сторону и потому выдаёт предвзятость. Она использует оценочную лексику, чтобы направлять читателя. Умалчивая о ключевой статистике, она искажает впечатление. Критичному читателю сначала стоит проверить источник.",
+   "model_trans": {
+    "ko": "그 기사는 한쪽 입장만 소개해 편향을 드러내요. 감정적 어휘를 써서 독자를 유도해요. 중요한 통계를 누락해서 인상이 왜곡돼요. 비판적 독자는 출처를 먼저 확인해야 해요.",
+    "en": "The article introduces only one side and so reveals bias. It uses loaded language to steer the reader. By omitting key statistics, it distorts the impression. A critical reader should first check the source."
+   }
+  }
+ }
+}

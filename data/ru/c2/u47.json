@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ru_c2_u47",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 47,
+  "concept": "C2.U47",
+  "status": "live",
+  "title": {
+   "target": "Перевод и непереводимые оттенки",
+   "ko": "번역과 번역 불가능한 뉘앙스",
+   "en": "Translation and untranslatable nuance"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "эквивалент",
+   "pos": "noun",
+   "read": "ekvivalent",
+   "ko": "대응어",
+   "en": "equivalent",
+   "ex": {
+    "t": "У слова нет эквивалента.",
+    "read": "U slova net ekvivalenta.",
+    "ko": "한 단어로 된 대응어가 없어요.",
+    "en": "There is no one-word equivalent."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "теряться при переводе",
+   "pos": "phrase",
+   "read": "teryatsya pri perevode",
+   "ko": "번역 중 사라지다",
+   "en": "lost in translation",
+   "ex": {
+    "t": "Оттенок теряется при переводе.",
+    "read": "Ottenok teryayetsya pri perevode.",
+    "ko": "뉘앙스가 번역 중 사라졌어요.",
+    "en": "The nuance was lost in translation."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "коннотация",
+   "pos": "noun",
+   "read": "konnotatsiya",
+   "ko": "함축 의미",
+   "en": "connotation",
+   "ex": {
+    "t": "У слова есть коннотации.",
+    "read": "U slova yest konnotatsii.",
+    "ko": "그 단어는 부정적 함축이 있어요.",
+    "en": "That word has negative connotations."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "оттенок",
+   "pos": "noun",
+   "read": "ottenok",
+   "ko": "뉘앙스",
+   "en": "nuance",
+   "ex": {
+    "t": "Тонкий оттенок смысла.",
+    "read": "Tonkiy ottenok smysla.",
+    "ko": "미묘한 뉘앙스를 놓쳤어요.",
+    "en": "I missed the subtle nuance."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "передать",
+   "pos": "verb",
+   "read": "peredat",
+   "ko": "옮기다",
+   "en": "render",
+   "ex": {
+    "t": "Он передал стихотворение по-английски.",
+    "read": "On peredal stikhotvoreniye po-angliyski.",
+    "ko": "그는 시를 영어로 옮겼어요.",
+    "en": "He rendered the poem into English."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "верный оригиналу",
+   "pos": "adj",
+   "read": "vernyy originalu",
+   "ko": "원문에 충실한",
+   "en": "faithful",
+   "ex": {
+    "t": "Перевод верен оригиналу.",
+    "read": "Perevod veren originalu.",
+    "ko": "번역은 원문에 충실해요.",
+    "en": "The translation is faithful to the original."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "буквальный перевод",
+   "pos": "phrase",
+   "read": "bukvalnyy perevod",
+   "ko": "직역",
+   "en": "literal translation",
+   "ex": {
+    "t": "Буквальный перевод звучит неестественно.",
+    "read": "Bukvalnyy perevod zvuchit neyestestvenno.",
+    "ko": "직역은 어색하게 들려요.",
+    "en": "A literal translation sounds awkward."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "вольный перевод",
+   "pos": "phrase",
+   "read": "volnyy perevod",
+   "ko": "의역",
+   "en": "free translation",
+   "ex": {
+    "t": "Вольный перевод естественен.",
+    "read": "Volnyy perevod yestestvenen.",
+    "ko": "의역이 더 자연스러워요.",
+    "en": "A free translation is more natural."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "непереводимый",
+   "pos": "adj",
+   "read": "neperevodimyy",
+   "ko": "번역 불가능한",
+   "en": "untranslatable",
+   "ex": {
+    "t": "Непереводимое слово.",
+    "read": "Neperevodimoye slovo.",
+    "ko": "그 단어는 번역 불가능해요.",
+    "en": "That word is untranslatable."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "культурный контекст",
+   "pos": "phrase",
+   "read": "kulturnyy kontekst",
+   "ko": "문화적 맥락",
+   "en": "cultural context",
+   "ex": {
+    "t": "Учитывайте культурный контекст.",
+    "read": "Uchityvayte kulturnyy kontekst.",
+    "ko": "문화적 맥락을 고려하세요.",
+    "en": "Consider the cultural context."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "эквивалент · теряется при переводе · коннотация · оттенок · передать · верный оригиналу",
+   "en": "translation and untranslatable nuance: equivalent, lost in translation, connotation, nuance, render, faithful"
+  },
+  "explain": {
+   "ko": "번역은 원문에 대한 충실성과 자연스러움 사이의 균형입니다. 직역(буквальный перевод)은 원문의 구조를 보존하지만 어색할 수 있고, 의역(вольный перевод)은 자연스럽지만 원문에서 벗어날 수 있습니다. 정확한 대응어(эквивалент)가 없는 낱말은 번역 과정에서 뉘앙스가 사라지며('теряться при переводе'), 이럴 때 주석을 달거나 문화적 맥락(культурный контекст)을 설명합니다. 'тоска', 'пошлость' 같은 이른바 번역 불가능한 낱말은 문화를 잘 보여 줍니다.",
+   "en": "Translation balances fidelity to the original and naturalness. A literal translation ('буквальный перевод') preserves structure but may sound awkward, while a free translation ('вольный перевод') is natural but may drift from the original. Words without an exact equivalent ('эквивалент') lose nuance in translation ('теряться при переводе'); then add a note or explain the cultural context ('культурный контекст'). So-called untranslatable words such as 'тоска' or 'пошлость' show a culture well."
+  },
+  "table": {
+   "head": [
+    "유형 / Тип",
+    "특징 / Особенность",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "직역 / Буквальный",
+     "구조 보존, 어색 / точно, но неестественно",
+     "Слово в слово."
+    ],
+    [
+     "의역 / Вольный",
+     "자연스러움 / естественно",
+     "По смыслу."
+    ],
+    [
+     "эквивалент",
+     "대응어 / соответствие",
+     "Нет однословного эквивалента."
+    ],
+    [
+     "примечание",
+     "주석 / пояснение",
+     "Добавим примечание."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "충실성과 자연스러움의 균형을 잡으세요.",
+    "en": "Balance fidelity and naturalness."
+   },
+   {
+    "ko": "대응어가 없으면 주석을 답니다.",
+    "en": "Add a note when there is no equivalent."
+   },
+   {
+    "ko": "문화 맥락을 고려하세요.",
+    "en": "Consider cultural context."
+   }
+  ],
+  "examples": [
+   {
+    "t": "У корейского слова «чон» нет точного эквивалента в русском.",
+    "read": "U koreyskogo slova «chon» net tochnogo ekvivalenta v russkom.",
+    "ko": "한 단어로 된 대응어가 없어요.",
+    "en": "There is no one-word equivalent."
+   },
+   {
+    "t": "Оно несёт коннотации привязанности и связи.",
+    "read": "Ono nesyot konnotatsii privyazannosti i svyazi.",
+    "ko": "뉘앙스가 번역 중 사라졌어요.",
+    "en": "The nuance was lost in translation."
+   },
+   {
+    "t": "При буквальном переводе нюанс теряется при переводе, поэтому нужны вольный перевод или примечание.",
+    "read": "Pri bukvalnom perevode nyuans teryayetsya pri perevode, poetomu nuzhny volnyy perevod ili primechaniye.",
+    "ko": "그 단어는 부정적 함축이 있어요.",
+    "en": "That word has negative connotations."
+   },
+   {
+    "t": "Переводчику важно учитывать культурный контекст.",
+    "read": "Perevodchiku vazhno uchityvat kulturnyy kontekst.",
+    "ko": "직역은 어색하게 들려요.",
+    "en": "A literal translation sounds awkward."
+   },
+   {
+    "t": "Он передал стихотворение по-английски.",
+    "read": "On peredal stikhotvoreniye po-angliyski.",
+    "ko": "문화적 맥락을 고려하세요.",
+    "en": "Consider the cultural context."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "У слова нет однословного ___.",
+    "options": [
+     "эквивалента",
+     "эквивалент",
+     "эквиваленту"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Оттенок ___ при переводе.",
+    "options": [
+     "теряется",
+     "терять",
+     "теряя"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Он ___ стихотворение по-английски.",
+    "options": [
+     "передал",
+     "передача",
+     "передав"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ перевод звучит неестественно.",
+    "options": [
+     "Буквальный",
+     "Буква",
+     "Буквально"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что такое непереводимое слово?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 번역 불가능한 단어란 무엇인가요?",
+     "en": "(Question) What is an untranslatable word?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Слово без точного эквивалента.",
+       "Слово вчера.",
+       "Это перевод."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Чем различаются буквальный и вольный перевод?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 직역과 의역의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between literal and free translation?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Буквальный следует форме, вольный — смыслу.",
+       "Перевод вчера.",
+       "Это слова."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Это стихотворение трудно переводить?"
+      },
+      {
+       "s": "B",
+       "t": "Да, оттенок теряется при переводе."
+      },
+      {
+       "s": "A",
+       "t": "Как его передать?"
+      },
+      {
+       "s": "B",
+       "t": "Учти культурный контекст и сделай вольный перевод."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 시는 번역하기 어렵지?\nB: 응, 뉘앙스가 번역 중에 사라지거든.\nA: 어떻게 옮기면 좋을까?\nB: 문화적 맥락을 고려해서 의역해야 해.",
+     "en": "A: Is this poem hard to translate?\nB: Yes, the nuance gets lost in translation.\nA: How should I render it?\nB: Consider the cultural context and use a free translation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что нужно учесть?",
+      "options": [
+       "Культурный контекст",
+       "Длину текста",
+       "Шрифт"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Переводчик должен уравновешивать верность оригиналу и естественность. Буквальный перевод сохраняет структуру оригинала, но может звучать неестественно, а вольный перевод естественен, но может отойти от оригинала."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "번역자는 원문에 충실함과 자연스러움 사이에서 균형을 잡아야 합니다. 직역은 원문의 구조를 살리지만 어색할 수 있고, 의역은 자연스럽지만 원문에서 멀어질 수 있습니다. 번역하기 어려운 단어는 문화적 맥락을 이해해야 제대로 옮길 수 있습니다.",
+     "en": "A translator must balance fidelity to the original with naturalness. A literal translation preserves the structure of the original but may sound awkward, while a free translation is natural but may drift from the original. Hard-to-translate words can be rendered properly only by understanding the cultural context."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что должен уравновешивать переводчик?",
+      "options": [
+       "Верность и естественность",
+       "Скорость и цену",
+       "Длину и ритм"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Это слово нельзя передать одним словом."
+      },
+      {
+       "s": "B",
+       "t": "Что вы сделаете?"
+      },
+      {
+       "s": "A",
+       "t": "Я объясню его с помощью примечания."
+      },
+      {
+       "s": "B",
+       "t": "Хорошая идея."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "번역가: 이 단어는 한 단어로 옮길 수 없습니다.\n편집자: 어떻게 하실 건가요?\n번역가: 주석을 달아 설명하겠습니다.\n편집자: 좋은 생각입니다.",
+     "en": "Translator: This word cannot be rendered in a single word.\nEditor: What will you do?\nTranslator: I will explain it with a note.\nEditor: That's a good idea."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Я объясню его с помощью ______",
+      "answers": [
+       "примечания"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Это слово нельзя передать ______ словом",
+      "answers": [
+       "одним"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Нет однословного ___.\n2) Оттенок ___ при переводе.\n3) ___ перевод звучит неуклюже.",
+    "trans": {
+     "ko": "1) 한 단어로 된 대응어가 없어요. 2) 뉘앙스가 번역 중 사라졌어요. 3) 직역은 어색하게 들려요.",
+     "en": "1) There is no one-word equivalent. 2) The nuance was lost in translation. 3) A literal translation sounds awkward."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Нет однословного ___.",
+      "options": [
+       "эквивалента",
+       "эквивалент",
+       "эквиваленту"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Оттенок ___ при переводе.",
+      "options": [
+       "потерялся",
+       "терять",
+       "теряя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ перевод звучит неуклюже.",
+      "options": [
+       "Буквальный",
+       "Буква",
+       "Буквально"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Он верно (1) стихотворение на английский. Но у одного слова не было (2), и он добавил примечание. Так называемые (3) слова хорошо показывают культуру.",
+    "trans": {
+     "ko": "그는 시를 영어로 충실하게 옮겼다. 그러나 한 단어는 대응어가 없어 주석을 달았다. 번역 불가능해 보이는 단어는 문화를 잘 보여 준다.",
+     "en": "He rendered the poem faithfully into English. But one word had no equivalent, so he added a note. Words that seem untranslatable show a culture well."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "передал",
+       "передача",
+       "передав"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "эквивалента",
+       "эквивалент",
+       "эквиваленту"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "непереводимые",
+       "перевод",
+       "переводить"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "КОЛОНКА О ПЕРЕВОДЕ\nДилемма переводчика\nПереводчик разрывается между верностью оригиналу и естественностью. Буквальный перевод неуклюж, а вольный может уйти от оригинала. Хороший перевод начинается с понимания культурного контекста.",
+    "trans": {
+     "ko": "번역 칼럼\n번역의 딜레마\n번역자는 원문에 충실함과 자연스러움 사이에서 갈등한다. 직역은 어색하고 의역은 원문에서 멀어질 수 있다. 훌륭한 번역은 문화적 맥락을 이해하는 데서 시작한다.",
+     "en": "TRANSLATION COLUMN\nThe translator's dilemma\nA translator is torn between fidelity to the original and naturalness. A literal translation is awkward and a free translation may drift from the original. A fine translation begins with understanding cultural context."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Между чем разрывается переводчик?",
+      "options": [
+       "Между верностью и естественностью",
+       "Между скоростью и ценой",
+       "Между языками"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "С чего начинается хороший перевод?",
+      "options": [
+       "С понимания культурного контекста",
+       "С выбора словаря",
+       "С черновика"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В колонке сказано, что переводчик разрывается между верностью и естественностью. Буквальный перевод всегда естественен. Хороший перевод начинается с понимания культурного контекста.",
+    "trans": {
+     "ko": "칼럼은 번역자가 충실함과 자연스러움 사이에서 갈등한다고 본다. 칼럼은 직역이 언제나 자연스럽다고 한다. 칼럼은 훌륭한 번역이 문화적 맥락 이해에서 시작한다고 본다.",
+     "en": "The column says translators are torn between fidelity and naturalness. The column says literal translation is always natural. The column says a fine translation begins with understanding cultural context."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Переводчик разрывается между верностью и естественностью.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Буквальный перевод всегда естественен.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Колонку написал корейский переводчик.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "У слова нет эквивалента.",
+    "read": "U slova net ekvivalenta.",
+    "ko": "한국어의 '정'에는 영어에 정확한 대응어가 없습니다.",
+    "en": "The Korean word 'jeong' has no exact English equivalent.",
+    "situation": {
+     "ko": "번역의 한계",
+     "en": "A limit of translation"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Оттенок теряется при переводе.",
+    "read": "Ottenok teryayetsya pri perevode.",
+    "ko": "시의 뉘앙스는 번역 중에 쉽게 사라집니다.",
+    "en": "The nuance of a poem is easily lost in translation.",
+    "situation": {
+     "ko": "번역의 어려움",
+     "en": "Difficulty of translation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Это буквальный перевод.",
+    "read": "Eto bukvalnyy perevod.",
+    "ko": "두 단어는 뜻은 같지만 함축 의미가 다릅니다.",
+    "en": "The two words mean the same but differ in connotation.",
+    "situation": {
+     "ko": "함축을 비교할 때",
+     "en": "Comparing connotation"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Это вольный перевод.",
+    "read": "Eto volnyy perevod.",
+    "ko": "직역은 어색하므로 의역이 필요할 때가 있습니다.",
+    "en": "A literal translation sounds awkward, so a free translation is sometimes needed.",
+    "situation": {
+     "ko": "번역 방식",
+     "en": "Translation strategy"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Учитывайте культурный контекст.",
+    "read": "Uchityvayte kulturnyy kontekst.",
+    "ko": "번역자는 원문의 의미와 자연스러움 사이에서 균형을 잡아야 합니다.",
+    "en": "A translator must balance fidelity to the original with naturalness.",
+    "situation": {
+     "ko": "번역자의 과제",
+     "en": "The translator's task"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Он передал стихотворение.",
+    "read": "On peredal stikhotvoreniye.",
+    "ko": "문화적 맥락을 이해하지 못하면 오역하기 쉽습니다.",
+    "en": "Without understanding the cultural context, one easily mistranslates.",
+    "situation": {
+     "ko": "맥락의 중요성",
+     "en": "Importance of context"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Перевод верен оригиналу.",
+    "read": "Perevod veren originalu.",
+    "ko": "그는 시를 영어로 충실하게 옮겼습니다.",
+    "en": "He rendered the poem faithfully into English.",
+    "situation": {
+     "ko": "번역을 묘사할 때",
+     "en": "Describing a translation"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "У слова есть коннотации.",
+    "read": "U slova yest konnotatsii.",
+    "ko": "번역 불가능해 보이는 단어일수록 문화를 잘 보여 줍니다.",
+    "en": "The more untranslatable a word seems, the better it shows a culture.",
+    "situation": {
+     "ko": "흥미로운 점을 말할 때",
+     "en": "Making an interesting point"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "У корейского слова «чон» нет точного ~ в русском.",
+    "read": "U koreyskogo slova «chon» net tochnogo ~ v russkom.",
+    "ko": "~에 대응어가 없다.",
+    "en": "have no equivalent in ..."
+   },
+   {
+    "id": "w2",
+    "t": "Оно несёт коннотации привязанности и связи.",
+    "read": "Ono nesyot konnotatsii privyazannosti i svyazi.",
+    "ko": "~에 충실하다.",
+    "en": "be faithful to ..."
+   },
+   {
+    "id": "w3",
+    "t": "При буквальном переводе нюанс ~ при переводе, поэтому нужны вольный перевод или примечание.",
+    "read": "Pri bukvalnom perevode nyuans ~ pri perevode, poetomu nuzhny volnyy perevod ili primechaniye.",
+    "ko": "번역 중 사라지다.",
+    "en": "be lost in translation"
+   },
+   {
+    "id": "w4",
+    "t": "Переводчику важно учитывать культурный ~.",
+    "read": "Perevodchiku vazhno uchityvat kulturnyy ~.",
+    "ko": "문화적 맥락.",
+    "en": "cultural context"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "번역하기 어려운 단어를 하나 골라 그 뉘앙스와 번역 전략을 4문장으로 설명해 보세요.",
+    "en": "Choose a hard-to-translate word and explain its nuance and a translation strategy in four sentences."
+   },
+   "must_include": [
+    {
+     "label": "эквивалент",
+     "match": [
+      "эквивалент"
+     ]
+    },
+    {
+     "label": "теряется при переводе",
+     "match": [
+      "теряется при переводе"
+     ]
+    },
+    {
+     "label": "культурный контекст",
+     "match": [
+      "культурный контекст"
+     ]
+    },
+    {
+     "label": "вольный перевод",
+     "match": [
+      "вольный перевод"
+     ]
+    }
+   ],
+   "model": "У корейского слова «чон» нет точного эквивалента в русском. Оно несёт коннотации привязанности и связи. При буквальном переводе нюанс теряется при переводе, поэтому нужны вольный перевод или примечание. Переводчику важно учитывать культурный контекст.",
+   "model_trans": {
+    "ko": "한국어의 '정'에는 영어에 정확한 대응어가 없습니다. 이 단어에는 애정과 유대의 함축이 담겨 있습니다. 직역하면 뉘앙스가 번역 중에 사라지므로 의역이나 주석이 필요합니다. 번역자는 문화적 맥락을 고려해야 합니다.",
+    "en": "The Korean word 'jeong' has no exact English equivalent. It carries connotations of affection and bonds. A literal translation means the nuance is lost in translation, so a free translation or a note is needed. The translator must consider the cultural context."
+   }
+  }
+ }
+}

@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ru_c2_u10",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 10,
+  "concept": "C2.U10",
+  "status": "live",
+  "title": {
+   "target": "Научная осторожность и предположительные утверждения",
+   "ko": "학술적 헤징과 신중한 주장",
+   "en": "Scholarly hedging and tentative claims"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "указывать на",
+   "pos": "verb",
+   "read": "ukazyvat na",
+   "ko": "시사하다",
+   "en": "suggest",
+   "ex": {
+    "t": "Результаты указывают на связь.",
+    "read": "Rezultaty ukazyvayut na svyaz.",
+    "ko": "이 결과는 인과 관계를 시사해요.",
+    "en": "The results suggest a causal link."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "по-видимому",
+   "pos": "phrase",
+   "read": "po-vidimomu",
+   "ko": "~인 듯하다",
+   "en": "it would seem",
+   "ex": {
+    "t": "По-видимому, причины сложны.",
+    "read": "Po-vidimomu, prichiny slozhny.",
+    "ko": "원인은 복합적인 듯해요.",
+    "en": "It would seem the causes are complex."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "в какой-то мере",
+   "pos": "phrase",
+   "read": "v kakoy-to mere",
+   "ko": "어느 정도",
+   "en": "to some extent",
+   "ex": {
+    "t": "Это верно в какой-то мере.",
+    "read": "Eto verno v kakoy-to mere.",
+    "ko": "이 주장은 어느 정도 타당해요.",
+    "en": "The claim is valid to some extent."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "быть склонным",
+   "pos": "phrase",
+   "read": "byt sklonnym",
+   "ko": "경향이 있다",
+   "en": "tend to",
+   "ex": {
+    "t": "Студенты склонны учиться в последний момент.",
+    "read": "Studenty sklonny uchitsya v posledniy moment.",
+    "ko": "학생들은 마감 직전에 공부하는 경향이 있어요.",
+    "en": "Students tend to study just before deadlines."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "можно утверждать",
+   "pos": "phrase",
+   "read": "mozhno utverzhdat",
+   "ko": "주장할 수 있다",
+   "en": "it can be argued",
+   "ex": {
+    "t": "Можно утверждать, что нужен контроль.",
+    "read": "Mozhno utverzhdat, chto nuzhen kontrol.",
+    "ko": "이것은 잘못된 해석이라고 주장할 수 있어요.",
+    "en": "It can be argued that this is a misreading."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "свидетельствовать в пользу",
+   "pos": "phrase",
+   "read": "svidetelstvovat v polzu",
+   "ko": "뒷받침하다",
+   "en": "lend support to",
+   "ex": {
+    "t": "Данные свидетельствуют в пользу гипотезы.",
+    "read": "Dannyye svidetelstvuyut v polzu gipotezy.",
+    "ko": "이 자료는 가설을 뒷받침해요.",
+    "en": "The data lend support to the hypothesis."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "неубедительный",
+   "pos": "adj",
+   "read": "neubeditelnyy",
+   "ko": "확정적이지 않은",
+   "en": "inconclusive",
+   "ex": {
+    "t": "Данные неубедительны.",
+    "read": "Dannyye neubeditelny.",
+    "ko": "증거는 아직 결정적이지 않아요.",
+    "en": "The evidence remains inconclusive."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "чрезмерно обобщать",
+   "pos": "verb",
+   "read": "chrezmerno obobshchat",
+   "ko": "함부로 일반화하다",
+   "en": "overgeneralise",
+   "ex": {
+    "t": "Нельзя чрезмерно обобщать.",
+    "read": "Nelzya chrezmerno obobshchat.",
+    "ko": "표본이 작아서 일반화하면 안 돼요.",
+    "en": "With such a small sample, we mustn't overgeneralise."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "оговорка",
+   "pos": "noun",
+   "read": "ogovorka",
+   "ko": "제한점",
+   "en": "caveat",
+   "ex": {
+    "t": "Нужна одна оговорка.",
+    "read": "Nuzhna odna ogovorka.",
+    "ko": "한 가지 제한점이 있어요.",
+    "en": "There is one caveat."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "уместный",
+   "pos": "adj",
+   "read": "umestnyy",
+   "ko": "관련되는",
+   "en": "pertinent",
+   "ex": {
+    "t": "Замечание уместно.",
+    "read": "Zamechaniye umestno.",
+    "ko": "이 질문은 매우 관련성이 높아요.",
+    "en": "This question is highly pertinent."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "по-видимому · в какой-то мере · свидетельствуют в пользу · можно утверждать · оговорка",
+   "en": "scholarly hedging: it would seem, tends to, to some extent, there is some evidence, it can be argued"
+  },
+  "explain": {
+   "ko": "학술적 글쓰기에서는 확실성을 피하고 주장을 증거의 강도에 맞춥니다. 동사: 'указывать на, свидетельствовать о, по-видимому'; 조동 표현: 'может, возможно'; 부사: 'вероятно, в какой-то мере, как правило'; 구조: 'можно утверждать, что …', 'есть основания полагать, что …'. 과도한 완화는 주장을 약하게 하므로 균형이 필요합니다. 연구의 한계는 'Следует сделать одну оговорку'처럼 단서로 밝힙니다.",
+   "en": "Academic writing avoids certainty and calibrates claims to the strength of evidence. Verbs: 'указывать на, свидетельствовать о, по-видимому'; modal expressions: 'может, возможно'; adverbs: 'вероятно, в какой-то мере, как правило'; structures: 'можно утверждать, что …', 'есть основания полагать, что …'. Too much hedging weakens a claim, so keep balance. State limits with a caveat: 'Следует сделать одну оговорку'."
+  },
+  "table": {
+   "head": [
+    "도구 / Средство",
+    "표현 / Выражения",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "동사 / Глагол",
+     "указывать на · свидетельствовать о",
+     "Результаты указывают на связь сна и памяти."
+    ],
+    [
+     "삽입 / Вводное слово",
+     "по-видимому · вероятно",
+     "По-видимому, причины сложны."
+    ],
+    [
+     "정도 / Степень",
+     "в какой-то мере",
+     "Гипотеза верна в какой-то мере."
+    ],
+    [
+     "단서 / Оговорка",
+     "следует оговорить",
+     "Следует сделать одну оговорку."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'указывать на + 대격'을 씁니다.",
+    "en": "'указывать на' takes the accusative."
+   },
+   {
+    "ko": "과도한 완화는 피하세요.",
+    "en": "Avoid excess hedging."
+   },
+   {
+    "ko": "한계는 단서로 밝힙니다.",
+    "en": "State limits as caveats."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Эти результаты указывают на связь между сном и памятью.",
+    "read": "Eti rezultaty ukazyvayut na svyaz mezhdu snom i pamyatyu.",
+    "ko": "이 결과는 효과가 있음을 시사합니다.",
+    "en": "These results suggest an effect."
+   },
+   {
+    "t": "По-видимому, причины сложны.",
+    "read": "Po-vidimomu, prichiny slozhny.",
+    "ko": "원인은 복합적인 것으로 보입니다.",
+    "en": "It would seem that the causes are complex."
+   },
+   {
+    "t": "Гипотеза верна в какой-то мере, но при малой выборке трудно обобщать.",
+    "read": "Gipoteza verna v kakoy-to mere, no pri maloy vyborke trudno obobshchat.",
+    "ko": "이 가설은 어느 정도 타당합니다.",
+    "en": "The hypothesis is valid to some extent."
+   },
+   {
+    "t": "Следует сделать одну оговорку.",
+    "read": "Sleduyet sdelat odnu ogovorku.",
+    "ko": "이 점이 오해라고 주장할 수도 있습니다.",
+    "en": "It can be argued that this is a misreading."
+   },
+   {
+    "t": "Студенты склонны заниматься в последний момент.",
+    "read": "Studenty sklonny zanimatsya v posledniy moment.",
+    "ko": "이 자료는 가설을 뒷받침하지만 결정적이지는 않습니다.",
+    "en": "The data lend support to the hypothesis, but are not conclusive."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Эти результаты ___ на связь между сном и памятью.",
+    "options": [
+     "указывают",
+     "указание",
+     "указав"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___, причины сложны.",
+    "options": [
+     "По-видимому",
+     "Видимо ли",
+     "Видеть"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Утверждение верно в какой-то ___.",
+    "options": [
+     "мере",
+     "мера",
+     "меры"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Студенты ___ заниматься перед дедлайном.",
+    "options": [
+     "склонны",
+     "склонность",
+     "склонив"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как бы вы интерпретировали эти результаты?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 결과를 어떻게 해석하시겠어요?",
+     "en": "(Question) How would you interpret these results?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Они указывают на связь, но не доказывают.",
+       "Они вчера указывают.",
+       "Это результаты."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Можно ли сказать, что гипотеза верна?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 가설이 맞다고 말할 수 있을까요?",
+     "en": "(Question) Can we say the hypothesis is correct?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Она верна в какой-то мере.",
+       "Она вчера верна.",
+       "Это гипотеза."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Эти результаты доказывают причинную связь?"
+      },
+      {
+       "s": "B",
+       "t": "Трудно так сказать. Они лишь указывают на связь."
+      },
+      {
+       "s": "A",
+       "t": "Это из-за малой выборки?"
+      },
+      {
+       "s": "B",
+       "t": "В какой-то мере да. Могут быть и другие факторы."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 결과가 인과 관계를 증명하나요?\nB: 그렇게 단정하기는 어려워요. 연관이 있음을 시사할 뿐이죠.\nA: 표본이 작아서 그런가요?\nB: 네, 어느 정도는 그래요. 다른 요인도 있을 수 있고요.",
+     "en": "A: Do these results prove a causal link?\nB: It is difficult to say so. They merely suggest an association.\nA: Is it because the sample is small?\nB: To some extent, yes. There may also be other factors."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что результаты лишь показывают?",
+      "options": [
+       "Связь",
+       "Причину",
+       "Ошибку"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В научном письме избегают категоричности и соотносят утверждения с силой доказательств. Выражения вроде «указывать на», «склонны» и «по-видимому» придают скромный, осторожный тон. Но слишком много осторожности ослабляет утверждение, поэтому нужен баланс."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "학술 글쓰기에서는 단정을 피하고 증거의 강도에 맞게 주장을 조절합니다. suggest, tend to, it would seem 같은 헤징 표현을 쓰면 겸손하고 신중한 어조가 됩니다. 그러나 헤징을 과도하게 쓰면 주장이 약해지므로 균형이 필요합니다.",
+     "en": "In academic writing you avoid certainty and calibrate your claims to the strength of the evidence. Hedging expressions such as suggest, tend to and it would seem give a modest, cautious tone. However, too much hedging weakens the claim, so balance is needed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему нельзя слишком много осторожничать?",
+      "options": [
+       "Это ослабляет утверждение",
+       "Это удлиняет текст",
+       "Это запрещено"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы сказали, что результаты указывают на эффект."
+      },
+      {
+       "s": "B",
+       "t": "Да, я не утверждал причинной связи."
+      },
+      {
+       "s": "A",
+       "t": "Хорошо. Вы осторожны в этом."
+      },
+      {
+       "s": "B",
+       "t": "Спасибо. Я подтвержу это в дальнейшем исследовании."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "참석자: 결과가 효과가 있음을 시사한다고 하셨는데요.\n발표자: 네, 인과 관계라고 단정하지는 않았습니다.\n참석자: 좋습니다. 그 점은 신중하신 것 같습니다.\n발표자: 감사합니다. 후속 연구에서 확인하겠습니다.",
+     "en": "Attendee: You said the results suggest an effect.\nPresenter: Yes, I did not assert a causal relationship.\nAttendee: Fine. You seem to be cautious on that point.\nPresenter: Thank you. I will confirm it in follow-up research."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Результаты указывают на ______",
+      "answers": [
+       "эффект"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Я не утверждал причинной ______",
+      "answers": [
+       "связи"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Эти результаты ___ на эффект.\n2) ___, причины сложны.\n3) Гипотеза верна в какой-то ___.",
+    "trans": {
+     "ko": "1) 이 결과는 효과가 있음을 시사합니다. 2) 원인은 복합적인 듯합니다. 3) 이 가설은 어느 정도 타당합니다.",
+     "en": "1) These results suggest an effect. 2) It would seem that the causes are complex. 3) The hypothesis is valid to some extent."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Эти результаты ___ на эффект.",
+      "options": [
+       "указывают",
+       "указание",
+       "указав"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___, причины сложны.",
+      "options": [
+       "По-видимому",
+       "Видимо ли",
+       "Видеть"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Гипотеза верна в какой-то ___.",
+      "options": [
+       "мере",
+       "мера",
+       "меры"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Данное исследование (1), что потребление кофеина улучшает концентрацию. Однако при малой выборке выводы трудно (2). Это нужно принять как ограничение в какой-то мере. Необходимы (3) исследования с большей выборкой.",
+    "trans": {
+     "ko": "이 연구는 카페인 섭취가 집중력을 높인다고 시사한다. 그러나 표본이 작아서 결과를 일반화하기는 어렵다. 이 점은 어느 정도 한계로 인정해야 한다. 더 큰 표본에서의 후속 연구가 필요할 것이다.",
+     "en": "This study suggests that caffeine intake improves concentration. However, given the small sample, the findings are difficult to generalise. This must be accepted as a limitation to some extent. Follow-up studies with larger samples will be needed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "указывает",
+       "указание",
+       "указав"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "обобщить",
+       "обобщив",
+       "обобщая"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "дальнейшие",
+       "дальнейший",
+       "дальше"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ФРАГМЕНТ\nОбсуждение\nЭти результаты свидетельствуют в пользу гипотезы о том, что городская зелень снижает стресс. Однако трактовать это как причинную связь может быть преждевременно. Нельзя исключать и влияние других факторов, например дохода.",
+    "trans": {
+     "ko": "논문 일부\n논의\n이 결과는 도시 녹지가 스트레스를 줄인다는 가설을 뒷받침한다. 그러나 이를 인과 관계로 해석하는 것은 성급할 수 있다. 소득 같은 다른 요인이 영향을 주었을 가능성도 배제할 수 없다.",
+     "en": "EXCERPT\nDiscussion\nThese results lend support to the hypothesis that urban green space reduces stress. However, interpreting this as a causal relationship may be premature. The possibility that other factors such as income played a role cannot be ruled out."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "В пользу чего свидетельствуют результаты?",
+      "options": [
+       "Гипотезы, что зелень снижает стресс",
+       "Гипотезы о доходе",
+       "Гипотезы о шуме"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что сказано о причинной трактовке?",
+      "options": [
+       "Она может быть преждевременной",
+       "Она доказана",
+       "Она неверна"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Автор считает результаты подтверждением гипотезы о влиянии зелени на стресс. Автор устанавливает определённую причинную связь. Автор считает, что влияние дохода исключить нельзя.",
+    "trans": {
+     "ko": "논문은 결과가 녹지가 스트레스를 줄인다는 가설을 뒷받침한다고 본다. 논문은 이를 확실한 인과 관계로 규정한다. 논문은 소득 같은 다른 요인을 배제할 수 없다고 본다.",
+     "en": "The paper sees the results as supporting the hypothesis that green space reduces stress. The paper establishes this as a definite causal relationship. The paper thinks other factors such as income cannot be ruled out."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Результаты подтверждают гипотезу о влиянии зелени.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Автор устанавливает определённую причинную связь.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Статья опубликована в этом году.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Результаты указывают на связь.",
+    "read": "Rezultaty ukazyvayut na svyaz.",
+    "ko": "이 결과는 두 요인 사이에 관련이 있음을 시사합니다.",
+    "en": "These findings suggest a link between the two factors.",
+    "situation": {
+     "ko": "단정을 피할 때",
+     "en": "Avoiding certainty"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "По-видимому, причины сложны.",
+    "read": "Po-vidimomu, prichiny slozhny.",
+    "ko": "원인은 복합적인 것으로 보입니다.",
+    "en": "It would seem that the causes are complex.",
+    "situation": {
+     "ko": "신중하게 추정할 때",
+     "en": "A tentative assessment"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Это верно в какой-то мере.",
+    "read": "Eto verno v kakoy-to mere.",
+    "ko": "이 주장은 어느 정도 타당하지만 한계가 있습니다.",
+    "en": "The claim is valid to some extent, but it has limits.",
+    "situation": {
+     "ko": "범위를 제한할 때",
+     "en": "Limiting scope"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Нужна одна оговорка.",
+    "read": "Nuzhna odna ogovorka.",
+    "ko": "학생들은 마감 직전에 공부하는 경향이 있습니다.",
+    "en": "Students tend to study just before deadlines.",
+    "situation": {
+     "ko": "경향을 나타낼 때",
+     "en": "Stating a tendency"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Данные неубедительны.",
+    "read": "Dannyye neubeditelny.",
+    "ko": "이는 오해라고 주장할 수도 있습니다.",
+    "en": "It could be argued that this is a misunderstanding.",
+    "situation": {
+     "ko": "다른 해석을 제시할 때",
+     "en": "Offering another reading"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Нельзя чрезмерно обобщать.",
+    "read": "Nelzya chrezmerno obobshchat.",
+    "ko": "표본이 작아 결과를 일반화하기는 어렵습니다.",
+    "en": "Given the small sample, the results are difficult to generalise.",
+    "situation": {
+     "ko": "한계를 인정할 때",
+     "en": "Admitting limits"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Можно утверждать, что нужен контроль.",
+    "read": "Mozhno utverzhdat, chto nuzhen kontrol.",
+    "ko": "이 자료는 가설을 뒷받침하지만 아직 확정적이지는 않습니다.",
+    "en": "The data lend support to the hypothesis but remain inconclusive.",
+    "situation": {
+     "ko": "증거의 강도를 조절할 때",
+     "en": "Calibrating evidence"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Студенты склонны тянуть до дедлайна.",
+    "read": "Studenty sklonny tyanut do dedlayna.",
+    "ko": "다만 한 가지 제한점을 지적해야 합니다.",
+    "en": "One caveat should, however, be noted.",
+    "situation": {
+     "ko": "제한점을 짚을 때",
+     "en": "Pointing out a caveat"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Эти результаты ~ на связь между сном и памятью.",
+    "read": "Eti rezultaty ~ na svyaz mezhdu snom i pamyatyu.",
+    "ko": "~을 시사한다.",
+    "en": "... suggest(s) that ..."
+   },
+   {
+    "id": "w2",
+    "t": "~, причины сложны.",
+    "read": "~, prichiny slozhny.",
+    "ko": "~인 듯하다.",
+    "en": "It would seem that ..."
+   },
+   {
+    "id": "w3",
+    "t": "Гипотеза верна ~, но при малой выборке трудно обобщать.",
+    "read": "Gipoteza verna ~, no pri maloy vyborke trudno obobshchat.",
+    "ko": "어느 정도 / 대체로.",
+    "en": "to some extent / by and large"
+   },
+   {
+    "id": "w4",
+    "t": "Следует сделать одну ~.",
+    "read": "Sleduyet sdelat odnu ~.",
+    "ko": "~라고 주장할 수 있다.",
+    "en": "It can be argued that ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "헤징 표현을 사용해 연구 결과를 신중하게 서술하는 4문장을 써 보세요.",
+    "en": "Write four sentences describing research findings cautiously using hedging expressions."
+   },
+   "must_include": [
+    {
+     "label": "указывают",
+     "match": [
+      "указывают на связь",
+      "указывают"
+     ]
+    },
+    {
+     "label": "по-видимому",
+     "match": [
+      "по-видимому"
+     ]
+    },
+    {
+     "label": "в какой-то мере",
+     "match": [
+      "в какой-то мере"
+     ]
+    },
+    {
+     "label": "оговорка",
+     "match": [
+      "оговорк"
+     ]
+    }
+   ],
+   "model": "Эти результаты указывают на связь между сном и памятью. По-видимому, причины сложны. Гипотеза верна в какой-то мере, но при такой малой выборке трудно обобщать. Следует сделать одну оговорку.",
+   "model_trans": {
+    "ko": "이 결과는 수면과 기억 사이에 관련이 있음을 시사해요. 원인은 복합적인 듯해요. 이 가설은 어느 정도 타당하지만 표본이 작아서 일반화하기는 어려워요. 다만 한 가지 제한점이 있어요.",
+    "en": "These results suggest a link between sleep and memory. It would seem that the causes are complex. The hypothesis is valid to some extent, but with such a small sample it is difficult to generalise. One caveat, however, should be noted."
+   }
+  }
+ }
+}

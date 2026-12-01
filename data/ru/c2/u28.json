@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ru_c2_u28",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 28,
+  "concept": "C2.U28",
+  "status": "live",
+  "title": {
+   "target": "Голос повествователя и несобственно-прямая речь",
+   "ko": "서술 시점과 자유간접화법",
+   "en": "Narrative voice and free indirect discourse"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "повествователь",
+   "pos": "noun",
+   "read": "povestvovatel",
+   "ko": "서술자",
+   "en": "narrator",
+   "ex": {
+    "t": "Повествователь вспоминает события.",
+    "read": "Povestvovatel vspominayet sobytiya.",
+    "ko": "서술자는 사건을 회상해요.",
+    "en": "The narrator recalls the events."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "точка зрения",
+   "pos": "phrase",
+   "read": "tochka zreniya",
+   "ko": "시점",
+   "en": "point of view",
+   "ex": {
+    "t": "Роман написан с точки зрения героя.",
+    "read": "Roman napisan s tochki zreniya geroya.",
+    "ko": "이 소설은 1인칭 시점이에요.",
+    "en": "The novel is in the first-person point of view."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "всеведущий",
+   "pos": "adj",
+   "read": "vsevedushchiy",
+   "ko": "전지적인",
+   "en": "omniscient",
+   "ex": {
+    "t": "Всеведущий рассказчик знает всё.",
+    "read": "Vsevedushchiy rasskazchik znayet vsyo.",
+    "ko": "전지적 서술자는 모든 인물의 속마음을 알아요.",
+    "en": "An omniscient narrator knows every character's mind."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "ненадёжный рассказчик",
+   "pos": "phrase",
+   "read": "nenadyozhnyy rasskazchik",
+   "ko": "신뢰할 수 없는 서술자",
+   "en": "unreliable narrator",
+   "ex": {
+    "t": "Он ненадёжный рассказчик.",
+    "read": "On nenadyozhnyy rasskazchik.",
+    "ko": "그는 신뢰할 수 없는 서술자예요.",
+    "en": "He is an unreliable narrator."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "несобственно-прямая речь",
+   "pos": "phrase",
+   "read": "nesobstvenno-pryamaya rech",
+   "ko": "자유간접화법",
+   "en": "free indirect discourse",
+   "ex": {
+    "t": "Это несобственно-прямая речь.",
+    "read": "Eto nesobstvenno-pryamaya rech.",
+    "ko": "작가는 자유간접화법을 즐겨 써요.",
+    "en": "The author favours free indirect discourse."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "внутренний монолог",
+   "pos": "phrase",
+   "read": "vnutrenniy monolog",
+   "ko": "내적 독백",
+   "en": "interior monologue",
+   "ex": {
+    "t": "Внутренний монолог героя.",
+    "read": "Vnutrenniy monolog geroya.",
+    "ko": "그 장면은 내적 독백으로 이루어져 있어요.",
+    "en": "The scene is made of interior monologue."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "фокализатор",
+   "pos": "noun",
+   "read": "fokalizator",
+   "ko": "초점 인물",
+   "en": "focaliser",
+   "ex": {
+    "t": "Фокализатор — героиня.",
+    "read": "Fokalizator — geroinya.",
+    "ko": "초점 인물은 장면을 해석해요.",
+    "en": "The focaliser interprets the scene."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "дистанция",
+   "pos": "verb",
+   "read": "distantsiya",
+   "ko": "거리를 두다",
+   "en": "distance",
+   "ex": {
+    "t": "Рассказчик держит дистанцию.",
+    "read": "Rasskazchik derzhit distantsiyu.",
+    "ko": "서술자는 인물과 거리를 두고 있어요.",
+    "en": "The narrator keeps a distance from the character."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "вводить в заблуждение",
+   "pos": "verb",
+   "read": "vvodit v zabluzhdeniye",
+   "ko": "은연중에 드러나다",
+   "en": "betray",
+   "ex": {
+    "t": "Он вводит читателя в заблуждение.",
+    "read": "On vvodit chitatelya v zabluzhdeniye.",
+    "ko": "그의 말은 불안을 은연중에 드러냈어요.",
+    "en": "His words betrayed anxiety."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "двойной голос",
+   "pos": "phrase",
+   "read": "dvoynoy golos",
+   "ko": "이중적 목소리",
+   "en": "double voice",
+   "ex": {
+    "t": "В предложении двойной голос.",
+    "read": "V predlozhenii dvoynoy golos.",
+    "ko": "이 문장에는 이중적 목소리가 있어요.",
+    "en": "This sentence has a double voice."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "от первого лица · от третьего лица · всеведущий · ненадёжный рассказчик · несобственно-прямая речь",
+   "en": "narrative voice and free indirect discourse: first person, third person, omniscient, unreliable narrator, free indirect"
+  },
+  "explain": {
+   "ko": "서술 시점은 독자의 이해를 좌우합니다. '1인칭'('от первого лица')은 친밀하지만 제한적이고, 전지적 3인칭('всеведущий')은 모든 인물의 마음을 알지만 거리가 있습니다. 믿을 수 없는 화자('ненадёжный рассказчик')는 독자를 오도합니다. 자유간접화법('несобственно-прямая речь')은 따옴표 없이 서술자와 인물의 목소리를 섞습니다: 'Она открыла письмо. Неужели это возможно?' 서술자의 말과 인물의 생각이 한 문장에 겹쳐 '이중 목소리'가 생깁니다.",
+   "en": "Point of view shapes the reader's understanding. First person ('от первого лица') is intimate but limited; omniscient third person knows every mind but is distant. An unreliable narrator ('ненадёжный рассказчик') misleads the reader. Free indirect discourse ('несобственно-прямая речь') blends narrator's and character's voices without quotation marks: 'Она открыла письмо. Неужели это возможно?' The narrator's words and the character's thoughts overlap in one sentence, creating a double voice."
+  },
+  "table": {
+   "head": [
+    "시점 / Точка зрения",
+    "특징 / Особенность",
+    "예 / Пример"
+   ],
+   "rows": [
+    [
+     "от первого лица",
+     "친밀·제한적",
+     "Я открыл письмо и затаил дыхание."
+    ],
+    [
+     "от третьего лица",
+     "전지·거리",
+     "Она открыла письмо и затаила дыхание."
+    ],
+    [
+     "ненадёжный",
+     "독자를 오도",
+     "Рассказчик скрывает правду."
+    ],
+    [
+     "несобственно-прямая речь",
+     "두 목소리 혼합",
+     "Она открыла письмо. Неужели это возможно?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "따옴표 없이 목소리가 섞입니다.",
+    "en": "Voices blend without quotation marks."
+   },
+   {
+    "ko": "누구의 판단인지 읽으세요.",
+    "en": "Read whose judgement it is."
+   },
+   {
+    "ko": "시점이 이해를 좌우합니다.",
+    "en": "Point of view shapes understanding."
+   }
+  ],
+  "examples": [
+   {
+    "t": "От первого лица: Я открыл письмо и затаил дыхание.",
+    "read": "Ot pervogo litsa: Ya otkryl pismo i zatail dykhaniye.",
+    "ko": "서술자는 사건을 회상해요.",
+    "en": "The narrator recalls the events."
+   },
+   {
+    "t": "От третьего лица: Она открыла письмо и затаила дыхание.",
+    "read": "Ot tretyego litsa: Ona otkryla pismo i zataila dykhaniye.",
+    "ko": "이 소설은 1인칭 시점이에요.",
+    "en": "The novel is in the first-person point of view."
+   },
+   {
+    "t": "Несобственно-прямая речь: Она открыла письмо. Неужели это возможно?",
+    "read": "Nesobstvenno-pryamaya rech: Ona otkryla pismo. Neuzheli eto vozmozhno?",
+    "ko": "그는 신뢰할 수 없는 서술자예요.",
+    "en": "He is an unreliable narrator."
+   },
+   {
+    "t": "В последнем случае слышны голоса и повествователя, и героини.",
+    "read": "V poslednem sluchaye slyshny golosa i povestvovatelya, i geroini.",
+    "ko": "작가는 자유간접화법을 즐겨 써요.",
+    "en": "The author favours free indirect discourse."
+   },
+   {
+    "t": "Он ненадёжный рассказчик.",
+    "read": "On nenadyozhnyy rasskazchik.",
+    "ko": "서술자는 인물과 거리를 두고 있어요.",
+    "en": "The narrator keeps a distance from the character."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Он ненадёжный ___.",
+    "options": [
+     "рассказчик",
+     "рассказ",
+     "рассказывая"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Роман написан от первого ___.",
+    "options": [
+     "лица",
+     "лицо",
+     "лицом"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Всеведущий рассказчик знает ___ героев.",
+    "options": [
+     "всех",
+     "все",
+     "всем"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Несобственно-прямая речь смешивает два ___.",
+    "options": [
+     "голоса",
+     "голос",
+     "голосу"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Кто такой ненадёжный рассказчик?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 신뢰할 수 없는 서술자란 무엇인가요?",
+     "en": "(Question) What is an unreliable narrator?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Рассказчик, который вводит читателя в заблуждение.",
+       "Рассказчик вчера.",
+       "Это роман."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что такое несобственно-прямая речь?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 자유간접화법이란 무엇인가요?",
+     "en": "(Question) What is free indirect discourse?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Смешение голосов повествователя и героя.",
+       "Смешение вчера.",
+       "Это речь."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "С чьей точки зрения этот роман?"
+      },
+      {
+       "s": "B",
+       "t": "От первого лица."
+      },
+      {
+       "s": "A",
+       "t": "Он надёжен?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, он ненадёжный рассказчик, который вводит читателя в заблуждение."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 소설은 누구의 시점이야?\nB: 1인칭 서술자야.\nA: 그가 믿을 만해?\nB: 아니, 신뢰할 수 없는 서술자여서 독자를 오도해.",
+     "en": "A: Whose point of view is this novel?\nB: A first-person narrator.\nA: Is he reliable?\nB: No, he is an unreliable narrator who misleads the reader."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Надёжен ли рассказчик?",
+      "options": [
+       "Нет",
+       "Да",
+       "Неизвестно"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Выбор точки зрения формирует понимание читателя. Первое лицо близко, но ограничено, а всеведущая точка зрения знает всё, но далека. Несобственно-прямая речь смешивает голоса повествователя и героя."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "서술의 시점은 독자의 이해를 좌우합니다. 1인칭은 친밀하지만 제한적이고, 전지적 시점은 모든 것을 알지만 거리가 있습니다. 자유간접화법은 서술자와 인물의 목소리를 섞어 인물의 생각을 직접 따옴표 없이 전달합니다.",
+     "en": "The choice of narrative viewpoint shapes the reader's understanding. First person is intimate but limited, and the omniscient viewpoint knows everything but is distant. Free indirect discourse blends the voices of narrator and character, conveying a character's thoughts directly without quotation marks."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делает несобственно-прямая речь?",
+      "options": [
+       "Смешивает голоса повествователя и героя",
+       "Разделяет голоса",
+       "Убирает героя"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Чей голос в этом предложении?"
+      },
+      {
+       "s": "B",
+       "t": "Голоса повествователя и героя смешаны."
+      },
+      {
+       "s": "A",
+       "t": "Верно. Как это называется?"
+      },
+      {
+       "s": "B",
+       "t": "Несобственно-прямая речь."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 이 문장은 누구의 목소리인가요?\n학생: 서술자와 인물의 목소리가 섞여 있습니다.\n교수: 그렇죠. 무엇이라고 부르나요?\n학생: 자유간접화법입니다.",
+     "en": "Professor: Whose voice is this sentence?\nStudent: The narrator's and character's voices are blended.\nProfessor: Right. What is it called?\nStudent: Free indirect discourse."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Голоса повествователя и героя ______",
+      "answers": [
+       "смешаны"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Несобственно-прямая ______",
+      "answers": [
+       "речь"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ вспоминает события.\n2) Роман написан с ___ первого лица.\n3) Он ___ рассказчик.",
+    "trans": {
+     "ko": "1) 서술자는 사건을 회상해요. 2) 이 소설은 1인칭 시점이에요. 3) 그는 신뢰할 수 없는 서술자예요.",
+     "en": "1) The narrator recalls the events. 2) The novel is in the first-person point of view. 3) He is an unreliable narrator."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ вспоминает события.",
+      "options": [
+       "Повествователь",
+       "Повествование",
+       "Повествуя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Роман написан с ___ первого лица.",
+      "options": [
+       "точки зрения",
+       "точка",
+       "точкой"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Он ___ рассказчик.",
+      "options": [
+       "ненадёжный",
+       "надёжный",
+       "надёжность"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Она открыла письмо. Неужели это возможно? В этом предложении (1) голос повествователя и героини. Читатель следует за её (2) напрямую, а мысли (3) в повествование.",
+    "trans": {
+     "ko": "그녀는 편지를 열어 보았다. 이게 정말 가능한 일인가? 이 문장에는 서술자와 인물의 이중적 목소리가 있다. 독자는 그녀의 생각을 직접 따라간다.",
+     "en": "She opened the letter. Could this really be possible? This sentence has the double voice of narrator and character. The reader follows her thoughts directly."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "двойной",
+       "двойка",
+       "дважды"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "мыслями",
+       "мысль",
+       "мыслить"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "проникают",
+       "проникать",
+       "проникая"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ЛИТЕРАТУРНАЯ КОЛОНКА\nЧей это голос?\nНесобственно-прямая речь размывает границу между повествователем и героем. Мысли героя просачиваются в повествование без кавычек. Поэтому читатели всё время спрашивают, чьё это суждение.",
+    "trans": {
+     "ko": "문학 칼럼\n누구의 목소리인가\n자유간접화법은 서술자와 인물의 경계를 흐린다. 따옴표 없이 인물의 생각이 서술에 스며들기 때문이다. 그래서 독자는 누구의 판단인지 끊임없이 질문하게 된다.",
+     "en": "LITERARY COLUMN\nWhose voice is it?\nFree indirect discourse blurs the boundary between narrator and character. A character's thoughts seep into the narration without quotation marks. So readers keep asking whose judgement it is."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что размывает несобственно-прямая речь?",
+      "options": [
+       "Границу между повествователем и героем",
+       "Границу между главами",
+       "Границу жанров"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "О чём всё время спрашивают читатели?",
+      "options": [
+       "Чьё это суждение",
+       "Когда это было",
+       "Где это было"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В колонке сказано, что несобственно-прямая речь размывает границу между повествователем и героем. Она всегда использует кавычки. Читатели спрашивают, чьё это суждение.",
+    "trans": {
+     "ko": "칼럼은 자유간접화법이 서술자와 인물의 경계를 흐린다고 본다. 칼럼은 자유간접화법이 따옴표를 반드시 쓴다고 한다. 칼럼은 독자가 누구의 판단인지 질문하게 된다고 본다.",
+     "en": "The column says free indirect discourse blurs the boundary between narrator and character. The column says free indirect discourse always uses quotation marks. The column says readers ask whose judgement it is."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Несобственно-прямая речь размывает границу между повествователем и героем.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Она всегда использует кавычки.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Колонку написал преподаватель.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Он ненадёжный рассказчик.",
+    "read": "On nenadyozhnyy rasskazchik.",
+    "ko": "이 소설은 1인칭 서술자의 시점으로 전개됩니다.",
+    "en": "The novel unfolds from the point of view of a first-person narrator.",
+    "situation": {
+     "ko": "시점을 설명할 때",
+     "en": "Explaining point of view"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Роман от первого лица.",
+    "read": "Roman ot pervogo litsa.",
+    "ko": "전지적 서술자는 모든 인물의 속마음을 압니다.",
+    "en": "An omniscient narrator knows the inner thoughts of every character.",
+    "situation": {
+     "ko": "전지적 시점",
+     "en": "Omniscient narration"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Всеведущий рассказчик знает всё.",
+    "read": "Vsevedushchiy rasskazchik znayet vsyo.",
+    "ko": "신뢰할 수 없는 서술자는 독자를 오도합니다.",
+    "en": "An unreliable narrator misleads the reader.",
+    "situation": {
+     "ko": "서술자의 한계",
+     "en": "Limits of the narrator"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Это несобственно-прямая речь.",
+    "read": "Eto nesobstvenno-pryamaya rech.",
+    "ko": "자유간접화법은 서술자와 인물의 목소리를 섞습니다.",
+    "en": "Free indirect discourse blends the narrator's and character's voices.",
+    "situation": {
+     "ko": "자유간접화법 설명",
+     "en": "Explaining free indirect discourse"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Двойной голос в предложении.",
+    "read": "Dvoynoy golos v predlozhenii.",
+    "ko": "그녀는 이제 어떻게 해야 하나? 이런 곤란한 처지에 빠지다니.",
+    "en": "What was she to do now? What a predicament to find herself in.",
+    "situation": {
+     "ko": "자유간접화법 예",
+     "en": "Example of free indirect discourse"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Внутренний монолог героя.",
+    "read": "Vnutrenniy monolog geroya.",
+    "ko": "서술자는 인물과 거리를 두며 아이러니를 만들어 냅니다.",
+    "en": "The narrator keeps a distance from the character and creates irony.",
+    "situation": {
+     "ko": "거리와 아이러니",
+     "en": "Distance and irony"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Рассказчик держит дистанцию.",
+    "read": "Rasskazchik derzhit distantsiyu.",
+    "ko": "그의 변명은 오히려 불안을 은연중에 드러냈습니다.",
+    "en": "His excuses rather betrayed his anxiety.",
+    "situation": {
+     "ko": "서술을 분석할 때",
+     "en": "Analysing narration"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Он вводит читателя в заблуждение.",
+    "read": "On vvodit chitatelya v zabluzhdeniye.",
+    "ko": "시점의 선택은 독자의 이해를 좌우합니다.",
+    "en": "The choice of viewpoint shapes the reader's understanding.",
+    "situation": {
+     "ko": "핵심을 말할 때",
+     "en": "Stating the point"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "От первого лица: Я открыл письмо и затаил дыхание.",
+    "read": "Ot pervogo litsa: Ya otkryl pismo i zatail dykhaniye.",
+    "ko": "~의 시점에서.",
+    "en": "from the point of view of ..."
+   },
+   {
+    "id": "w2",
+    "t": "От третьего лица: Она открыла письмо и затаила дыхание.",
+    "read": "Ot tretyego litsa: Ona otkryla pismo i zataila dykhaniye.",
+    "ko": "서술자와 인물의 목소리를 섞다.",
+    "en": "blend the narrator's and character's voices"
+   },
+   {
+    "id": "w3",
+    "t": "Несобственно-прямая речь: Она открыла письмо. Неужели это возможно?",
+    "read": "Nesobstvenno-pryamaya rech: Ona otkryla pismo. Neuzheli eto vozmozhno?",
+    "ko": "독자를 오도하다.",
+    "en": "mislead the reader"
+   },
+   {
+    "id": "w4",
+    "t": "Здесь слышны два ~: повествователя и героини.",
+    "read": "Zdes slyshny dva ~: povestvovatelya i geroini.",
+    "ko": "거리를 두다.",
+    "en": "keep a distance from ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "같은 장면을 1인칭, 3인칭, 자유간접화법으로 나누어 3문장 + 설명 1문장으로 써 보세요.",
+    "en": "Write the same scene in first person, third person and free indirect discourse (three sentences plus one explanatory sentence)."
+   },
+   "must_include": [
+    {
+     "label": "от первого лица",
+     "match": [
+      "от первого лица"
+     ]
+    },
+    {
+     "label": "от третьего лица",
+     "match": [
+      "от третьего лица"
+     ]
+    },
+    {
+     "label": "несобственно-прямая речь",
+     "match": [
+      "несобственно-прямая речь"
+     ]
+    },
+    {
+     "label": "голоса",
+     "match": [
+      "голоса"
+     ]
+    }
+   ],
+   "model": "От первого лица: Я открыл письмо и затаил дыхание. От третьего лица: Она открыла письмо и затаила дыхание. Несобственно-прямая речь: Она открыла письмо. Неужели это возможно? Здесь слышны два голоса: повествователя и героини.",
+   "model_trans": {
+    "ko": "1인칭: 나는 편지를 열어 보고 숨을 멈췄다. 3인칭: 그녀는 편지를 열어 보고 숨을 멈췄다. 자유간접화법: 그녀는 편지를 열어 보았다. 이게 정말 가능한 일인가? 서술자와 인물의 목소리가 섞이는 방식이다.",
+    "en": "First person: I opened the letter and held my breath. Third person: She opened the letter and held her breath. Free indirect discourse: She opened the letter. Could this really be possible? The narrator's and character's voices blend."
+   }
+  }
+ }
+}

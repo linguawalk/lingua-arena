@@ -1,0 +1,836 @@
+{
+ "meta": {
+  "id": "ru_c2_u05",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 5,
+  "concept": "C2.U05",
+  "status": "live",
+  "title": {
+   "target": "Причастные и деепричастные обороты в литературной прозе",
+   "ko": "분사구문과 문학적 산문",
+   "en": "Participle and absolute constructions in literary prose"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "наконец-то",
+   "pos": "phrase",
+   "read": "nakonets-to",
+   "ko": "마침내",
+   "en": "at long last",
+   "ex": {
+    "t": "Наконец-то они добрались до вершины.",
+    "read": "Nakonets-to oni dobralis do vershiny.",
+    "ko": "마침내 그들은 정상에 도착했어요.",
+    "en": "At long last they reached the summit."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "тихо",
+   "pos": "adv",
+   "read": "tikho",
+   "ko": "조용히",
+   "en": "quietly",
+   "ex": {
+    "t": "Она тихо закрыла дверь.",
+    "read": "Ona tikho zakryla dver.",
+    "ko": "그녀는 조용히 문을 닫았어요.",
+    "en": "She quietly closed the door."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "остановиться",
+   "pos": "verb",
+   "read": "ostanovitsya",
+   "ko": "멈추어 서다",
+   "en": "pause",
+   "ex": {
+    "t": "Он остановился, чтобы перевести дух.",
+    "read": "On ostanovilsya, chtoby perevesti dukh.",
+    "ko": "그는 잠시 멈추어 숨을 골랐어요.",
+    "en": "He paused to catch his breath."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "колебаться",
+   "pos": "verb",
+   "read": "kolebatsya",
+   "ko": "주저하다",
+   "en": "hesitate",
+   "ex": {
+    "t": "Он колебался, прежде чем ответить.",
+    "read": "On kolebalsya, prezhde chem otvetit.",
+    "ko": "그는 대답하기 전에 주저했어요.",
+    "en": "He hesitated before answering."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "оглянуться",
+   "pos": "phrase",
+   "read": "oglyanutsya",
+   "ko": "뒤돌아보다",
+   "en": "glance back",
+   "ex": {
+    "t": "Она оглянулась, уходя.",
+    "read": "Ona oglyanulas, ukhodya.",
+    "ko": "그녀는 떠나며 한 번 뒤돌아보았어요.",
+    "en": "She glanced back as she left."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "взвесив все обстоятельства",
+   "pos": "phrase",
+   "read": "vzvesiv vse obstoyatelstva",
+   "ko": "~을 고려하면",
+   "en": "all things considered",
+   "ex": {
+    "t": "Взвесив все обстоятельства, это отличный результат.",
+    "read": "Vzvesiv vse obstoyatelstva, eto otlichnyy rezultat.",
+    "ko": "모든 것을 고려하면 훌륭한 성과예요.",
+    "en": "All things considered, it is a fine result."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "закончив",
+   "pos": "phrase",
+   "read": "zakonchiv",
+   "ko": "~에 따라",
+   "en": "depending on",
+   "ex": {
+    "t": "Закончив письмо, она подошла к окну.",
+    "read": "Zakonchiv pismo, ona podoshla k oknu.",
+    "ko": "날씨에 따라 계획이 바뀔 수 있어요.",
+    "en": "Plans may change depending on the weather."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "если позволит погода",
+   "pos": "conj",
+   "read": "yesli pozvolit pogoda",
+   "ko": "~하기 때문에",
+   "en": "given that",
+   "ex": {
+    "t": "Если позволит погода, мы выедем завтра.",
+    "read": "Yesli pozvolit pogoda, my vyyedem zavtra.",
+    "ko": "그가 경험이 많다는 점을 감안하면 믿을 만해요.",
+    "en": "Given that he is experienced, he is reliable."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "переводить дух",
+   "pos": "phrase",
+   "read": "perevodit dukh",
+   "ko": "어둠 속에서",
+   "en": "in the half-light",
+   "ex": {
+    "t": "Он переводил дух.",
+    "read": "On perevodil dukh.",
+    "ko": "어스름 속에서 그는 길을 찾았어요.",
+    "en": "In the half-light he found the path."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "в полумраке",
+   "pos": "adj",
+   "read": "v polumrake",
+   "ko": "집중한",
+   "en": "intent",
+   "ex": {
+    "t": "Он шёл в полумраке.",
+    "read": "On shyol v polumrake.",
+    "ko": "그는 책에 몰두해 있었어요.",
+    "en": "He was intent on his book."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "закончив · дверь была открыта, и · погода позволяя · остановившись · взвесив все обстоятельства",
+   "en": "participle and absolute constructions: having done, the door being open, weather permitting, pausing, she"
+  },
+  "explain": {
+   "ko": "러시아어의 부동사(деепричастие) 구문은 문장을 간결하게 하고 문학적 흐름을 줍니다. 완료 부동사('закончив письмо')는 앞선 동작, 불완료 부동사('останавливаясь')는 동시 동작을 나타냅니다. 부동사의 주어는 주절의 주어와 같아야 합니다. 주어가 다르면 독립 구문(абсолютная конструкция)을 씁니다: 'Дверь была открыта, и ветер ворвался в дом.', 'Если позволит погода, …'. 'Взвесив все обстоятельства, …'는 고정 표현입니다.",
+   "en": "Russian adverbial participles (деепричастия) make sentences concise and give prose a literary flow. A perfective one ('закончив письмо') shows an earlier action, an imperfective one ('останавливаясь') a simultaneous action. Its subject must be the same as the main clause's. With a different subject use an independent clause: 'Дверь была открыта, и ветер ворвался в дом.', 'Если позволит погода, …'. 'Взвесив все обстоятельства, …' is a fixed phrase."
+  },
+  "table": {
+   "head": [
+    "구조 / Конструкция",
+    "형태 / Форма",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "완료 / Совершенный",
+     "закончив · прочитав",
+     "Закончив письмо, она подошла к окну."
+    ],
+    [
+     "불완료 / Несовершенный",
+     "останавливаясь · идя",
+     "Остановившись на мгновение, он ответил медленно."
+    ],
+    [
+     "독립 / Независимая",
+     "и + 주절",
+     "Дверь была открыта, и ветер ворвался в дом."
+    ],
+    [
+     "조건 / Условие",
+     "если позволит погода",
+     "Если позволит погода, мы выедем завтра."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "부동사의 주어는 주절 주어와 같아야 합니다.",
+    "en": "A participle's subject equals the main subject."
+   },
+   {
+    "ko": "완료 부동사는 앞선 동작입니다.",
+    "en": "A perfective participle marks an earlier action."
+   },
+   {
+    "ko": "부동사는 쉼표로 구분합니다.",
+    "en": "Set off participles with commas."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Закончив письмо, она подошла к окну.",
+    "read": "Zakonchiv pismo, ona podoshla k oknu.",
+    "ko": "편지를 다 쓰고 나서 그녀는 창가로 갔어요.",
+    "en": "Having finished the letter, she went to the window."
+   },
+   {
+    "t": "Дождь перестал, и улица замерла.",
+    "read": "Dozhd perestal, i ulitsa zamerla.",
+    "ko": "문이 열려 있어서 바람이 들어왔어요.",
+    "en": "The door being open, the wind blew in."
+   },
+   {
+    "t": "Остановившись, чтобы перевести дух, она открыла дверь.",
+    "read": "Ostanovivshis, chtoby perevesti dukh, ona otkryla dver.",
+    "ko": "날씨가 허락한다면 우리는 내일 떠날 거예요.",
+    "en": "Weather permitting, we will leave tomorrow."
+   },
+   {
+    "t": "Если позволит погода, она собиралась погулять.",
+    "read": "Yesli pozvolit pogoda, ona sobiralas pogulyat.",
+    "ko": "잠시 멈춘 뒤 그는 천천히 대답했어요.",
+    "en": "Pausing for a moment, he answered slowly."
+   },
+   {
+    "t": "Взвесив все обстоятельства, это отличный результат.",
+    "read": "Vzvesiv vse obstoyatelstva, eto otlichnyy rezultat.",
+    "ko": "모든 것을 고려하면 그것은 훌륭한 결과예요.",
+    "en": "All things considered, it is an excellent result."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ письмо, она подошла к окну.",
+    "options": [
+     "Закончив",
+     "Заканчивая бы",
+     "Закончила"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Дождь ___, и улица замерла.",
+    "options": [
+     "перестал",
+     "переставая",
+     "перестав"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Если ___ погода, мы выедем завтра.",
+    "options": [
+     "позволит",
+     "позволив",
+     "позволяя"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ на мгновение, он ответил медленно.",
+    "options": [
+     "Остановившись",
+     "Остановил",
+     "Остановка"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы сделали после совещания?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의가 끝난 뒤 무엇을 했나요?",
+     "en": "(Question) What did you do after the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Закончив, я пошёл домой.",
+       "Я вчера закончив.",
+       "Это совещание."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "А как насчёт пикника?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 소풍은 어떻게 되나요?",
+     "en": "(Question) What about the picnic?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Если позволит погода, поедем.",
+       "Вчера погода.",
+       "Это пикник."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты прочитал отчёт?"
+      },
+      {
+       "s": "B",
+       "t": "Да; прочитав его, я упорядочил свои мысли."
+      },
+      {
+       "s": "A",
+       "t": "Значит, сможешь выступить на завтрашнем совещании."
+      },
+      {
+       "s": "B",
+       "t": "Если позволит транспорт."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 보고서를 다 읽었어?\nB: 응, 다 읽고 나서 의견을 정리했어.\nA: 그럼 내일 회의에서 발표할 수 있겠네.\nB: 날씨가 나빠서 교통이 막히지 않는다면 말이야.",
+     "en": "A: Have you read the report?\nB: Yes; having read it, I organised my views.\nA: So you can present at tomorrow's meeting.\nB: Traffic permitting, that is."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что сделал мужчина, прочитав отчёт?",
+      "options": [
+       "Упорядочил свои мысли",
+       "Выбросил его",
+       "Показал директору"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Деепричастные обороты делают предложения лаконичными и придают прозе изящный ритм. Совершенный деепричастный оборот показывает предшествующее действие, а независимая конструкция вводит собственный субъект. Помните, что подлежащее деепричастия должно совпадать с подлежащим главного предложения."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "분사구문은 문장을 간결하게 만들고 문학적 산문에 우아한 흐름을 줍니다. 완료 분사구문(having + 과거분사)은 앞선 행동을 나타내고, 독립 분사구문은 주어가 다른 분사구를 이끕니다. 주어를 분명히 하여 오해를 피하세요.",
+     "en": "Participle clauses make sentences concise and give literary prose an elegant flow. A perfect participle clause (having + past participle) shows an earlier action, and an absolute construction introduces a participle phrase with its own subject. Make the subject clear to avoid misreading."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что показывает совершенное деепричастие?",
+      "options": [
+       "Предшествующее действие",
+       "Одновременное действие",
+       "Будущее действие"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Предложения в этой сцене слишком длинные."
+      },
+      {
+       "s": "B",
+       "t": "Попробуй сократить их деепричастными оборотами."
+      },
+      {
+       "s": "A",
+       "t": "Например?"
+      },
+      {
+       "s": "B",
+       "t": "Что-то вроде «Закрыв дверь, он тихо ушёл»."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "작가: 이 장면의 문장이 너무 길어요.\n편집자: 분사구문으로 줄여 보세요.\n작가: 예를 들면요?\n편집자: '문을 닫고 나서, 그는 조용히 떠났다'처럼요.",
+     "en": "Writer: The sentences in this scene are too long.\nEditor: Try shortening them with participle clauses.\nWriter: For example?\nEditor: Something like 'Having closed the door, he left quietly.'"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Редактор советует сократить предложения деепричастными ______",
+      "answers": [
+       "оборотами"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Закрыв дверь, он тихо ______",
+      "answers": [
+       "ушёл"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ письмо, она подошла к окну.\n2) Дверь была ___, и ветер ворвался внутрь.\n3) Если ___ погода, мы выедем завтра.",
+    "trans": {
+     "ko": "1) 편지를 다 쓰고 나서 그녀는 창가로 갔어요. 2) 문이 열려 있어서 바람이 들어왔어요. 3) 날씨가 허락한다면 내일 떠날 거예요.",
+     "en": "1) Having finished the letter, she went to the window. 2) The door being open, the wind blew in. 3) Weather permitting, we will leave tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ письмо, она подошла к окну.",
+      "options": [
+       "Закончив",
+       "Заканчивая бы",
+       "Закончила"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Дверь была ___, и ветер ворвался внутрь.",
+      "options": [
+       "открыта",
+       "открывая",
+       "открыв"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Если ___ погода, мы выедем завтра.",
+      "options": [
+       "позволит",
+       "позволив",
+       "позволяя"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Дверь (1), и он шагнул в темноту. Остановившись, чтобы (2), он медленно двинулся вперёд. (3) все обстоятельства, это был мудрый выбор.",
+    "trans": {
+     "ko": "문이 열리자 그는 어둠 속으로 걸음을 옮겼다. 잠시 멈추어 귀를 기울인 뒤, 그는 천천히 앞으로 나아갔다. 모든 것을 감안하면 그것은 현명한 선택이었다.",
+     "en": "The door having opened, he stepped into the dark. Pausing to listen, he moved slowly forward. All things considered, it was a wise choice."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "открылась",
+       "открывая",
+       "открыв"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "прислушаться",
+       "прислушавшись",
+       "прислушиваясь"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "Взвесив",
+       "Взвешивая",
+       "Взвешены"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "РАССКАЗ\nВозвращение\nЗавершив долгое путешествие, он наконец вернулся в родной город. Ощупью идя по знакомой тропе в полумраке, он направился домой. Дверь была открыта. Переведя дух, он медленно шагнул внутрь.",
+    "trans": {
+     "ko": "단편 소설\n귀향\n오랜 여행을 마치고 그는 마침내 고향에 돌아왔다. 어스름 속에서 낯익은 길을 더듬으며 그는 집으로 향했다. 문이 열려 있었다. 숨을 고르며 그는 천천히 안으로 들어갔다.",
+     "en": "SHORT STORY\nHomecoming\nHaving ended a long journey, he at long last returned to his hometown. Feeling his way along the familiar path in the half-light, he headed home. The door was open. Catching his breath, he stepped slowly inside."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что он сделал наконец?",
+      "options": [
+       "Вернулся в родной город",
+       "Уехал",
+       "Купил дом"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Какой была дверь?",
+      "options": [
+       "Открытой",
+       "Запертой",
+       "Сломанной"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Герой вернулся после долгого путешествия. Дверь была заперта. Он медленно шагнул внутрь.",
+    "trans": {
+     "ko": "이야기의 주인공은 긴 여행을 마치고 돌아왔다. 문은 잠겨 있었다. 그는 천천히 안으로 들어갔다.",
+     "en": "The protagonist returned after a long journey. The door was locked. He stepped slowly inside."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Герой вернулся после долгого путешествия.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Дверь была заперта.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Действие происходит зимой.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Закончив письмо, она подошла к окну.",
+    "read": "Zakonchiv pismo, ona podoshla k oknu.",
+    "ko": "보고서를 다 읽고 나서 그는 결론을 내렸습니다.",
+    "en": "Having read the report, he reached a conclusion.",
+    "situation": {
+     "ko": "완료된 행동 뒤의 행동을 말할 때",
+     "en": "An action after a completed one"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Дверь была открыта, и ветер ворвался.",
+    "read": "Dver byla otkryta, i veter vorvalsya.",
+    "ko": "문이 닫혀 있었기 때문에 우리는 뒷문으로 들어갔습니다.",
+    "en": "The front door being locked, we entered by the back.",
+    "situation": {
+     "ko": "독립 분사구문으로 이유를 말할 때",
+     "en": "Absolute construction for reason"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Если позволит погода, выедем завтра.",
+    "read": "Yesli pozvolit pogoda, vyyedem zavtra.",
+    "ko": "날씨가 허락한다면 행사는 야외에서 열립니다.",
+    "en": "Weather permitting, the event will be held outdoors.",
+    "situation": {
+     "ko": "조건을 간결하게 나타낼 때",
+     "en": "A concise condition"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Остановившись, он ответил медленно.",
+    "read": "Ostanovivshis, on otvetil medlenno.",
+    "ko": "발걸음을 멈춘 채 그녀는 뒤를 돌아보았습니다.",
+    "en": "Stopping in her tracks, she glanced back.",
+    "situation": {
+     "ko": "동시 동작을 묘사할 때",
+     "en": "Describing simultaneous action"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Взвесив обстоятельства, это отличный результат.",
+    "read": "Vzvesiv obstoyatelstva, eto otlichnyy rezultat.",
+    "ko": "모든 것을 감안하면 우리의 선택은 옳았습니다.",
+    "en": "All things considered, our choice was the right one.",
+    "situation": {
+     "ko": "종합 판단을 나타낼 때",
+     "en": "A summing-up judgement"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Она оглянулась, уходя.",
+    "read": "Ona oglyanulas, ukhodya.",
+    "ko": "어스름 속에서 길을 더듬으며 그는 걸음을 옮겼습니다.",
+    "en": "Feeling his way through the half-light, he moved on.",
+    "situation": {
+     "ko": "문학적 묘사를 할 때",
+     "en": "Literary description"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Он шёл, переводя дух.",
+    "read": "On shyol, perevodya dukh.",
+    "ko": "경험이 풍부하기 때문에 그는 신뢰받았습니다.",
+    "en": "Being experienced, he was trusted.",
+    "situation": {
+     "ko": "이유를 간결하게 나타낼 때",
+     "en": "A brief reason"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Прочитав отчёт, я упорядочил мысли.",
+    "read": "Prochitav otchyot, ya uporyadochil mysli.",
+    "ko": "위기를 넘기고 나서야 그들은 안도했습니다.",
+    "en": "The crisis having passed, they finally relaxed.",
+    "situation": {
+     "ko": "완료 후 상태를 묘사할 때",
+     "en": "A state after completion"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ письмо, она подошла к окну.",
+    "read": "~ pismo, ona podoshla k oknu.",
+    "ko": "~하고 나서 ~했다.",
+    "en": "Having p.p., S + V."
+   },
+   {
+    "id": "w2",
+    "t": "Дождь ~, и улица замерла.",
+    "read": "Dozhd ~, i ulitsa zamerla.",
+    "ko": "~이 ~하기 때문에 ~.",
+    "en": "N + being/p.p., S + V."
+   },
+   {
+    "id": "w3",
+    "t": "Остановившись, чтобы ~ дух, она открыла дверь.",
+    "read": "Ostanovivshis, chtoby ~ dukh, ona otkryla dver.",
+    "ko": "~이 허락한다면.",
+    "en": "Weather/Time permitting, ..."
+   },
+   {
+    "id": "w4",
+    "t": "Если ~ погода, она собиралась погулять.",
+    "read": "Yesli ~ pogoda, ona sobiralas pogulyat.",
+    "ko": "~하며 ~했다.",
+    "en": "-ing, S + V."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "완료 분사구문과 독립 분사구문을 사용해 한 장면을 4문장으로 묘사해 보세요.",
+    "en": "Describe a scene in four sentences using perfect participle and absolute constructions."
+   },
+   "must_include": [
+    {
+     "label": "закончив",
+     "match": [
+      "закончив"
+     ]
+    },
+    {
+     "label": "независимая конструкция",
+     "match": [
+      "перестал",
+      "прекратился",
+      "стих"
+     ]
+    },
+    {
+     "label": "если позволит погода",
+     "match": [
+      "если позволит погода",
+      "погода позволит"
+     ]
+    }
+   ],
+   "model": "Закончив письмо, она подошла к окну. Дождь перестал, и улица замерла. Остановившись, чтобы перевести дух, она открыла дверь. Если позволит погода, она собиралась погулять.",
+   "model_trans": {
+    "ko": "편지를 다 쓰고 나서 그녀는 창가로 갔어요. 비가 그쳐서 거리는 고요했어요. 잠시 멈추어 숨을 고른 뒤 그녀는 문을 열었어요. 날씨가 허락한다면 산책을 나갈 생각이었어요.",
+    "en": "Having finished the letter, she went to the window. The rain having stopped, the street was still. Pausing to catch her breath, she opened the door. Weather permitting, she meant to go for a walk."
+   }
+  }
+ }
+}

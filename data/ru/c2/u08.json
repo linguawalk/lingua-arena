@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ru_c2_u08",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c2",
+  "unit": 8,
+  "concept": "C2.U08",
+  "status": "live",
+  "title": {
+   "target": "Эллипсис и замены в устной речи",
+   "ko": "구어의 생략과 대용",
+   "en": "Ellipsis and substitution in speech"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "с удовольствием",
+   "pos": "phrase",
+   "read": "s udovolstviyem",
+   "ko": "그렇게 하다",
+   "en": "do so",
+   "ex": {
+    "t": "Приду с удовольствием.",
+    "read": "Pridu s udovolstviyem.",
+    "ko": "원하는 사람은 그렇게 하셔도 좋아요.",
+    "en": "Anyone who wishes may do so."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "пожалуй",
+   "pos": "phrase",
+   "read": "pozhaluy",
+   "ko": "그렇다고 생각하다",
+   "en": "I suppose so",
+   "ex": {
+    "t": "Пожалуй, так.",
+    "read": "Pozhaluy, tak.",
+    "ko": "그럴 것 같아요.",
+    "en": "I suppose so."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "надеюсь, что нет",
+   "pos": "phrase",
+   "read": "nadeyus, chto net",
+   "ko": "그러지 않기를 바라다",
+   "en": "I hope not",
+   "ex": {
+    "t": "Дождя не будет? Надеюсь, что нет.",
+    "read": "Dozhdya ne budet? Nadeyus, chto net.",
+    "ko": "비가 오지 않기를 바라요.",
+    "en": "I hope not."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "подразумеваемый",
+   "pos": "adj",
+   "read": "podrazumevayemyy",
+   "ko": "암시된",
+   "en": "implicit",
+   "ex": {
+    "t": "Подразумеваемый смысл ясен.",
+    "read": "Podrazumevayemyy smysl yasen.",
+    "ko": "그의 말에는 암시된 비판이 있었어요.",
+    "en": "There was an implicit criticism in his words."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "само собой разумеется",
+   "pos": "phrase",
+   "read": "samo soboy razumeyetsya",
+   "ko": "말하지 않고도 통하다",
+   "en": "go without saying",
+   "ex": {
+    "t": "Это само собой разумеется.",
+    "read": "Eto samo soboy razumeyetsya.",
+    "ko": "그건 말할 필요도 없어요.",
+    "en": "That goes without saying."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "пропуск",
+   "pos": "noun",
+   "read": "propusk",
+   "ko": "생략",
+   "en": "omission",
+   "ex": {
+    "t": "В речи допустим пропуск слов.",
+    "read": "V rechi dopustim propusk slov.",
+    "ko": "그 문장에는 몇 가지 생략이 있어요.",
+    "en": "The sentence contains several omissions."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "местоимение-замена",
+   "pos": "noun",
+   "read": "mestoimeniye-zamena",
+   "ko": "대용어",
+   "en": "pro-form",
+   "ex": {
+    "t": "Это слово заменяет другое.",
+    "read": "Eto slovo zamenyayet drugoye.",
+    "ko": "do so는 대동사 대용어예요.",
+    "en": "'Do so' is a verb pro-form."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "уловить",
+   "pos": "phrase",
+   "read": "ulovit",
+   "ko": "눈치채다",
+   "en": "pick up on",
+   "ex": {
+    "t": "Я уловил намёк.",
+    "read": "Ya ulovil namyok.",
+    "ko": "그는 암시를 곧 눈치챘어요.",
+    "en": "He picked up on the hint at once."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "незаконченный",
+   "pos": "adj",
+   "read": "nezakonchennyy",
+   "ko": "미완의",
+   "en": "unfinished",
+   "ex": {
+    "t": "Незаконченная фраза.",
+    "read": "Nezakonchennaya fraza.",
+    "ko": "그의 문장은 미완으로 끝났어요.",
+    "en": "His sentence was left unfinished."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "естественно",
+   "pos": "adv",
+   "read": "yestestvenno",
+   "ko": "당연히",
+   "en": "naturally",
+   "ex": {
+    "t": "Это звучит естественно.",
+    "read": "Eto zvuchit yestestvenno.",
+    "ko": "당연히 나도 갈 거예요.",
+    "en": "Naturally, I'll go too."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "с удовольствием · думаю, что так · надеюсь, что нет · само собой · кто-нибудь хочет чаю?",
+   "en": "ellipsis and substitution in speech: do so, so/not, one(s), I'd love to, anyone for tea?"
+  },
+  "explain": {
+   "ko": "구어에서는 이미 언급된 내용을 반복하지 않고 생략(эллипсис)하거나 대용어로 바꿉니다. 'Хочешь прийти? — С удовольствием.'처럼 동사를 생략하고, 'Он придёт? — Думаю, да / Надеюсь, что нет.'처럼 'да, нет, так'가 앞 절을 대신합니다. 명사는 'красный' 같은 형용사 하나로, 'тот, этот'로 대신할 수 있습니다. 공식 글에서는 의미가 분명하도록 완전한 형태를 쓰세요.",
+   "en": "In speech, content already mentioned is omitted (ellipsis) or replaced rather than repeated. Verbs drop: 'Хочешь прийти? — С удовольствием.' 'да, нет, так' stand for a previous clause: 'Он придёт? — Думаю, да / Надеюсь, что нет.' A noun can be replaced by a bare adjective ('красный') or 'тот, этот'. In formal writing use full forms so the meaning is clear."
+  },
+  "table": {
+   "head": [
+    "유형 / Тип",
+    "표현 / Выражение",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "동사 생략 / Пропуск",
+     "с удовольствием",
+     "Придёшь? — С удовольствием."
+    ],
+    [
+     "대용 / Да, нет",
+     "думаю, что да · надеюсь, что нет",
+     "Он извинится? — Пожалуй."
+    ],
+    [
+     "명사 생략 / Пропуск существительного",
+     "красный · тот",
+     "Мне нравится синяя рубашка, а ей — красная."
+    ],
+    [
+     "권유 / Предложение",
+     "чаю не желаете?",
+     "Кому чаю?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "생략은 구어에서 자연스럽습니다.",
+    "en": "Ellipsis is natural in speech."
+   },
+   {
+    "ko": "공식 글에서는 완전한 형태를 씁니다.",
+    "en": "Use full forms in formal writing."
+   },
+   {
+    "ko": "'пожалуй'는 가벼운 동의를 나타냅니다.",
+    "en": "'пожалуй' marks light agreement."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Кофе? — С удовольствием.",
+    "read": "Kofe? — S udovolstviyem.",
+    "ko": "누가 차를 마실래요? — 저요, 부탁해요.",
+    "en": "Anyone for tea? — Yes, please."
+   },
+   {
+    "t": "Попробуем новое кафе? — С удовольствием, но времени нет.",
+    "read": "Poprobuyem novoye kafe? — S udovolstviyem, no vremeni net.",
+    "ko": "올 수 있어요? — 가고 싶지만 안 돼요.",
+    "en": "Can you come? — I'd love to, but I can't."
+   },
+   {
+    "t": "Какую чашку возьмёшь, синюю или красную? — Красную.",
+    "read": "Kakuyu chashku vozmyosh, sinyuyu ili krasnuyu? — Krasnuyu.",
+    "ko": "그가 올까요? — 그럴 것 같아요.",
+    "en": "Will he come? — I suppose so."
+   },
+   {
+    "t": "Он придёт? — Пожалуй.",
+    "read": "On pridyot? — Pozhaluy.",
+    "ko": "나는 파란 셔츠가 마음에 들어요. 당신은 빨간 걸 좋아하죠?",
+    "en": "I like the blue shirt. You prefer the red one, don't you?"
+   },
+   {
+    "t": "Кому чаю?",
+    "read": "Komu chayu?",
+    "ko": "원하시는 분은 그렇게 하셔도 좋습니다.",
+    "en": "Anyone who wishes to may do so."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Придёшь? — ___ удовольствием, но не могу.",
+    "options": [
+     "С",
+     "На",
+     "В"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Пойдёт дождь? — Надеюсь, что ___.",
+    "options": [
+     "нет",
+     "да",
+     "не"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Мне нравится синяя рубашка, а ей — ___.",
+    "options": [
+     "красная",
+     "красный",
+     "красное"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Он придёт? — ___.",
+    "options": [
+     "Пожалуй",
+     "Пожалуйста",
+     "Пожаловать"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Присоединитесь к нам сегодня вечером?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 오늘 저녁에 함께 가실래요?",
+     "en": "(Question) Would you like to join us tonight?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "С удовольствием, но у меня работа.",
+       "Удовольствие вчера.",
+       "Это вечер."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Он извинится?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 사과할까요?",
+     "en": "(Question) Will he apologise?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Пожалуй.",
+       "Пожалуйста вчера.",
+       "Это извинение."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Придёшь сегодня вечером?"
+      },
+      {
+       "s": "B",
+       "t": "С удовольствием, но у меня осталась работа."
+      },
+      {
+       "s": "A",
+       "t": "А завтра?"
+      },
+      {
+       "s": "B",
+       "t": "Думаю, это будет можно."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 오늘 저녁 같이 갈래?\nB: 가고 싶지만 일이 남았어.\nA: 그럼 내일은?\nB: 그건 괜찮을 것 같아.",
+     "en": "A: Will you join us tonight?\nB: I'd love to, but I've got work left.\nA: What about tomorrow?\nB: I think that should be fine."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему женщина не может прийти сегодня?",
+      "options": [
+       "У неё осталась работа",
+       "Она больна",
+       "Она в отъезде"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В речи известная информация не повторяется, а опускается или заменяется. Это делает речь естественной и краткой. Но в официальном письме лучше использовать полные формы, чтобы смысл был ясен."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "구어에서는 이미 알려진 정보를 반복하지 않고 생략하거나 so, not, one 같은 대용어로 바꿉니다. 이렇게 하면 말이 자연스럽고 간결해집니다. 그러나 격식 있는 글에서는 의미가 분명하도록 가능한 한 완전한 형태를 쓰세요.",
+     "en": "In speech, known information is not repeated but omitted or replaced with substitutes such as so, not and one. This makes speech natural and concise. In formal writing, however, use full forms where possible so the meaning is clear."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делает эллипсис?",
+      "options": [
+       "Делает речь краткой",
+       "Удлиняет речь",
+       "Делает речь формальной"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Не хотите чаю?"
+      },
+      {
+       "s": "B",
+       "t": "Да, пожалуйста."
+      },
+      {
+       "s": "A",
+       "t": "С сахаром?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, спасибо. Только немного молока."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "주인: 차 드실래요?\n손님: 좋죠, 부탁해요.\n주인: 설탕은요?\n손님: 아니요, 괜찮아요. 우유만 조금요.",
+     "en": "Host: Would you like some tea?\nGuest: Yes, please.\nHost: And sugar?\nGuest: No, thanks. Just a little milk."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Гость хочет только немного ______",
+      "answers": [
+       "молока"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Хозяин предлагает ______",
+      "answers": [
+       "чаю"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Кому ___?\n2) Придёшь? — ___ удовольствием, но не могу.\n3) Он придёт? — ___.",
+    "trans": {
+     "ko": "1) 누가 차를 마실래요? 2) 올 수 있어요? — 가고 싶지만 안 돼요. 3) 그가 올까요? — 그럴 것 같아요.",
+     "en": "1) Anyone for tea? 2) Can you come? — I'd love to, but I can't. 3) Will he come? — I suppose so."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Кому ___?",
+      "options": [
+       "чаю",
+       "чай",
+       "чаем"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Придёшь? — ___ удовольствием, но не могу.",
+      "options": [
+       "С",
+       "На",
+       "В"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Он придёт? — ___.",
+      "options": [
+       "Пожалуй",
+       "Пожалуйста",
+       "Пожаловать"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Ему не нравился старый диван. Он хотел купить новый (1). Когда он спросил мнение жены, она ответила: «(2)». Вслух этого не сказал никто, но каждый (3) знал, что имеет в виду другой.",
+    "trans": {
+     "ko": "그는 오래된 소파가 마음에 들지 않았다. 새 것을 사고 싶어 했다. 아내에게 의견을 묻자 \"그렇게 하세요\"라고 했다. 둘 다 말하지 않았지만 서로의 뜻을 이미 알고 있었다.",
+     "en": "He did not like the old sofa. He wanted to buy a new one. When he asked his wife's opinion she said, \"Do so.\" Neither said it aloud, but each already knew the other's meaning."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "один",
+       "одна",
+       "одно"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "Пожалуй",
+       "Пожалуйста",
+       "Пожаловать"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "уже",
+       "ещё",
+       "давно бы"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "БЛОГ\nСекреты естественной беседы\nНосители языка сокращают речь. Вместо «Хотите прийти?» они говорят «Придёте?». Часто опускаются и повторяющиеся глаголы, как в «С удовольствием». Освоение такого эллипсиса делает вашу речь естественнее.",
+    "trans": {
+     "ko": "블로그\n자연스러운 대화의 비결\n원어민은 말을 줄입니다. 'Do you want to come?' 대신 'Want to come?'이라고 하죠. 'I'd love to'처럼 앞에 나온 동사를 생략하는 습관도 흔합니다. 이런 생략을 익히면 훨씬 자연스럽게 들립니다.",
+     "en": "BLOG\nSecrets of natural conversation\nNative speakers cut their speech short. Instead of 'Do you want to come?', they say 'Want to come?'. They also commonly omit repeated verbs, as in 'I'd love to'. Mastering such ellipsis makes you sound much more natural."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что делают носители языка?",
+      "options": [
+       "Сокращают речь",
+       "Удлиняют речь",
+       "Молчат"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что даёт освоение эллипсиса?",
+      "options": [
+       "Речь становится естественнее",
+       "Речь усложняется",
+       "Ничего"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В тексте объясняется, что носители языка сокращают речь. Текст осуждает эллипсис как ошибку. Текст говорит, что освоение эллипсиса делает речь естественнее.",
+    "trans": {
+     "ko": "글은 원어민이 말을 줄인다고 설명한다. 글은 생략이 비문법적이라고 비판한다. 글은 생략을 익히면 자연스러워진다고 말한다.",
+     "en": "The text explains that native speakers shorten speech. The text criticises ellipsis as ungrammatical. The text says mastering ellipsis sounds more natural."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Носители языка сокращают речь.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Текст осуждает эллипсис как ошибку.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Текст написал учитель.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Придёшь? — С удовольствием.",
+    "read": "Pridyosh? — S udovolstviyem.",
+    "ko": "올 수 있어요? — 가고 싶지만 일이 있어서요.",
+    "en": "Can you join us? — I'd love to, but I have work.",
+    "situation": {
+     "ko": "to 뒤 반복을 생략할 때",
+     "en": "Dropping the repeated verb after 'to'"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Он придёт? — Пожалуй.",
+    "read": "On pridyot? — Pozhaluy.",
+    "ko": "다른 후보도 지원했나요? — 그런 것 같아요.",
+    "en": "Did other candidates apply? — I believe so.",
+    "situation": {
+     "ko": "so로 앞말을 대신할 때",
+     "en": "Substituting with 'so'"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Пойдёт дождь? — Надеюсь, что нет.",
+    "read": "Poydyot dozhd? — Nadeyus, chto net.",
+    "ko": "비가 올까요? — 그러지 않기를 바랍니다.",
+    "en": "Will it rain? — I hope not.",
+    "situation": {
+     "ko": "not으로 부정할 때",
+     "en": "Substituting with 'not'"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Кому чаю?",
+    "read": "Komu chayu?",
+    "ko": "저는 작은 것이 마음에 드는데, 큰 것은 비싸서요.",
+    "en": "I like the small one; the big one is too expensive.",
+    "situation": {
+     "ko": "one으로 명사를 대신할 때",
+     "en": "Substituting a noun with 'one'"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Мне нравится красная.",
+    "read": "Mne nravitsya krasnaya.",
+    "ko": "원하시는 분은 그렇게 하셔도 됩니다.",
+    "en": "Anyone who wishes to may do so.",
+    "situation": {
+     "ko": "do so로 동사구를 대신할 때",
+     "en": "Substituting a verb phrase"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Это само собой разумеется.",
+    "read": "Eto samo soboy razumeyetsya.",
+    "ko": "물론 그 사실은 말할 필요도 없습니다.",
+    "en": "That fact, of course, goes without saying.",
+    "situation": {
+     "ko": "당연한 것을 말할 때",
+     "en": "Stating the obvious"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Это звучит естественно.",
+    "read": "Eto zvuchit yestestvenno.",
+    "ko": "그런 일을 하신 적 있나요? — 한 번도 없었습니다.",
+    "en": "Have you ever done that? — Never.",
+    "situation": {
+     "ko": "짧은 답으로 말할 때",
+     "en": "Short responses"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Я уловил намёк.",
+    "read": "Ya ulovil namyok.",
+    "ko": "저녁 어때요? — 좋죠, 몇 시에요?",
+    "en": "Dinner? — Sure, what time?",
+    "situation": {
+     "ko": "구어의 간결한 질문",
+     "en": "Clipped spoken questions"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Кофе? — ~.",
+    "read": "Kofe? — ~.",
+    "ko": "~하고 싶지만 …할 수 없다.",
+    "en": "I'd love to, but ..."
+   },
+   {
+    "id": "w2",
+    "t": "Попробуем новое кафе? — С ~, но времени нет.",
+    "read": "Poprobuyem novoye kafe? — S ~, no vremeni net.",
+    "ko": "그렇게 생각한다/아니길 바란다.",
+    "en": "I think/suppose so. / I hope not."
+   },
+   {
+    "id": "w3",
+    "t": "Какую чашку возьмёшь? — Красную.",
+    "read": "Kakuyu chashku vozmyosh? — Krasnuyu.",
+    "ko": "그것(들) 대신 one(s).",
+    "en": "the red one / the ones I mentioned"
+   },
+   {
+    "id": "w4",
+    "t": "Он придёт? — ~.",
+    "read": "On pridyot? — ~.",
+    "ko": "그렇게 하다.",
+    "en": "do so / do the same"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "구어에서 쓰이는 생략과 대용(do so, so/not, one)을 사용해 4문장 대화를 써 보세요.",
+    "en": "Write a four-line dialogue using spoken ellipsis and substitution (do so, so/not, one)."
+   },
+   "must_include": [
+    {
+     "label": "с удовольствием",
+     "match": [
+      "с удовольствием"
+     ]
+    },
+    {
+     "label": "пожалуй",
+     "match": [
+      "пожалуй",
+      "думаю, что так"
+     ]
+    },
+    {
+     "label": "красную",
+     "match": [
+      "красную"
+     ]
+    }
+   ],
+   "model": "Кофе? — С удовольствием. Попробуем новое кафе? — С удовольствием, но времени нет. Какую чашку возьмёшь, синюю или красную? — Красную. Он придёт? — Пожалуй.",
+   "model_trans": {
+    "ko": "커피 마실래요? — 좋죠. 새 카페에 가 볼까요? — 가고 싶지만 시간이 없어요. 파란 컵과 빨간 컵 중에 어느 걸 쓰시겠어요? — 빨간 걸로요. 그가 올까요? — 그럴 것 같아요.",
+    "en": "Coffee? — I'd love some. Shall we try the new café? — I'd love to, but I haven't time. Which cup will you use, the blue or the red one? — The red one. Will he come? — I suppose so."
+   }
+  }
+ }
+}
