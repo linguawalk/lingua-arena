@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ru_c1_u11",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c1",
+  "unit": 11,
+  "concept": "C1.U11",
+  "status": "live",
+  "title": {
+   "target": "Связки в аргументации",
+   "ko": "논증 연결어 심화",
+   "en": "Advanced linking in argument"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "более того",
+   "pos": "adv",
+   "read": "boleye togo",
+   "ko": "게다가",
+   "en": "moreover",
+   "ex": {
+    "t": "Более того, эффект неясен.",
+    "read": "Boleye togo, effekt neyasen.",
+    "ko": "게다가 그 계획은 비용도 많이 들어요.",
+    "en": "Moreover, the plan is expensive."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "следовательно",
+   "pos": "adv",
+   "read": "sledovatelno",
+   "ko": "따라서",
+   "en": "consequently",
+   "ex": {
+    "t": "Следовательно, цены вырастут.",
+    "read": "Sledovatelno, tseny vyrastut.",
+    "ko": "따라서 우리는 계획을 바꿔야 했어요.",
+    "en": "Consequently, we had to change the plan."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "тем не менее",
+   "pos": "adv",
+   "read": "tem ne meneye",
+   "ko": "그럼에도 불구하고",
+   "en": "nevertheless",
+   "ex": {
+    "t": "Тем не менее он добился успеха.",
+    "read": "Tem ne meneye on dobilsya uspekha.",
+    "ko": "그럼에도 불구하고 그는 계속 노력했어요.",
+    "en": "Nevertheless, he kept trying."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "ввиду",
+   "pos": "phrase",
+   "read": "vvidu",
+   "ko": "~을 고려하면",
+   "en": "in view of",
+   "ex": {
+    "t": "Ввиду ситуации нужна осторожность.",
+    "read": "Vvidu situatsii nuzhna ostorozhnost.",
+    "ko": "상황을 고려하면 연기하는 것이 좋겠어요.",
+    "en": "In view of the situation, it's best to postpone."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "учитывая, что",
+   "pos": "conj",
+   "read": "uchityvaya, chto",
+   "ko": "~임을 감안하면",
+   "en": "given that",
+   "ex": {
+    "t": "Учитывая, что конкуренция высока, спад ожидаем.",
+    "read": "Uchityvaya, chto konkurentsiya vysoka, spad ozhidayem.",
+    "ko": "경험이 부족함을 감안하면 결과는 놀라워요.",
+    "en": "Given that he is inexperienced, the result is impressive."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "в результате",
+   "pos": "phrase",
+   "read": "v rezultate",
+   "ko": "결과적으로",
+   "en": "as a result",
+   "ex": {
+    "t": "В результате продажи упали.",
+    "read": "V rezultate prodazhi upali.",
+    "ko": "결과적으로 매출이 감소했어요.",
+    "en": "As a result, sales fell."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "напротив",
+   "pos": "adv",
+   "read": "naprotiv",
+   "ko": "이와 반대로",
+   "en": "conversely",
+   "ex": {
+    "t": "Напротив, затраты выросли.",
+    "read": "Naprotiv, zatraty vyrosli.",
+    "ko": "반대로 다른 지역은 성장했어요.",
+    "en": "Conversely, other regions grew."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "подводя итог",
+   "pos": "phrase",
+   "read": "podvodya itog",
+   "ko": "요컨대",
+   "en": "in sum",
+   "ex": {
+    "t": "Подводя итог, нужна стабильность.",
+    "read": "Podvodya itog, nuzhna stabilnost.",
+    "ko": "요컨대 이 정책은 실패했어요.",
+    "en": "In sum, the policy failed."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "на том основании, что",
+   "pos": "phrase",
+   "read": "na tom osnovanii, chto",
+   "ko": "~을 근거로",
+   "en": "on the grounds that",
+   "ex": {
+    "t": "Отказ на том основании, что срок вышел.",
+    "read": "Otkaz na tom osnovanii, chto srok vyshel.",
+    "ko": "비용이 많이 든다는 이유로 반대했어요.",
+    "en": "They objected on the grounds that it was costly."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "в противном случае",
+   "pos": "adv",
+   "read": "v protivnom sluchaye",
+   "ko": "그렇지 않으면",
+   "en": "otherwise",
+   "ex": {
+    "t": "Поторопитесь, в противном случае опоздаете.",
+    "read": "Potoropites, v protivnom sluchaye opozdayete.",
+    "ko": "서둘러요. 그렇지 않으면 놓칠 거예요.",
+    "en": "Hurry; otherwise, you'll miss it."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "более того · следовательно · тем не менее · ввиду · учитывая, что · в итоге · напротив",
+   "en": "advanced linkers in argument: moreover, consequently, nevertheless, in view of, given that"
+  },
+  "explain": {
+   "ko": "논증에서는 연결어로 문장 사이의 논리를 분명히 합니다. 추가: 'более того, кроме того, к тому же'. 대조: 'тем не менее, однако, напротив'. 결과: 'следовательно, в результате, таким образом'. 근거: 'учитывая, что …', 'ввиду + 생격', 'на том основании, что …'. 결론: 'подводя итог, в итоге, таким образом'. 연결어는 문장 처음에 오며 뒤에 쉼표를 둡니다: Более того, жилищные расходы снизятся. 대조의 'тем не менее'는 앞 절과 반대되는 결과를 제시합니다.",
+   "en": "In argument, linkers make the logic between sentences explicit. Addition: 'более того, кроме того, к тому же'. Contrast: 'тем не менее, однако, напротив'. Result: 'следовательно, в результате, таким образом'. Grounds: 'учитывая, что …', 'ввиду + genitive', 'на том основании, что …'. Conclusion: 'подводя итог, в итоге, таким образом'. Linkers usually start a sentence and are followed by a comma: Более того, жилищные расходы снизятся. 'Тем не менее' introduces a result contrary to the previous clause."
+  },
+  "table": {
+   "head": [
+    "기능 / Функция",
+    "연결어 / Связки",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "추가 / Добавление",
+     "более того · к тому же",
+     "Более того, удовлетворённость персонала растёт."
+    ],
+    [
+     "대조 / Противопоставление",
+     "тем не менее · напротив",
+     "Тем не менее некоторые возражают."
+    ],
+    [
+     "결과 / Следствие",
+     "следовательно · в результате",
+     "В результате продажи упали."
+    ],
+    [
+     "근거·결론 / Основание, вывод",
+     "учитывая, что · подводя итог",
+     "Подводя итог, компаниям стоит перейти на гибридный режим."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "연결어 뒤에는 쉼표를 둡니다.",
+    "en": "A comma follows a linker."
+   },
+   {
+    "ko": "'ввиду + 생격', 'учитывая, что + 절'로 근거를 말합니다.",
+    "en": "'ввиду + genitive' and 'учитывая, что + clause' give grounds."
+   },
+   {
+    "ko": "'тем не менее'는 양보 후의 반전을 나타냅니다.",
+    "en": "'тем не менее' marks the turn after a concession."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Удалённая работа может повысить продуктивность.",
+    "read": "Udalyonnaya rabota mozhet povysit produktivnost.",
+    "ko": "게다가 그 계획은 환경에도 해로워요.",
+    "en": "Moreover, the plan is harmful to the environment."
+   },
+   {
+    "t": "Более того, сокращение времени на дорогу повышает удовлетворённость персонала.",
+    "read": "Boleye togo, sokrashcheniye vremeni na dorogu povyshayet udovletvoryonnost personala.",
+    "ko": "그는 경험이 부족하지만 그럼에도 훌륭한 결과를 냈어요.",
+    "en": "He lacks experience; nevertheless, he achieved excellent results."
+   },
+   {
+    "t": "Тем не менее есть опасения, что командная работа ослабнет.",
+    "read": "Tem ne meneye yest opaseniya, chto komandnaya rabota oslabnet.",
+    "ko": "상황을 고려해서 회의는 연기되었어요.",
+    "en": "In view of the situation, the meeting was postponed."
+   },
+   {
+    "t": "Учитывая, что конкуренция высока, спад был ожидаем.",
+    "read": "Uchityvaya, chto konkurentsiya vysoka, spad byl ozhidayem.",
+    "ko": "경험이 부족함을 감안하면 이 결과는 놀라워요.",
+    "en": "Given that she is inexperienced, this result is impressive."
+   },
+   {
+    "t": "Подводя итог, компаниям стоит ввести гибридный режим.",
+    "read": "Podvodya itog, kompaniyam stoit vvesti gibridnyy rezhim.",
+    "ko": "결과적으로 매출이 20퍼센트 감소했어요.",
+    "en": "As a result, sales fell by twenty per cent."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "План дорогой. ___, его эффект неясен.",
+    "options": [
+     "Более того",
+     "Тем не менее",
+     "Если"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Ему не хватало опыта; ___, он добился отличных результатов.",
+    "options": [
+     "тем не менее",
+     "более того",
+     "в итоге"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ ситуацию, нужна осторожность.",
+    "options": [
+     "Ввиду",
+     "Вместо",
+     "Хотя"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Продажи упали. ___, мы сократили расходы.",
+    "options": [
+     "В результате",
+     "Напротив",
+     "Хотя"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Каковы преимущества удалённой работы?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 재택근무에 대해 어떤 장점이 있나요?",
+     "en": "(Question) What are the advantages of remote working?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Это повышает продуктивность. Более того, экономит время.",
+       "Это вчера. Более того.",
+       "Это работа."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Почему вы всё же возражаете?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그럼에도 불구하고 왜 반대하나요?",
+     "en": "(Question) Why do you object nevertheless?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Тем не менее у меня остаются сомнения.",
+       "Тем не менее вчера.",
+       "Это сомнения."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты поддерживаешь предложение?"
+      },
+      {
+       "s": "B",
+       "t": "Отчасти. Расходы снизятся, более того, вырастет удовлетворённость персонала."
+      },
+      {
+       "s": "A",
+       "t": "Тем не менее некоторые возражают, не так ли?"
+      },
+      {
+       "s": "B",
+       "t": "Да, они опасаются, что командная работа ослабнет."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 제안에 찬성이야?\nB: 부분적으로는 찬성이야. 비용이 줄어드는 것은 사실이지만 게다가 직원 만족도도 오를 거야.\nA: 그럼에도 불구하고 반대하는 사람도 있지 않아?\nB: 있지. 팀워크가 약해질까 걱정하거든.",
+     "en": "A: Do you support the proposal?\nB: In part. Costs will fall, and moreover staff satisfaction will rise.\nA: Nevertheless, some people object, don't they?\nB: Yes, they worry that teamwork will weaken."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Чего опасаются некоторые?",
+      "options": [
+       "Что командная работа ослабнет",
+       "Что расходы вырастут",
+       "Что сократят штат"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "В прошлом квартале продажи резко упали. В результате нам пришлось составить план сокращения расходов. Учитывая высокую конкуренцию, этот спад был ожидаем. Подводя итог, наша цель в этом году — стабильность."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지난 분기 매출이 크게 감소했습니다. 결과적으로 우리는 비용 절감 계획을 세워야 했습니다. 경쟁이 치열했음을 감안하면 이 정도 하락은 예상된 것입니다. 요컨대 올해는 안정이 목표입니다.",
+     "en": "Sales fell sharply last quarter. As a result, we had to draw up a cost-cutting plan. Given that competition was fierce, this decline was expected. In sum, our aim this year is stability."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему спад был ожидаем?",
+      "options": [
+       "Высокая конкуренция",
+       "Новая политика",
+       "Погода"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Хотелось бы услышать мнения по этому пункту."
+      },
+      {
+       "s": "B",
+       "t": "Этот план затратный. Более того, его эффект неясен."
+      },
+      {
+       "s": "A",
+       "t": "То есть вы против?"
+      },
+      {
+       "s": "B",
+       "t": "Да, лучше пока отложить его."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의장: 이 안건에 대한 의견을 듣겠습니다.\n위원: 이 계획은 비용이 많이 듭니다. 게다가 효과도 불확실합니다.\n의장: 그럼 반대하시는 건가요?\n위원: 네, 지금은 연기하는 것이 좋겠습니다.",
+     "en": "Chair: I'd like to hear views on this item.\nMember: This plan is costly. Moreover, its effect is uncertain.\nChair: So you are opposed?\nMember: Yes, it would be better to postpone it for now."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "План затратный, а его эффект ______",
+      "answers": [
+       "неясен"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Участник считает, что лучше пока ______ его",
+      "answers": [
+       "отложить"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___, план вреден для окружающей среды.\n2) Ему не хватало опыта; ___, он добился отличных результатов.\n3) ___, продажи упали.",
+    "trans": {
+     "ko": "1) 게다가 그 계획은 환경에도 해로워요. 2) 그는 경험이 부족하지만 그럼에도 훌륭한 결과를 냈어요. 3) 결과적으로 매출이 감소했어요.",
+     "en": "1) Moreover, the plan is harmful to the environment. 2) He lacks experience; nevertheless, he achieved excellent results. 3) As a result, sales fell."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___, план вреден для окружающей среды.",
+      "options": [
+       "Более того",
+       "Тем не менее",
+       "Хотя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Ему не хватало опыта; ___, он добился отличных результатов.",
+      "options": [
+       "тем не менее",
+       "более того",
+       "если"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___, продажи упали.",
+      "options": [
+       "В результате",
+       "Напротив",
+       "Если"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Расширение велодорожек в городе полезно для окружающей среды. (1), улучшается здоровье горожан. (2) некоторые владельцы магазинов возражают, что парковок станет меньше. (3), необходимы достаточные консультации.",
+    "trans": {
+     "ko": "도시의 자전거 도로 확대는 환경에 도움이 됩니다. 게다가 시민의 건강도 개선됩니다. 그럼에도 불구하고 일부 상점 주인은 주차 공간이 줄어든다고 반대합니다. 요컨대 충분한 협의가 필요합니다.",
+     "en": "Expanding the city's cycle lanes benefits the environment. Moreover, citizens' health improves. Nevertheless, some shop owners object that parking spaces will be reduced. In sum, adequate consultation is needed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "Более того",
+       "Хотя",
+       "Если"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "Тем не менее",
+       "Более того",
+       "Потому что"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "Подводя итог",
+       "Вначале",
+       "Вчера"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "РЕДАКЦИОННАЯ СТАТЬЯ\nСокращение уроков\nПоявилось предложение сократить уроки. С учётом концентрации учеников оно имеет смысл. Однако есть опасения, что у учителей не хватит времени пройти всю программу. Следовательно, необходим тщательный пробный период.",
+    "trans": {
+     "ko": "사설\n수업 시간 단축\n수업 시간을 줄이자는 제안이 나왔다. 학생의 집중력을 고려하면 일리가 있다. 하지만 교사가 모든 내용을 가르치기에 시간이 부족하다는 우려도 있다. 따라서 충분한 시범 운영이 필요하다.",
+     "en": "EDITORIAL\nShorter lessons\nA proposal to shorten lessons has emerged. In view of students' concentration, it makes some sense. However, there is also concern that teachers will lack time to cover everything. Consequently, a thorough trial is needed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что автор думает о предложении?",
+      "options": [
+       "В нём есть смысл",
+       "Оно бессмысленно",
+       "Оно опасно"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что рекомендует редакция?",
+      "options": [
+       "Тщательный пробный период",
+       "Немедленное внедрение",
+       "Отказ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Редакция считает, что в предложении сократить уроки есть смысл. Все учителя поддерживают предложение. Редакция рекомендует пробный период.",
+    "trans": {
+     "ko": "사설은 수업 시간 단축 제안에 일리가 있다고 본다. 교사는 모두 이 제안에 찬성한다. 사설은 시범 운영을 권한다.",
+     "en": "The editorial thinks the proposal to shorten lessons has some merit. All teachers support the proposal. The editorial recommends a trial."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Редакция считает, что в предложении есть смысл.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Все учителя поддерживают предложение.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Предложение исходит от министерства образования.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Это повышает продуктивность.",
+    "read": "Eto povyshayet produktivnost.",
+    "ko": "게다가 이 정책은 비용도 많이 듭니다.",
+    "en": "Moreover, this policy is costly.",
+    "situation": {
+     "ko": "논거를 덧붙일 때",
+     "en": "Adding a further argument"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Более того, это экономит время.",
+    "read": "Boleye togo, eto ekonomit vremya.",
+    "ko": "그럼에도 불구하고 그는 계획을 포기하지 않았어요.",
+    "en": "Nevertheless, he did not abandon the plan.",
+    "situation": {
+     "ko": "반론을 인정하며 반박할 때",
+     "en": "Conceding yet pushing on"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Тем не менее у меня остаются сомнения.",
+    "read": "Tem ne meneye u menya ostayutsya somneniya.",
+    "ko": "현 상황을 고려할 때 신중한 접근이 필요합니다.",
+    "en": "In view of the current situation, a cautious approach is needed.",
+    "situation": {
+     "ko": "근거를 제시할 때",
+     "en": "Giving grounds"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Учитывая высокую конкуренцию, спад ожидаем.",
+    "read": "Uchityvaya vysokuyu konkurentsiyu, spad ozhidayem.",
+    "ko": "그가 신입이라는 점을 감안하면 결과는 훌륭해요.",
+    "en": "Given that he is new, the result is excellent.",
+    "situation": {
+     "ko": "맥락을 감안해 평가할 때",
+     "en": "Evaluating in context"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "В результате мы сократили расходы.",
+    "read": "V rezultate my sokratili raskhody.",
+    "ko": "결과적으로 시장 점유율이 하락했습니다.",
+    "en": "As a result, market share declined.",
+    "situation": {
+     "ko": "결과를 제시할 때",
+     "en": "Presenting a result"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Следовательно, нужен пробный период.",
+    "read": "Sledovatelno, nuzhen probnyy period.",
+    "ko": "반대로 일부 지역에서는 수요가 증가했어요.",
+    "en": "Conversely, demand rose in some regions.",
+    "situation": {
+     "ko": "대조를 제시할 때",
+     "en": "Presenting a contrast"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Подводя итог, нужен гибридный режим.",
+    "read": "Podvodya itog, nuzhen gibridnyy rezhim.",
+    "ko": "비용이 지나치게 크다는 이유로 계획은 거부되었어요.",
+    "en": "The plan was rejected on the grounds that it was too costly.",
+    "situation": {
+     "ko": "이유를 밝힐 때",
+     "en": "Stating grounds"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Ввиду ситуации нужна осторожность.",
+    "read": "Vvidu situatsii nuzhna ostorozhnost.",
+    "ko": "요컨대 지금 행동하지 않으면 늦을 것입니다.",
+    "en": "In sum, if we do not act now, it will be too late.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~. Более того, ~.",
+    "read": "~. Boleye togo, ~.",
+    "ko": "게다가 ~",
+    "en": "Moreover/Furthermore/What is more, ..."
+   },
+   {
+    "id": "w2",
+    "t": "Тем не менее ~.",
+    "read": "Tem ne meneye ~.",
+    "ko": "그럼에도 불구하고 ~",
+    "en": "Nevertheless/Nonetheless/Even so, ..."
+   },
+   {
+    "id": "w3",
+    "t": "Подводя итог, ~.",
+    "read": "Podvodya itog, ~.",
+    "ko": "~을 고려하면 ~",
+    "en": "In view of/Given that ..., ..."
+   },
+   {
+    "id": "w4",
+    "t": "Компаниям стоит ввести ~ режим.",
+    "read": "Kompaniyam stoit vvesti ~ rezhim.",
+    "ko": "결과적으로 ~",
+    "en": "As a result/Consequently, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "연결어를 사용해 한 가지 주장을 뒷받침하는 논증 단락을 4문장으로 써 보세요.",
+    "en": "Write a four-sentence argument paragraph using advanced linkers."
+   },
+   "must_include": [
+    {
+     "label": "более того",
+     "match": [
+      "более того",
+      "кроме того"
+     ]
+    },
+    {
+     "label": "тем не менее",
+     "match": [
+      "тем не менее"
+     ]
+    },
+    {
+     "label": "подводя итог",
+     "match": [
+      "подводя итог",
+      "в итоге"
+     ]
+    },
+    {
+     "label": "гибридный",
+     "match": [
+      "гибридн"
+     ]
+    }
+   ],
+   "model": "Удалённая работа может повысить продуктивность. Более того, сокращение времени на дорогу повышает удовлетворённость персонала. Тем не менее есть опасения, что командная работа ослабнет. Подводя итог, компаниям стоит ввести гибридный режим.",
+   "model_trans": {
+    "ko": "재택근무는 생산성을 높일 수 있습니다. 게다가 통근 시간이 줄어 직원의 만족도도 높아집니다. 그럼에도 불구하고 팀워크가 약해질 수 있다는 우려가 있습니다. 요컨대 회사는 혼합 근무 제도를 도입해야 합니다.",
+    "en": "Remote working can raise productivity. Moreover, shorter commuting times improve staff satisfaction. Nevertheless, there is concern that teamwork may weaken. In sum, companies should introduce a hybrid working system."
+   }
+  }
+ }
+}

@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_c1_u01",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c1",
+  "unit": 1,
+  "concept": "C1.U01",
+  "status": "live",
+  "title": {
+   "target": "Прошедшее время и модальность: упрёк, сожаление, необходимость",
+   "ko": "과거 조동사: 비판·후회·불필요",
+   "en": "Past modals: criticism, regret and necessity"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "упрёк",
+   "pos": "verb",
+   "read": "upryok",
+   "ko": "비난하다",
+   "en": "reproach",
+   "ex": {
+    "t": "Он бросил на меня взгляд, полный упрёка.",
+    "read": "On brosil na menya vzglyad, polnyy upryoka.",
+    "ko": "그는 나를 비난하는 눈빛으로 쳐다봤어요.",
+    "en": "He gave me a reproachful look."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "небрежность",
+   "pos": "noun",
+   "read": "nebrezhnost",
+   "ko": "부주의",
+   "en": "negligence",
+   "ex": {
+    "t": "Авария случилась из-за простой небрежности.",
+    "read": "Avariya sluchilas iz-za prostoy nebrezhnosti.",
+    "ko": "사고는 명백한 부주의 때문이었어요.",
+    "en": "The accident was caused by sheer negligence."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "досадный",
+   "pos": "adj",
+   "read": "dosadnyy",
+   "ko": "후회스러운",
+   "en": "regrettable",
+   "ex": {
+    "t": "Это было досадное решение.",
+    "read": "Eto bylo dosadnoye resheniye.",
+    "ko": "그 결정은 후회스러운 실수였어요.",
+    "en": "That decision was a regrettable mistake."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "излишний",
+   "pos": "adj",
+   "read": "izlishniy",
+   "ko": "불필요한",
+   "en": "unnecessary",
+   "ex": {
+    "t": "Вся эта спешка была излишней.",
+    "read": "Vsya eta speshka byla izlishney.",
+    "ko": "그렇게까지 서두를 필요는 없었어요.",
+    "en": "There was no need for such unnecessary haste."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "предотвратить",
+   "pos": "verb",
+   "read": "predotvratit",
+   "ko": "예방하다",
+   "en": "prevent",
+   "ex": {
+    "t": "Немного внимания могло бы предотвратить аварию.",
+    "read": "Nemnogo vnimaniya moglo by predotvratit avariyu.",
+    "ko": "조금만 주의했더라면 사고를 예방할 수 있었을 거예요.",
+    "en": "A little care could have prevented the accident."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "взять на себя ответственность",
+   "pos": "phrase",
+   "read": "vzyat na sebya otvetstvennost",
+   "ko": "책임을 지다",
+   "en": "take responsibility",
+   "ex": {
+    "t": "Она взяла на себя ответственность за ошибку.",
+    "read": "Ona vzyala na sebya otvetstvennost za oshibku.",
+    "ko": "그녀는 실수에 대한 책임을 졌어요.",
+    "en": "She took responsibility for the error."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "опрометчивый",
+   "pos": "adj",
+   "read": "oprometchivyy",
+   "ko": "경솔한",
+   "en": "reckless",
+   "ex": {
+    "t": "Это был опрометчивый поступок.",
+    "read": "Eto byl oprometchivyy postupok.",
+    "ko": "그건 경솔한 행동이었어요.",
+    "en": "That was a reckless thing to do."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "отговорка",
+   "pos": "phrase",
+   "read": "otgovorka",
+   "ko": "뒤늦게 깨닫다",
+   "en": "realise too late",
+   "ex": {
+    "t": "Его отговорка была неубедительной.",
+    "read": "Yego otgovorka byla neubeditelnoy.",
+    "ko": "나는 뒤늦게 내가 틀렸다는 것을 깨달았어요.",
+    "en": "I realised too late that I was wrong."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "упрекать",
+   "pos": "noun",
+   "read": "uprekat",
+   "ko": "변명",
+   "en": "excuse",
+   "ex": {
+    "t": "Я не хочу тебя упрекать, но тебе следовало меня предупредить.",
+    "read": "Ya ne khochu tebya uprekat, no tebe sledovalo menya predupredit.",
+    "ko": "그의 변명은 설득력이 없었어요.",
+    "en": "His excuse was unconvincing."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "урок",
+   "pos": "noun",
+   "read": "urok",
+   "ko": "교훈",
+   "en": "lesson",
+   "ex": {
+    "t": "Я извлёк ценный урок.",
+    "read": "Ya izvlyok tsennyy urok.",
+    "ko": "이번 일에서 큰 교훈을 얻었어요.",
+    "en": "I learned a valuable lesson from this."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "надо было · не надо было · мог бы + прош. · следовало бы · должен был",
+   "en": "Past modals: should have, shouldn't have, could have, needn't have, was supposed to"
+  },
+  "explain": {
+   "ko": "과거에 하지 않은 일을 비판하거나 후회할 때는 'надо было / следовало бы + 원형'을 씁니다: Тебе надо было позвонить раньше. 불필요했던 행동은 'не надо было / не стоило + 원형': Не стоило так спешить. 가능했던 일은 'мог бы + 과거형 원형' 형태, 즉 'Мы могли бы выйти раньше'입니다. 계획된 일은 'должен был + 원형'(Он должен был прийти, но не явился)입니다. 책임을 인정하면 사과가 더 설득력 있습니다.",
+   "en": "To criticise or regret what was not done, use 'надо было / следовало бы + infinitive': Тебе надо было позвонить раньше. Unnecessary actions: 'не надо было / не стоило + infinitive': Не стоило так спешить. Missed possibilities: 'мог бы' + infinitive: Мы могли бы выйти раньше. Planned events: 'должен был + infinitive' (Он должен был прийти, но не явился). Acknowledging responsibility makes regret more convincing."
+  },
+  "table": {
+   "head": [
+    "기능 / Функция",
+    "형태 / Форма",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "비판 / Упрёк",
+     "надо было · следовало + 원형",
+     "Тебе надо было позвонить раньше."
+    ],
+    [
+     "불필요 / Излишне",
+     "не надо было · не стоило + 원형",
+     "Не стоило так спешить."
+    ],
+    [
+     "가능성 / Возможность",
+     "мог бы + 원형",
+     "Мы могли бы выйти раньше."
+    ],
+    [
+     "의무 / Долженствование",
+     "должен был + 원형",
+     "Он должен был прийти, но не явился."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'надо было'는 인칭에 따라 형태가 변하지 않고 여격 주어를 씁니다.",
+    "en": "'надо было' is invariable and takes a dative subject."
+   },
+   {
+    "ko": "'не надо было + 완료상'은 비판, '불완료상'은 불필요를 뜻합니다.",
+    "en": "'не надо было' with the perfective criticises; the imperfective marks needlessness."
+   },
+   {
+    "ko": "후회에는 책임 인정이 함께하면 설득력이 있습니다.",
+    "en": "Regret is more credible with an acknowledgement of responsibility."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Тебе надо было позвонить раньше.",
+    "read": "Tebe nado bylo pozvonit ranshe.",
+    "ko": "미리 전화했어야 했는데요.",
+    "en": "You ought to have phoned in advance."
+   },
+   {
+    "t": "Не стоило так спешить.",
+    "read": "Ne stoilo tak speshit.",
+    "ko": "그렇게 일찍 올 필요는 없었어요.",
+    "en": "You needn't have come so early."
+   },
+   {
+    "t": "Немного внимания могло бы предотвратить аварию.",
+    "read": "Nemnogo vnimaniya moglo by predotvratit avariyu.",
+    "ko": "조금만 조심했더라면 막을 수 있었을 거예요.",
+    "en": "With a little care, it could have been avoided."
+   },
+   {
+    "t": "Он должен был прийти на собрание, но так и не явился.",
+    "read": "On dolzhen byl priyti na sobraniye, no tak i ne yavilsya.",
+    "ko": "그가 회의에 오기로 되어 있었는데 나타나지 않았어요.",
+    "en": "He was supposed to attend the meeting but never showed up."
+   },
+   {
+    "t": "Мне не следовало этого говорить.",
+    "read": "Mne ne sledovalo etogo govorit.",
+    "ko": "그렇게 말하지 말았어야 했어요.",
+    "en": "I shouldn't have said that."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Тебе ___ позвонить раньше.",
+    "options": [
+     "надо было",
+     "надо бы был",
+     "надо буду"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Не ___ так спешить.",
+    "options": [
+     "стоило",
+     "стоит был",
+     "стоя"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Немного внимания ___ бы предотвратить аварию.",
+    "options": [
+     "могло",
+     "может",
+     "мочь"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Он ___ прийти, но так и не явился.",
+    "options": [
+     "должен был",
+     "должен был бы",
+     "должно было"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как можно было предотвратить аварию?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 사고는 어떻게 예방할 수 있었을까요?",
+     "en": "(Question) How could the accident have been prevented?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Немного внимания могло бы предотвратить аварию.",
+       "Аварию вчера могло бы.",
+       "Это авария."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы скажете об опоздании на совещание?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의에 늦은 것에 대해 뭐라고 말하겠어요?",
+     "en": "(Question) What would you say about being late for the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Мне надо было выйти раньше.",
+       "Я вчера надо.",
+       "Это совещание."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ты не знал, что отчёт нужно было сдать вчера?"
+      },
+      {
+       "s": "B",
+       "t": "Знал, но отправил не тот файл. Мне надо было перепроверить."
+      },
+      {
+       "s": "A",
+       "t": "Ничего страшного. Не стоило так волноваться. Руководитель дал нам ещё день."
+      },
+      {
+       "s": "B",
+       "t": "Правда? Тогда мне не надо было сидеть всю ночь."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 보고서 마감인 걸 몰랐어?\nB: 알고 있었는데 파일을 잘못 보냈어. 다시 확인했어야 했어.\nA: 괜찮아, 그렇게 걱정할 필요는 없었어. 팀장님이 하루 더 주셨거든.\nB: 정말? 그럼 밤새 쓸 필요도 없었네.",
+     "en": "A: Didn't you know the report was due yesterday?\nB: I did, but I sent the wrong file. I should have checked again.\nA: It's fine. You needn't have worried so much. The manager gave us another day.\nB: Really? Then I needn't have stayed up all night."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Почему собеседнику не стоило волноваться?",
+      "options": [
+       "Срок продлили",
+       "Отчёт был готов",
+       "Руководитель был в отпуске"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Этот проект сильно отстал от графика. Нам следовало оценить риски с самого начала. Мы могли бы и чаще информировать команду. Тем не менее этот опыт поможет нам лучше вести будущие проекты."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이번 프로젝트는 일정이 많이 늦어졌습니다. 우리는 초기에 위험 요소를 점검했어야 했습니다. 팀원들에게 더 자주 상황을 공유할 수도 있었고요. 그래도 이번 경험으로 다음 프로젝트는 더 잘 관리할 수 있을 것입니다.",
+     "en": "This project ran well behind schedule. We should have checked the risks at the start. We could also have updated the team more often. Still, this experience will help us manage the next project better."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что говорит выступающий о проекте?",
+      "options": [
+       "Риски надо было оценить с самого начала",
+       "Он прошёл лучше ожиданий",
+       "Команда была слишком большой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Сегодняшняя тема — сожаление."
+      },
+      {
+       "s": "B",
+       "t": "Думаю, мне не надо было бросать музыкальный инструмент, когда я был молод."
+      },
+      {
+       "s": "A",
+       "t": "Сейчас уже поздно начинать?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, никогда не поздно."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "진행자: 오늘의 주제는 후회입니다.\n손님: 저는 젊을 때 악기를 계속 배웠어야 했다고 생각해요.\n진행자: 지금 시작하기엔 늦었을까요?\n손님: 아니요, 늦지 않았어요. 다만 그때 포기하지 말았어야 했죠.",
+     "en": "Host: Today's topic is regret.\nGuest: I think I should have kept learning an instrument when I was young.\nHost: Is it too late to start now?\nGuest: No, it isn't. I just shouldn't have given up back then."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Гость не должен был бросать музыкальный ______",
+      "answers": [
+       "инструмент"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Для него никогда не ______",
+      "answers": [
+       "поздно"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Тебе ___ позвонить раньше.\n2) Не ___ так спешить.\n3) Он ___ прийти, но так и не явился.",
+    "trans": {
+     "ko": "1) 너는 더 일찍 전화했어야 했어. 2) 그렇게 서두를 필요는 없었어. 3) 그는 오기로 되어 있었는데 나타나지 않았어.",
+     "en": "1) You ought to have phoned earlier. 2) You needn't have hurried so much. 3) He was supposed to come, but he never turned up."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Тебе ___ позвонить раньше.",
+      "options": [
+       "надо было",
+       "надо бы был",
+       "надо буду"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Не ___ так спешить.",
+      "options": [
+       "стоило",
+       "стоит был",
+       "стоя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Он ___ прийти, но так и не явился.",
+      "options": [
+       "должен был",
+       "должен был бы",
+       "должно было"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "В прошлом месяце наша команда упустила важный контракт. Оглядываясь назад, нам (1) внимательнее проверить документы. Не (2) пересматривать их всю ночь перед сроком, но тревога не отпускала. Теперь я думаю, что эта ошибка стала ценным (3).",
+    "trans": {
+     "ko": "지난달 우리 팀은 중요한 계약을 놓쳤어요. 돌이켜 보면 서류를 좀 더 꼼꼼히 검토했어야 했어요. 마감 전날 밤새 수정할 필요는 없었지만, 불안해서 멈출 수 없었어요. 지금은 이 실수가 소중한 교훈이 되었다고 생각해요.",
+     "en": "Last month our team missed an important contract. Looking back, we should have reviewed the documents more carefully. We needn't have revised them all night before the deadline, but anxiety kept us going. Now I think this mistake was a valuable lesson."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "следовало",
+       "следовать",
+       "следуя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "стоило",
+       "стоит",
+       "стоя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "уроком",
+       "урок",
+       "уроку"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "НОВОСТИ КОМПАНИИ\nОтчёт об отключении электричества\nВ выходные из-за отключения электричества в серверной сервис не работал три часа. Проверка показала, что причиной была старая батарея источника бесперебойного питания. Ответственный признал, что ему следовало заранее проверить срок замены. Теперь компания усилит график регулярных проверок.",
+    "trans": {
+     "ko": "사내 소식\n정전 사고 보고\n지난 주말 서버실의 정전으로 서비스가 세 시간 중단되었다. 점검 결과 백업 전원 장치의 배터리가 오래된 것이 원인이었다. 담당자는 교체 시기를 미리 확인했어야 했다고 인정했다. 회사는 앞으로 정기 점검 일정을 강화하기로 했다.",
+     "en": "COMPANY NEWS\nPower failure report\nA power cut in the server room last weekend stopped the service for three hours. Checks showed the cause was an old battery in the backup power unit. The person in charge admitted they should have checked the replacement date in advance. The company will now strengthen its regular inspection schedule."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что стало причиной остановки сервиса?",
+      "options": [
+       "Старая резервная батарея",
+       "Пожар",
+       "Сбой программы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что теперь сделает компания?",
+      "options": [
+       "Усилит регулярные проверки",
+       "Закроет серверную",
+       "Уволит сотрудников"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Михаил не спал всю ночь перед презентацией. Теперь он жалеет, что не начал раньше. Один коллега предлагал помощь, но он отказался.",
+    "trans": {
+     "ko": "마이클은 발표 전날 밤을 새웠다. 그는 지금 더 일찍 시작했어야 했다고 후회한다. 그의 동료 한 명이 도와주겠다고 했지만 그는 거절했다.",
+     "en": "Michael stayed up all night before his presentation. Now he regrets not starting earlier. One colleague offered to help, but he refused."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Михаил не спал всю ночь перед презентацией.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Михаил принял помощь коллеги.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Михаила повысили.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Тебе надо было сказать мне раньше.",
+    "read": "Tebe nado bylo skazat mne ranshe.",
+    "ko": "미리 알려 줬어야 했어요.",
+    "en": "You should have told me in advance.",
+    "situation": {
+     "ko": "상대의 잘못을 비판할 때",
+     "en": "Criticising someone's mistake"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Не стоило так спешить.",
+    "read": "Ne stoilo tak speshit.",
+    "ko": "그렇게까지 서두를 필요는 없었어요.",
+    "en": "You needn't have rushed that much.",
+    "situation": {
+     "ko": "불필요했던 행동을 말할 때",
+     "en": "Saying an action was unnecessary"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Мне следовало быть внимательнее, прошу прощения.",
+    "read": "Mne sledovalo byt vnimatelneye, proshu proshcheniya.",
+    "ko": "제가 좀 더 신중했어야 했는데, 정말 죄송합니다.",
+    "en": "I ought to have been more careful, and I apologise.",
+    "situation": {
+     "ko": "자신의 잘못을 인정할 때",
+     "en": "Admitting your own fault"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Мы могли бы избежать задержки, если бы выехали раньше.",
+    "read": "My mogli by izbezhat zaderzhki, yesli by vyyekhali ranshe.",
+    "ko": "조금만 일찍 출발했더라면 늦지 않았을 거예요.",
+    "en": "We could have avoided being late if we'd left earlier.",
+    "situation": {
+     "ko": "다른 방법이 있었음을 말할 때",
+     "en": "Pointing to a missed alternative"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Он, должно быть, знал, но промолчал.",
+    "read": "On, dolzhno byt, znal, no promolchal.",
+    "ko": "그 사람은 분명히 알고 있었을 텐데도 말하지 않았어요.",
+    "en": "He must have known, yet he said nothing.",
+    "situation": {
+     "ko": "과거에 대해 확신하며 추측할 때",
+     "en": "Confident past deduction"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Это могло быть лучшим выбором; откуда нам было знать?",
+    "read": "Eto moglo byt luchshim vyborom; otkuda nam bylo znat?",
+    "ko": "그게 최선이었을 수도 있어요. 우리가 어떻게 알겠어요?",
+    "en": "It may well have been for the best; how could we know?",
+    "situation": {
+     "ko": "비판을 누그러뜨릴 때",
+     "en": "Softening criticism"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Если бы я знал, я бы поступил иначе.",
+    "read": "Yesli by ya znal, ya by postupil inache.",
+    "ko": "그때 더 잘 알았더라면 달리 행동했을 거예요.",
+    "en": "Had I known better, I would have acted differently.",
+    "situation": {
+     "ko": "후회를 격식 있게 말할 때",
+     "en": "A formal regret"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Я усвоил урок; в следующий раз всё будет иначе.",
+    "read": "Ya usvoil urok; v sleduyushchiy raz vsyo budet inache.",
+    "ko": "이번 일에서 교훈을 얻었으니 다음에는 다를 거예요.",
+    "en": "I've learned my lesson; next time will be different.",
+    "situation": {
+     "ko": "다짐으로 마무리할 때",
+     "en": "Closing with a resolution"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Мне надо было + инфинитив (но я не сделал).",
+    "read": "Mne nado bylo + infinitiv (no ya ne sdelal).",
+    "ko": "~했어야 했는데 (하지 못했다).",
+    "en": "I should have ~ (but I didn't)."
+   },
+   {
+    "id": "w2",
+    "t": "Не надо было + инфинитив (но ты сделал).",
+    "read": "Ne nado bylo + infinitiv (no ty sdelal).",
+    "ko": "~할 필요는 없었어요 (했지만).",
+    "en": "You needn't have ~ (but you did)."
+   },
+   {
+    "id": "w3",
+    "t": "Мы могли бы + инфинитив (но не сделали).",
+    "read": "My mogli by + infinitiv (no ne sdelali).",
+    "ko": "~할 수도 있었는데 (하지 않았다).",
+    "en": "We could have ~ (but we didn't)."
+   },
+   {
+    "id": "w4",
+    "t": "Он должен был + инфинитив.",
+    "read": "On dolzhen byl + infinitiv.",
+    "ko": "~하기로 되어 있었는데.",
+    "en": "He was supposed to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "과거의 실수를 되돌아보며 should have, needn't have, could have를 사용해 4문장을 써 보세요.",
+    "en": "Reflect on a past mistake and write 4 sentences using should have, needn't have and could have."
+   },
+   "must_include": [
+    {
+     "label": "надо было / следовало",
+     "match": [
+      "надо было",
+      "следовало"
+     ]
+    },
+    {
+     "label": "не надо было / не стоило",
+     "match": [
+      "не надо было",
+      "не стоило",
+      "не нужно было"
+     ]
+    },
+    {
+     "label": "мог бы",
+     "match": [
+      "мог бы",
+      "могла бы",
+      "могли бы"
+     ]
+    },
+    {
+     "label": "урок",
+     "match": [
+      "урок"
+     ]
+    }
+   ],
+   "model": "Я подготовил презентацию только накануне вечером. Мне следовало начать раньше. Не надо было сидеть всю ночь над правками, но я нервничал. Я мог бы попросить помощи у коллег, но не попросил. Это был ценный урок.",
+   "model_trans": {
+    "ko": "저는 프레젠테이션 자료를 전날 밤에야 준비했어요. 더 일찍 시작했어야 했어요. 밤새 수정할 필요는 없었는데 불안해서 그랬어요. 동료에게 도움을 청할 수도 있었지만 그러지 않았어요. 이번 일에서 큰 교훈을 얻었어요.",
+    "en": "I only prepared my presentation the night before. I should have started earlier. I needn't have stayed up all night revising, but I was anxious. I could have asked a colleague for help, but I didn't. I learned a valuable lesson from this."
+   }
+  }
+ }
+}

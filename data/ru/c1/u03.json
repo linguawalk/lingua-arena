@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ru_c1_u03",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c1",
+  "unit": 3,
+  "concept": "C1.U03",
+  "status": "live",
+  "title": {
+   "target": "Усиленный порядок слов: инверсия",
+   "ko": "부정어 도치 심화",
+   "en": "Advanced inversion"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "редко",
+   "pos": "adv",
+   "read": "redko",
+   "ko": "좀처럼 ~하지 않는",
+   "en": "seldom",
+   "ex": {
+    "t": "Редко он жалуется.",
+    "read": "Redko on zhaluyetsya.",
+    "ko": "그는 좀처럼 불평하지 않아요.",
+    "en": "Seldom does he complain."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "едва … как",
+   "pos": "adv",
+   "read": "yedva … kak",
+   "ko": "~하자마자",
+   "en": "no sooner",
+   "ex": {
+    "t": "Едва мы приехали, как начался дождь.",
+    "read": "Yedva my priyekhali, kak nachalsya dozhd.",
+    "ko": "도착하자마자 비가 내리기 시작했어요.",
+    "en": "No sooner had we arrived than it began to rain."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "ни при каких обстоятельствах",
+   "pos": "phrase",
+   "read": "ni pri kakikh obstoyatelstvakh",
+   "ko": "결코 ~않다",
+   "en": "under no circumstances",
+   "ex": {
+    "t": "Ни при каких обстоятельствах нельзя открывать дверь.",
+    "read": "Ni pri kakikh obstoyatelstvakh nelzya otkryvat dver.",
+    "ko": "어떤 경우에도 문을 열어서는 안 돼요.",
+    "en": "Under no circumstances should the door be opened."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "поразительный",
+   "pos": "adj",
+   "read": "porazitelnyy",
+   "ko": "놀라운",
+   "en": "remarkable",
+   "ex": {
+    "t": "Его выздоровление было поразительным.",
+    "read": "Yego vyzdorovleniye bylo porazitelnym.",
+    "ko": "그의 회복은 놀라웠어요.",
+    "en": "His recovery was remarkable."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "достичь",
+   "pos": "verb",
+   "read": "dostich",
+   "ko": "성취하다",
+   "en": "accomplish",
+   "ex": {
+    "t": "Она достигла, казалось бы, невозможного.",
+    "read": "Ona dostigla, kazalos by, nevozmozhnogo.",
+    "ko": "그녀는 불가능해 보이던 일을 해냈어요.",
+    "en": "She accomplished what seemed impossible."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "не только … но и",
+   "pos": "phrase",
+   "read": "ne tolko … no i",
+   "ko": "~뿐만 아니라",
+   "en": "not only",
+   "ex": {
+    "t": "Он не только умён, но и добр.",
+    "read": "On ne tolko umyon, no i dobr.",
+    "ko": "그는 똑똑할 뿐만 아니라 친절해요.",
+    "en": "Not only is he clever, but he is also kind."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "лишь тогда",
+   "pos": "adv",
+   "read": "lish togda",
+   "ko": "거의 ~않다",
+   "en": "hardly",
+   "ex": {
+    "t": "Лишь тогда я понял, как всё серьёзно.",
+    "read": "Lish togda ya ponyal, kak vsyo seryozno.",
+    "ko": "거의 시작하자마자 정전이 되었어요.",
+    "en": "Hardly had we started when the power failed."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "никогда ещё",
+   "pos": "phrase",
+   "read": "nikogda yeshchyo",
+   "ko": "그제서야",
+   "en": "only then",
+   "ex": {
+    "t": "Никогда ещё я не видел такого места.",
+    "read": "Nikogda yeshchyo ya ne videl takogo mesta.",
+    "ko": "그제서야 나는 상황을 이해했어요.",
+    "en": "Only then did I understand the situation."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "впечатляющий",
+   "pos": "phrase",
+   "read": "vpechatlyayushchiy",
+   "ko": "예외 없이",
+   "en": "without exception",
+   "ex": {
+    "t": "Впечатляющий результат.",
+    "read": "Vpechatlyayushchiy rezultat.",
+    "ko": "예외 없이 모든 학생이 참석해야 해요.",
+    "en": "All students must attend without exception."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "стоит упомянуть",
+   "pos": "verb",
+   "read": "stoit upomyanut",
+   "ko": "강조하다",
+   "en": "emphasise",
+   "ex": {
+    "t": "Стоит упомянуть о сроках.",
+    "read": "Stoit upomyanut o srokakh.",
+    "ko": "그녀는 이 점을 강조했어요.",
+    "en": "She emphasised this point."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "никогда ещё не · едва … как · не только … но и · лишь тогда · ни при каких обстоятельствах",
+   "en": "negative inversion: Not only, Never, Rarely, Hardly … when, No sooner … than"
+  },
+  "explain": {
+   "ko": "강조를 위해 부정어를 문두로 옮기면 어순이 바뀝니다. 'Никогда ещё я не видел такого места'(전에 한 번도 …한 적 없다), 'Едва мы приехали, как начался дождь'(…하자마자), 'Не только он умён, но и добр'(…뿐 아니라), 'Лишь тогда я понял …'(그때서야 비로소), 'Ни при каких обстоятельствах нельзя …'(어떤 경우에도 …할 수 없다). 러시아어는 어순이 비교적 자유롭지만 부정어를 앞세우면 강조와 격식이 높아집니다.",
+   "en": "Fronting a negative element for emphasis changes the word order. 'Никогда ещё я не видел такого места' (never before), 'Едва мы приехали, как начался дождь' (no sooner), 'Не только он умён, но и добр' (not only), 'Лишь тогда я понял …' (only then), 'Ни при каких обстоятельствах нельзя …' (under no circumstances). Russian word order is fairly free, but fronting a negative gives emphasis and formality."
+  },
+  "table": {
+   "head": [
+    "강조 / Усиление",
+    "형태 / Форма",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "전혀 없다 / Никогда",
+     "никогда ещё не",
+     "Никогда ещё я не видел такого места."
+    ],
+    [
+     "…하자마자 / Едва",
+     "едва … как",
+     "Едва мы приехали, как пошёл дождь."
+    ],
+    [
+     "뿐 아니라 / Не только",
+     "не только … но и",
+     "Не только он умён, но и добр."
+    ],
+    [
+     "그때서야 / Лишь тогда",
+     "лишь тогда · только тогда",
+     "Лишь тогда я понял, как всё серьёзно."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'едва'는 'как' 절과 짝을 이룹니다.",
+    "en": "'едва' pairs with a 'как' clause."
+   },
+   {
+    "ko": "'никогда ещё не'는 이중 부정입니다.",
+    "en": "'никогда ещё не' is a double negative."
+   },
+   {
+    "ko": "'ни при каких обстоятельствах'는 금지를 강하게 표현합니다.",
+    "en": "'ни при каких обстоятельствах' strengthens a prohibition."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Никогда ещё я не видел такого красивого восхода.",
+    "read": "Nikogda yeshchyo ya ne videl takogo krasivogo voskhoda.",
+    "ko": "그렇게 아름다운 곳은 본 적이 없어요.",
+    "en": "Never have I seen such a beautiful place."
+   },
+   {
+    "t": "Едва мы поднялись на вершину, как облака начали расходиться.",
+    "read": "Yedva my podnyalis na vershinu, kak oblaka nachali raskhoditsya.",
+    "ko": "도착하자마자 비가 내리기 시작했어요.",
+    "en": "No sooner had we arrived than it began to rain."
+   },
+   {
+    "t": "Не только вид был потрясающим, но и воздух удивительно чистым.",
+    "read": "Ne tolko vid byl potryasayushchim, no i vozdukh udivitelno chistym.",
+    "ko": "그는 똑똑할 뿐만 아니라 친절하기도 해요.",
+    "en": "Not only is he clever, but he is also kind."
+   },
+   {
+    "t": "Лишь тогда тяжёлый подъём показался оправданным.",
+    "read": "Lish togda tyazhyolyy podyom pokazalsya opravdannym.",
+    "ko": "어떤 경우에도 이 문을 열면 안 됩니다.",
+    "en": "Under no circumstances should this door be opened."
+   },
+   {
+    "t": "Ни при каких обстоятельствах нельзя пользоваться вспышкой в залах.",
+    "read": "Ni pri kakikh obstoyatelstvakh nelzya polzovatsya vspyshkoy v zalakh.",
+    "ko": "마감일이 지나서야 그는 실수를 깨달았어요.",
+    "en": "Only after the deadline had passed did he realise his mistake."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ ещё я не видел такого места.",
+    "options": [
+     "Никогда",
+     "Всегда",
+     "Часто"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Едва мы приехали, ___ пошёл дождь.",
+    "options": [
+     "как",
+     "что",
+     "чтобы"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Не только он умён, ___ и добр.",
+    "options": [
+     "но",
+     "а",
+     "или"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ тогда я понял, как всё серьёзно.",
+    "options": [
+     "Лишь",
+     "Уже",
+     "Ещё"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Вы когда-нибудь видели такое красивое место?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그렇게 아름다운 곳을 본 적이 있나요?",
+     "en": "(Question) Have you ever seen such a beautiful place?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Никогда ещё я не видел такого места.",
+       "Я такого места вчера.",
+       "Это место."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что произошло, когда вы приехали?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 도착하자마자 무슨 일이 있었나요?",
+     "en": "(Question) What happened as soon as you arrived?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Едва мы приехали, как пошёл дождь.",
+       "Мы приехали дождь вчера.",
+       "Это дождь."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как вчерашний концерт?"
+      },
+      {
+       "s": "B",
+       "t": "Потрясающе. Никогда ещё я не видел такого блестящего выступления."
+      },
+      {
+       "s": "A",
+       "t": "Он начался, как только вы пришли?"
+      },
+      {
+       "s": "B",
+       "t": "Нет, едва мы сели, как погас свет."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 콘서트 어땠어?\nB: 정말 최고였어. 그렇게 훌륭한 공연은 처음 봤어.\nA: 도착하자마자 시작했어?\nB: 아니, 우리가 자리에 앉자마자 불이 꺼졌어.",
+     "en": "A: How was the concert yesterday?\nB: Fantastic. Never have I seen such a brilliant performance.\nA: Did it start as soon as you arrived?\nB: No, no sooner had we sat down than the lights went out."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что произошло, когда они сели?",
+      "options": [
+       "Погас свет",
+       "Начался дождь",
+       "Началась музыка"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Наша команда добилась поразительных результатов по этому проекту. Мы не только уложились в график, но и сэкономили деньги. Редко когда мы видели такие результаты. Спасибо всей команде."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 팀은 이번 프로젝트에서 놀라운 성과를 냈습니다. 일정을 맞췄을 뿐만 아니라 예산도 절약했습니다. 좀처럼 이런 결과를 보기 어렵습니다. 팀원 모두에게 감사드립니다.",
+     "en": "Our team achieved remarkable results in this project. Not only did we meet the schedule, but we also saved money. Rarely do we see such results. Thank you to everyone on the team."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Чего добилась команда?",
+      "options": [
+       "Уложилась в график и сэкономила деньги",
+       "Только сэкономила деньги",
+       "Опоздала"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Это правила музея."
+      },
+      {
+       "s": "B",
+       "t": "Можно фотографировать?"
+      },
+      {
+       "s": "A",
+       "t": "Ни при каких обстоятельствах нельзя пользоваться вспышкой в залах."
+      },
+      {
+       "s": "B",
+       "t": "Понял. А можно телефон?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안내원: 박물관 규칙입니다.\n손님: 사진을 찍어도 되나요?\n안내원: 전시실에서는 어떤 경우에도 플래시를 사용하시면 안 됩니다.\n손님: 알겠습니다. 휴대전화는 괜찮나요?",
+     "en": "Guide: These are the museum rules.\nVisitor: May I take photos?\nGuide: Under no circumstances may you use a flash in the galleries.\nVisitor: Understood. Is a phone fine?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Нельзя пользоваться ______",
+      "answers": [
+       "вспышкой"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Посетитель спрашивает, подойдёт ли ______",
+      "answers": [
+       "телефон"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ ещё я не видел такого места.\n2) Едва мы приехали, ___ пошёл дождь.\n3) Не только он умён, ___ и добр.",
+    "trans": {
+     "ko": "1) 그렇게 아름다운 곳은 본 적이 없어요. 2) 도착하자마자 비가 내리기 시작했어요. 3) 그는 똑똑할 뿐만 아니라 친절해요.",
+     "en": "1) Never have I seen such a beautiful place. 2) No sooner had we arrived than it began to rain. 3) Not only is he clever, but he is also kind."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ ещё я не видел такого места.",
+      "options": [
+       "Никогда",
+       "Всегда",
+       "Часто"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Едва мы приехали, ___ пошёл дождь.",
+      "options": [
+       "как",
+       "что",
+       "чтобы"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Не только он умён, ___ и добр.",
+      "options": [
+       "но",
+       "а",
+       "или"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "В этом городе снег (1) выпадает. Этой зимой выпал неожиданно сильный снегопад. Едва снег лёг, (2) движение парализовало, и (3) тогда жители поняли, насколько серьёзна ситуация.",
+    "trans": {
+     "ko": "그 도시는 좀처럼 눈이 오지 않는 곳입니다. 올겨울에는 어떤 경우에도 예상하지 못한 폭설이 내렸습니다. 눈이 쌓이자마자 교통이 마비되었고, 그제서야 시민들은 사태의 심각성을 깨달았습니다.",
+     "en": "The city is a place where snow seldom falls. This winter, an unexpected heavy snowfall hit. No sooner had the snow settled than traffic was paralysed, and only then did residents grasp how serious the situation was."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "редко",
+       "часто",
+       "всегда"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "как",
+       "что",
+       "хотя"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "лишь",
+       "ещё",
+       "уже"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "БЛОГ\nМой первый марафон\nЕдва я пересёк финишную черту, как расплакался. Никогда ещё я не бежал такую тяжёлую дистанцию. Не только болело тело, но и дрожал дух. Но я горжусь тем, что добежал до конца.",
+    "trans": {
+     "ko": "블로그\n나의 첫 마라톤\n나는 결승선을 통과하자마자 눈물이 났다. 그렇게 힘든 경주는 처음이었다. 몸이 아팠을 뿐만 아니라 마음도 흔들렸다. 그러나 끝까지 달려낸 것이 자랑스럽다.",
+     "en": "BLOG\nMy first marathon\nNo sooner had I crossed the finish line than I burst into tears. Never had I run such a hard race. Not only did my body ache, but my mind wavered. But I am proud that I ran to the end."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что сделал автор, едва пересёк финиш?",
+      "options": [
+       "Расплакался",
+       "Засмеялся",
+       "Упал"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Какой была дистанция?",
+      "options": [
+       "Тяжёлой",
+       "Лёгкой",
+       "Короткой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Эмилия пробежала свой первый марафон. Она сошла за несколько метров до финиша. Этот текст опубликован в личном блоге.",
+    "trans": {
+     "ko": "에밀리는 처음으로 마라톤을 뛰었다. 그녀는 결승선 앞에서 포기했다. 이 글은 개인 블로그에 올라와 있다.",
+     "en": "Emily ran her first marathon. She gave up just before the finish line. This text is posted on a personal blog."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Эмилия пробежала свой первый марафон.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Эмилия сошла за несколько метров до финиша.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Эмилия выиграла забег.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Никогда ещё я не видел такого красивого восхода.",
+    "read": "Nikogda yeshchyo ya ne videl takogo krasivogo voskhoda.",
+    "ko": "저는 그렇게 어려운 시험을 본 적이 없어요.",
+    "en": "Never have I taken such a difficult exam.",
+    "situation": {
+     "ko": "경험을 강조할 때",
+     "en": "Emphasising an experience"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Едва мы поднялись на вершину, как облака разошлись.",
+    "read": "Yedva my podnyalis na vershinu, kak oblaka razoshlis.",
+    "ko": "우리가 나가자마자 눈이 오기 시작했어요.",
+    "en": "No sooner had we left than it started to snow.",
+    "situation": {
+     "ko": "연속된 두 사건을 말할 때",
+     "en": "Two events in quick succession"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Не только вид был потрясающим, но и воздух чистым.",
+    "read": "Ne tolko vid byl potryasayushchim, no i vozdukh chistym.",
+    "ko": "그는 사과하지 않았을 뿐만 아니라 책임도 부인했어요.",
+    "en": "Not only did he not apologise, but he also denied responsibility.",
+    "situation": {
+     "ko": "의외의 사실을 덧붙일 때",
+     "en": "Adding a surprising fact"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Лишь тогда подъём показался оправданным.",
+    "read": "Lish togda podyom pokazalsya opravdannym.",
+    "ko": "그런 일은 좀처럼 일어나지 않아요.",
+    "en": "Rarely does such a thing happen.",
+    "situation": {
+     "ko": "드문 일을 말할 때",
+     "en": "Describing something rare"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Ни при каких обстоятельствах нельзя открывать дверь.",
+    "read": "Ni pri kakikh obstoyatelstvakh nelzya otkryvat dver.",
+    "ko": "어떤 이유로도 비밀번호를 알려 주면 안 돼요.",
+    "en": "On no account must you give out your password.",
+    "situation": {
+     "ko": "금지를 강하게 말할 때",
+     "en": "A strong prohibition"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Редко кто решается на такое.",
+    "read": "Redko kto reshayetsya na takoye.",
+    "ko": "그제서야 나는 내가 얼마나 틀렸는지 깨달았어요.",
+    "en": "Only then did I realise how wrong I had been.",
+    "situation": {
+     "ko": "깨달음을 말할 때",
+     "en": "Describing a realisation"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Только после этого мы поняли свою ошибку.",
+    "read": "Tolko posle etogo my ponyali svoyu oshibku.",
+    "ko": "그렇게 훌륭한 연설은 처음 들었어요.",
+    "en": "Seldom have I heard such an inspiring speech.",
+    "situation": {
+     "ko": "감탄을 표현할 때",
+     "en": "Expressing admiration"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Не только я, но и все были в восторге.",
+    "read": "Ne tolko ya, no i vse byli v vostorge.",
+    "ko": "이 점은 아무리 강조해도 지나치지 않아요.",
+    "en": "This point cannot be emphasised enough.",
+    "situation": {
+     "ko": "결론에서 강조할 때",
+     "en": "Emphasising a conclusion"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Никогда ещё я не ~.",
+    "read": "Nikogda yeshchyo ya ne ~.",
+    "ko": "~한 적이 없다 (Never have I ~).",
+    "en": "Never have I ~."
+   },
+   {
+    "id": "w2",
+    "t": "Едва мы ~, как ~.",
+    "read": "Yedva my ~, kak ~.",
+    "ko": "~하자마자 ~했다.",
+    "en": "No sooner had ~ than ..."
+   },
+   {
+    "id": "w3",
+    "t": "Не только ~, но и ~.",
+    "read": "Ne tolko ~, no i ~.",
+    "ko": "~뿐만 아니라 ~도.",
+    "en": "Not only did/is ~, but ... also ..."
+   },
+   {
+    "id": "w4",
+    "t": "Лишь тогда ~.",
+    "read": "Lish togda ~.",
+    "ko": "~해서야 비로소 ~했다.",
+    "en": "Only when/after ~ did ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "부정어 도치를 사용해 인상 깊었던 경험이나 놀라운 사건을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about a striking experience or surprising event using negative inversion."
+   },
+   "must_include": [
+    {
+     "label": "никогда ещё не",
+     "match": [
+      "никогда ещё я не",
+      "никогда еще я не",
+      "никогда ещё"
+     ]
+    },
+    {
+     "label": "едва … как",
+     "match": [
+      "едва мы",
+      "едва"
+     ]
+    },
+    {
+     "label": "не только … но и",
+     "match": [
+      "не только",
+      "но и"
+     ]
+    },
+    {
+     "label": "лишь тогда",
+     "match": [
+      "лишь тогда",
+      "только тогда"
+     ]
+    }
+   ],
+   "model": "Никогда ещё я не видел такого красивого восхода. Едва мы добрались до вершины, как облака начали расходиться. Не только вид был потрясающим, но и воздух удивительно чистым. Лишь тогда тяжёлый подъём показался оправданным.",
+   "model_trans": {
+    "ko": "그렇게 아름다운 일출은 본 적이 없었어요. 정상에 도착하자마자 구름이 걷히기 시작했어요. 풍경이 아름다웠을 뿐만 아니라 공기도 아주 맑았어요. 그제서야 오르기 힘들었던 시간이 보상받는 느낌이었어요.",
+    "en": "Never had I seen such a beautiful sunrise. No sooner had we reached the summit than the clouds began to clear. Not only was the view stunning, but the air was also remarkably clear. Only then did the hard climb feel rewarded."
+   }
+  }
+ }
+}

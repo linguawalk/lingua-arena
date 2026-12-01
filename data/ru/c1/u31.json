@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ru_c1_u31",
+  "lang": "ru",
+  "family": "europe",
+  "level": "c1",
+  "unit": 31,
+  "concept": "C1.U31",
+  "status": "live",
+  "title": {
+   "target": "Ведение и участие в обсуждениях",
+   "ko": "토론 진행과 참여",
+   "en": "Chairing and joining discussions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "председательствовать",
+   "pos": "verb",
+   "read": "predsedatelstvovat",
+   "ko": "사회를 보다",
+   "en": "chair",
+   "ex": {
+    "t": "Она председательствует на встрече.",
+    "read": "Ona predsedatelstvuyet na vstreche.",
+    "ko": "그녀가 회의의 사회를 봤어요.",
+    "en": "She chaired the meeting."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "вовлекать",
+   "pos": "phrase",
+   "read": "vovlekat",
+   "ko": "의견을 끌어내다",
+   "en": "draw out",
+   "ex": {
+    "t": "Вовлеките всех в обсуждение.",
+    "read": "Vovlekite vsekh v obsuzhdeniye.",
+    "ko": "조용한 참석자의 의견을 끌어내세요.",
+    "en": "Draw out the quieter participants."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "вмешаться",
+   "pos": "verb",
+   "read": "vmeshatsya",
+   "ko": "끼어들다",
+   "en": "interject",
+   "ex": {
+    "t": "Позвольте вмешаться.",
+    "read": "Pozvolte vmeshatsya.",
+    "ko": "잠깐 끼어들어도 될까요?",
+    "en": "May I interject for a moment?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "развивать мысль",
+   "pos": "phrase",
+   "read": "razvivat mysl",
+   "ko": "덧붙이다",
+   "en": "build on",
+   "ex": {
+    "t": "Развивая эту мысль, добавлю.",
+    "read": "Razvivaya etu mysl, dobavlyu.",
+    "ko": "그 의견에 덧붙이고 싶어요.",
+    "en": "I'd like to build on that point."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "вернуться к теме",
+   "pos": "phrase",
+   "read": "vernutsya k teme",
+   "ko": "본론으로 돌아가다",
+   "en": "get back to the point",
+   "ex": {
+    "t": "Давайте вернёмся к теме.",
+    "read": "Davayte vernyomsya k teme.",
+    "ko": "본론으로 돌아가 볼게요.",
+    "en": "Let's get back to the point."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "подвести итог",
+   "pos": "phrase",
+   "read": "podvesti itog",
+   "ko": "요약하다",
+   "en": "sum up",
+   "ex": {
+    "t": "Позвольте подвести итог.",
+    "read": "Pozvolte podvesti itog.",
+    "ko": "지금까지의 논의를 요약하겠습니다.",
+    "en": "Let me sum up the discussion so far."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "возражение",
+   "pos": "noun",
+   "read": "vozrazheniye",
+   "ko": "이의",
+   "en": "objection",
+   "ex": {
+    "t": "Есть возражения?",
+    "read": "Yest vozrazheniya?",
+    "ko": "이의가 있으신가요?",
+    "en": "Does anyone have an objection?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "повестка дня",
+   "pos": "noun",
+   "read": "povestka dnya",
+   "ko": "의제",
+   "en": "agenda",
+   "ex": {
+    "t": "Это второй пункт повестки дня.",
+    "read": "Eto vtoroy punkt povestki dnya.",
+    "ko": "의제에 따라 진행합시다.",
+    "en": "Let's follow the agenda."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "прийти к консенсусу",
+   "pos": "phrase",
+   "read": "priyti k konsensusu",
+   "ko": "합의에 도달하다",
+   "en": "reach a consensus",
+   "ex": {
+    "t": "Мы пришли к консенсусу.",
+    "read": "My prishli k konsensusu.",
+    "ko": "우리는 합의에 도달해야 해요.",
+    "en": "We need to reach a consensus."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "слово",
+   "pos": "noun",
+   "read": "slovo",
+   "ko": "발언권",
+   "en": "the floor",
+   "ex": {
+    "t": "Предоставляю слово коллеге.",
+    "read": "Predostavlyayu slovo kollege.",
+    "ko": "발언권을 넘기겠습니다.",
+    "en": "I'll hand over the floor."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "позвольте вмешаться · развивая эту мысль · вернёмся к теме · подводя итог · предоставить слово",
+   "en": "chairing and joining discussions: bring in, build on, interject, return to the point"
+  },
+  "explain": {
+   "ko": "회의 진행자와 참가자 모두에게 적절한 표현이 필요합니다. 진행자: 시작('Давайте начнём'), 발언 요청('Предоставляю слово …'), 요약('Подведём итог'), 마무리('Зафиксируем, о чём договорились'). 참가자: 끼어들기('Позвольте вмешаться', 'Разрешите добавить'), 이어받기('Развивая эту мысль, …'), 주제 복귀('Давайте вернёмся к теме'). 진행자는 말이 길어지면 정중히 정리를 요청하고, 조용한 사람에게 발언을 권합니다.",
+   "en": "Both chairs and participants need suitable phrases. Chairs: opening ('Давайте начнём'), calling on speakers ('Предоставляю слово …'), summary ('Подведём итог'), closing ('Зафиксируем, о чём договорились'). Participants: interjecting ('Позвольте вмешаться', 'Разрешите добавить'), building on ('Развивая эту мысль, …'), returning to the point ('Давайте вернёмся к теме'). A chair politely asks long speakers to wrap up and invites quieter people to speak."
+  },
+  "table": {
+   "head": [
+    "역할 / Роль",
+    "표현 / Выражение",
+    "예문 / Пример"
+   ],
+   "rows": [
+    [
+     "시작 / Начало",
+     "давайте начнём",
+     "Давайте начнём с повестки дня."
+    ],
+    [
+     "발언 / Слово",
+     "предоставляю слово",
+     "Предоставляю слово Чживон."
+    ],
+    [
+     "끼어들기 / Вмешательство",
+     "позвольте вмешаться",
+     "Позвольте вмешаться на минуту."
+    ],
+    [
+     "정리 / Итог",
+     "подведём итог · давайте вернёмся",
+     "Подведём итог обсуждению."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "끼어들 때는 정중하게 허락을 구합니다.",
+    "en": "Ask politely before interrupting."
+   },
+   {
+    "ko": "한 번에 한 사람씩 발언합니다.",
+    "en": "One person speaks at a time."
+   },
+   {
+    "ko": "회의 끝에 합의 사항과 담당자를 기록합니다.",
+    "en": "Record agreements and owners at the end."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Давайте начнём. Предоставляю слово Чживон.",
+    "read": "Davayte nachnyom. Predostavlyayu slovo Chzhivon.",
+    "ko": "잠깐 끼어들어도 될까요?",
+    "en": "May I interject for a moment?"
+   },
+   {
+    "t": "Позвольте вмешаться на минуту.",
+    "read": "Pozvolte vmeshatsya na minutu.",
+    "ko": "그 의견에 덧붙이고 싶습니다.",
+    "en": "I'd like to build on that point."
+   },
+   {
+    "t": "Развивая эту мысль, добавлю, что бюджет ограничен.",
+    "read": "Razvivaya etu mysl, dobavlyu, chto byudzhet ogranichen.",
+    "ko": "본론으로 돌아가 봅시다.",
+    "en": "Let's get back to the point."
+   },
+   {
+    "t": "Давайте вернёмся к теме.",
+    "read": "Davayte vernyomsya k teme.",
+    "ko": "지금까지의 논의를 요약하겠습니다.",
+    "en": "Let me sum up the discussion so far."
+   },
+   {
+    "t": "Подведём итог: мы договорились сократить расходы.",
+    "read": "Podvedyom itog: my dogovorilis sokratit raskhody.",
+    "ko": "이 점에 대해 합의에 도달할 수 있을까요?",
+    "en": "Can we reach a consensus on this?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Позвольте ___ на минуту.",
+    "options": [
+     "вмешаться",
+     "вмешательство",
+     "вмешавшись"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ эту мысль, добавлю про бюджет.",
+    "options": [
+     "Развивая",
+     "Развивать",
+     "Развитие"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Давайте ___ к теме.",
+    "options": [
+     "вернёмся",
+     "вернувшись",
+     "возвращение"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Позвольте ___ итог обсуждению.",
+    "options": [
+     "подвести",
+     "подводя",
+     "подведя"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Как бы вы открыли встречу?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의를 어떻게 시작하겠습니까?",
+     "en": "(Question) How would you open the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Давайте начнём с повестки дня.",
+       "Вчера повестка.",
+       "Это встреча."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Что вы сделаете, если обсуждение уйдёт в сторону?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 논의가 본론에서 벗어나면 어떻게 하겠습니까?",
+     "en": "(Question) What do you do if the discussion drifts?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Какой ответ лучше всего?",
+      "options": [
+       "Давайте вернёмся к теме.",
+       "Вчера тема.",
+       "Это обсуждение."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Позвольте вмешаться? Хочу поднять вопрос затрат."
+      },
+      {
+       "s": "B",
+       "t": "Пожалуйста."
+      },
+      {
+       "s": "A",
+       "t": "Развивая это, бюджет ограничен."
+      },
+      {
+       "s": "B",
+       "t": "Хорошее замечание. Обсудим и это."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 잠깐 끼어들어도 될까요? 비용 문제를 짚고 싶습니다.\nB: 네, 말씀하세요.\nA: 그 의견에 덧붙이자면 예산이 한정되어 있습니다.\nB: 좋은 지적입니다. 그 점도 논의하죠.",
+     "en": "A: May I interject? I'd like to raise the cost issue.\nB: Please do.\nA: Building on that, the budget is limited.\nB: A good point. Let's discuss that too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что хочет поднять женщина?",
+      "options": [
+       "Вопрос затрат",
+       "Вопрос кадров",
+       "Вопрос времени"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Позвольте подвести итог обсуждению. Во-первых, мы решили отложить запуск продукта. Во-вторых, договорились пересмотреть бюджет. Если у кого-то есть возражения, скажите сейчас."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지금까지의 논의를 정리하겠습니다. 첫째, 우리는 신제품 출시를 연기하기로 했습니다. 둘째, 예산을 재검토하기로 했습니다. 이의가 있으신 분은 지금 말씀해 주세요.",
+     "en": "Let me sum up the discussion so far. First, we decided to postpone the product launch. Second, we agreed to review the budget. If anyone has an objection, please say so now."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что они решили?",
+      "options": [
+       "Отложить запуск продукта",
+       "Ускорить запуск",
+       "Закрыть проект"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Переходим ко второму пункту повестки."
+      },
+      {
+       "s": "B",
+       "t": "Позвольте вмешаться?"
+      },
+      {
+       "s": "A",
+       "t": "Пожалуйста."
+      },
+      {
+       "s": "B",
+       "t": "Сначала хочу уточнить, о чём мы договорились на прошлой встрече."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의장: 이제 두 번째 안건입니다.\n위원: 잠깐 끼어들어도 될까요?\n의장: 네, 말씀하세요.\n위원: 지난 회의에서 합의된 내용부터 확인하면 좋겠습니다.",
+     "en": "Chair: Now the second agenda item.\nMember: May I interject?\nChair: Please do.\nMember: I'd like to confirm what we agreed at the last meeting first."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Участник хочет уточнить, о чём договорились на прошлой ______",
+      "answers": [
+       "встрече"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Председатель переходит ко второму пункту ______",
+      "answers": [
+       "повестки"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Позвольте ___ на минуту.\n2) Хочу развить эту ___.\n3) Давайте вернёмся к ___.",
+    "trans": {
+     "ko": "1) 잠깐 끼어들어도 될까요? 2) 그 의견에 덧붙이고 싶습니다. 3) 본론으로 돌아가 봅시다.",
+     "en": "1) May I interject for a moment? 2) I'd like to build on that point. 3) Let's get back to the point."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Позвольте ___ на минуту.",
+      "options": [
+       "вмешаться",
+       "вмешательство",
+       "вмешавшись"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Хочу развить эту ___.",
+      "options": [
+       "мысль",
+       "мысли",
+       "мыслью"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Давайте вернёмся к ___.",
+      "options": [
+       "теме",
+       "тема",
+       "темой"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Хороший председатель (1) сбалансированные мнения всех участников. Он вежливо просит словоохотливых завершить, а тихим предлагает (2). Когда обсуждение затягивается, он подводит итог и переходит к следующему (3).",
+    "trans": {
+     "ko": "좋은 사회자는 모든 참석자의 의견을 균형 있게 끌어냅니다. 말이 많은 사람에게는 정중하게 발언을 마무리해 달라고 요청하고, 조용한 사람에게는 의견을 묻습니다. 논의가 길어지면 지금까지의 내용을 요약하고 다음 안건으로 넘어갑니다.",
+     "en": "A good chair draws out balanced views from all participants. They politely ask talkative people to wrap up, and invite quieter people to speak. When discussion drags on, they summarise so far and move on to the next item."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "вовлекает",
+       "вовлекая",
+       "вовлечение"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "высказаться",
+       "высказывая",
+       "высказывание"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "пункту",
+       "пункт",
+       "пункта"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ЗАПИСКА\nСоветы по проведению встречи\nВ начале чётко назовите цель и повестку. Пусть говорит один человек за раз, а перебивая, вежливо спрашивайте разрешения. Если обсуждение уходит в сторону, возвращайтесь к теме, а в конце фиксируйте договорённости и ответственных.",
+    "trans": {
+     "ko": "메모\n회의 진행 요령\n회의를 시작할 때는 목적과 의제를 분명히 알려라. 발언은 한 명씩 하도록 하고, 끼어들 때는 정중하게 허락을 구하라. 논의가 벗어나면 본론으로 돌려야 하며, 끝에서는 합의 사항과 담당자를 정리하라.",
+     "en": "MEMO\nTips for running a meeting\nWhen starting, state the purpose and agenda clearly. Let one person speak at a time, and ask permission politely when interrupting. If the discussion drifts, steer back to the point, and at the end record agreements and owners."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Что нужно назвать в начале?",
+      "options": [
+       "Цель и повестку",
+       "Время",
+       "Список участников"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Что фиксировать в конце?",
+      "options": [
+       "Договорённости и ответственных",
+       "Список опоздавших",
+       "Расходы"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "В начале нужно назвать цель и повестку. Перебивать нельзя ни при каких обстоятельствах. В конце следует фиксировать договорённости.",
+    "trans": {
+     "ko": "회의 시작 때 목적과 의제를 알려야 한다. 회의 중 끼어드는 것은 어떤 경우에도 허용되지 않는다. 끝에서는 합의 사항을 정리해야 한다.",
+     "en": "State the purpose and agenda at the start. Interrupting is never allowed in any circumstances. At the end, agreements should be recorded."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "В начале нужно назвать цель и повестку.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Перебивать нельзя ни при каких обстоятельствах.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Записку написал директор.",
+      "options": [
+       "Верно",
+       "Неверно",
+       "Не указано"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Давайте начнём.",
+    "read": "Davayte nachnyom.",
+    "ko": "회의를 시작하겠습니다. 오늘 의제는 세 가지입니다.",
+    "en": "Let's begin. There are three items on today's agenda.",
+    "situation": {
+     "ko": "회의를 시작할 때",
+     "en": "Opening a meeting"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Предоставляю слово коллеге.",
+    "read": "Predostavlyayu slovo kollege.",
+    "ko": "먼저 지은 씨의 의견을 들어 보겠습니다.",
+    "en": "Let me bring in Jieun first.",
+    "situation": {
+     "ko": "발언자를 지명할 때",
+     "en": "Calling on a speaker"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Позвольте вмешаться.",
+    "read": "Pozvolte vmeshatsya.",
+    "ko": "잠깐 끼어들어도 될까요?",
+    "en": "If I could just interject for a moment?",
+    "situation": {
+     "ko": "끼어들 때",
+     "en": "Interjecting"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Развивая эту мысль, добавлю.",
+    "read": "Razvivaya etu mysl, dobavlyu.",
+    "ko": "그 의견에 덧붙이자면 비용도 고려해야 합니다.",
+    "en": "To build on that, we should also consider costs.",
+    "situation": {
+     "ko": "의견을 보태며 말할 때",
+     "en": "Building on a point"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Давайте вернёмся к теме.",
+    "read": "Davayte vernyomsya k teme.",
+    "ko": "본론에서 벗어난 것 같으니 돌아가겠습니다.",
+    "en": "We seem to have drifted; let me return to the point.",
+    "situation": {
+     "ko": "논의를 되돌릴 때",
+     "en": "Refocusing the discussion"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Подведём итог.",
+    "read": "Podvedyom itog.",
+    "ko": "지금까지의 논의를 요약하겠습니다.",
+    "en": "Let me sum up where we are.",
+    "situation": {
+     "ko": "정리할 때",
+     "en": "Summarising"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Есть возражения?",
+    "read": "Yest vozrazheniya?",
+    "ko": "이의가 있으신 분 계신가요?",
+    "en": "Does anyone have any objections?",
+    "situation": {
+     "ko": "이의를 물을 때",
+     "en": "Inviting objections"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Мы пришли к консенсусу.",
+    "read": "My prishli k konsensusu.",
+    "ko": "합의된 사항을 정리하고 마치겠습니다.",
+    "en": "Let me record what we've agreed and close.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Closing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Давайте ~.",
+    "read": "Davayte ~.",
+    "ko": "~씨의 의견을 들어 봅시다.",
+    "en": "Let me bring in ... / Over to you, ..."
+   },
+   {
+    "id": "w2",
+    "t": "Предоставляю ~ Чживон.",
+    "read": "Predostavlyayu ~ Chzhivon.",
+    "ko": "~에 덧붙이자면.",
+    "en": "To build on that, ..."
+   },
+   {
+    "id": "w3",
+    "t": "Подведём ~: мы все согласны сократить расходы.",
+    "read": "Podvedyom ~: my vse soglasny sokratit raskhody.",
+    "ko": "본론으로 돌아가면.",
+    "en": "Let's return to the point."
+   },
+   {
+    "id": "w4",
+    "t": "Зафиксируем, о чём мы ~.",
+    "read": "Zafiksiruyem, o chyom my ~.",
+    "ko": "~를 요약하자면.",
+    "en": "To sum up, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "회의 진행자의 말을 시작·발언 요청·정리·마무리 순으로 4문장으로 써 보세요.",
+    "en": "Write four lines for a meeting chair: opening, calling on someone, summarising, closing."
+   },
+   "must_include": [
+    {
+     "label": "давайте начнём",
+     "match": [
+      "давайте начнём",
+      "начнём"
+     ]
+    },
+    {
+     "label": "предоставляю слово",
+     "match": [
+      "предоставляю слово"
+     ]
+    },
+    {
+     "label": "подведём итог",
+     "match": [
+      "подведём итог",
+      "подведем итог"
+     ]
+    },
+    {
+     "label": "договорились",
+     "match": [
+      "договорились"
+     ]
+    }
+   ],
+   "model": "Давайте начнём. Предоставляю слово Чживон. Подведём итог: мы все согласны сократить расходы. Зафиксируем, о чём мы договорились, и закроем сегодняшнюю встречу.",
+   "model_trans": {
+    "ko": "회의를 시작하겠습니다. 먼저 지은 씨의 의견을 들어 보겠습니다. 지금까지의 논의를 요약하자면 비용 절감에는 모두 동의했습니다. 합의된 사항을 정리하고 오늘 회의를 마치겠습니다.",
+    "en": "Let's begin. Let me bring in Jieun first. To sum up so far, we all agree on cutting costs. Let me record what we've agreed and close today's meeting."
+   }
+  }
+ }
+}
