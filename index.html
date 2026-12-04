@@ -40,11 +40,13 @@
       html += '<section class="block"><div class="block-head"><h2>' + L.esc(L.pick(c.families[fam])) + '</h2></div><div class="grid">' +
         langs.map(function (x) { return card(x, true, liveOf(x.code), total); }).join('') + '</div></section>';
     });
-    html += '<section class="block"><div class="block-head"><h2>' + L.esc(L.t('levelsLabel')) + '</h2></div><div class="grid">' +
-      c.levels.map(function (lv) {
-        return '<div class="card"><span class="native" style="font-size:20px">' + L.esc(lv.id.toUpperCase()) + '</span><span class="en">' +
-          L.esc(L.pick(lv.goal)) + '</span></div>';
-      }).join('') + '</div></section>';
+    html += '<section class="block"><div class="block-head"><h2>' +
+      L.esc(L.pick({ ko: '토익', en: 'TOEIC' })) + '</h2></div><div class="grid">' +
+      '<a class="card" href="https://test-arena.org/toeic-grammar.html?view=study"><span class="native" lang="en">Grammar</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic/vocabulary.html"><span class="native" lang="en">Vocabulary</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic/listening.html"><span class="native" lang="en">L/C</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic/reading.html"><span class="native" lang="en">R/C</span></a>' +
+      '</div></section>';
     html += '</div></main>' + L.footer();
     app.innerHTML = html;
     L.bindToggle(app);
