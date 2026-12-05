@@ -42,10 +42,17 @@
     });
     html += '<section class="block"><div class="block-head"><h2>' +
       L.esc(L.pick({ ko: '토익', en: 'TOEIC' })) + '</h2></div><div class="grid">' +
-      '<a class="card" href="/toeic-grammar.html?view=study"><span class="native" lang="en">Grammar</span></a>' +
-      '<a class="card" href="/toeic/vocabulary.html"><span class="native" lang="en">Vocabulary</span></a>' +
-      '<a class="card" href="/toeic/listening.html"><span class="native" lang="en">L/C</span></a>' +
-      '<a class="card" href="/toeic/reading.html"><span class="native" lang="en">R/C</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic-grammar.html?view=study"><span class="native" lang="en">Grammar</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic/vocabulary.html"><span class="native" lang="en">Vocabulary</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic/listening.html"><span class="native" lang="en">L/C</span></a>' +
+      '<a class="card" href="https://test-arena.org/toeic/reading.html"><span class="native" lang="en">R/C</span></a>' +
+      '</div></section>';
+    html += '<section class="block"><div class="block-head"><h2>' +
+      L.esc(L.pick({ ko: '토플', en: 'TOEFL' })) + '</h2></div><div class="grid">' +
+      '<a class="card" href="/toefl#reading"><span class="native" lang="en">Reading</span></a>' +
+      '<a class="card" href="/toefl#listening"><span class="native" lang="en">Listening</span></a>' +
+      '<a class="card" href="/toefl#speaking"><span class="native" lang="en">Speaking</span></a>' +
+      '<a class="card" href="/toefl#writing"><span class="native" lang="en">Writing</span></a>' +
       '</div></section>';
     html += '</div></main>' + L.footer();
     app.innerHTML = html;
