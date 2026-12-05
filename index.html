@@ -54,6 +54,13 @@
       '<a class="card" href="/toefl#speaking"><span class="native" lang="en">Speaking</span></a>' +
       '<a class="card" href="/toefl#writing"><span class="native" lang="en">Writing</span></a>' +
       '</div></section>';
+    html += '<section class="block"><div class="block-head"><h2>' +
+      L.esc(L.pick({ ko: 'IELTS Academic', en: 'IELTS Academic' })) + '</h2></div><div class="grid">' +
+      '<a class="card" href="/ielts#listening"><span class="native" lang="en">Listening</span></a>' +
+      '<a class="card" href="/ielts#reading"><span class="native" lang="en">Reading</span></a>' +
+      '<a class="card" href="/ielts#writing"><span class="native" lang="en">Writing</span></a>' +
+      '<a class="card" href="/ielts#speaking"><span class="native" lang="en">Speaking</span></a>' +
+      '</div></section>';
     html += '</div></main>' + L.footer();
     app.innerHTML = html;
     L.bindToggle(app);
