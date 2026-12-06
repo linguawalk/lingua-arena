@@ -65,6 +65,11 @@
       ['N5', 'N4', 'N3', 'N2', 'N1'].map(function (level) {
         return '<a class="card" href="/jlpt#' + level + '"><span class="native">' + level + '</span></a>';
       }).join('') + '</div></section>';
+    html += '<section class="block"><div class="block-head"><h2>HSK 3.0</h2></div><div class="grid">' +
+      ['1', '2', '3', '4', '5', '6', '7-9'].map(function (level) {
+        var label = level.replace('-', '–');
+        return '<a class="card" href="/hsk#' + level + '"><span class="native">HSK ' + label + '</span></a>';
+      }).join('') + '</div></section>';
     html += '</div></main>' + L.footer();
     app.innerHTML = html;
     L.bindToggle(app);
