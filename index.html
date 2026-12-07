@@ -70,6 +70,12 @@
         var label = level.replace('-', '–');
         return '<a class="card" href="/hsk#' + level + '"><span class="native">HSK ' + label + '</span></a>';
       }).join('') + '</div></section>';
+    html += '<section class="block"><div class="block-head"><h2>DELF/DALF</h2></div><div class="grid">' +
+      ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(function (level) {
+        var exam = level.charAt(0) === 'C' ? 'DALF' : 'DELF';
+        return '<a class="card" href="https://test-arena.org/delf/' + level.toLowerCase() + '.html"><span class="native" lang="fr">' +
+          exam + ' ' + level + '</span></a>';
+      }).join('') + '</div></section>';
     html += '</div></main>' + L.footer();
     app.innerHTML = html;
     L.bindToggle(app);
