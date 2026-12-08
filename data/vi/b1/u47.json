@@ -1,0 +1,802 @@
+{
+ "meta": {
+  "id": "vi_b1_u47",
+  "lang": "vi",
+  "family": "asia",
+  "level": "b1",
+  "unit": 47,
+  "concept": "B1.U47",
+  "status": "live",
+  "title": {
+   "target": "Văn phong trang trọng và thân mật: viết email",
+   "ko": "격식체와 일상 표현: 이메일 쓰기",
+   "en": "Formal and informal language: writing emails"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "Kính gửi quý ông / bà",
+   "pos": "phrase",
+   "ko": "담당자께",
+   "en": "Dear Sir or Madam",
+   "ex": {
+    "t": "Kính gửi quý ông / bà, ...",
+    "ko": "격식 있는 편지는 Dear Sir or Madam으로 시작해요.",
+    "en": "A formal letter starts with Dear Sir or Madam."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "Chào",
+   "pos": "interj",
+   "ko": "안녕",
+   "en": "Hi",
+   "ex": {
+    "t": "Chào Tom, bạn khỏe không?",
+    "ko": "친구에게는 Hi로 시작해도 돼요.",
+    "en": "You can start an email to a friend with Hi."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "Tôi viết thư này để",
+   "pos": "phrase",
+   "ko": "~에 관해 쓰다",
+   "en": "I am writing to",
+   "ex": {
+    "t": "Tôi viết thư này để hỏi về khóa học.",
+    "ko": "저는 불만을 말씀드리려고 씁니다.",
+    "en": "I am writing to complain."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "Tôi rất mong ngài có thể",
+   "pos": "phrase",
+   "ko": "~해 주시겠습니까",
+   "en": "I would be grateful if you could",
+   "ex": {
+    "t": "Tôi rất mong ngài có thể trả lời tôi.",
+    "ko": "답변해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could reply."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "đính kèm",
+   "pos": "verb",
+   "ko": "첨부하다",
+   "en": "attach",
+   "ex": {
+    "t": "Tôi gửi đính kèm sơ yếu lý lịch.",
+    "ko": "이력서를 첨부합니다.",
+    "en": "I attach my CV."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "Trân trọng",
+   "pos": "phrase",
+   "ko": "~에게 보냄",
+   "en": "Best regards",
+   "ex": {
+    "t": "Trân trọng, Eva Lee.",
+    "ko": "격식 있는 이메일은 Best regards로 끝내요.",
+    "en": "End a formal email with Best regards."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "Hẹn sớm gặp lại",
+   "pos": "phrase",
+   "ko": "친구에게 쓸 때 끝인사",
+   "en": "See you soon",
+   "ex": {
+    "t": "Hẹn sớm gặp lại bạn!",
+    "ko": "친구에게는 See you soon으로 끝내도 돼요.",
+    "en": "You can end an email to a friend with See you soon."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "thắc mắc",
+   "pos": "noun",
+   "ko": "문의",
+   "en": "enquiry",
+   "ex": {
+    "t": "Tôi có một thắc mắc về học phí.",
+    "ko": "저는 가격에 대해 문의하고 싶어요.",
+    "en": "I'd like to make an enquiry about the price."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "hồi âm",
+   "pos": "noun",
+   "ko": "회신",
+   "en": "reply",
+   "ex": {
+    "t": "Tôi mong sớm nhận được hồi âm.",
+    "ko": "빠른 회신을 기다리겠습니다.",
+    "en": "I look forward to your prompt reply."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "Tôi xin lỗi vì",
+   "pos": "phrase",
+   "ko": "사과드립니다",
+   "en": "I apologise for",
+   "ex": {
+    "t": "Tôi xin lỗi vì sự bất tiện này.",
+    "ko": "불편을 드려 사과드립니다.",
+    "en": "I apologise for the inconvenience."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "email: Kính gửi ~ · Tôi viết thư này để ~ · Tôi rất mong ngài có thể ~ · Trân trọng · Chào ~ · Hẹn sớm gặp lại",
+   "en": "Formal and informal emails: Kính gửi ~ · Tôi viết thư này để ~ · Tôi rất mong ngài có thể ~ · Trân trọng · Chào ~ · Hẹn sớm gặp lại"
+  },
+  "explain": {
+   "ko": "이메일의 격식은 읽는 사람과의 관계로 정합니다. 격식 있는 메일(회사, 학교, 낯선 사람)은 'Kính gửi quý ông / bà,'로 시작해 'Tôi viết thư này để ~'로 목적을 밝히고, 'Tôi rất mong ngài / quý vị có thể ~'로 정중히 부탁하고, 'Trân trọng,'로 끝냅니다. 'tôi / quý vị / ngài' 같은 존칭을 쓰고 완전한 문장으로 씁니다. 친구에게는 'Chào Tom,'으로 시작해 'bạn / mình'을 쓰고 'Hẹn sớm gặp lại!'로 끝낼 수 있습니다. 끝인사는 'Tôi mong sớm nhận được hồi âm.'입니다.",
+   "en": "The level of formality in an email depends on your relationship with the reader. A formal email (to a company, school or stranger) opens with 'Kính gửi quý ông / bà,', states the purpose with 'Tôi viết thư này để ~', asks politely with 'Tôi rất mong ngài / quý vị có thể ~' and closes with 'Trân trọng,'. Use honorific forms like 'tôi / quý vị / ngài' and full sentences. To a friend, open with 'Chào Tom,', use 'bạn / mình' and end with 'Hẹn sớm gặp lại!'. A closing line is 'Tôi mong sớm nhận được hồi âm.'"
+  },
+  "table": {
+   "head": [
+    "구조 / Cấu trúc",
+    "뜻 / Nghĩa",
+    "예 / Ví dụ"
+   ],
+   "rows": [
+    [
+     "Kính gửi quý ông / bà,",
+     "(격식) 받는 이에게",
+     "Kính gửi quý ông / bà, ..."
+    ],
+    [
+     "Tôi viết thư này để ~",
+     "~하려고 이 메일을 씁니다",
+     "Tôi viết thư này để hỏi về khóa học."
+    ],
+    [
+     "Tôi rất mong ngài có thể ~",
+     "~해 주시면 감사하겠습니다",
+     "Tôi rất mong ngài có thể trả lời tôi."
+    ],
+    [
+     "Chào ~ / Hẹn sớm gặp lại",
+     "(비격식) 안녕 / 곧 보자",
+     "Chào Tom, hẹn sớm gặp lại!"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "격식 메일에서는 존칭(quý vị, ngài)을 씁니다.",
+    "en": "Use honorifics (quý vị, ngài) in formal emails."
+   },
+   {
+    "ko": "친구에게는 'Chào'로 시작해 편하게 씁니다.",
+    "en": "To a friend, begin with 'Chào' and write casually."
+   },
+   {
+    "ko": "첨부는 'đính kèm', 회신은 'hồi âm'입니다.",
+    "en": "'đính kèm' is attach and 'hồi âm' is reply."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Kính gửi quý ông / bà, ...",
+    "ko": "격식 있는 편지는 Dear Sir or Madam으로 시작해요.",
+    "en": "A formal letter starts with Dear Sir or Madam."
+   },
+   {
+    "t": "Tôi viết thư này để khiếu nại.",
+    "ko": "저는 불만을 말씀드리려고 씁니다.",
+    "en": "I am writing to complain."
+   },
+   {
+    "t": "Tôi rất mong ngài có thể trả lời tôi.",
+    "ko": "답변해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could reply."
+   },
+   {
+    "t": "Tôi gửi đính kèm sơ yếu lý lịch.",
+    "ko": "이력서를 첨부합니다.",
+    "en": "I attach my CV."
+   },
+   {
+    "t": "Tôi xin lỗi vì sự bất tiện này.",
+    "ko": "불편을 드려 사과드립니다.",
+    "en": "I apologise for the inconvenience."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Kính gửi quý ông / ___,",
+    "options": [
+     "bà",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Tôi viết thư này ___ khiếu nại.",
+    "options": [
+     "để",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Tôi rất ___ ngài có thể trả lời tôi.",
+    "options": [
+     "mong",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Hẹn sớm gặp ___ bạn!",
+    "options": [
+     "lại",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Tôi nên bắt đầu email thế nào?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이메일을 어떻게 시작할까요?",
+     "en": "(Question) How should I begin the email?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Câu trả lời nào phù hợp nhất?",
+      "options": [
+       "Hãy bắt đầu bằng 'Kính gửi quý ông / bà'.",
+       "Hôm qua tôi đã viết.",
+       "Tôi thích email."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Với bạn bè tôi cũng phải viết trang trọng sao?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 친구에게도 격식 있게 써야 하나요?",
+     "en": "(Question) Do I have to be formal with a friend too?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Câu trả lời nào phù hợp nhất?",
+      "options": [
+       "Không, bạn có thể viết thoải mái.",
+       "Có, tôi sẽ gửi vào mai.",
+       "Tôi thích bạn bè."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Mình định viết email hỏi về ngôi trường này. Mình nên bắt đầu thế nào?"
+      },
+      {
+       "s": "B",
+       "t": "Hãy bắt đầu bằng 'Kính gửi quý ông / bà', rồi viết 'Tôi viết thư này để hỏi về ...'."
+      },
+      {
+       "s": "A",
+       "t": "Còn kết thúc thế nào?"
+      },
+      {
+       "s": "B",
+       "t": "'Trân trọng.' Với bạn bè bạn có thể viết 'Hẹn sớm gặp lại'."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 학원에 문의 이메일을 쓰려고 해. 어떻게 시작할까?\nB: Dear Sir or Madam으로 시작해. 그다음에 I am writing to enquire about ... 라고 써.\nA: 끝인사는?\nB: Best regards. 친구에게는 See you soon이라고 써도 돼.",
+     "en": "A: I'm going to write an email enquiring about this school. How should I start?\nB: Start with Dear Sir or Madam, then write I am writing to enquire about ...\nA: And how do I end?\nB: Best regards. With a friend you can write See you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Người đàn ông gợi ý kết thúc một email trang trọng thế nào?",
+      "options": [
+       "Trân trọng",
+       "Hẹn sớm gặp lại",
+       "Chào bạn"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Giọng điệu của một email phụ thuộc vào người bạn viết cho. Khi viết cho công ty hay trường học, hãy bắt đầu bằng 'Kính gửi quý ông / bà', viết trang trọng và kết thúc bằng 'Trân trọng'. Với bạn bè, bạn có thể bắt đầu bằng 'Chào', viết thoải mái và kết thúc bằng 'Hẹn sớm gặp lại'."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이메일은 읽는 사람에 따라 말투가 다릅니다. 회사나 학교에 쓸 때는 Dear Sir or Madam으로 시작해 격식 있게 쓰고 Best regards로 끝냅니다. 친구에게는 Hi로 시작해 편하게 쓰고 See you soon으로 끝낼 수 있습니다.",
+     "en": "The tone of an email depends on who you are writing to. When you write to a company or school, start with Dear Sir or Madam, write formally and end with Best regards. With a friend you can start with Hi, write casually and end with See you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Nên bắt đầu một email trang trọng thế nào?",
+      "options": [
+       "Kính gửi quý ông / bà",
+       "Chào",
+       "Này bạn"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Lễ tân trường học xin nghe."
+      },
+      {
+       "s": "B",
+       "t": "Tôi đã gửi email hỏi nhưng chưa nhận được hồi âm."
+      },
+      {
+       "s": "A",
+       "t": "Tôi xin lỗi vì sự bất tiện này. Cho tôi xin tên của chị."
+      },
+      {
+       "s": "B",
+       "t": "Eva Lee."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 학원 접수처입니다.\n손님: 이메일로 문의했는데 답을 못 받았어요.\n직원: 불편을 드려 사과드립니다. 성함을 알려 주시겠어요?\n손님: 에바 리입니다.",
+     "en": "Clerk: School reception.\nGuest: I sent an enquiry by email but haven't had a reply.\nClerk: I apologise for the inconvenience. May I have your name?\nGuest: Eva Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Khách chưa nhận được ______",
+      "answers": [
+       "hồi âm"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Tên của khách là Eva ______",
+      "answers": [
+       "lee"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Thư trang trọng bắt đầu bằng 'Kính ___ quý ông / bà'.\n2) Tôi viết thư này ___ khiếu nại.\n3) Tôi gửi ___ kèm sơ yếu lý lịch.",
+    "trans": {
+     "ko": "1) 격식 있는 편지는 Dear Sir or Madam으로 시작해요. 2) 저는 불만을 말씀드리려고 씁니다. 3) 이력서를 첨부합니다.",
+     "en": "1) A formal letter starts with Dear Sir or Madam. 2) I am writing to complain. 3) I attach my CV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Thư trang trọng bắt đầu bằng 'Kính ___ quý ông / bà'.",
+      "options": [
+       "gửi",
+       "ăn",
+       "ngủ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Tôi viết thư này ___ khiếu nại.",
+      "options": [
+       "để",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Tôi gửi ___ kèm sơ yếu lý lịch.",
+      "options": [
+       "đính",
+       "ăn",
+       "ngủ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Giọng điệu của một email phụ thuộc vào người bạn viết cho. Khi viết cho công ty hay trường học, hãy bắt đầu bằng 'Kính gửi quý ông / bà', viết (1) và kết thúc bằng 'Trân trọng'. Với bạn bè, bạn có thể bắt đầu bằng (2), viết thoải mái và kết thúc bằng 'Hẹn (3) gặp lại'.",
+    "trans": {
+     "ko": "이메일은 읽는 사람에 따라 말투가 다릅니다. 회사나 학교에 쓸 때는 Dear Sir or Madam으로 시작해 격식 있게 쓰고 Best regards로 끝냅니다. 친구에게는 Hi로 시작해 편하게 쓰고 See you soon으로 끝낼 수 있습니다.",
+     "en": "The tone of an email depends on who you are writing to. When you write to a company or school, start with Dear Sir or Madam, write formally and end with Best regards. With a friend you can start with Hi, write casually and end with See you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "trang trọng",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "Chào",
+       "Của",
+       "Ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "sớm",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "EMAIL\nKính gửi quý ông / bà,\nTôi viết thư này để hỏi về khóa học tiếng Anh buổi tối của quý trường. Quý trường có thể gửi cho tôi thời khóa biểu và học phí được không? Tôi rất mong nhận được hồi âm trước thứ sáu.\nTrân trọng, Eva Lee",
+    "trans": {
+     "ko": "이메일\nDear Sir or Madam, I am writing to enquire about your evening English course. Could you send me the timetable and the price? I would be grateful for a reply by Friday. Best regards, Eva Lee",
+     "en": "EMAIL\nDear Sir or Madam, I am writing to enquire about your evening English course. Could you send me the timetable and the price? I would be grateful for a reply by Friday. Best regards, Eva Lee"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Email nói về điều gì?",
+      "options": [
+       "Khóa học tiếng Anh buổi tối",
+       "Một công việc",
+       "Một căn hộ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Cô ấy muốn nhận hồi âm trước khi nào?",
+      "options": [
+       "Thứ sáu",
+       "Thứ hai",
+       "Cuối tháng"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "May viết email cho người bạn tên Tom. Cô bắt đầu bằng 'Chào' và hỏi thoải mái về kế hoạch cuối tuần của anh. Cô kết thúc bằng 'Hẹn sớm gặp lại'.",
+    "trans": {
+     "ko": "메이는 친구 톰에게 이메일을 썼어요. 그녀는 Hi로 시작해서 주말 계획을 편하게 물었어요. 마지막은 See you soon으로 끝냈어요.",
+     "en": "May wrote an email to her friend Tom. She began with Hi and casually asked about his weekend plans. She finished with See you soon."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "May viết cho người bạn tên Tom.",
+      "options": [
+       "Đúng",
+       "Sai",
+       "Không có thông tin"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Email của May rất trang trọng.",
+      "options": [
+       "Đúng",
+       "Sai",
+       "Không có thông tin"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Tom sống ở nước ngoài.",
+      "options": [
+       "Đúng",
+       "Sai",
+       "Không có thông tin"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Tôi nên bắt đầu email thế nào?",
+    "ko": "이메일을 어떻게 시작할까요?",
+    "en": "How should I begin the email?",
+    "situation": {
+     "ko": "형식을 물을 때",
+     "en": "Asking about format"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Kính gửi quý ông / bà,",
+    "ko": "저는 문의하려고 이메일을 씁니다.",
+    "en": "I am writing to enquire about the course.",
+    "situation": {
+     "ko": "격식 있는 시작",
+     "en": "A formal opening"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Tôi viết thư này để hỏi về khóa học.",
+    "ko": "안녕, 잘 지내?",
+    "en": "Hi, how are you?",
+    "situation": {
+     "ko": "일상적인 시작",
+     "en": "An informal opening"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Tôi rất mong ngài có thể trả lời tôi.",
+    "ko": "답변해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could reply.",
+    "situation": {
+     "ko": "격식 있는 요청",
+     "en": "A formal request"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Tôi gửi đính kèm sơ yếu lý lịch.",
+    "ko": "답장해 줄래?",
+    "en": "Could you write back?",
+    "situation": {
+     "ko": "일상적인 요청",
+     "en": "An informal request"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Tôi mong sớm nhận được hồi âm.",
+    "ko": "이력서를 첨부합니다.",
+    "en": "I attach my CV.",
+    "situation": {
+     "ko": "첨부 파일을 말할 때",
+     "en": "Mentioning an attachment"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Chào bạn, bạn khỏe không?",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to your reply.",
+    "situation": {
+     "ko": "격식 있는 마무리",
+     "en": "A formal closing"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Hẹn sớm gặp lại bạn!",
+    "ko": "곧 또 연락해!",
+    "en": "Write soon!",
+    "situation": {
+     "ko": "일상적인 마무리",
+     "en": "An informal closing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Kính gửi ~,",
+    "ko": "~하려고 씁니다.",
+    "en": "I am writing to ~."
+   },
+   {
+    "id": "w2",
+    "t": "Tôi viết thư này để ~.",
+    "ko": "~해 주시면 감사하겠습니다.",
+    "en": "I would be grateful if you could ~."
+   },
+   {
+    "id": "w3",
+    "t": "Tôi rất mong ngài có thể ~.",
+    "ko": "~를 첨부합니다.",
+    "en": "I attach ~."
+   },
+   {
+    "id": "w4",
+    "t": "Tôi mong nhận được ~.",
+    "ko": "~를 기다리겠습니다.",
+    "en": "I look forward to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "학원에 등록 문의를 하는 격식 있는 이메일을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences of a formal email enquiring about a course."
+   },
+   "must_include": [
+    {
+     "label": "Kính gửi ~",
+     "match": [
+      "kính gửi"
+     ]
+    },
+    {
+     "label": "Tôi viết thư này để ~",
+     "match": [
+      "tôi viết thư này để"
+     ]
+    },
+    {
+     "label": "Tôi rất mong ~ có thể",
+     "match": [
+      "tôi rất mong"
+     ]
+    },
+    {
+     "label": "Tôi mong nhận được ~",
+     "match": [
+      "mong nhận được"
+     ]
+    }
+   ],
+   "model": "Kính gửi quý ông / bà, Tôi viết thư này để hỏi về khóa học tiếng Anh của quý trường. Tôi rất mong quý trường có thể cho tôi biết lịch học và học phí. Tôi gửi đính kèm sơ yếu lý lịch. Tôi mong nhận được hồi âm của quý trường.",
+   "model_trans": {
+    "ko": "담당자님께. 저는 귀 학원의 영어 과정에 대해 문의하려고 이메일을 씁니다. 수업 일정과 수강료를 알려 주시면 감사하겠습니다. 이력서를 첨부합니다. 빠른 회신을 기다리겠습니다.",
+    "en": "Dear Sir or Madam, I am writing to enquire about your English course. I would be grateful if you could tell me the schedule and the fee. I attach my CV. I look forward to your reply."
+   }
+  }
+ }
+}
