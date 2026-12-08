@@ -1,0 +1,801 @@
+{
+ "meta": {
+  "id": "vi_a2_u32",
+  "lang": "vi",
+  "family": "asia",
+  "level": "a2",
+  "unit": 32,
+  "concept": "A2.U32",
+  "status": "live",
+  "title": {
+   "target": "Ở phòng khám",
+   "ko": "병원에서",
+   "en": "At the doctor's"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "đau đầu",
+   "pos": "noun",
+   "ko": "두통",
+   "en": "headache",
+   "ex": {
+    "t": "Tôi bị đau đầu.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "ho",
+   "pos": "noun",
+   "ko": "기침",
+   "en": "cough",
+   "ex": {
+    "t": "Tôi bị ho.",
+    "ko": "나는 기침이 나요.",
+    "en": "I have a cough."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "sốt",
+   "pos": "noun",
+   "ko": "열",
+   "en": "fever",
+   "ex": {
+    "t": "Đứa trẻ bị sốt.",
+    "ko": "아이는 열이 있어요.",
+    "en": "The child has a fever."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "đau bụng",
+   "pos": "noun",
+   "ko": "배",
+   "en": "stomach",
+   "ex": {
+    "t": "Tôi bị đau bụng.",
+    "ko": "배가 아파요.",
+    "en": "I have a stomach ache."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "bác sĩ",
+   "pos": "noun",
+   "ko": "의사",
+   "en": "doctor",
+   "ex": {
+    "t": "Bạn nên đi khám bác sĩ.",
+    "ko": "의사에게 가야 해요.",
+    "en": "You should see a doctor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "thuốc",
+   "pos": "noun",
+   "ko": "약",
+   "en": "medicine",
+   "ex": {
+    "t": "Hãy uống thuốc này.",
+    "ko": "이 약을 드세요.",
+    "en": "Take this medicine."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "nghỉ ngơi",
+   "pos": "verb",
+   "ko": "쉬다",
+   "en": "rest",
+   "ex": {
+    "t": "Hãy nghỉ ngơi ở nhà.",
+    "ko": "집에서 쉬세요.",
+    "en": "Rest at home."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "nước",
+   "pos": "noun",
+   "ko": "물",
+   "en": "water",
+   "ex": {
+    "t": "Hãy uống thật nhiều nước.",
+    "ko": "물을 많이 마시세요.",
+    "en": "Drink plenty of water."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ốm",
+   "pos": "adj",
+   "ko": "아픈",
+   "en": "ill",
+   "ex": {
+    "t": "Tôi bị ốm nên không đi học.",
+    "ko": "저는 아파서 학교에 못 갔어요.",
+    "en": "I was ill, so I didn't go to school."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "lịch hẹn",
+   "pos": "noun",
+   "ko": "예약",
+   "en": "appointment",
+   "ex": {
+    "t": "Tôi có lịch hẹn với bác sĩ.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "Tôi bị + triệu chứng · Bạn nên ~ · Bạn phải ~ · Đừng ~ · ~ lần một ngày",
+   "en": "Tôi bị + symptom · Bạn nên ~ · Bạn phải ~ · Đừng ~ · ~ lần một ngày"
+  },
+  "explain": {
+   "ko": "증상은 'Tôi bị + 증상'(저는 ~이 있어요)으로 말합니다: Tôi bị đau đầu, Tôi bị sốt và ho. 아픈 부위는 'đau + 부위'(đau bụng)입니다. 의사의 조언은 'nên + 동사'(~하는 게 좋다), 꼭 해야 하는 것은 'phải + 동사'(~해야 한다), 금지는 'đừng + 동사'(~하지 마세요)입니다: Bạn nên đi khám bác sĩ, Bạn phải nghỉ ở nhà. 약 복용은 '횟수 + lần một ngày'로 말합니다: Uống thuốc này hai lần một ngày. 증상 기간은 'Bạn bị bao lâu rồi?'로 묻고 'được hai ngày'로 답합니다. 증상은 'Bạn bị sao?'로 묻습니다.",
+   "en": "Say a symptom with 'Tôi bị + symptom': Tôi bị đau đầu, Tôi bị sốt và ho. A painful part is 'đau + body part' (đau bụng). A doctor's advice is 'nên + verb', something you must do is 'phải + verb' and a prohibition is 'đừng + verb': Bạn nên đi khám bác sĩ, Bạn phải nghỉ ở nhà. Medicine is '~ lần một ngày': Uống thuốc này hai lần một ngày. Ask duration with 'Bạn bị bao lâu rồi?' and answer 'được hai ngày'. Ask 'Bạn bị sao?'"
+  },
+  "table": {
+   "head": [
+    "구조 / Cấu trúc",
+    "뜻 / Nghĩa",
+    "예 / Ví dụ"
+   ],
+   "rows": [
+    [
+     "Tôi bị + 증상",
+     "~이 있다 · ~을 앓다",
+     "Tôi bị đau đầu."
+    ],
+    [
+     "nên + 동사",
+     "~하는 게 좋다",
+     "Bạn nên đi khám bác sĩ."
+    ],
+    [
+     "phải + 동사",
+     "~해야 한다",
+     "Bạn phải nghỉ ở nhà."
+    ],
+    [
+     "đừng + 동사",
+     "~하지 마세요",
+     "Đừng uống cà phê."
+    ],
+    [
+     "~ lần một ngày",
+     "하루 ~번",
+     "Uống thuốc hai lần một ngày."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "증상은 'Tôi bị ~'입니다.",
+    "en": "Symptoms: 'Tôi bị ~'."
+   },
+   {
+    "ko": "조언은 nên, 의무는 phải입니다.",
+    "en": "Advice: nên; duty: phải."
+   },
+   {
+    "ko": "약 복용은 '~ lần một ngày'입니다.",
+    "en": "Medicine: '~ lần một ngày'."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Tôi bị đau đầu.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   },
+   {
+    "t": "Tôi bị sốt và ho.",
+    "ko": "나는 열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough."
+   },
+   {
+    "t": "Bạn nên đi khám bác sĩ.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor."
+   },
+   {
+    "t": "Uống thuốc này hai lần một ngày.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day."
+   },
+   {
+    "t": "Bạn phải uống thật nhiều nước.",
+    "ko": "집에서 쉬어야 해요.",
+    "en": "You have to rest at home."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Tôi ___ đau đầu.",
+    "options": [
+     "bị",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Bạn ___ đi khám bác sĩ.",
+    "options": [
+     "nên",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Bạn ___ nghỉ ở nhà.",
+    "options": [
+     "phải",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Uống thuốc này hai lần một ___.",
+    "options": [
+     "ngày",
+     "của",
+     "ở"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bạn bị sao?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어디가 아파요?",
+     "en": "(Question) What's the matter?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Câu trả lời nào phù hợp nhất?",
+      "options": [
+       "Tôi bị đau đầu.",
+       "Tôi là sinh viên.",
+       "Ngày mai."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Tôi uống thuốc này thế nào?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 약은 어떻게 먹어요?",
+     "en": "(Question) How do I take this medicine?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Câu trả lời nào phù hợp nhất?",
+      "options": [
+       "Hai lần một ngày.",
+       "Tôi bị ho.",
+       "Ở nhà."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bạn bị sao?"
+      },
+      {
+       "s": "B",
+       "t": "Tôi bị đau đầu và sốt."
+      },
+      {
+       "s": "A",
+       "t": "Bạn bị bao lâu rồi?"
+      },
+      {
+       "s": "B",
+       "t": "Được hai ngày. Tôi cũng bị ho."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어디가 아프세요?\nB: 머리가 아프고 열이 있어요.\nA: 언제부터 그랬어요?\nB: 이틀 전부터요. 기침도 해요.",
+     "en": "A: What's the matter?\nB: I have a headache and a fever.\nA: How long have you had them?\nB: For two days. I have a cough too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Bệnh nhân bị đau đầu bao lâu rồi?",
+      "options": [
+       "Hai ngày",
+       "Ba ngày",
+       "Một tuần"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bác sĩ nói: 'Hãy nghỉ ở nhà. Uống thật nhiều nước. Uống thuốc này hai lần một ngày. Nếu ba ngày nữa chưa khỏe, hãy quay lại.'"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Bệnh nhân phải uống gì?",
+      "options": [
+       "Thật nhiều nước",
+       "Cà phê",
+       "Sữa"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bạn có lịch hẹn không?"
+      },
+      {
+       "s": "B",
+       "t": "Có, lúc ba giờ."
+      },
+      {
+       "s": "A",
+       "t": "Bạn tên gì?"
+      },
+      {
+       "s": "B",
+       "t": "Eva Lee."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 예약하셨어요?\n손님: 네, 3시에 예약했어요.\n직원: 성함이 어떻게 되세요?\n손님: 에바 리예요.",
+     "en": "Receptionist: Do you have an appointment?\nGuest: Yes, at three o'clock.\nReceptionist: What's your name?\nGuest: Eva Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Lịch hẹn lúc ______ giờ",
+      "answers": [
+       "ba"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Khách tên là Eva ______",
+      "answers": [
+       "Lee"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Tôi ___ đau đầu.\n2) Bạn ___ đi khám bác sĩ.\n3) Uống thuốc này hai lần một ___.",
+    "trans": {
+     "ko": "1) 나는 머리가 아파요. 2) 의사에게 가는 게 좋겠어요. 3) 이 약을 하루에 두 번 드세요.",
+     "en": "1) I have a headache. 2) You should see a doctor. 3) Take this medicine twice a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Tôi ___ đau đầu.",
+      "options": [
+       "bị",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Bạn ___ đi khám bác sĩ.",
+      "options": [
+       "nên",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Uống thuốc này hai lần một ___.",
+      "options": [
+       "ngày",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Bác sĩ nói: 'Hãy nghỉ ở nhà. Uống thật (1) nước. Uống thuốc này (2) lần một ngày. Nếu ba ngày nữa chưa khỏe, hãy (3) lại.'",
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "nhiều",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "hai",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "quay",
+       "của",
+       "ở"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "THẺ BỆNH NHÂN\nTên: Eva Lee\nTriệu chứng: đau đầu, sốt\nĐiều trị: uống thuốc hai lần một ngày",
+    "trans": {
+     "ko": "진료 카드\n환자: 에바 리\n증상: 두통, 열\n처방: 약 하루 2회",
+     "en": "PATIENT CARD\nName: Eva Lee\nSymptoms: headache, fever\nTreatment: medicine twice a day"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Triệu chứng là gì?",
+      "options": [
+       "Đau đầu và sốt",
+       "Ho và đau bụng",
+       "Chỉ ho"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Uống thuốc mấy lần một ngày?",
+      "options": [
+       "Hai lần",
+       "Ba lần",
+       "Một lần"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Tom bị sốt và ho. Anh ấy đã đi khám bác sĩ. Bác sĩ bảo anh ấy nghỉ ở nhà.",
+    "trans": {
+     "ko": "톰은 열이 나고 기침을 해요. 그는 의사에게 갔어요. 의사는 그에게 집에서 쉬라고 했어요.",
+     "en": "Tom has a fever and a cough. He went to the doctor. The doctor told him to rest at home."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Tom đã đi khám bác sĩ.",
+      "options": [
+       "Đúng",
+       "Sai",
+       "Không có thông tin"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Tom bị đau bụng.",
+      "options": [
+       "Đúng",
+       "Sai",
+       "Không có thông tin"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Tom là sinh viên.",
+      "options": [
+       "Đúng",
+       "Sai",
+       "Không có thông tin"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Bạn bị sao?",
+    "ko": "어디가 아파요?",
+    "en": "What's the matter?",
+    "situation": {
+     "ko": "증상을 물을 때",
+     "en": "Asking what is wrong"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Tôi bị đau đầu.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache.",
+    "situation": {
+     "ko": "증상을 말할 때",
+     "en": "Saying a symptom"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Tôi bị sốt và ho.",
+    "ko": "열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough.",
+    "situation": {
+     "ko": "여러 증상을 말할 때",
+     "en": "Saying more symptoms"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Bạn bị ốm bao lâu rồi?",
+    "ko": "언제부터 아팠어요?",
+    "en": "How long have you felt ill?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Bạn nên đi khám bác sĩ.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Uống thuốc này hai lần một ngày.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day.",
+    "situation": {
+     "ko": "약 복용법을 말할 때",
+     "en": "Saying how to take medicine"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Bạn phải uống thật nhiều nước.",
+    "ko": "물을 많이 마셔야 해요.",
+    "en": "You have to drink plenty of water.",
+    "situation": {
+     "ko": "필요한 일을 말할 때",
+     "en": "Saying what is necessary"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Tôi có lịch hẹn với bác sĩ.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Talking about an appointment"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "Tôi bị ~.",
+    "ko": "나는 ~이 아파요.",
+    "en": "I have a ~."
+   },
+   {
+    "id": "w2",
+    "t": "Bạn nên ~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "You should ~."
+   },
+   {
+    "id": "w3",
+    "t": "Bạn phải ~.",
+    "ko": "~해야 해요.",
+    "en": "You have to ~."
+   },
+   {
+    "id": "w4",
+    "t": "Đừng ~.",
+    "ko": "~하지 마세요.",
+    "en": "Don't ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "아플 때 하는 말을 3문장으로 써 보세요: 증상, 의사의 조언, 약 복용법.",
+    "en": "Write 3 sentences: your symptom, the doctor's advice and how to take the medicine."
+   },
+   "must_include": [
+    {
+     "label": "Tôi bị ~",
+     "match": [
+      "tôi bị"
+     ]
+    },
+    {
+     "label": "Bạn nên ~",
+     "match": [
+      "nên"
+     ]
+    },
+    {
+     "label": "~ lần một ngày",
+     "match": [
+      "hai lần một ngày"
+     ]
+    }
+   ],
+   "model": "Tôi bị đau đầu. Bác sĩ nói tôi nên nghỉ ở nhà. Tôi uống thuốc này hai lần một ngày.",
+   "model_trans": {
+    "ko": "나는 머리가 아파요. 의사가 집에서 쉬라고 했어요. 이 약을 하루에 두 번 먹어요.",
+    "en": "I have a headache. The doctor says I should rest at home. I take this medicine twice a day."
+   }
+  }
+ }
+}
