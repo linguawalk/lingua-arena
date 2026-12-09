@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/app.css">
 </head>
-<body>
+<body class="home">
 <div id="app"></div>
 <script src="assets/app.js"></script>
 <script>
@@ -19,13 +19,27 @@
   var L = window.LA;
   var app = document.getElementById('app');
 
+  var TONE = {
+    en: ['#E8F0FF', '#2F5BD3'], fr: ['#ECEEFF', '#4A4FD0'], de: ['#FFF2D9', '#B86F00'], es: ['#FFE8E2', '#D4442E'],
+    pt: ['#E4F5EA', '#1E8E4E'], it: ['#E3F6EE', '#0F8F78'], ru: ['#E8EFF8', '#35608F'], ko: ['#FFE9F1', '#D6336C'],
+    ja: ['#FDE8EA', '#C92A3A'], zh: ['#FFEFDA', '#D9480F'], vi: ['#FFF6CF', '#A67C00']
+  };
+  var HELLO = [['Hello', 'en'], ['Bonjour', 'fr'], ['Hallo', 'de'], ['Hola', 'es'], ['Olá', 'pt'], ['Ciao', 'it'],
+    ['Привет', 'ru'], ['안녕하세요', 'ko'], ['こんにちは', 'ja'], ['你好', 'zh'], ['Xin chào', 'vi']];
+
   function card(lang, ready, live, total) {
+    var tone = TONE[lang.code] || ['#EEF1F8', '#1B2547'];
+    var pct = total ? Math.round(live / total * 100) : 0;
+    var exams = L.examNames(lang.code);
     var inner = '<span class="native" lang="' + lang.code + '">' + L.esc(lang.native) + '</span>' +
       '<span class="en">' + L.esc(lang.name) + '</span>' +
+      (ready ? '<span class="bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' : '') +
       '<span class="meta">' + L.esc(ready ? L.t('liveLabel') + ' ' + live + ' / ' + total : L.t('soon')) + '</span>' +
-      (L.examNames(lang.code) ? '<span class="exam-line">' + L.esc(L.examNames(lang.code)) + '</span>' : '');
-    return ready ? '<a class="card" href="lang.html?l=' + lang.code + '">' + inner + '</a>'
-                 : '<div class="card soon">' + inner + '</div>';
+      (exams ? '<span class="exams">' + exams.split(' · ').map(function (x) { return '<b>' + L.esc(x) + '</b>'; }).join('') + '</span>' : '') +
+      '<span class="go" aria-hidden="true">→</span>';
+    var style = ' style="--tint:' + tone[0] + ';--acc:' + tone[1] + '"';
+    return ready ? '<a class="card lang-card" href="lang.html?l=' + lang.code + '"' + style + '>' + inner + '</a>'
+                 : '<div class="card lang-card soon"' + style + '>' + inner + '</div>';
   }
 
   function render(c) {
@@ -33,9 +47,11 @@
     function liveOf(code) { return c.a1_units.filter(function (u) { return (u.live || []).indexOf(code) >= 0; }).length; }
     var html = L.header('');
     html += '<main><div class="wrap">' +
-      '<section class="hero"><span class="eyebrow">Seven languages · A1–C2 · six skills</span>' +
+      '<section class="hero"><span class="eyebrow">Nine languages · A1–C2 · six skills</span>' +
       '<h1>' + L.esc(L.t('heroTitle')) + '</h1>' +
-      '<p class="sub">' + L.esc(L.t('heroSub')) + '</p></section>';
+      '<p class="sub">' + L.esc(L.t('heroSub')) + '</p>' +
+      '<div class="hello" aria-hidden="true">' + HELLO.map(function (h) {
+        var tn = TONE[h[1]]; return '<span lang="' + h[1] + '" style="--tint:' + tn[0] + ';--acc:' + tn[1] + '">' + L.esc(h[0]) + '</span>'; }).join('') + '</div></section>';
     ['europe', 'asia'].forEach(function (fam) {
       var langs = c.languages.filter(function (x) { return x.family === fam; });
       html += '<section class="block"><div class="block-head"><h2>' + L.esc(L.pick(c.families[fam])) + '</h2></div><div class="grid">' +
