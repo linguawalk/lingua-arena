@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/app.css">
 </head>
-<body>
+<body class="lang-page">
 <div id="app"></div>
 <script src="assets/app.js"></script>
 <script>
@@ -20,6 +20,14 @@
   var code = L.qs().l || 'en';
   var HAS_GUIDE = ['en', 'ko', 'ja', 'zh', 'fr', 'de', 'es', 'pt', 'it', 'ru', 'vi'];
 
+  var TONE = {
+    en: ['#E8F0FF', '#2F5BD3'], fr: ['#ECEEFF', '#4A4FD0'], de: ['#FFF2D9', '#B86F00'], es: ['#FFE8E2', '#D4442E'],
+    pt: ['#E4F5EA', '#1E8E4E'], it: ['#E3F6EE', '#0F8F78'], ru: ['#E8EFF8', '#35608F'], ko: ['#FFE9F1', '#D6336C'],
+    ja: ['#FDE8EA', '#C92A3A'], zh: ['#FFEFDA', '#D9480F'], vi: ['#FFF6CF', '#A67C00']
+  };
+  (function () { var tn = TONE[code] || ['#EEF1F8', '#1B2547'];
+    document.body.style.setProperty('--tint', tn[0]); document.body.style.setProperty('--acc', tn[1]); })();
+
   function render(c) {
     var lang = c.languages.filter(function (x) { return x.code === code; })[0];
     if (!lang) { app.innerHTML = L.header('') + '<div class="empty">Unknown language. <a href="index.html">Home</a></div>'; L.bindToggle(app); return; }
@@ -27,7 +35,7 @@
     var crumbs = '<a href="index.html">' + L.esc(L.t('home')) + '</a><span>/</span><span lang="' + lang.code + '">' + L.esc(lang.native) + '</span>';
     var html = L.header(crumbs) + '<main><div class="layout">' + L.sidebar(c, lang, null, 0, 'vocab') + '<div class="pane">' +
       '<section class="hero left"><span class="eyebrow">' + L.esc(L.pick(c.families[lang.family])) + '</span>' +
-      '<h1 lang="' + lang.code + '">' + L.esc(lang.native) + ' <span style="color:var(--ink-dim);font-size:.55em">' + L.esc(lang.name) + '</span></h1>' +
+      '<h1 lang="' + lang.code + '">' + L.esc(lang.native) + ' <span class="en-name">' + L.esc(lang.name) + '</span></h1>' +
       '<p class="sub">' + L.esc(L.t('langHeroSub')) + '</p><p class="sub pick">' + L.esc(L.t('pickUnit')) + '</p></section>' +
       L.examSections(lang.code) + '</div></div></main>' + L.footer();
     app.innerHTML = html;

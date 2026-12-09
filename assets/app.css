@@ -196,3 +196,32 @@ header.nav .nav-row.wrap{max-width:1280px;}
 .home a.lang-card:hover{background:var(--tint);transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,37,71,.14)}
 .home a.lang-card:hover .go{opacity:1;transform:none}
 .home main{padding-bottom:44px}
+
+/* ---- language page redesign (scoped to lang.html) ---- */
+.lang-page{background:linear-gradient(180deg,var(--tint) 0,#FFFFFF 360px)}
+.lang-page .hero.left{background:var(--tint);border-top:5px solid var(--acc);border-radius:16px;padding:30px 32px 26px;margin-top:28px;text-align:left;box-shadow:0 8px 24px rgba(27,37,71,.07)}
+.lang-page .hero .eyebrow{background:#fff;color:var(--acc);padding:4px 12px;border-radius:100px;display:inline-block}
+.lang-page .hero h1{color:var(--acc);font-size:clamp(34px,5vw,52px)}
+.lang-page .hero h1 .en-name{color:var(--ink);font-size:.4em;font-weight:500;margin-left:6px}
+.lang-page .hero .sub{margin-left:0}
+.lang-page .hero .sub.pick{color:var(--acc);font-weight:600;background:#fff;display:inline-block;padding:5px 14px;border-radius:100px;font-size:13.5px}
+.lang-page section.block{padding:30px 0 4px}
+.lang-page .block-head{border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:16px}
+.lang-page .block-head h2{font-size:21px}
+.lang-page .pane .card{background:var(--tint);border:0;border-top:4px solid var(--acc);border-radius:14px;padding:22px 20px;position:relative}
+.lang-page .pane .card .native{color:var(--acc);font-size:22px}
+.lang-page .pane a.card::after{content:"→";position:absolute;right:16px;top:14px;color:var(--acc);opacity:0;transform:translateX(-6px);transition:all .15s}
+.lang-page .pane a.card:hover{background:var(--tint);transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,37,71,.14)}
+.lang-page .pane a.card:hover::after{opacity:1;transform:none}
+.lang-page .side{border-right-color:transparent}
+.lang-page .side-lang{color:var(--acc);font-size:24px}
+.lang-page .side-guide,.lang-page .side-lv{background:var(--tint);border-color:transparent}
+.lang-page .side-lv>summary{border-left:4px solid var(--acc)}
+.lang-page .side-exams{background:var(--tint);border-color:transparent}
+.lang-page .side-exam{background:#fff;color:var(--acc);border-color:transparent;font-weight:600}
+.lang-page .side-exam:hover{box-shadow:0 0 0 2px var(--acc)}
+.lang-page .side-units{background:#fff}
+.lang-page .u-no{color:var(--acc)}
+.lang-page a.side-unit:hover{background:var(--tint)}
+.lang-page .side-unit.act{background:var(--acc)}
+.lang-page .lv-badge{color:var(--acc);border-color:var(--acc)}
