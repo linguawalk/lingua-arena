@@ -12,6 +12,18 @@
     zh: [['HSK 3.0', 'https://lingua-arena.org/hsk', /^\/hsk/]],
     fr: [['DELF/DALF', 'https://test-arena.org/delf/a1.html', /^\/delf/]]
   };
+
+  // Left menu: same look as the language-study sidebar (rounded cards, orange active item).
+  var SIDE = 'html body aside:not(.sidebar),html body .sidebar{border-right:1px solid #D8DFEC;padding-right:14px;font-family:"IBM Plex Sans","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}' +
+    'html body aside details,html body .sidebar-panel{border:1px solid #D8DFEC;border-radius:10px;background:#F6F8FC;padding:0;margin:0 0 6px}' +
+    'html body aside summary,html body .sidebar-heading,html body .menu-toggle{padding:10px 14px;margin:0;background:#F6F8FC;color:#1B2547;font-size:14px;font-weight:600;border-radius:10px}' +
+    'html body aside nav,html body .lesson-nav{background:#fff;margin:0;padding:4px 8px 10px;border-top:1px solid #D8DFEC;border-radius:0 0 10px 10px}' +
+    'html body aside nav a,html body .lesson-nav a{display:block;padding:6px 8px;border-radius:8px;font-size:13.5px;line-height:1.4;color:#1B2547;text-decoration:none;font-weight:400}' +
+    'html body aside nav a:hover,html body .lesson-nav a:hover{background:#E9EEF8;text-decoration:none}' +
+    'html body aside nav a[aria-current],html body .lesson-nav a[aria-current]{background:#E08A2E;color:#fff;font-weight:600}' +
+    'html body aside nav p,html body .nav-label{margin:12px 8px 2px;font:500 11.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;color:#5B6783;letter-spacing:.02em}' +
+    'html body .lesson-nav .drill-links{margin-left:10px;padding-left:6px;border-left:2px solid #D8DFEC}' +
+    'html body .lesson-nav .drill-links a{font-size:13px}';
   var HOME = 'https://lingua-arena.org/';
   var css = '#la-examnav{background:#fff;border-bottom:1px solid #D8DFEC;font:13px/1.4 system-ui,-apple-system,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;color:#1B2547}' +
     '#la-examnav .in{max-width:1280px;margin:0 auto;padding:8px 24px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}' +
@@ -24,7 +36,7 @@
     '<a href="' + HOME + '">홈</a><span class="sep">|</span><span class="lab">' + NAMES[L] + ' 시험</span>';
   EXAMS[L].forEach(function (e) { h += '<a class="ex' + (e[2].test(p) ? ' on' : '') + '" href="' + e[1] + '">' + e[0] + '</a>'; });
   h += '</div>';
-  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var st = document.createElement('style'); st.textContent = css + SIDE; document.head.appendChild(st);
   var bar = document.createElement('div'); bar.id = 'la-examnav'; bar.setAttribute('role', 'navigation'); bar.setAttribute('aria-label', '어학 학습과 시험 이동'); bar.innerHTML = h;
   document.body.insertBefore(bar, document.body.firstChild);
 })();
