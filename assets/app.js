@@ -5,7 +5,7 @@
   var UI = {
     ko: {
       home: '홈', guide: '문자·발음 가이드', guideSub: '알파벳, 소리, 읽는 법을 먼저 익혀 보세요', brandSub: 'Lingua Arena', europe: '유럽 언어권', asia: '아시아 언어권',
-      examsLabel: '시험 대비', liveLabel: 'A1 공개 유닛', levelsLabel: '레벨', soon: '준비 중', open: '열기',
+      menu: '학습 메뉴', pickUnit: '왼쪽 메뉴에서 단계와 유닛을 선택하세요.', examsLabel: '시험 대비', liveLabel: 'A1 공개 유닛', levelsLabel: '레벨', soon: '준비 중', open: '열기',
       unit: '유닛', start: '시작하기', cats: '6개 영역', noData: '이 유닛의 데이터를 찾을 수 없습니다.',
       back: '← 돌아가기', hide: '뜻 가리기', show: '뜻 보이기', example: '예문', explain: '설명',
       practice: '연습 문제', answerCheck: '정답 확인', correct: '정답입니다!', wrong: '아쉬워요. 정답: ',
@@ -21,7 +21,7 @@
     },
     en: {
       home: 'Home', guide: 'Writing & pronunciation guide', guideSub: 'Learn the letters, sounds and how to read first', brandSub: 'Lingua Arena', europe: 'European languages', asia: 'Asian languages',
-      examsLabel: 'Exam prep', liveLabel: 'A1 units live', levelsLabel: 'Levels', soon: 'Coming soon', open: 'Open',
+      menu: 'Study menu', pickUnit: 'Choose a level and unit from the menu on the left.', examsLabel: 'Exam prep', liveLabel: 'A1 units live', levelsLabel: 'Levels', soon: 'Coming soon', open: 'Open',
       unit: 'Unit', start: 'Start', cats: '6 skills', noData: 'Could not find data for this unit.',
       back: '← Back', hide: 'Hide meanings', show: 'Show meanings', example: 'Example', explain: 'Explanation',
       practice: 'Practice', answerCheck: 'Check', correct: 'Correct!', wrong: 'Not quite. Answer: ',
@@ -37,6 +37,7 @@
     },
   };
 
+  var HAS_GUIDE = ['en', 'ko', 'ja', 'zh', 'fr', 'de', 'es', 'pt', 'it', 'ru', 'vi'];
   var ui = 'ko';
   try { ui = localStorage.getItem('la_ui') || 'ko'; } catch (e) { /* storage may be blocked */ }
   if (ui !== 'ko' && ui !== 'en') ui = 'ko';
@@ -149,6 +150,34 @@
     });
   }
 
+  // ---------- two-pane layout: left menu (levels > units), right content ----------
+  function sidebar(c, lang, curLevel, curUnit, curCat) {
+    var h = '<aside class="side" aria-label="' + esc(t('menu')) + '"><div class="side-head"><a href="lang.html?l=' + lang.code + '" class="side-lang" lang="' + lang.code + '">' +
+      esc(lang.native) + '</a><span class="side-sub">' + esc(t('menu')) + '</span></div>';
+    if (HAS_GUIDE.indexOf(lang.code) >= 0) h += '<a class="side-guide" href="guide.html?l=' + lang.code + '">📖 ' + esc(t('guide')) + '</a>';
+    c.levels.forEach(function (lv) {
+      var list = c[lv.id + '_units'] || [];
+      var ready = list.filter(function (u) { return (u.live || []).indexOf(lang.code) >= 0; }).length;
+      var open = curLevel ? lv.id === curLevel : lv.id === 'a1';
+      h += '<details class="side-lv"' + (open ? ' open' : '') + '><summary><span class="lv-badge">' + esc(lv.id.toUpperCase()) + '</span>' +
+        '<span class="side-lv-name">' + esc(pick(lv)) + '</span><span class="side-count">' + ready + '/' + list.length + '</span></summary><nav class="side-units">';
+      list.forEach(function (u) {
+        var live = (u.live || []).indexOf(lang.code) >= 0;
+        var on = lv.id === curLevel && u.unit === curUnit;
+        var inner = '<span class="u-no">' + pad(u.unit) + '</span><span class="side-title">' + esc(pick(u)) + '</span>';
+        h += live ? '<a href="unit.html?l=' + lang.code + '&lv=' + lv.id + '&u=' + u.unit + '&c=' + (curCat || 'vocab') + '" class="side-unit' + (on ? ' act' : '') + '"' + (on ? ' aria-current="page"' : '') + '>' + inner + '</a>'
+                  : '<span class="side-unit off">' + inner + '</span>';
+      });
+      h += '</nav></details>';
+    });
+    return h + '</aside>';
+  }
+  function scrollSide() {
+    var a = document.querySelector('.side-unit.act');
+    var s = document.querySelector('.side');
+    if (a && s) s.scrollTop = Math.max(0, a.offsetTop - s.clientHeight / 3);
+  }
+
   // ---------- exams, grouped by the language they belong to ----------
   function ex(title, items, lang) { return { title: title, items: items, lang: lang }; }
   function sk(base, names, lang) {
@@ -156,12 +185,12 @@
   }
   var EXAMS = {
     en: [
-      ex({ ko: '토익', en: 'TOEIC' }, [
+      ex({ ko: 'TOEIC', en: 'TOEIC' }, [
         { label: 'Grammar', href: 'https://test-arena.org/toeic-grammar.html?view=study', lang: 'en' },
         { label: 'Vocabulary', href: 'https://test-arena.org/toeic/vocabulary.html', lang: 'en' },
         { label: 'L/C', href: 'https://test-arena.org/toeic/listening.html', lang: 'en' },
         { label: 'R/C', href: 'https://test-arena.org/toeic/reading.html', lang: 'en' }], 'en'),
-      ex({ ko: '토플', en: 'TOEFL' }, sk('/toefl#', [['Reading', 'reading'], ['Listening', 'listening'], ['Speaking', 'speaking'], ['Writing', 'writing']], 'en'), 'en'),
+      ex({ ko: 'TOEFL', en: 'TOEFL' }, sk('/toefl#', [['Reading', 'reading'], ['Listening', 'listening'], ['Speaking', 'speaking'], ['Writing', 'writing']], 'en'), 'en'),
       ex({ ko: 'IELTS Academic', en: 'IELTS Academic' }, sk('/ielts#', [['Listening', 'listening'], ['Reading', 'reading'], ['Writing', 'writing'], ['Speaking', 'speaking']], 'en'), 'en')
     ],
     ja: [ex({ ko: 'JLPT', en: 'JLPT' }, ['N5', 'N4', 'N3', 'N2', 'N1'].map(function (l) { return { label: l, href: '/jlpt#' + l }; }), 'ja')],
@@ -181,7 +210,7 @@
   function examNames(code) { return (EXAMS[code] || []).map(function (g) { return pick(g.title); }).join(' · '); }
 
   window.LA = {
-    examSections: examSections, examNames: examNames,
+    sidebar: sidebar, scrollSide: scrollSide, examSections: examSections, examNames: examNames,
     t: t, tabLabel: tabLabel, pick: pick, esc: esc, norm: norm, pad: pad, qs: qs, setUI: setUI,
     header: header, footer: footer, bindToggle: bindToggle, getJSON: getJSON,
     speak: speak, speakLines: speakLines, stopSpeech: stopSpeech, speechOK: speechOK, ytPlay: ytPlay,

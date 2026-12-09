@@ -210,17 +210,19 @@
     document.title = title.target + ' — ' + lang.native + ' — Lingua Arena';
     var crumbs = '<a href="index.html">' + esc(L.t('home')) + '</a><span>/</span><a href="lang.html?l=' + lang.code + '" lang="' + lang.code + '">' + esc(lang.native) +
       '</a><span>/</span><span>' + esc(level.toUpperCase()) + ' U' + L.pad(unitNo) + '</span>';
-    var h = L.header(crumbs) + '<main><div class="wrap"><div class="unit-head"><span class="eyebrow">' + esc(level.toUpperCase()) + ' · ' + esc(L.t('unit')) + ' ' + unitNo + '</span>' +
+    var h = L.header(crumbs) + '<main><div class="layout">' + L.sidebar(concepts, lang, level, unitNo, cat) + '<div class="pane"><div class="unit-head"><span class="eyebrow">' + esc(level.toUpperCase()) + ' · ' + esc(L.t('unit')) + ' ' + unitNo + '</span>' +
       '<h1 style="text-align:left" lang="' + lang.code + '">' + esc(title.target) + '</h1><p class="dim" style="margin-top:6px">' + esc(L.pick(title)) + '</p></div>' +
       '<div class="tabs" role="tablist">' + CATS.map(function (c) {
         return '<button type="button" class="tab" role="tab" data-cat="' + c + '">' + esc(L.tabLabel(c)) + '</button>';
-      }).join('') + '</div><div class="panel" id="panel"></div></div></main>' + L.footer();
+      }).join('') + '</div><div class="panel" id="panel"></div></div></div></main>' + L.footer();
     app.innerHTML = h;
     L.bindToggle(app);
+    L.scrollSide();
     app.querySelectorAll('.tab').forEach(function (t) {
       t.addEventListener('click', function () {
         cat = t.getAttribute('data-cat');
         try { var u = new URL(location.href); u.searchParams.set('c', cat); history.replaceState(null, '', u); } catch (e) { /* ignore */ }
+        app.querySelectorAll('.side-unit[href]').forEach(function (a) { a.href = a.href.replace(/([?&]c=)[a-z]+/, '$1' + cat); });
         L.stopSpeech();
         renderPanel();
       });
