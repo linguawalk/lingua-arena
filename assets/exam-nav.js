@@ -3,16 +3,17 @@
 (function () {
   'use strict';
   var p = location.pathname;
-  var L = /^\/(toeic|toeic-grammar|toefl|ielts)/.test(p) ? 'en' : /^\/jlpt/.test(p) ? 'ja' : /^\/hsk/.test(p) ? 'zh' : /^\/delf/.test(p) ? 'fr' : /^\/dele/.test(p) ? 'es' : /^\/goethe/.test(p) ? 'de' : null;
+  var L = /^\/(toeic|toeic-grammar|toefl|ielts)/.test(p) ? 'en' : /^\/jlpt/.test(p) ? 'ja' : /^\/hsk/.test(p) ? 'zh' : /^\/delf/.test(p) ? 'fr' : /^\/dele/.test(p) ? 'es' : /^\/goethe/.test(p) ? 'de' : /^\/topik/.test(p) ? 'ko' : null;
   if (!L || document.getElementById('la-examnav') || !document.body) return;
-  var NAMES = { en: 'English', ja: '日本語', zh: '中文', fr: 'Français', es: 'Español', de: 'Deutsch' };
+  var NAMES = { en: 'English', ja: '日本語', zh: '中文', fr: 'Français', es: 'Español', de: 'Deutsch', ko: '한국어' };
   var EXAMS = {
     en: [['TOEIC', 'https://test-arena.org/toeic-grammar.html?view=study', /^\/toeic/], ['TOEFL', 'https://lingua-arena.org/toefl', /^\/toefl/], ['IELTS', 'https://lingua-arena.org/ielts', /^\/ielts/]],
     ja: [['JLPT', 'https://lingua-arena.org/jlpt', /^\/jlpt/]],
     zh: [['HSK 3.0', 'https://lingua-arena.org/hsk', /^\/hsk/]],
     fr: [['DELF/DALF', 'https://test-arena.org/delf/a1.html', /^\/delf/]],
     es: [['DELE', 'https://test-arena.org/dele/a1.html', /^\/dele/]],
-    de: [['Goethe-Zertifikat', 'https://test-arena.org/goethe/a1.html', /^\/goethe/]]
+    de: [['Goethe-Zertifikat', 'https://test-arena.org/goethe/a1.html', /^\/goethe/]],
+    ko: [['TOPIK', 'https://test-arena.org/topik/i1.html', /^\/topik/]]
   };
 
   // Left menu: same look as the language-study sidebar (rounded cards, orange active item).

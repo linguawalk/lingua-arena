@@ -207,7 +207,10 @@
     }), 'es')],
     de: [ex({ ko: 'Goethe-Zertifikat', en: 'Goethe-Zertifikat' }, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(function (l) {
       return { label: 'Goethe ' + l, href: 'https://test-arena.org/goethe/' + l.toLowerCase() + '.html', lang: 'de' };
-    }), 'de')]
+    }), 'de')],
+    ko: [ex({ ko: 'TOPIK', en: 'TOPIK' }, [['I1', 'TOPIK I 1급', 'i1'], ['I2', 'TOPIK I 2급', 'i2'], ['II34', 'TOPIK II 3·4급', 'ii34'], ['II56', 'TOPIK II 5·6급', 'ii56']].map(function (l) {
+      return { label: l[1], href: 'https://test-arena.org/topik/' + l[2] + '.html', lang: 'ko' };
+    }), 'ko')]
   };
   function examSections(code) {
     return (EXAMS[code] || []).map(function (g) {
