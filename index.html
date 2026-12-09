@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lingua Arena — 일상에서 쓰는 외국어 학습</title>
 <meta name="description" content="영어·프랑스어·독일어·스페인어·한국어·일본어·중국어. A1~C2 단계별 어휘·문법·듣기·읽기·말하기·쓰기를 같은 흐름으로 비교하며 배우는 무료 학습 사이트.">
-<meta name="theme-color" content="#16224A">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -22,7 +22,8 @@
   function card(lang, ready, live, total) {
     var inner = '<span class="native" lang="' + lang.code + '">' + L.esc(lang.native) + '</span>' +
       '<span class="en">' + L.esc(lang.name) + '</span>' +
-      '<span class="meta">' + L.esc(ready ? L.t('liveLabel') + ' ' + live + ' / ' + total : L.t('soon')) + '</span>';
+      '<span class="meta">' + L.esc(ready ? L.t('liveLabel') + ' ' + live + ' / ' + total : L.t('soon')) + '</span>' +
+      (L.examNames(lang.code) ? '<span class="exam-line">' + L.esc(L.examNames(lang.code)) + '</span>' : '');
     return ready ? '<a class="card" href="lang.html?l=' + lang.code + '">' + inner + '</a>'
                  : '<div class="card soon">' + inner + '</div>';
   }
@@ -40,42 +41,6 @@
       html += '<section class="block"><div class="block-head"><h2>' + L.esc(L.pick(c.families[fam])) + '</h2></div><div class="grid">' +
         langs.map(function (x) { return card(x, true, liveOf(x.code), total); }).join('') + '</div></section>';
     });
-    html += '<section class="block"><div class="block-head"><h2>' +
-      L.esc(L.pick({ ko: '토익', en: 'TOEIC' })) + '</h2></div><div class="grid">' +
-      '<a class="card" href="https://test-arena.org/toeic-grammar.html?view=study"><span class="native" lang="en">Grammar</span></a>' +
-      '<a class="card" href="https://test-arena.org/toeic/vocabulary.html"><span class="native" lang="en">Vocabulary</span></a>' +
-      '<a class="card" href="https://test-arena.org/toeic/listening.html"><span class="native" lang="en">L/C</span></a>' +
-      '<a class="card" href="https://test-arena.org/toeic/reading.html"><span class="native" lang="en">R/C</span></a>' +
-      '</div></section>';
-    html += '<section class="block"><div class="block-head"><h2>' +
-      L.esc(L.pick({ ko: '토플', en: 'TOEFL' })) + '</h2></div><div class="grid">' +
-      '<a class="card" href="/toefl#reading"><span class="native" lang="en">Reading</span></a>' +
-      '<a class="card" href="/toefl#listening"><span class="native" lang="en">Listening</span></a>' +
-      '<a class="card" href="/toefl#speaking"><span class="native" lang="en">Speaking</span></a>' +
-      '<a class="card" href="/toefl#writing"><span class="native" lang="en">Writing</span></a>' +
-      '</div></section>';
-    html += '<section class="block"><div class="block-head"><h2>' +
-      L.esc(L.pick({ ko: 'IELTS Academic', en: 'IELTS Academic' })) + '</h2></div><div class="grid">' +
-      '<a class="card" href="/ielts#listening"><span class="native" lang="en">Listening</span></a>' +
-      '<a class="card" href="/ielts#reading"><span class="native" lang="en">Reading</span></a>' +
-      '<a class="card" href="/ielts#writing"><span class="native" lang="en">Writing</span></a>' +
-      '<a class="card" href="/ielts#speaking"><span class="native" lang="en">Speaking</span></a>' +
-      '</div></section>';
-    html += '<section class="block"><div class="block-head"><h2>JLPT</h2></div><div class="grid">' +
-      ['N5', 'N4', 'N3', 'N2', 'N1'].map(function (level) {
-        return '<a class="card" href="/jlpt#' + level + '"><span class="native">' + level + '</span></a>';
-      }).join('') + '</div></section>';
-    html += '<section class="block"><div class="block-head"><h2>HSK 3.0</h2></div><div class="grid">' +
-      ['1', '2', '3', '4', '5', '6', '7-9'].map(function (level) {
-        var label = level.replace('-', '–');
-        return '<a class="card" href="/hsk#' + level + '"><span class="native">HSK ' + label + '</span></a>';
-      }).join('') + '</div></section>';
-    html += '<section class="block"><div class="block-head"><h2>DELF/DALF</h2></div><div class="grid">' +
-      ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(function (level) {
-        var exam = level.charAt(0) === 'C' ? 'DALF' : 'DELF';
-        return '<a class="card" href="https://test-arena.org/delf/' + level.toLowerCase() + '.html"><span class="native" lang="fr">' +
-          exam + ' ' + level + '</span></a>';
-      }).join('') + '</div></section>';
     html += '</div></main>' + L.footer();
     app.innerHTML = html;
     L.bindToggle(app);

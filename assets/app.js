@@ -5,7 +5,7 @@
   var UI = {
     ko: {
       home: '홈', guide: '문자·발음 가이드', guideSub: '알파벳, 소리, 읽는 법을 먼저 익혀 보세요', brandSub: 'Lingua Arena', europe: '유럽 언어권', asia: '아시아 언어권',
-      liveLabel: 'A1 공개 유닛', levelsLabel: '레벨', soon: '준비 중', open: '열기',
+      examsLabel: '시험 대비', liveLabel: 'A1 공개 유닛', levelsLabel: '레벨', soon: '준비 중', open: '열기',
       unit: '유닛', start: '시작하기', cats: '6개 영역', noData: '이 유닛의 데이터를 찾을 수 없습니다.',
       back: '← 돌아가기', hide: '뜻 가리기', show: '뜻 보이기', example: '예문', explain: '설명',
       practice: '연습 문제', answerCheck: '정답 확인', correct: '정답입니다!', wrong: '아쉬워요. 정답: ',
@@ -21,7 +21,7 @@
     },
     en: {
       home: 'Home', guide: 'Writing & pronunciation guide', guideSub: 'Learn the letters, sounds and how to read first', brandSub: 'Lingua Arena', europe: 'European languages', asia: 'Asian languages',
-      liveLabel: 'A1 units live', levelsLabel: 'Levels', soon: 'Coming soon', open: 'Open',
+      examsLabel: 'Exam prep', liveLabel: 'A1 units live', levelsLabel: 'Levels', soon: 'Coming soon', open: 'Open',
       unit: 'Unit', start: 'Start', cats: '6 skills', noData: 'Could not find data for this unit.',
       back: '← Back', hide: 'Hide meanings', show: 'Show meanings', example: 'Example', explain: 'Explanation',
       practice: 'Practice', answerCheck: 'Check', correct: 'Correct!', wrong: 'Not quite. Answer: ',
@@ -149,7 +149,39 @@
     });
   }
 
+  // ---------- exams, grouped by the language they belong to ----------
+  function ex(title, items, lang) { return { title: title, items: items, lang: lang }; }
+  function sk(base, names, lang) {
+    return names.map(function (n) { return { label: n[0], href: base + n[1], lang: lang }; });
+  }
+  var EXAMS = {
+    en: [
+      ex({ ko: '토익', en: 'TOEIC' }, [
+        { label: 'Grammar', href: 'https://test-arena.org/toeic-grammar.html?view=study', lang: 'en' },
+        { label: 'Vocabulary', href: 'https://test-arena.org/toeic/vocabulary.html', lang: 'en' },
+        { label: 'L/C', href: 'https://test-arena.org/toeic/listening.html', lang: 'en' },
+        { label: 'R/C', href: 'https://test-arena.org/toeic/reading.html', lang: 'en' }], 'en'),
+      ex({ ko: '토플', en: 'TOEFL' }, sk('/toefl#', [['Reading', 'reading'], ['Listening', 'listening'], ['Speaking', 'speaking'], ['Writing', 'writing']], 'en'), 'en'),
+      ex({ ko: 'IELTS Academic', en: 'IELTS Academic' }, sk('/ielts#', [['Listening', 'listening'], ['Reading', 'reading'], ['Writing', 'writing'], ['Speaking', 'speaking']], 'en'), 'en')
+    ],
+    ja: [ex({ ko: 'JLPT', en: 'JLPT' }, ['N5', 'N4', 'N3', 'N2', 'N1'].map(function (l) { return { label: l, href: '/jlpt#' + l }; }), 'ja')],
+    zh: [ex({ ko: 'HSK 3.0', en: 'HSK 3.0' }, ['1', '2', '3', '4', '5', '6', '7-9'].map(function (l) { return { label: 'HSK ' + l.replace('-', '–'), href: '/hsk#' + l }; }), 'zh')],
+    fr: [ex({ ko: 'DELF/DALF', en: 'DELF/DALF' }, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(function (l) {
+      return { label: (l.charAt(0) === 'C' ? 'DALF ' : 'DELF ') + l, href: 'https://test-arena.org/delf/' + l.toLowerCase() + '.html', lang: 'fr' };
+    }), 'fr')]
+  };
+  function examSections(code) {
+    return (EXAMS[code] || []).map(function (g) {
+      return '<section class="block"><div class="block-head"><h2>' + esc(pick(g.title)) + '</h2></div><div class="grid">' +
+        g.items.map(function (i) {
+          return '<a class="card" href="' + i.href + '"><span class="native"' + (i.lang ? ' lang="' + i.lang + '"' : '') + '>' + esc(i.label) + '</span></a>';
+        }).join('') + '</div></section>';
+    }).join('');
+  }
+  function examNames(code) { return (EXAMS[code] || []).map(function (g) { return pick(g.title); }).join(' · '); }
+
   window.LA = {
+    examSections: examSections, examNames: examNames,
     t: t, tabLabel: tabLabel, pick: pick, esc: esc, norm: norm, pad: pad, qs: qs, setUI: setUI,
     header: header, footer: footer, bindToggle: bindToggle, getJSON: getJSON,
     speak: speak, speakLines: speakLines, stopSpeech: stopSpeech, speechOK: speechOK, ytPlay: ytPlay,
