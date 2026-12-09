@@ -201,7 +201,10 @@
     zh: [ex({ ko: 'HSK 3.0', en: 'HSK 3.0' }, ['1', '2', '3', '4', '5', '6', '7-9'].map(function (l) { return { label: 'HSK ' + l.replace('-', '–'), href: '/hsk#' + l }; }), 'zh')],
     fr: [ex({ ko: 'DELF/DALF', en: 'DELF/DALF' }, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(function (l) {
       return { label: (l.charAt(0) === 'C' ? 'DALF ' : 'DELF ') + l, href: 'https://test-arena.org/delf/' + l.toLowerCase() + '.html', lang: 'fr' };
-    }), 'fr')]
+    }), 'fr')],
+    es: [ex({ ko: 'DELE', en: 'DELE' }, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(function (l) {
+      return { label: 'DELE ' + l, href: 'https://test-arena.org/dele/' + l.toLowerCase() + '.html', lang: 'es' };
+    }), 'es')]
   };
   function examSections(code) {
     return (EXAMS[code] || []).map(function (g) {
