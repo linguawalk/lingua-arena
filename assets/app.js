@@ -155,6 +155,10 @@
     var h = '<aside class="side" aria-label="' + esc(t('menu')) + '"><div class="side-head"><a href="lang.html?l=' + lang.code + '" class="side-lang" lang="' + lang.code + '">' +
       esc(lang.native) + '</a><span class="side-sub">' + esc(t('menu')) + '</span></div>';
     if (HAS_GUIDE.indexOf(lang.code) >= 0) h += '<a class="side-guide" href="guide.html?l=' + lang.code + '">📖 ' + esc(t('guide')) + '</a>';
+    if (EXAMS[lang.code]) {
+      h += '<div class="side-exams"><span class="side-exams-lab">' + esc(t('examsLabel')) + '</span><span class="side-exams-list">' +
+        EXAMS[lang.code].map(function (g) { return '<a class="side-exam" href="' + (g.main || g.items[0].href) + '">' + esc(pick(g.title)) + '</a>'; }).join('') + '</span></div>';
+    }
     c.levels.forEach(function (lv) {
       var list = c[lv.id + '_units'] || [];
       var ready = list.filter(function (u) { return (u.live || []).indexOf(lang.code) >= 0; }).length;
@@ -179,7 +183,7 @@
   }
 
   // ---------- exams, grouped by the language they belong to ----------
-  function ex(title, items, lang) { return { title: title, items: items, lang: lang }; }
+  function ex(title, items, lang, main) { return { title: title, items: items, lang: lang, main: main }; }
   function sk(base, names, lang) {
     return names.map(function (n) { return { label: n[0], href: base + n[1], lang: lang }; });
   }
@@ -189,7 +193,7 @@
         { label: 'Grammar', href: 'https://test-arena.org/toeic-grammar.html?view=study', lang: 'en' },
         { label: 'Vocabulary', href: 'https://test-arena.org/toeic/vocabulary.html', lang: 'en' },
         { label: 'L/C', href: 'https://test-arena.org/toeic/listening.html', lang: 'en' },
-        { label: 'R/C', href: 'https://test-arena.org/toeic/reading.html', lang: 'en' }], 'en'),
+        { label: 'R/C', href: 'https://test-arena.org/toeic/reading.html', lang: 'en' }], 'en', 'https://test-arena.org/toeic-grammar.html?view=study'),
       ex({ ko: 'TOEFL', en: 'TOEFL' }, sk('/toefl#', [['Reading', 'reading'], ['Listening', 'listening'], ['Speaking', 'speaking'], ['Writing', 'writing']], 'en'), 'en'),
       ex({ ko: 'IELTS Academic', en: 'IELTS Academic' }, sk('/ielts#', [['Listening', 'listening'], ['Reading', 'reading'], ['Writing', 'writing'], ['Speaking', 'speaking']], 'en'), 'en')
     ],
