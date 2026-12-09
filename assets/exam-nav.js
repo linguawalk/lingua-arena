@@ -24,6 +24,13 @@
     'html body aside nav p,html body .nav-label{margin:12px 8px 2px;font:500 11.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;color:#5B6783;letter-spacing:.02em}' +
     'html body .lesson-nav .drill-links{margin-left:10px;padding-left:6px;border-left:2px solid #D8DFEC}' +
     'html body .lesson-nav .drill-links a{font-size:13px}';
+
+  // One typeface for study and exams: same stacks as the study pages (body = IBM Plex Sans + Noto Sans KR, headings = Space Grotesk).
+  var FONT_URL = 'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap';
+  var SANS = '"IBM Plex Sans","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  var DISP = '"Space Grotesk","Noto Sans KR",sans-serif';
+  var FONT = 'html body,html body button,html body input,html body select,html body textarea,html body summary,html body aside,html body nav,html body #la-examnav{font-family:' + SANS + '}' +
+    'html body h1,html body h2,html body h3,html body h4,html body .brand,html body header .top a:first-child{font-family:' + DISP + '}';
   var HOME = 'https://lingua-arena.org/';
   var css = '#la-examnav{background:#fff;border-bottom:1px solid #D8DFEC;font:13px/1.4 system-ui,-apple-system,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;color:#1B2547}' +
     '#la-examnav .in{max-width:1280px;margin:0 auto;padding:8px 24px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}' +
@@ -36,7 +43,8 @@
     '<a href="' + HOME + '">홈</a><span class="sep">|</span><span class="lab">' + NAMES[L] + ' 시험</span>';
   EXAMS[L].forEach(function (e) { h += '<a class="ex' + (e[2].test(p) ? ' on' : '') + '" href="' + e[1] + '">' + e[0] + '</a>'; });
   h += '</div>';
-  var st = document.createElement('style'); st.textContent = css + SIDE; document.head.appendChild(st);
+  var st = document.createElement('style'); st.textContent = css + SIDE + FONT; document.head.appendChild(st);
+  if (!document.querySelector('link[href*="family=IBM+Plex+Sans"]')) { var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = FONT_URL; document.head.appendChild(fl); }
   var bar = document.createElement('div'); bar.id = 'la-examnav'; bar.setAttribute('role', 'navigation'); bar.setAttribute('aria-label', '어학 학습과 시험 이동'); bar.innerHTML = h;
   document.body.insertBefore(bar, document.body.firstChild);
 })();
