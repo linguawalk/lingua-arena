@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "ar_b2_u17",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 17,
+  "concept": "B2.U17",
+  "status": "live",
+  "title": {
+   "target": "الغاية والشرط",
+   "ko": "목적·조건의 연결어",
+   "en": "Purpose and condition linkers"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لِكَيْ",
+   "pos": "noun",
+   "read": "likay",
+   "ko": "목적",
+   "en": "purpose",
+   "ex": {
+    "t": "ذاكرت لكي أنجح.",
+    "read": "dhākartu likay anjah.",
+    "ko": "이 회의의 목적은 계획을 정하는 거예요.",
+    "en": "The purpose of this meeting is to decide the plan."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بِغَيَّةِ",
+   "pos": "noun",
+   "read": "bighayya",
+   "ko": "조건",
+   "en": "condition",
+   "ex": {
+    "t": "سافرنا بغية العمل.",
+    "read": "sāfarnā bighayya al-ʿamal.",
+    "ko": "계약의 조건을 확인하세요.",
+    "en": "Check the conditions of the contract."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "شَرِيطَةَ أَنْ",
+   "pos": "phrase",
+   "read": "sharīta an",
+   "ko": "~하기 위해",
+   "en": "in order to",
+   "ex": {
+    "t": "سأوافق شريطة أن تحضر.",
+    "read": "sa'uwāfiqu sharīta an tahdur.",
+    "ko": "표를 사기 위해 일찍 갔어요.",
+    "en": "I went early in order to buy a ticket."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مَا لَمْ",
+   "pos": "phrase",
+   "read": "mā lam",
+   "ko": "~하도록",
+   "en": "so that",
+   "ex": {
+    "t": "لن أذهب ما لم تتصل بي.",
+    "read": "lan adhhaba mā lam tattasil bī.",
+    "ko": "모두가 들을 수 있도록 크게 말했어요.",
+    "en": "I spoke loudly so that everyone could hear."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "فِي حَالِ",
+   "pos": "phrase",
+   "read": "fī hāli",
+   "ko": "~하는 한",
+   "en": "as long as",
+   "ex": {
+    "t": "في حال تأخرك اتصل بنا.",
+    "read": "fī hāli ta'akkhurika ittasil binā.",
+    "ko": "약속을 지키는 한 도와줄게요.",
+    "en": "I'll help as long as you keep your promise."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بِشَرْط",
+   "pos": "phrase",
+   "read": "bishart",
+   "ko": "~라는 조건으로",
+   "en": "provided that",
+   "ex": {
+    "t": "بشرط أن يكون الحل مناسبا.",
+    "read": "bisharti an yakūna al-hallu munāsiban.",
+    "ko": "제때 오는 조건으로 허락할게요.",
+    "en": "I'll allow it provided that you come on time."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "حَتَّى لَا",
+   "pos": "conj",
+   "read": "hattā lā",
+   "ko": "~하지 않으면",
+   "en": "unless",
+   "ex": {
+    "t": "ارتديت معطفا حتى لا أبرد.",
+    "read": "irtadaytu miʿtafan hattā lā abrud.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless you hurry, you'll be late."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "تَفَادِيًا لِـ",
+   "pos": "adv",
+   "read": "tafādīā liـ",
+   "ko": "그렇지 않으면",
+   "en": "otherwise",
+   "ex": {
+    "t": "تفاديا للمشاكل التزم بالقانون.",
+    "read": "tafādīā lilmashākili al-tazama biālqānūn.",
+    "ko": "서둘러요. 그렇지 않으면 늦어요.",
+    "en": "Hurry up; otherwise you'll be late."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِحْتِيَاطًا",
+   "pos": "phrase",
+   "read": "ihtiyātan",
+   "ko": "~에 대비해",
+   "en": "in case",
+   "ex": {
+    "t": "أخذت مظلة احتياطا.",
+    "read": "akhadhtu mizalla ihtiyātan.",
+    "ko": "비가 올 경우에 대비해 우산을 가져가요.",
+    "en": "Take an umbrella in case it rains."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "إِذَا مَا",
+   "pos": "verb",
+   "read": "idhā mā",
+   "ko": "가정하다",
+   "en": "suppose",
+   "ex": {
+    "t": "إذا ما تغير الوضع أخبرني.",
+    "read": "idhā mā taghayyara al-wadʿu akhbirnī.",
+    "ko": "만약 실패한다면 어떻게 하죠?",
+    "en": "Suppose we fail, what then?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "목적·조건 연결어: لِكَيْ / بِغَيَّةِ / مِنْ أَجْلِ أَنْ ~ · شَرِيطَةَ أَنْ / بِشَرْطِ أَنْ ~ · مَا لَمْ ~ · فِي حَالِ ~ · عَلَى أَنْ ~",
+   "en": "Purpose and condition linkers: لكي / بغية / من أجل أن ~ · شريطة أن / بشرط أن ~ · ما لم ~ · في حال ~ · على أن ~"
+  },
+  "explain": {
+   "ko": "목적과 조건을 나타내는 연결어는 접속법과 함께 씁니다. 목적: 'لكي / كي / من أجل أن / بغية أن + 접속법'(~하기 위해), 부정 목적 'حتى لا / لئلا + 접속법'(~하지 않도록), 명사 앞은 'بغية / من أجل + 명사', 'تفاديًا لـ / احتياطًا'. 조건: 'إذا + 과거형'(일반 조건), 'إن'(가능성), 'ما لم + 단축법/과거형'(~하지 않는 한), 'شريطة أن / بشرط أن + 접속법'(~라는 조건으로), 'في حال + 마스다르 / 문장'(~할 경우), 'على أن + 접속법'(단, ~라는 전제로). 'لن ~ ما لم …'(~하지 않는 한 ~하지 않겠다)는 자주 쓰입니다.",
+   "en": "Purpose and condition linkers use the subjunctive. Purpose: لكي / كي / من أجل أن / بغية أن + subjunctive (in order to); negative purpose: حتى لا / لئلا + subjunctive (so as not to); before a noun: بغية / من أجل + noun, تفاديًا لـ / احتياطًا. Condition: إذا + past (general), إن (possibility), ما لم + jussive / past (unless), شريطة أن / بشرط أن + subjunctive (provided that), في حال + verbal noun / clause (in case), على أن + subjunctive (on condition that). لن ~ ما لم … (I won't … unless …) is very common."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "لكي / كي + 접속법",
+     "~하기 위해",
+     "ذاكرت لكي أنجح."
+    ],
+    [
+     "حتى لا + 접속법",
+     "~하지 않도록",
+     "ارتديت معطفًا حتى لا أبرد."
+    ],
+    [
+     "ما لم + 단축법",
+     "~하지 않는 한",
+     "لن أذهب ما لم تتصل."
+    ],
+    [
+     "شريطة أن + 접속법",
+     "~라는 조건으로",
+     "سأوافق شريطة أن تحضر."
+    ],
+    [
+     "في حال + 명사",
+     "~할 경우",
+     "في حال تأخرك اتصل بنا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "목적 연결어 뒤는 접속법입니다.",
+    "en": "Purpose linkers take the subjunctive."
+   },
+   {
+    "ko": "'ما لم' 뒤는 단축법 또는 과거형입니다.",
+    "en": "ما لم takes the jussive or past."
+   },
+   {
+    "ko": "'شريطة أن'은 격식체에서 많이 씁니다.",
+    "en": "شريطة أن is common in formal style."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ذاكرت لكي أنجح.",
+    "read": "dhākartu likay anjaha.",
+    "ko": "표를 사기 위해 일찍 갔어요.",
+    "en": "I went early in order to buy a ticket."
+   },
+   {
+    "t": "ارتديت معطفا حتى لا أبرد.",
+    "read": "irtadaytu miʿtafan hattā lā abruda.",
+    "ko": "모두가 들을 수 있도록 크게 말했어요.",
+    "en": "I spoke loudly so that everyone could hear."
+   },
+   {
+    "t": "لن أذهب ما لم تتصل بي.",
+    "read": "lan adhhaba mā lam tattasil bī.",
+    "ko": "약속을 지키는 한 도와줄게요.",
+    "en": "I'll help as long as you keep your promise."
+   },
+   {
+    "t": "سأوافق شريطة أن تحضر.",
+    "read": "sa'uwāfiqu sharīta an tahdura.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless you hurry, you'll be late."
+   },
+   {
+    "t": "في حال تأخرك اتصل بنا.",
+    "read": "fī hāli ta'akkhurika ittasil binā.",
+    "ko": "비가 올 경우에 대비해 우산을 가져가요.",
+    "en": "Take an umbrella in case it rains."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "ذاكرت ___ أنجح.",
+    "options": [
+     "لكي",
+     "ما لم",
+     "لأن"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "ارتديت معطفًا ___ لا أبرد.",
+    "options": [
+     "حتى",
+     "ما",
+     "لم"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "لن أذهب ___ لم تتصل بي.",
+    "options": [
+     "ما",
+     "حتى",
+     "كي"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "سأوافق ___ أن تحضر.",
+    "options": [
+     "شريطة",
+     "لكي",
+     "رغم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا تذاكر كل يوم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 아르바이트를 해요?",
+     "en": "(Question) Why do you work part-time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لكي أنجح في الامتحان.",
+       "لأني سأذاكر أمس.",
+       "لا أذاكر."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ستحضر الاجتماع؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떤 조건으로 허락하셨어요?",
+     "en": "(Question) On what condition did they allow it?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، شريطة أن أنتهي من العمل.",
+       "لا، ذهبت أمس.",
+       "لا أعرف الأمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ستوافق على الخطة؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، شريطة أن يكون الحل مناسبًا."
+      },
+      {
+       "s": "A",
+       "t": "وإذا لم يكن؟"
+      },
+      {
+       "s": "B",
+       "t": "لن أوافق ما لم تتغير الشروط."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 왜 주말마다 일해?\nB: 여행 경비를 모으기 위해서야. 부모님은 성적을 유지하는 한 허락해 주셨어.\nA: 우비는 샀어?\nB: 응. 비가 올 경우에 대비해서. 서두르지 않으면 표가 매진될 거야.",
+     "en": "A: Why do you work every weekend?\nB: In order to save money for my trip. My parents agreed as long as I keep up my grades.\nA: Did you buy a raincoat?\nB: Yes, in case it rains. Unless I hurry, the tickets will sell out."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى لن يوافق B؟",
+      "options": [
+       "ما لم تتغير الشروط",
+       "إذا حضر الجميع",
+       "إذا تأخرت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نصحني الطبيب أن أمشي كل يوم لكي أبقى بصحة جيدة. وأخذت معي ماء احتياطًا. أمشي مبكرًا حتى لا أتعب من الحر. وفي حال شعرت بالتعب أتوقف وأجلس. ولن أتخلى عن ذلك ما لم يمنعني المطر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 회사의 목적은 고객이 더 쉽게 쓸 수 있도록 제품을 개선하는 것입니다. 우리는 비용을 줄이기 위해 새 시스템을 도입했습니다. 직원들이 교육을 받는 한 문제는 없을 것입니다. 그렇지 않으면 오류가 늘 수 있습니다.",
+     "en": "The aim of this company is to improve products so that customers can use them more easily. We introduced a new system in order to cut costs. There will be no problem as long as staff are trained; otherwise errors may increase."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لماذا يمشي مبكرًا؟",
+      "options": [
+       "حتى لا يتعب من الحر",
+       "لأنه لا يملك عملًا",
+       "للتسوق"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل نبدأ المشروع؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، بغية إنهائه قبل الصيف."
+      },
+      {
+       "s": "A",
+       "t": "وهل توجد شروط؟"
+      },
+      {
+       "s": "B",
+       "t": "على أن تتوفر الميزانية."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 여행사입니다.\n손님: 취소 수수료 없이 예약할 수 있나요?\n직원: 3일 전에 취소하시면 수수료가 없습니다.\n손님: 알겠습니다. 비가 올 경우에 대비해 보험도 넣을게요.",
+     "en": "Staff: Travel agency.\nGuest: Can I book without a cancellation fee?\nStaff: If you cancel three days before, there is no fee.\nGuest: Fine. I'll add insurance in case it rains."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الغاية: إنهاؤه قبل ______",
+      "answers": [
+       "الصيف"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الشرط: أن تتوفر ______",
+      "answers": [
+       "الميزانية"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ذاكرت ___ أنجح.\n2) ارتديت معطفًا ___ لا أبرد.\n3) لن أذهب ___ لم تتصل بي.",
+    "trans": {
+     "ko": "1) 표를 사기 위해 일찍 갔어요. 2) 약속을 지키는 한 도와줄게요. 3) 서두르지 않으면 늦을 거예요.",
+     "en": "1) I went early in order to buy a ticket. 2) I'll help as long as you keep your promise. 3) Unless you hurry, you'll be late."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ذاكرت ___ أنجح.",
+      "options": [
+       "لكي",
+       "ما لم",
+       "لأن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ارتديت معطفًا ___ لا أبرد.",
+      "options": [
+       "حتى",
+       "ما",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لن أذهب ___ لم تتصل بي.",
+      "options": [
+       "ما",
+       "حتى",
+       "كي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أخذت معي مظلة (1) . سأخرج (2) لم تمطر. وسأتصل بك (3) حال وصولي.",
+    "trans": {
+     "ko": "이 회사의 목적은 고객이 더 쉽게 쓸 수 있도록 제품을 개선하는 것입니다. 우리는 비용을 줄이기 위해 새 시스템을 도입했습니다. 직원들이 교육을 받는 한 문제는 없을 것입니다. 그렇지 않으면 오류가 늘 수 있습니다.",
+     "en": "The aim of this company is to improve products so that customers can use them more easily. We introduced a new system in order to cut costs. There will be no problem as long as staff are trained; otherwise errors may increase."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "احتياطًا",
+       "احتياط",
+       "أحتاط"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ما",
+       "لو",
+       "ثم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "في",
+       "من",
+       "إلى"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "إعلان\nتتيح الشركة العمل من البيت شريطة أن يحضر الموظف الاجتماعات الأسبوعية. وبغية رفع الإنتاج ستقدم دورات مجانية. وفي حال تأخر التسليم يطبق خصم صغير، على ألا يتجاوز عشرة بالمئة.",
+    "trans": {
+     "ko": "이용 안내\n도서관 회원은 신분증을 지참하는 조건으로 책을 빌릴 수 있습니다. 대출 기간은 2주이며, 연체하지 않는 한 연장이 가능합니다. 책을 훼손할 경우를 대비해 보증금이 필요합니다.",
+     "en": "USER GUIDE\nLibrary members may borrow books provided that they bring ID. The loan period is two weeks and can be extended as long as the book is not overdue. A deposit is required in case a book is damaged."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما شرط العمل من البيت؟",
+      "options": [
+       "حضور الاجتماعات الأسبوعية",
+       "السفر",
+       "تقديم هدية"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لماذا تقدم الدورات؟",
+      "options": [
+       "لرفع الإنتاج",
+       "للترفيه",
+       "للدعاية"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "تدربت سلمى كثيرًا لكي تفوز بالسباق. ارتدت حذاءً خفيفًا حتى لا تتعب. وقالت إنها لن تتوقف ما لم تصل إلى النهاية.",
+    "trans": {
+     "ko": "준호는 시험에 합격하기 위해 매일 공부해요. 부모님은 그가 건강을 지키는 한 응원하세요. 서두르지 않으면 접수가 끝나므로 오늘 신청하려고 해요.",
+     "en": "Junho studies every day in order to pass the exam. His parents support him as long as he stays healthy. Unless he hurries, registration will close, so he plans to apply today."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "تدربت سلمى لكي تفوز.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "توقفت سلمى في منتصف السباق.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "السباق في مدينة كبيرة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ذاكرت لكي أنجح.",
+    "read": "dhākartu likay anjah.",
+    "ko": "왜 그렇게 일찍 갔어요?",
+    "en": "Why did you go so early?",
+    "situation": {
+     "ko": "목적을 물을 때",
+     "en": "Asking about a purpose"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ارتديت معطفا حتى لا أبرد.",
+    "read": "irtadaytu miʿtafan hattā lā abrud.",
+    "ko": "표를 사기 위해 일찍 갔어요.",
+    "en": "I went early in order to buy a ticket.",
+    "situation": {
+     "ko": "목적을 말할 때",
+     "en": "Stating a purpose"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لن أذهب ما لم تتصل بي.",
+    "read": "lan adhhaba mā lam tattasil bī.",
+    "ko": "모두가 들을 수 있도록 크게 말했어요.",
+    "en": "I spoke loudly so that everyone could hear.",
+    "situation": {
+     "ko": "결과적 목적을 말할 때",
+     "en": "A purpose with a clause"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "سأوافق شريطة أن تحضر.",
+    "read": "sa'uwāfiqu sharīta an tahdur.",
+    "ko": "약속을 지키는 한 도와줄게요.",
+    "en": "I'll help as long as you keep your promise.",
+    "situation": {
+     "ko": "조건을 말할 때",
+     "en": "Setting a condition"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "في حال تأخرك اتصل بنا.",
+    "read": "fī hāli ta'akkhurika ittasil binā.",
+    "ko": "제때 오는 조건으로 허락할게요.",
+    "en": "I'll allow it provided that you come on time.",
+    "situation": {
+     "ko": "격식 있는 조건",
+     "en": "A formal condition"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أخذت مظلة احتياطا.",
+    "read": "akhadhtu mizalla ihtiyātan.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless you hurry, you'll be late.",
+    "situation": {
+     "ko": "부정 조건을 말할 때",
+     "en": "A negative condition"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "بغية النجاح تدربت كثيرا.",
+    "read": "bighayya an-najāhi tadarrabtu kathīran.",
+    "ko": "서둘러요. 그렇지 않으면 늦어요.",
+    "en": "Hurry up; otherwise you'll be late.",
+    "situation": {
+     "ko": "경고할 때",
+     "en": "Warning"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "على أن تتوفر الميزانية.",
+    "read": "ʿalā an tatawaffara al-mīzāniyya.",
+    "ko": "비가 올 경우에 대비해 우산을 가져가요.",
+    "en": "Take an umbrella in case it rains.",
+    "situation": {
+     "ko": "대비할 때",
+     "en": "Preparing for a possibility"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ لكي أ~.",
+    "read": "~ likay a~.",
+    "ko": "~하기 위해",
+    "en": "(in order) to + verb / so as to + verb."
+   },
+   {
+    "id": "w2",
+    "t": "~ حتى لا ~.",
+    "read": "~ hattā lā ~.",
+    "ko": "~하도록",
+    "en": "so that + clause (can / could / will / would)."
+   },
+   {
+    "id": "w3",
+    "t": "لن ~ ما لم ~.",
+    "read": "lan ~ mā lam ~.",
+    "ko": "~하는 한 / ~라는 조건으로",
+    "en": "as long as / provided that + clause."
+   },
+   {
+    "id": "w4",
+    "t": "شريطة أن ~.",
+    "read": "sharīta an ~.",
+    "ko": "~하지 않으면",
+    "en": "unless + clause / otherwise + clause."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "목적과 조건을 나타내는 표현을 써서 계획을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about a plan, using purpose and condition linkers."
+   },
+   "must_include": [
+    {
+     "label": "لكي / كي",
+     "match": [
+      "لكي",
+      "كي"
+     ]
+    },
+    {
+     "label": "حتى لا",
+     "match": [
+      "حتى لا"
+     ]
+    },
+    {
+     "label": "ما لم",
+     "match": [
+      "ما لم"
+     ]
+    },
+    {
+     "label": "شريطة أن",
+     "match": [
+      "شريطة أن"
+     ]
+    }
+   ],
+   "model": "ذاكرت كل يوم لكي أنجح. أخذت معي مظلة حتى لا أبتل. لن أذهب ما لم تتصل بي. سأوافق شريطة أن تحضر معي.",
+   "model_trans": {
+    "ko": "저는 여행 경비를 모으기 위해 주말에 아르바이트를 해요. 부모님은 제가 학교 성적을 유지하는 한 여행을 허락하셨어요. 비가 올 경우에 대비해 우비도 샀어요. 서두르지 않으면 표가 매진될 거예요.",
+    "en": "I work part-time at weekends in order to save money for my trip. My parents allowed it as long as I keep up my grades. I also bought a raincoat in case it rains. Unless I hurry, the tickets will sell out."
+   }
+  }
+ }
+}

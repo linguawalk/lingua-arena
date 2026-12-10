@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_b2_u03",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 3,
+  "concept": "B2.U03",
+  "status": "live",
+  "title": {
+   "target": "المبني للمجهول في نقل الأخبار",
+   "ko": "보도 수동태",
+   "en": "Reporting passives"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يُقَال",
+   "pos": "phrase",
+   "read": "yuqāl",
+   "ko": "알려져 있다",
+   "en": "be known",
+   "ex": {
+    "t": "يقال إن الشركة ستغلق.",
+    "read": "yuqālu inna ash-sharika satughlaq.",
+    "ko": "그 회사는 환경 보호로 알려져 있어요.",
+    "en": "The company is known for protecting the environment."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "يُعْتَقَد",
+   "pos": "phrase",
+   "read": "yuʿtaqad",
+   "ko": "믿어지다",
+   "en": "be believed",
+   "ex": {
+    "t": "يعتقد أن الخبر صحيح.",
+    "read": "yuʿtaqadu anna al-khabara sahīh.",
+    "ko": "그 건물은 200년 전에 지어진 것으로 믿어져요.",
+    "en": "The building is believed to have been built 200 years ago."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "يُرْوَى",
+   "pos": "phrase",
+   "read": "yurwā",
+   "ko": "추정되다",
+   "en": "be estimated",
+   "ex": {
+    "t": "يروى أن المدينة قديمة.",
+    "read": "yurwā anna al-madīna qadīma.",
+    "ko": "참가자는 만 명으로 추정돼요.",
+    "en": "The number of participants is estimated at ten thousand."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "تَقْرِير",
+   "pos": "verb",
+   "read": "taqrīr",
+   "ko": "주장하다",
+   "en": "claim",
+   "ex": {
+    "t": "نشرت الصحيفة تقريرا مفصلا.",
+    "read": "nasharati as-sahīfa taqrīran mufassalan.",
+    "ko": "그는 자신이 무죄라고 주장해요.",
+    "en": "He claims to be innocent."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَصْدَر",
+   "pos": "phrase",
+   "read": "masdar",
+   "ko": "보고되다",
+   "en": "be reported",
+   "ex": {
+    "t": "قال مصدر مطلع.",
+    "read": "qāla masdarun muttaliʿ.",
+    "ko": "피해는 없는 것으로 보고됐어요.",
+    "en": "No damage has been reported."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "شَائِعَة",
+   "pos": "phrase",
+   "read": "shā'iʿa",
+   "ko": "발표되다",
+   "en": "be announced",
+   "ex": {
+    "t": "انتشرت شائعة جديدة.",
+    "read": "intasharat shā'iʿa jadīda.",
+    "ko": "결과는 다음 주에 발표될 거예요.",
+    "en": "The results will be announced next week."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "أَكَّدَ",
+   "pos": "noun",
+   "read": "akkada",
+   "ko": "당국",
+   "en": "authorities",
+   "ex": {
+    "t": "أكد المتحدث الخبر.",
+    "read": "akkada al-mutahaddithu al-khabar.",
+    "ko": "당국은 사고 원인을 조사하고 있어요.",
+    "en": "The authorities are investigating the cause of the accident."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "يُتَوَقَّع",
+   "pos": "noun",
+   "read": "yutawaqqaʿ",
+   "ko": "소문",
+   "en": "rumour",
+   "ex": {
+    "t": "يتوقع أن ترتفع الأسعار.",
+    "read": "yutawaqqaʿu an tartafiʿa al-asʿār.",
+    "ko": "그가 사임한다는 소문이 있어요.",
+    "en": "There is a rumour that he is resigning."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "يُزْعَم",
+   "pos": "noun",
+   "read": "yuzʿam",
+   "ko": "전문가",
+   "en": "expert",
+   "ex": {
+    "t": "يزعم أنه غادر البلد.",
+    "read": "yuzʿamu annahu ghādara al-balad.",
+    "ko": "전문가들은 경기가 회복될 것으로 봐요.",
+    "en": "Experts expect the economy to recover."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِدِّعَاء",
+   "pos": "phrase",
+   "read": "iddiʿā'",
+   "ko": "확인되다",
+   "en": "be confirmed",
+   "ex": {
+    "t": "لا دليل على هذا الادعاء.",
+    "read": "lā dalīla ʿalā hadhā al-āddiʿā'.",
+    "ko": "그 소식은 아직 확인되지 않았어요.",
+    "en": "The news has not yet been confirmed."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "보도 수동태: يُقَالُ إِنَّ ~ · يُعْتَقَدُ أَنَّ ~ · يُرْوَى أَنَّ ~ · مِنَ اَلْمَعْرُوفِ أَنَّ ~ · تُشِيرُ اَلتَّقَارِيرُ إِلَى أَنَّ ~",
+   "en": "Reporting passives: يقال إن ~ · يعتقد أن ~ · يروى أن ~ · من المعروف أن ~ · تشير التقارير إلى أن ~"
+  },
+  "explain": {
+   "ko": "뉴스나 보고에서는 행위자를 밝히지 않고 '~라고 한다 / ~라고 여겨진다'를 수동으로 말합니다. 형식은 '수동 동사 + إنّ/أنّ + 문장'입니다: يُقال إنّ الشركة ستُغلق(회사가 문을 닫을 것이라고 한다), يُعتقد أنّ الخبر صحيح, يُتوقع أن + 접속법(~할 것으로 예상된다). 'يقال, يُروى, يُذكر'처럼 말을 옮기는 동사 뒤에는 'إنّ', 판단·예상 동사 뒤에는 'أنّ'을 씁니다. 'من المعروف أن ~'(~은 잘 알려져 있다), 'تشير التقارير إلى أن ~'(보고서에 따르면 ~)도 같은 기능입니다. 불확실한 소식에는 'يُزعم أن ~'(~라고 주장된다)을 씁니다.",
+   "en": "News and reports state 'it is said / believed that…' with the passive, omitting the agent: passive verb + إنّ/أنّ + clause. Examples: يُقال إنّ الشركة ستُغلق, يُعتقد أنّ الخبر صحيح, يُتوقع أن + subjunctive. After speech verbs (يقال, يروى, يذكر) use إنّ; after judgement or expectation verbs use أنّ. Equivalents are من المعروف أن ~ and تشير التقارير إلى أن ~. For doubtful news use يُزعم أن ~ (it is claimed that)."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "يُقال إنّ ~",
+     "~라고 한다",
+     "يُقال إن الشركة ستُغلق."
+    ],
+    [
+     "يُعتقد أنّ ~",
+     "~라고 여겨진다",
+     "يُعتقد أن الخبر صحيح."
+    ],
+    [
+     "يُتوقع أن ~",
+     "~할 것으로 예상된다",
+     "يُتوقع أن ترتفع الأسعار."
+    ],
+    [
+     "من المعروف أن ~",
+     "~은 잘 알려져 있다",
+     "من المعروف أن الرياضة مفيدة."
+    ],
+    [
+     "يُزعم أن ~",
+     "~라고 주장된다",
+     "يُزعم أنه غادر البلد."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'يقال' 뒤는 'إنّ', 'يُعتقد' 뒤는 'أنّ'입니다.",
+    "en": "إنّ after يقال; أنّ after يعتقد."
+   },
+   {
+    "ko": "행위자는 말하지 않습니다.",
+    "en": "The agent is not named."
+   },
+   {
+    "ko": "불확실한 소식은 'يُزعم'로 거리를 둡니다.",
+    "en": "يُزعم keeps distance from doubtful news."
+   }
+  ],
+  "examples": [
+   {
+    "t": "يقال إن الشركة ستغلق قريبا.",
+    "read": "yuqālu inna ash-sharika satughlaqu qarīban.",
+    "ko": "그 회사는 환경 보호로 알려져 있어요.",
+    "en": "The company is known to protect the environment."
+   },
+   {
+    "t": "يعتقد أن الخبر صحيح.",
+    "read": "yuʿtaqadu anna al-khabara sahīh.",
+    "ko": "그는 현재 파리에 머물고 있는 것으로 알려져 있어요.",
+    "en": "He is said to be staying in Paris at the moment."
+   },
+   {
+    "t": "يتوقع أن ترتفع الأسعار.",
+    "read": "yutawaqqaʿu an tartafiʿa al-asʿār.",
+    "ko": "그 그림은 도난당한 것으로 믿어져요.",
+    "en": "The painting is believed to have been stolen."
+   },
+   {
+    "t": "من المعروف أن الرياضة مفيدة.",
+    "read": "mina al-maʿrūfi anna ar-riyāda mufīda.",
+    "ko": "그 소식은 아직 확인되지 않은 것으로 보고돼요.",
+    "en": "It is reported that the news has not been confirmed yet."
+   },
+   {
+    "t": "يزعم أنه غادر البلد ليلا.",
+    "read": "yuzʿamu annahu ghādara al-balada laylan.",
+    "ko": "참가자는 만 명으로 추정돼요.",
+    "en": "It is estimated that ten thousand people took part."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ إن الشركة ستغلق قريبًا.",
+    "options": [
+     "يقال",
+     "قال",
+     "أقول"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "يعتقد ___ الخبر صحيح.",
+    "options": [
+     "أن",
+     "إن",
+     "لو"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ أن ترتفع الأسعار.",
+    "options": [
+     "يتوقع",
+     "توقع",
+     "أتوقع"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "من المعروف ___ الرياضة مفيدة.",
+    "options": [
+     "أن",
+     "لو",
+     "لم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل صحيح أن الشركة ستغلق؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 뉴스에서 뭐라고 해요?",
+     "en": "(Question) What does the news say?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "يقال ذلك، لكن لم يؤكد بعد.",
+       "أغلقت أمس.",
+       "لا أحب الشركة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الذي يقال عن المدينة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 화재의 원인은 뭐라고 알려졌나요?",
+     "en": "(Question) What is said to be the cause of the fire?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "يقال إنها من أقدم مدن العالم.",
+       "ستفتح غدًا.",
+       "لا أحب المدن."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل سمعت الخبر؟ يقال إن الشركة ستغلق أبوابها."
+      },
+      {
+       "s": "B",
+       "t": "أعتقد أنها شائعة. لم يؤكد أحد ذلك."
+      },
+      {
+       "s": "A",
+       "t": "لكن تقريرًا يشير إلى أن المبيعات انخفضت."
+      },
+      {
+       "s": "B",
+       "t": "يتوقع أن يصدر بيان رسمي غدًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 박물관 도난 사건 들었어?\nB: 응. 귀중한 그림이 도난당한 것으로 보고됐대.\nA: 범인은 잡혔어?\nB: 아직. 범인은 밤에 침입한 것으로 알려져 있고, 경찰은 계획적이었다고 보고 있대.",
+     "en": "A: Did you hear about the museum theft yesterday?\nB: Yes. A valuable painting is reported to have been stolen.\nA: Have they caught the thief?\nB: Not yet. The thief is said to have broken in at night, and the police believe the crime was planned."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يعتقد B؟",
+      "options": [
+       "أن الخبر شائعة",
+       "أن الخبر مؤكد",
+       "أن الشركة نجحت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تقول الصحيفة إن المتحف الجديد سيفتح أبوابه الشهر القادم. ويقال إن تكلفة بنائه كانت كبيرة. ومن المعروف أن المدينة تستقبل ملايين السياح. ويتوقع أن يزداد عدد الزوار بعد الافتتاح."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘의 주요 뉴스입니다. 어젯밤 시내 한 건물에서 화재가 발생했습니다. 불은 전기 합선으로 시작된 것으로 알려졌습니다. 다행히 인명 피해는 없는 것으로 보고되었습니다. 당국은 정확한 원인을 조사 중입니다.",
+     "en": "Here is today's news. A fire broke out in a city building last night. It is said to have been started by a short circuit. Fortunately, no casualties have been reported. The authorities are investigating the exact cause."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى يفتح المتحف؟",
+      "options": [
+       "الشهر القادم",
+       "الأسبوع الماضي",
+       "العام القادم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الذي يقال عن الحادث؟"
+      },
+      {
+       "s": "B",
+       "t": "يعتقد أن السبب عطل فني."
+      },
+      {
+       "s": "A",
+       "t": "وهل هناك مصابون؟"
+      },
+      {
+       "s": "B",
+       "t": "لم يؤكد ذلك بعد، ويتوقع أن يصدر التقرير مساءً."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 방송국 보도국입니다.\n손님: 어제 사고 소식을 들었는데 사실인가요?\n기자: 아직 확인되지 않았습니다. 참가자는 만 명으로 추정된다는 보도가 있습니다.\n손님: 그럼 확인되는 대로 알려 주세요.",
+     "en": "Reporter: Newsroom.\nGuest: I heard about yesterday's accident. Is it true?\nReporter: It hasn't been confirmed yet. It has been reported that ten thousand people were estimated to take part.\nGuest: Then please tell me as soon as it is confirmed."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يعتقد أن السبب ______ فني",
+      "answers": [
+       "عطل"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "يتوقع أن يصدر ______ مساء",
+      "answers": [
+       "التقرير"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ إن الشركة ستغلق قريبًا.\n2) يعتقد ___ الخبر صحيح.\n3) من المعروف ___ الرياضة مفيدة.",
+    "trans": {
+     "ko": "1) 그는 현재 파리에 있는 것으로 알려져 있어요. 2) 그 그림은 도난당한 것으로 믿어져요. 3) 참가자는 만 명으로 추정돼요.",
+     "en": "1) He is said to be in Paris at the moment. 2) The painting is believed to have been stolen. 3) It is estimated that ten thousand people took part."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ إن الشركة ستغلق قريبًا.",
+      "options": [
+       "يقال",
+       "قال",
+       "أقول"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "يعتقد ___ الخبر صحيح.",
+      "options": [
+       "أن",
+       "إن",
+       "لو"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "من المعروف ___ الرياضة مفيدة.",
+      "options": [
+       "أن",
+       "لو",
+       "لم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "نشرت الصحيفة اليوم (1) عن المدينة. (2) أن عدد السكان سيرتفع. ومن (3) أن المدينة تقع على البحر.",
+    "trans": {
+     "ko": "오늘의 주요 뉴스입니다. 어젯밤 시내 한 건물에서 화재가 발생했습니다. 불은 전기 합선으로 시작된 것으로 알려졌습니다. 다행히 인명 피해는 보고되지 않았으며, 당국은 정확한 원인을 조사 중입니다.",
+     "en": "Here is today's news. A fire broke out in a city building last night. It is thought to have been started by a short circuit. Fortunately, no casualties have been reported, and the authorities are investigating the exact cause."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "تقريرًا",
+       "قطة",
+       "حذاء"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "يتوقع",
+       "توقعت",
+       "أتوقع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "المعروف",
+       "المعرفة",
+       "عرفت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "خبر عاجل\nيقال إن مطارًا جديدًا سيبنى شمال المدينة. ويتوقع أن ينتهي العمل خلال أربع سنوات. وتشير التقارير إلى أن التكلفة ستبلغ مليار دولار. ولم يؤكد المسؤولون الخبر رسميًا بعد.",
+    "trans": {
+     "ko": "기사\n한 연구에 따르면 하루 8시간 이상 앉아 있는 사람은 심장병 위험이 높은 것으로 알려져 있다. 전문가들은 한 시간마다 일어나 걷는 것이 효과적이라고 주장한다. 그러나 이 연구는 아직 충분히 확인되지 않았다는 지적도 있다.",
+     "en": "ARTICLE\nAccording to a study, people who sit for more than eight hours a day are known to have a higher risk of heart disease. Experts claim that standing up and walking every hour is effective. However, some point out that the study has not been confirmed enough."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين سيبنى المطار؟",
+      "options": [
+       "شمال المدينة",
+       "جنوبها",
+       "في البحر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هل أكد المسؤولون الخبر؟",
+      "options": [
+       "لا، لم يؤكدوه بعد",
+       "نعم، أكدوه",
+       "رفضوه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "يروى أن القصر بني قبل ثمانمئة عام. ويعتقد أن ملكًا عاش فيه. أما اليوم فيزوره آلاف السياح كل سنة.",
+    "trans": {
+     "ko": "시장이 사임한다는 소문이 돌고 있어요. 하지만 시청은 이를 확인하지 않았어요. 시민들은 공식 발표를 기다리고 있어요.",
+     "en": "A rumour is going round that the mayor is resigning. But City Hall has not confirmed it. Citizens are waiting for an official announcement."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "يروى أن القصر قديم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ما زال الملك يعيش في القصر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "القصر يقع قرب البحر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "يقال إن الشركة ستغلق.",
+    "read": "yuqālu inna ash-sharika satughlaq.",
+    "ko": "뉴스에서 뭐라고 하나요?",
+    "en": "What does the news say?",
+    "situation": {
+     "ko": "소식을 물을 때",
+     "en": "Asking about a news story"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "يعتقد أن الخبر صحيح.",
+    "read": "yuʿtaqadu anna al-khabara sahīh.",
+    "ko": "그는 현재 파리에 있는 것으로 알려져 있어요.",
+    "en": "He is said to be in Paris at the moment.",
+    "situation": {
+     "ko": "전해 들은 정보를 말할 때",
+     "en": "Passing on reported information"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "يتوقع أن ترتفع الأسعار.",
+    "read": "yutawaqqaʿu an tartafiʿa al-asʿār.",
+    "ko": "그 화재는 전기 합선 때문에 일어난 것으로 보여요.",
+    "en": "The fire is thought to have been caused by a short circuit.",
+    "situation": {
+     "ko": "원인을 추정할 때",
+     "en": "Suggesting a cause"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "من المعروف أن المدينة قديمة.",
+    "read": "mina al-maʿrūfi anna al-madīna qadīma.",
+    "ko": "피해는 없는 것으로 보고됐어요.",
+    "en": "It has been reported that there was no damage.",
+    "situation": {
+     "ko": "공식 보도를 전할 때",
+     "en": "Giving an official report"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "تشير التقارير إلى انخفاض المبيعات.",
+    "read": "tushīru at-taqārīru ilā inkhifādi al-mabīʿāt.",
+    "ko": "참가자는 만 명으로 추정돼요.",
+    "en": "It is estimated that ten thousand people took part.",
+    "situation": {
+     "ko": "숫자를 추정할 때",
+     "en": "Estimating a number"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "يروى أن المكان مسكون.",
+    "read": "yurwā anna al-makāna maskūn.",
+    "ko": "그 소식은 아직 확인되지 않았어요.",
+    "en": "The news hasn't been confirmed yet.",
+    "situation": {
+     "ko": "불확실함을 말할 때",
+     "en": "Showing uncertainty"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "يزعم أنه غادر البلد.",
+    "read": "yuzʿamu annahu ghādara al-balad.",
+    "ko": "저는 그 소문을 믿지 않아요.",
+    "en": "I don't believe the rumour.",
+    "situation": {
+     "ko": "의견을 말할 때",
+     "en": "Giving a personal view"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "لم يؤكد الخبر رسميا بعد.",
+    "read": "lam yu'akkadi al-khabaru rasmiyyan baʿd.",
+    "ko": "자세한 내용은 발표를 기다려 봅시다.",
+    "en": "Let's wait for the announcement for details.",
+    "situation": {
+     "ko": "대화를 정리할 때",
+     "en": "Wrapping up"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "يقال إن ~.",
+    "read": "yuqālu inna ~.",
+    "ko": "~라고 한다. (It is + p.p. that ...)",
+    "en": "It is said / believed / reported that ..."
+   },
+   {
+    "id": "w2",
+    "t": "يعتقد أن ~.",
+    "read": "yuʿtaqadu anna ~.",
+    "ko": "~인 것으로 알려져 있다. (주어 + be p.p. + to)",
+    "en": "He is said / known / thought to + base verb."
+   },
+   {
+    "id": "w3",
+    "t": "يتوقع أن ~.",
+    "read": "yutawaqqaʿu an ~.",
+    "ko": "~했던 것으로 알려져 있다.",
+    "en": "He is said to have + p.p."
+   },
+   {
+    "id": "w4",
+    "t": "من المعروف أن ~.",
+    "read": "mina al-maʿrūfi anna ~.",
+    "ko": "~하고 있는 것으로 보인다.",
+    "en": "He is believed to be + -ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "뉴스 보도 문체로 사건에 대해 보도 수동태를 사용해 4문장 써 보세요.",
+    "en": "Write 4 sentences about an event in news style, using reporting passives."
+   },
+   "must_include": [
+    {
+     "label": "يقال إن",
+     "match": [
+      "يقال إن"
+     ]
+    },
+    {
+     "label": "يعتقد أن / يتوقع أن",
+     "match": [
+      "يعتقد أن",
+      "يتوقع أن"
+     ]
+    },
+    {
+     "label": "من المعروف أن",
+     "match": [
+      "من المعروف أن"
+     ]
+    }
+   ],
+   "model": "يقال إن الشركة ستغلق أبوابها قريبا. يعتقد أن السبب هو انخفاض المبيعات. يتوقع أن يصدر بيان رسمي غدا. ومن المعروف أن الأخبار غير المؤكدة تنتشر بسرعة.",
+   "model_trans": {
+    "ko": "한 박물관에서 귀중한 그림이 도난당한 것으로 보고됐습니다. 범인은 밤에 침입한 것으로 알려져 있습니다. 경찰은 이 사건이 계획적이었다고 믿고 있습니다. 그림의 가치는 수백만 유로로 추정됩니다.",
+    "en": "A valuable painting is reported to have been stolen from a museum. The thief is said to have broken in at night. The police are believed to think the crime was planned. The value of the painting is estimated at several million euros."
+   }
+  }
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "ar_b2_u13",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 13,
+  "concept": "B2.U13",
+  "status": "live",
+  "title": {
+   "target": "أل والتنكير والمحددات",
+   "ko": "관사와 한정사 심화",
+   "en": "Articles and determiners"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "جَمِيع",
+   "pos": "noun",
+   "read": "jamīʿ",
+   "ko": "정보",
+   "en": "information",
+   "ex": {
+    "t": "جميع الطلاب حضروا.",
+    "read": "jamīʿu at-tullābi hadarūā.",
+    "ko": "그 웹사이트에는 유용한 정보가 많아요.",
+    "en": "The website has a lot of useful information."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مُعْظَم",
+   "pos": "noun",
+   "read": "muʿzam",
+   "ko": "조언",
+   "en": "advice",
+   "ex": {
+    "t": "معظم الناس يحبون الموسيقى.",
+    "read": "muʿzamu an-nāsi yuhibbūna al-mūsīqā.",
+    "ko": "조언을 하나 드릴게요.",
+    "en": "Let me give you a piece of advice."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بَعْض",
+   "pos": "noun",
+   "read": "baʿd",
+   "ko": "가구",
+   "en": "furniture",
+   "ex": {
+    "t": "بعض الأصدقاء سافروا.",
+    "read": "baʿdu al-asdiqā'i sāfarūā.",
+    "ko": "새 가구를 샀어요.",
+    "en": "We bought some new furniture."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَيّ",
+   "pos": "noun",
+   "read": "ayy",
+   "ko": "뉴스",
+   "en": "news",
+   "ex": {
+    "t": "هل معك أي قلم؟",
+    "read": "hal maʿaka ayyu qalam?",
+    "ko": "좋은 소식이 있어요.",
+    "en": "I have some good news."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "كِلَا",
+   "pos": "det",
+   "read": "kilā",
+   "ko": "각각의",
+   "en": "each",
+   "ex": {
+    "t": "كلا الأخوين مجتهد.",
+    "read": "kilā al-akhawayni mujtahid.",
+    "ko": "각 학생은 책을 한 권씩 받았어요.",
+    "en": "Each student received a book."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "كُلّ",
+   "pos": "det",
+   "read": "kull",
+   "ko": "모든",
+   "en": "every",
+   "ex": {
+    "t": "كل طالب له كتاب.",
+    "read": "kullu tālibin lahu kitāb.",
+    "ko": "모든 사람이 그 소식을 들었어요.",
+    "en": "Everyone has heard the news."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "قَلِيل",
+   "pos": "phrase",
+   "read": "qalīl",
+   "ko": "거의 없는",
+   "en": "hardly any",
+   "ex": {
+    "t": "قليل من الناس يعرفون ذلك.",
+    "read": "qalīlun mina an-nāsi yaʿrifūna dhalik.",
+    "ko": "남은 시간이 거의 없어요.",
+    "en": "There is hardly any time left."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "عَدَد",
+   "pos": "det",
+   "read": "ʿadad",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "عدد من الناس حضر.",
+    "read": "ʿadadun mina an-nāsi hadar.",
+    "ko": "충분한 돈이 없어요.",
+    "en": "I don't have enough money."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "نَفْس",
+   "pos": "det",
+   "read": "nafs",
+   "ko": "둘 다",
+   "en": "both",
+   "ex": {
+    "t": "هذا نفس الكتاب.",
+    "read": "hadhā nafsu al-kitāb.",
+    "ko": "둘 다 좋은 선택이에요.",
+    "en": "Both are good choices."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "غَيْر",
+   "pos": "det",
+   "read": "ghayr",
+   "ko": "어느 쪽도 아닌",
+   "en": "neither",
+   "ex": {
+    "t": "غير معروف هذا الأمر.",
+    "read": "ghayru maʿrūfin hadhā al-amr.",
+    "ko": "어느 쪽도 맞지 않아요.",
+    "en": "Neither answer is correct."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "관사와 한정사 심화: اَلْ 정관 · 탄윈 부정 · 이다파(إِضَافَة)의 한정 · كُلّ / بَعْض / مُعْظَم / جَمِيع / أَيّ · كِلَا / كِلْتَا",
+   "en": "Articles and determiners: definite ال · indefinite tanwin · definiteness via iḍāfa · كل / بعض / معظم / جميع / أي · كلا / كلتا"
+  },
+  "explain": {
+   "ko": "아랍어에는 부정관사가 없고 '탄윈(ـٌ ـً ـٍ)'이 부정(非한정)을, 'ال'이 정관사를 나타냅니다. ① 'ال + 명사'는 특정·일반 개념: 'الكتاب مفيد'(그 책은 / 책이란), 탄윈 명사는 불특정: 'كتابٌ مفيد'. ② 이다파(소유 구조)의 앞 명사는 'ال' 없이 한정됩니다: 'كتابُ الطالب'(그 학생의 책), 뒤 명사가 한정이면 전체가 한정입니다. ③ 한정사: 'كل + 단수 부정 명사'(كل طالب) / 'كل + ال + 복수'(كل الطلاب) / 'جميع + ال + 복수', 'معظم + ال + 복수'(대부분), 'بعض + ال + 복수'(일부), 'أي + 단수 부정'(어떤 ~라도), 'كلا / كلتا + 쌍수 한정'(둘 다). ④ 'قليل من + ال + 복수'(소수의), 'عدد من'(몇몇의).",
+   "en": "Arabic has no indefinite article: tanwin (ـٌ ـً ـٍ) marks indefiniteness and ال marks definiteness. 1) ال + noun is specific or generic (الكتاب مفيد); a tanwin noun is non-specific (كتابٌ مفيد). 2) In an iḍāfa the first noun is definite without ال: كتابُ الطالب; if the second noun is definite, the whole is. 3) Determiners: كل + indefinite singular (كل طالب) / كل + ال + plural (كل الطلاب); جميع / معظم / بعض + ال + plural; أي + indefinite singular (any); كلا / كلتا + definite dual (both). 4) قليل من + ال + plural (few), عدد من (some / a number of)."
+  },
+  "table": {
+   "head": [
+    "한정사 / محدد",
+    "구조 / تركيب",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "كل",
+     "كل + 부정 단수",
+     "كل طالب له كتاب."
+    ],
+    [
+     "جميع / معظم / بعض",
+     "+ ال + 복수",
+     "معظم الناس يحبون الموسيقى."
+    ],
+    [
+     "أي",
+     "أي + 부정 단수",
+     "هل معك أي قلم؟"
+    ],
+    [
+     "كلا / كلتا",
+     "+ 쌍수 한정",
+     "كلا الأخوين مجتهد."
+    ],
+    [
+     "قليل من / عدد من",
+     "+ ال + 복수",
+     "قليل من الناس يعرفون."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'كل' 뒤 단수 명사는 부정(탄윈)입니다.",
+    "en": "After كل a singular noun is indefinite."
+   },
+   {
+    "ko": "이다파의 앞 명사에는 'ال'을 붙이지 않습니다.",
+    "en": "No ال on the first noun of an iḍāfa."
+   },
+   {
+    "ko": "'كلا / كلتا'는 단수 동사를 받습니다.",
+    "en": "كلا / كلتا take a singular verb."
+   }
+  ],
+  "examples": [
+   {
+    "t": "كل طالب له كتاب.",
+    "read": "kullu tālibin lahu kitāb.",
+    "ko": "그 웹사이트에는 유용한 정보가 많아요.",
+    "en": "The website has a lot of useful information."
+   },
+   {
+    "t": "معظم الناس يحبون الموسيقى.",
+    "read": "muʿzamu an-nāsi yuhibbūna al-mūsīqā.",
+    "ko": "조언을 하나 드릴게요.",
+    "en": "Let me give you a piece of advice."
+   },
+   {
+    "t": "جميع الطلاب حضروا.",
+    "read": "jamīʿu at-tullābi hadarūā.",
+    "ko": "각 학생은 책을 한 권씩 받았어요.",
+    "en": "Each student received a book."
+   },
+   {
+    "t": "هل معك أي قلم؟",
+    "read": "hal maʿaka ayyu qalam?",
+    "ko": "모든 학생이 시험을 통과했어요.",
+    "en": "All the students passed the exam."
+   },
+   {
+    "t": "كلا الأخوين مجتهد.",
+    "read": "kilā al-akhawayni mujtahid.",
+    "ko": "남은 시간이 거의 없어요.",
+    "en": "There is hardly any time left."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ طالب له كتاب.",
+    "options": [
+     "كل",
+     "كلا",
+     "معظم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ الناس يحبون الموسيقى.",
+    "options": [
+     "معظم",
+     "كلا",
+     "أي"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "هل معك ___ قلم؟",
+    "options": [
+     "أي",
+     "جميع",
+     "معظم"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ الأخوين مجتهد.",
+    "options": [
+     "كلا",
+     "كل",
+     "معظم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل معك قلم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 뭐 필요한 거 있어요?",
+     "en": "(Question) Do you need anything?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، معي قلم.",
+       "لا أحب الغد.",
+       "سأكتب أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يحب الناس الموسيقى؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 소식 들었어요?",
+     "en": "(Question) Have you heard the news?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "معظم الناس يحبونها.",
+       "لم يحب.",
+       "سيحبون أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل حضر جميع الطلاب؟"
+      },
+      {
+       "s": "B",
+       "t": "حضر معظمهم، وبعضهم لم يأت."
+      },
+      {
+       "s": "A",
+       "t": "وكلا الأخوين غائب؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، كل واحد منهما حضر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 좋은 소식이 있어.\nB: 뭔데?\nA: 새 집에 가구가 모두 들어왔어. 각 방마다 필요한 물건이 있었는데 충분히 샀어.\nB: 정말 잘됐다. 조언이 필요하면 말해.",
+     "en": "A: I have some good news.\nB: What is it?\nA: All the furniture has come to the new house. Each room needed something and we bought enough.\nB: That's great. Let me know if you need any advice."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من حضر؟",
+      "options": [
+       "معظم الطلاب",
+       "الجميع",
+       "لا أحد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في مدرستنا عدد كبير من الطلاب. معظمهم يحبون الرياضة، وقليل منهم يفضلون القراءة. كل طالب يختار نشاطًا. وجميع المعلمين يشجعون ذلك. أما كلا المديرين فيدعم الفكرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 반 학생들은 모두 시험을 통과했어요. 각 학생은 선생님께 조언을 받았고, 많은 학생이 정보를 인터넷에서도 찾았어요. 하지만 시간이 거의 없어서 마지막 주에는 아무도 놀지 못했어요.",
+     "en": "All the students in our class passed the exam. Each student received advice from the teacher, and many students also found information on the internet. But there was hardly any time, so nobody could play in the final week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يفضل قليل من الطلاب؟",
+      "options": [
+       "القراءة",
+       "الرياضة",
+       "السفر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ترغب في أي مشروب؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، أي شيء بارد."
+      },
+      {
+       "s": "A",
+       "t": "عندنا عصير وماء."
+      },
+      {
+       "s": "B",
+       "t": "سآخذ كليهما."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 가구점입니다.\n손님: 침실용 가구를 찾고 있어요. 조언을 좀 주실 수 있나요?\n직원: 물론이죠. 예산이 얼마나 되시나요?\n손님: 많지는 않아요. 충분하지 않을지도 몰라요.",
+     "en": "Staff: Furniture shop.\nGuest: I'm looking for bedroom furniture. Could you give me some advice?\nStaff: Of course. What is your budget?\nGuest: Not much. It may not be enough."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يريد أي شيء ______",
+      "answers": [
+       "بارد"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "سيأخذ ______",
+      "answers": [
+       "كليهما"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ طالب له كتاب.\n2) ___ الناس يحبون الموسيقى.\n3) هل معك ___ قلم؟",
+    "trans": {
+     "ko": "1) 그 웹사이트에는 유용한 정보가 많아요. 2) 각 학생은 책을 한 권씩 받았어요. 3) 남은 시간이 거의 없어요.",
+     "en": "1) The website has a lot of useful information. 2) Each student received a book. 3) There is hardly any time left."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ طالب له كتاب.",
+      "options": [
+       "كل",
+       "كلا",
+       "معظم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ الناس يحبون الموسيقى.",
+      "options": [
+       "معظم",
+       "كلا",
+       "أي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هل معك ___ قلم؟",
+      "options": [
+       "أي",
+       "جميع",
+       "معظم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) الطلاب حضروا إلى الحفل، لكن (2) منهم غادر مبكرًا. و(3) الأخوين يحبان الموسيقى.",
+    "trans": {
+     "ko": "우리 반 학생들은 모두 시험을 통과했어요. 각 학생은 선생님께 조언을 받았고, 많은 학생이 정보를 인터넷에서도 찾았어요. 하지만 시간이 거의 없어서 마지막 주에는 아무도 놀지 못했어요.",
+     "en": "All the students in our class passed the exam. Each student received advice from the teacher, and many students also found information on the internet. But there was hardly any time, so nobody could play in the final week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "جميع",
+       "كلا",
+       "أي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "بعض",
+       "كلا",
+       "كل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "كلا",
+       "جميع",
+       "معظم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "استطلاع\nشارك في الاستطلاع مئة طالب. قال معظمهم إنهم يفضلون الدراسة صباحًا. وأكد بعضهم أنهم يدرسون ليلًا. ولم يختر أي طالب الدراسة بعد منتصف الليل.",
+    "trans": {
+     "ko": "광고\n새 가구 매장이 문을 열었습니다. 모든 제품은 20% 할인됩니다. 각 고객에게 사은품을 한 개씩 드립니다. 충분한 재고가 있으니 서두르지 않아도 됩니다. 두 가지 이상 구입하시면 배송이 무료입니다.",
+     "en": "ADVERT\nA new furniture store has opened. All items are 20% off. Each customer gets a free gift. There is enough stock, so there is no need to rush. If you buy two or more items, delivery is free."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم طالبًا شارك؟",
+      "options": [
+       "مئة",
+       "عشرة",
+       "ألف"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يفضل معظمهم؟",
+      "options": [
+       "الدراسة صباحًا",
+       "الدراسة ليلًا",
+       "عدم الدراسة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "قدمت المدرسة أنشطة كثيرة. اختار كل طالب نشاطًا واحدًا. وحضر جميع المعلمين الحفل. أما كلا المديرين فتغيب بسبب السفر.",
+    "trans": {
+     "ko": "민수는 새 직장에서 많은 정보를 받았지만 조언은 거의 받지 못했어요. 그는 선배에게 몇 가지 질문을 했고, 선배는 기꺼이 도와주었어요.",
+     "en": "Minsu received a lot of information at his new job but hardly any advice. He asked his senior colleague a few questions, and the colleague was happy to help."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "اختار كل طالب نشاطًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "حضر المديران الحفل.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "أقيم الحفل في الصباح.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كل طالب له كتاب.",
+    "read": "kullu tālibin lahu kitāb.",
+    "ko": "뭐 필요한 거 있어요?",
+    "en": "Do you need anything?",
+    "situation": {
+     "ko": "필요를 물을 때",
+     "en": "Asking about needs"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "جميع الطلاب حضروا.",
+    "read": "jamīʿu at-tullābi hadarūā.",
+    "ko": "조언을 하나 드릴게요.",
+    "en": "Let me give you a piece of advice.",
+    "situation": {
+     "ko": "조언을 할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "معظم الناس يحبون الموسيقى.",
+    "read": "muʿzamu an-nāsi yuhibbūna al-mūsīqā.",
+    "ko": "좋은 소식이 있어요.",
+    "en": "I have some good news.",
+    "situation": {
+     "ko": "소식을 전할 때",
+     "en": "Sharing news"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "بعض الأصدقاء سافروا.",
+    "read": "baʿdu al-asdiqā'i sāfarūā.",
+    "ko": "각 학생은 책을 한 권씩 받았어요.",
+    "en": "Each student received a book.",
+    "situation": {
+     "ko": "개별 항목을 말할 때",
+     "en": "Talking about individuals"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "هل معك أي قلم؟",
+    "read": "hal maʿaka ayyu qalam?",
+    "ko": "모든 학생이 시험을 통과했어요.",
+    "en": "All the students passed the exam.",
+    "situation": {
+     "ko": "전체를 말할 때",
+     "en": "Talking about a whole group"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "كلا الأخوين مجتهد.",
+    "read": "kilā al-akhawayni mujtahid.",
+    "ko": "남은 시간이 거의 없어요.",
+    "en": "There is hardly any time left.",
+    "situation": {
+     "ko": "부족함을 말할 때",
+     "en": "Talking about scarcity"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "قليل من الناس يعرفون ذلك.",
+    "read": "qalīlun mina an-nāsi yaʿrifūna dhalik.",
+    "ko": "충분한 돈이 없어요.",
+    "en": "I don't have enough money.",
+    "situation": {
+     "ko": "부족을 표현할 때",
+     "en": "Expressing a shortage"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "كتاب الطالب جديد.",
+    "read": "kitābu at-tālibi jadīd.",
+    "ko": "둘 다 좋은 선택이에요.",
+    "en": "Both are good choices.",
+    "situation": {
+     "ko": "두 가지를 비교할 때",
+     "en": "Comparing two options"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "كل ~ ~.",
+    "read": "kullu ~ ~.",
+    "ko": "셀 수 없는 명사 + some / any / much",
+    "en": "some / any / much + uncountable noun."
+   },
+   {
+    "id": "w2",
+    "t": "معظم الـ~ ~.",
+    "read": "muʿzamu al-ـ~ ~.",
+    "ko": "셀 수 있는 복수 + many / a few / several",
+    "en": "many / a few / several + plural noun."
+   },
+   {
+    "id": "w3",
+    "t": "هل معك أي ~؟",
+    "read": "hal maʿaka ayyu ~?",
+    "ko": "각각 / 모든",
+    "en": "each + singular / every + singular / all + plural."
+   },
+   {
+    "id": "w4",
+    "t": "كلا الـ~ين ~.",
+    "read": "kilā al-ـ~yni ~.",
+    "ko": "둘 중",
+    "en": "both / either / neither + noun."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "셀 수 없는 명사와 한정사를 써서 요즘 겪은 일을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about something that happened recently, using uncountable nouns and determiners."
+   },
+   "must_include": [
+    {
+     "label": "كل + مفرد",
+     "match": [
+      "كل"
+     ]
+    },
+    {
+     "label": "معظم / بعض",
+     "match": [
+      "معظم",
+      "بعض"
+     ]
+    },
+    {
+     "label": "أي",
+     "match": [
+      "أي"
+     ]
+    },
+    {
+     "label": "كلا",
+     "match": [
+      "كلا"
+     ]
+    }
+   ],
+   "model": "كل طالب في مدرستنا يختار نشاطا. معظم الطلاب يحبون الرياضة وبعضهم يفضل القراءة. هل عندك أي فكرة جديدة؟ كلا المعلمين يدعم المشروع.",
+   "model_trans": {
+    "ko": "저는 어제 새 가구를 샀어요. 점원이 조언을 많이 해 줬어요. 각 방마다 필요한 물건이 달랐어요. 충분한 돈이 없어서 몇 가지는 다음에 사기로 했어요.",
+    "en": "I bought some new furniture yesterday. The shop assistant gave me a lot of advice. Each room needed different things. I didn't have enough money, so I decided to buy a few things later."
+   }
+  }
+ }
+}

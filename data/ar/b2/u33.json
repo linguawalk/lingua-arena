@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "ar_b2_u33",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 33,
+  "concept": "B2.U33",
+  "status": "live",
+  "title": {
+   "target": "تكوين الكلمات: الجذر والأوزان",
+   "ko": "단어 만들기 심화",
+   "en": "Advanced word formation"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "جَذْر",
+   "pos": "adj",
+   "read": "jadhr",
+   "ko": "불가능한",
+   "en": "impossible",
+   "ex": {
+    "t": "للكلمة جذر ثلاثي.",
+    "read": "lilkalima jadhrun thulāthiyy.",
+    "ko": "그것은 불가능한 일이에요.",
+    "en": "That is impossible."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "وَزْن",
+   "pos": "adj",
+   "read": "wazn",
+   "ko": "비현실적인",
+   "en": "unrealistic",
+   "ex": {
+    "t": "ما وزن هذه الكلمة؟",
+    "read": "mā waznu hadhihi al-kalima?",
+    "ko": "그 목표는 비현실적이에요.",
+    "en": "That goal is unrealistic."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "كَاتِب",
+   "pos": "verb",
+   "read": "kātib",
+   "ko": "재사용하다",
+   "en": "reuse",
+   "ex": {
+    "t": "كاتب مشهور.",
+    "read": "kātibun mashhūr.",
+    "ko": "병을 재사용할 수 있어요.",
+    "en": "You can reuse the bottle."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مَكْتُوب",
+   "pos": "noun",
+   "read": "maktūb",
+   "ko": "관리",
+   "en": "management",
+   "ex": {
+    "t": "هذا مكتوب بخط جميل.",
+    "read": "hadhā maktūbun bikhattin jamīl.",
+    "ko": "시간 관리가 중요해요.",
+    "en": "Time management is important."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَكْتَب",
+   "pos": "noun",
+   "read": "maktab",
+   "ko": "행복",
+   "en": "happiness",
+   "ex": {
+    "t": "أعمل في مكتب كبير.",
+    "read": "aʿmalu fī maktabin kabīr.",
+    "ko": "행복은 건강에서 와요.",
+    "en": "Happiness comes from health."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "كِتَابَة",
+   "pos": "noun",
+   "read": "kitāba",
+   "ko": "결정",
+   "en": "decision",
+   "ex": {
+    "t": "أحب الكتابة.",
+    "read": "uhibbu al-kitāba.",
+    "ko": "그 결정은 어려웠어요.",
+    "en": "The decision was difficult."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِسْتِكْتَاب",
+   "pos": "adj",
+   "read": "istiktāb",
+   "ko": "믿을 수 있는",
+   "en": "reliable",
+   "ex": {
+    "t": "استكتاب المقال طلب شائع.",
+    "read": "istiktābu al-maqāli talabun shā'iʿ.",
+    "ko": "그는 믿을 수 있는 사람이에요.",
+    "en": "He is a reliable person."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُعَلِّم",
+   "pos": "adj",
+   "read": "muʿallim",
+   "ko": "창의적인",
+   "en": "creative",
+   "ex": {
+    "t": "هو معلم جيد.",
+    "read": "huwa muʿallimun jayyid.",
+    "ko": "그는 매우 창의적이에요.",
+    "en": "He is very creative."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَعْلِيم",
+   "pos": "verb",
+   "read": "taʿlīm",
+   "ko": "강화하다",
+   "en": "strengthen",
+   "ex": {
+    "t": "التعليم حق للجميع.",
+    "read": "at-taʿlīmu haqqun liljamīʿ.",
+    "ko": "운동은 근육을 강화해요.",
+    "en": "Exercise strengthens muscles."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مُتَعَلِّم",
+   "pos": "adv",
+   "read": "mutaʿallim",
+   "ko": "효과적으로",
+   "en": "effectively",
+   "ex": {
+    "t": "المتعلم يجتهد.",
+    "read": "al-mutaʿallimu yajtahid.",
+    "ko": "그는 시간을 효과적으로 써요.",
+    "en": "He uses time effectively."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "단어 만들기: 어근 + 위잔 · فَاعِل / مَفْعُول / مَفْعَل / فِعَالَة · 파생형 II~X · 마스다르",
+   "en": "Word formation: root + pattern · فاعل / مفعول / مفعل / فعالة · derived forms II–X · verbal nouns"
+  },
+  "explain": {
+   "ko": "아랍어 단어는 '어근(جذر, 보통 3자음)'에 '위잔(وزن, 모음 패턴)'을 입혀 만듭니다. 어근 ك-ت-ب(쓰기)로: 'كاتب'(쓰는 사람, 능동분사 فاعل), 'مكتوب'(쓰인 것, 수동분사 مفعول), 'مكتب'(사무실·장소, مفعل), 'مكتبة'(서점·도서관, مفعلة), 'كتاب'(책), 'كتابة'(쓰기, 마스다르). 파생형: II형 'علّم'(가르치다) → 'معلّم'(교사, مفعِّل) / 'تعليم'(교육, تفعيل), V형 'تعلّم'(배우다) → 'متعلّم'(학습자), X형 'استكتب'(쓰게 요청하다) → 'استكتاب'. 이 규칙을 알면 모르는 단어의 뜻을 어근에서 짐작할 수 있습니다. 어근을 사전에서 찾고, 위잔으로 품사와 의미(행위자, 장소, 도구)를 읽습니다.",
+   "en": "Arabic words are built from a root (جذر, usually three consonants) set into a pattern (وزن, a vowel template). From ك-ت-ب (writing): كاتب (writer, active participle فاعل), مكتوب (written, passive participle مفعول), مكتب (office, place, مفعل), مكتبة (bookshop / library, مفعلة), كتاب (book), كتابة (writing, verbal noun). Derived forms: Form II علّم (teach) → معلّم (teacher, مفعِّل) / تعليم (education, تفعيل); Form V تعلّم (learn) → متعلّم (learner); Form X استكتب (ask to write) → استكتاب. Knowing this lets you guess unknown words from the root. Find the root in the dictionary and read the pattern for part of speech and sense (agent, place, instrument)."
+  },
+  "table": {
+   "head": [
+    "위잔 / وزن",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "فاعل",
+     "행위자",
+     "كاتب · عامل · طالب"
+    ],
+    [
+     "مفعول",
+     "대상",
+     "مكتوب · مفتوح"
+    ],
+    [
+     "مفعل / مفعلة",
+     "장소",
+     "مكتب · مكتبة · مطبخ"
+    ],
+    [
+     "تفعيل",
+     "II형 마스다르",
+     "تعليم · تدريس"
+    ],
+    [
+     "استفعال",
+     "X형 마스다르",
+     "استخدام · استقبال"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "어근은 의미, 위잔은 품사를 알려 줍니다.",
+    "en": "Root gives meaning, pattern gives class."
+   },
+   {
+    "ko": "같은 어근의 단어를 묶어 외웁니다.",
+    "en": "Learn words of one root together."
+   },
+   {
+    "ko": "사전은 어근 순으로 찾습니다.",
+    "en": "Dictionaries are ordered by root."
+   }
+  ],
+  "examples": [
+   {
+    "t": "كاتب مشهور كتب كتابا.",
+    "read": "kātibun mashhūrun kataba kitāban.",
+    "ko": "그 목표는 비현실적이에요.",
+    "en": "That goal is unrealistic."
+   },
+   {
+    "t": "هذا الخطاب مكتوب بخط جميل.",
+    "read": "hadhā al-khitābu maktūbun bikhattin jamīl.",
+    "ko": "병을 재사용할 수 있어요.",
+    "en": "You can reuse the bottle."
+   },
+   {
+    "t": "أعمل في مكتب قريب من المكتبة.",
+    "read": "aʿmalu fī maktabin qarībin mina al-maktaba.",
+    "ko": "시간 관리가 중요해요.",
+    "en": "Time management is important."
+   },
+   {
+    "t": "التعليم حق للجميع.",
+    "read": "at-taʿlīmu haqqun liljamīʿ.",
+    "ko": "그는 믿을 수 있는 사람이에요.",
+    "en": "He is a reliable person."
+   },
+   {
+    "t": "استخدام القاموس مفيد.",
+    "read": "istikhdāmu al-qāmūsi mufīd.",
+    "ko": "그는 시간을 효과적으로 써요.",
+    "en": "He uses time effectively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ مشهور كتب كتابًا. (writer)",
+    "options": [
+     "كاتب",
+     "مكتوب",
+     "مكتب"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هذا الخطاب ___ بخط جميل.",
+    "options": [
+     "مكتوب",
+     "كاتب",
+     "مكتب"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أعمل في ___ قريب من المكتبة.",
+    "options": [
+     "مكتب",
+     "كاتب",
+     "مكتوب"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ حق للجميع. (education)",
+    "options": [
+     "التعليم",
+     "المعلم",
+     "المتعلم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما جذر كلمة كاتب؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 단어는 어떤 품사예요?",
+     "en": "(Question) What part of speech is this word?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "الجذر هو ك ت ب.",
+       "الجذر أمس.",
+       "لا جذر."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما معنى كلمة مكتبة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떻게 새로운 단어를 만들 수 있어요?",
+     "en": "(Question) How can I form new words?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "هي مكان فيه كتب.",
+       "هي طعام.",
+       "هي ثوب."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الفرق بين كاتب ومكتوب؟"
+      },
+      {
+       "s": "B",
+       "t": "كاتب هو من يكتب، ومكتوب هو ما يكتب."
+      },
+      {
+       "s": "A",
+       "t": "ومكتب؟"
+      },
+      {
+       "s": "B",
+       "t": "هو مكان الكتابة أو العمل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: ‘reliable’은 어떤 단어야?\nB: ‘rely’에 -able을 붙인 형용사야. 반대말은 ‘unreliable’이야.\nA: 명사형은?\nB: ‘reliability’야. -ity를 붙이면 명사가 돼.",
+     "en": "A: What kind of word is 'reliable'?\nB: An adjective made from 'rely' with -able. Its opposite is 'unreliable'.\nA: And the noun?\nB: 'Reliability'. Adding -ity makes a noun."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما معنى مكتب عند B؟",
+      "options": [
+       "مكان الكتابة أو العمل",
+       "من يكتب",
+       "ما يكتب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "الجذر ثلاثة حروف في الغالب، ولكل جذر معنى عام. من جذر علم نشتق عالم ومعلم وتعليم ومتعلم. والوزن يخبرنا إن كانت الكلمة فاعلًا أو مفعولًا أو مكانًا. فمن عرف الجذر والوزن فهم كلمات كثيرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영어에서는 접두사와 접미사로 새로운 단어를 만들 수 있습니다. un-이나 im-은 반대의 뜻을 만들고, -ment와 -ness는 명사를, -able과 -ive는 형용사를 만듭니다. 이 규칙을 알면 모르는 단어도 짐작할 수 있습니다.",
+     "en": "In English you can form new words using prefixes and suffixes. Un- and im- make the opposite, -ment and -ness make nouns, and -able and -ive make adjectives. Knowing these rules helps you guess unknown words."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من جذر علم نشتق ماذا؟",
+      "options": [
+       "عالم ومعلم وتعليم",
+       "طعام وشراب",
+       "ماء ونار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما معنى مدرسة؟"
+      },
+      {
+       "s": "B",
+       "t": "هي مكان الدراسة."
+      },
+      {
+       "s": "A",
+       "t": "ومن جذر درس ماذا نشتق؟"
+      },
+      {
+       "s": "B",
+       "t": "مدرس ودارس وتدريس."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "선생님: 어휘 수업입니다.\n학생: ‘manage’의 명사는 뭐예요?\n선생님: ‘management’예요. -ment를 붙여요.\n학생: 사람을 나타내는 말은요?\n선생님: ‘manager’예요.",
+     "en": "Teacher: Vocabulary class.\nStudent: What is the noun of 'manage'?\nTeacher: 'Management'. We add -ment.\nStudent: And for the person?\nTeacher: 'Manager'."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "مدرسة هي مكان ______",
+      "answers": [
+       "الدراسة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "من جذر درس نشتق ______",
+      "answers": [
+       "مدرس"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ مشهور كتب كتابًا.\n2) هذا الخطاب ___ بخط جميل.\n3) أعمل في ___ قريب من المكتبة.",
+    "trans": {
+     "ko": "1) 그 목표는 비현실적이에요. 2) 병을 재사용할 수 있어요. 3) 시간 관리가 중요해요.",
+     "en": "1) That goal is unrealistic. 2) You can reuse the bottle. 3) Time management is important."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ مشهور كتب كتابًا.",
+      "options": [
+       "كاتب",
+       "مكتوب",
+       "مكتب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هذا الخطاب ___ بخط جميل.",
+      "options": [
+       "مكتوب",
+       "كاتب",
+       "مكتب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أعمل في ___ قريب من المكتبة.",
+      "options": [
+       "مكتب",
+       "كاتب",
+       "مكتوب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "من جذر ع-ل-م نشتق (1) وهو الذي يعلم، و(2) وهو الذي يتعلم، و(3) وهو عملية التدريس.",
+    "trans": {
+     "ko": "영어에서는 접두사와 접미사로 새로운 단어를 만들 수 있습니다. un-이나 im-은 반대의 뜻을 만들고, -ment와 -ness는 명사를, -able과 -ive는 형용사를 만듭니다. 이 규칙을 알면 모르는 단어도 짐작할 수 있습니다.",
+     "en": "In English you can form new words using prefixes and suffixes. Un- and im- make the opposite, -ment and -ness make nouns, and -able and -ive make adjectives. Knowing these rules helps you guess unknown words."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "معلم",
+       "تعليم",
+       "علم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "متعلم",
+       "معلم",
+       "تعليم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "تعليم",
+       "معلم",
+       "متعلم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nتتميز العربية بنظام الجذر والوزن. فالجذر يحمل المعنى العام، والوزن يحدد وظيفة الكلمة. فمن جذر ك-ت-ب نشتق كاتب ومكتوب ومكتب ومكتبة. وتعلم هذا النظام يسهل فهم الكلمات الجديدة.",
+    "trans": {
+     "ko": "광고\n새 청소기는 사용하기 쉽고 효과적입니다. 재사용 가능한 필터가 들어 있어 환경에도 좋습니다. 믿을 수 있는 품질과 창의적인 디자인으로 사랑받고 있습니다.",
+     "en": "ADVERT\nThe new vacuum cleaner is easy to use and effective. It contains a reusable filter, which is also good for the environment. It is loved for its reliable quality and creative design."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يحمل الجذر؟",
+      "options": [
+       "المعنى العام",
+       "الصوت",
+       "الخط"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يحدد الوزن؟",
+      "options": [
+       "وظيفة الكلمة",
+       "طولها",
+       "لونها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "درس سامي الجذر والوزن في الصف. كتب على السبورة كلمات من جذر كتب. وقال المعلم إن الطلاب سيتدربون غدًا.",
+    "trans": {
+     "ko": "지후는 비현실적인 계획을 세웠다가 실패했어요. 이제 그는 시간을 효과적으로 관리하는 법을 배우고 있어요.",
+     "en": "Jihu made an unrealistic plan and failed. Now he is learning how to manage his time effectively."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "كتب سامي كلمات على السبورة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "لم يدرس الطلاب الجذر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "المعلم اسمه خالد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "للكلمة جذر ووزن.",
+    "read": "lilkalima jadhrun wawazn.",
+    "ko": "이 단어는 어떤 품사예요?",
+    "en": "What part of speech is this word?",
+    "situation": {
+     "ko": "품사를 물을 때",
+     "en": "Asking about word class"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "كاتب يكتب كتابا.",
+    "read": "kātibun yaktubu kitāban.",
+    "ko": "그 목표는 비현실적이에요.",
+    "en": "That goal is unrealistic.",
+    "situation": {
+     "ko": "접두사 un-",
+     "en": "Prefix un-"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هذا مكتوب بخط جميل.",
+    "read": "hadhā maktūbun bikhattin jamīl.",
+    "ko": "병을 재사용할 수 있어요.",
+    "en": "You can reuse the bottle.",
+    "situation": {
+     "ko": "접두사 re-",
+     "en": "Prefix re-"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أعمل في مكتب كبير.",
+    "read": "aʿmalu fī maktabin kabīr.",
+    "ko": "시간 관리가 중요해요.",
+    "en": "Time management is important.",
+    "situation": {
+     "ko": "접미사 -ment",
+     "en": "Suffix -ment"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "المكتبة قريبة من البيت.",
+    "read": "al-maktaba qarība mina al-bayt.",
+    "ko": "행복은 건강에서 와요.",
+    "en": "Happiness comes from health.",
+    "situation": {
+     "ko": "접미사 -ness",
+     "en": "Suffix -ness"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "التعليم حق للجميع.",
+    "read": "at-taʿlīmu haqqun liljamīʿ.",
+    "ko": "그는 믿을 수 있는 사람이에요.",
+    "en": "He is a reliable person.",
+    "situation": {
+     "ko": "접미사 -able",
+     "en": "Suffix -able"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "المتعلم يجتهد.",
+    "read": "al-mutaʿallimu yajtahid.",
+    "ko": "그는 시간을 효과적으로 써요.",
+    "en": "He uses time effectively.",
+    "situation": {
+     "ko": "접미사 -ly",
+     "en": "Suffix -ly"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "من الجذر نشتق كلمات كثيرة.",
+    "read": "mina al-jadhri nashtaqqu kalimātin kathīra.",
+    "ko": "모르는 단어는 어근을 보세요.",
+    "en": "For unknown words, look at the root.",
+    "situation": {
+     "ko": "학습법을 말할 때",
+     "en": "Suggesting a strategy"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "كاتب / مكتوب ~.",
+    "read": "kātibun / maktūb ~.",
+    "ko": "반대: un- / im- / in- / dis-",
+    "en": "possible → impossible · agree → disagree."
+   },
+   {
+    "id": "w2",
+    "t": "مكتب / مكتبة ~.",
+    "read": "maktabun / maktaba ~.",
+    "ko": "명사: -tion / -ment / -ness",
+    "en": "decide → decision · manage → management."
+   },
+   {
+    "id": "w3",
+    "t": "التعليم ~.",
+    "read": "at-taʿlīmu ~.",
+    "ko": "형용사: -able / -ful / -ive",
+    "en": "rely → reliable · create → creative."
+   },
+   {
+    "id": "w4",
+    "t": "من الجذر ~ نشتق ~.",
+    "read": "mina al-jadhri ~ nashtaqqu ~.",
+    "ko": "동사: -en / -ise",
+    "en": "strong → strengthen · modern → modernise."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "한 단어에서 접두사나 접미사를 붙여 만든 단어 4개를 사용해 4문장을 써 보세요.",
+    "en": "Write 4 sentences using four words formed by adding prefixes or suffixes."
+   },
+   "must_include": [
+    {
+     "label": "كاتب",
+     "match": [
+      "كاتب"
+     ]
+    },
+    {
+     "label": "مكتوب",
+     "match": [
+      "مكتوب"
+     ]
+    },
+    {
+     "label": "مكتب / مكتبة",
+     "match": [
+      "مكتب",
+      "مكتبة"
+     ]
+    },
+    {
+     "label": "جذر",
+     "match": [
+      "جذر"
+     ]
+    }
+   ],
+   "model": "من الجذر كتب نشتق كاتب ومكتوب ومكتب ومكتبة. الكاتب يكتب والمكتوب هو ما كتب. والمكتب مكان العمل. معرفة الجذر والوزن تسهل فهم الكلمات.",
+   "model_trans": {
+    "ko": "그 목표는 비현실적이지만 불가능하지는 않습니다. 시간 관리는 성공의 핵심입니다. 그는 믿을 수 있고 창의적인 사람입니다. 우리는 병을 재사용하여 환경을 보호해야 합니다.",
+    "en": "That goal is unrealistic but not impossible. Time management is the key to success. He is a reliable and creative person. We should reuse bottles to protect the environment."
+   }
+  }
+ }
+}

@@ -1,0 +1,846 @@
+{
+ "meta": {
+  "id": "ar_b2_u28",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 28,
+  "concept": "B2.U28",
+  "status": "live",
+  "title": {
+   "target": "الأرقام والإحصاءات",
+   "ko": "수치와 통계 표현",
+   "en": "Numbers and statistics"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "نِصْف",
+   "pos": "noun",
+   "read": "nisf",
+   "ko": "비율",
+   "en": "proportion",
+   "ex": {
+    "t": "نصف الطلاب نجحوا.",
+    "read": "nisfu at-tullābi najahūā.",
+    "ko": "여성 직원의 비율이 높아요.",
+    "en": "The proportion of female staff is high."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "ثُلُث",
+   "pos": "noun",
+   "read": "thuluth",
+   "ko": "대다수",
+   "en": "majority",
+   "ex": {
+    "t": "ثلث السكان شباب.",
+    "read": "thuluthu as-sukkāni shabāb.",
+    "ko": "대다수의 학생이 찬성했어요.",
+    "en": "The majority of students agreed."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "ضِعْف",
+   "pos": "noun",
+   "read": "diʿf",
+   "ko": "소수",
+   "en": "minority",
+   "ex": {
+    "t": "السعر ضعف ما كان.",
+    "read": "as-siʿru diʿfu mā kān.",
+    "ko": "소수의 사람만 반대했어요.",
+    "en": "Only a minority objected."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مُتَوَسِّط",
+   "pos": "noun",
+   "read": "mutawassit",
+   "ko": "평균",
+   "en": "average",
+   "ex": {
+    "t": "متوسط الأجر ألفان.",
+    "read": "mutawassitu al-ajri alfān.",
+    "ko": "평균 나이는 35세예요.",
+    "en": "The average age is 35."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "أَغْلَبِيَّة",
+   "pos": "adv",
+   "read": "aghlabiyya",
+   "ko": "대략",
+   "en": "approximately",
+   "ex": {
+    "t": "الأغلبية تؤيد.",
+    "read": "al-aghlabiyya tu'ayyid.",
+    "ko": "대략 천 명이 참석했어요.",
+    "en": "Approximately a thousand people attended."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَقَلِّيَّة",
+   "pos": "adv",
+   "read": "aqalliyya",
+   "ko": "거의",
+   "en": "nearly",
+   "ex": {
+    "t": "أقلية فقط تعارض.",
+    "read": "aqalliyya faqat tuʿārid.",
+    "ko": "거의 절반이 응답했어요.",
+    "en": "Nearly half responded."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "حَوَالَيْ",
+   "pos": "adv",
+   "read": "hawālay",
+   "ko": "약",
+   "en": "around",
+   "ex": {
+    "t": "حوالي مئة شخص.",
+    "read": "hawālay mi'a shakhs.",
+    "ko": "약 20%가 늘었어요.",
+    "en": "It increased by around 20%."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُعَدَّل",
+   "pos": "verb",
+   "read": "muʿaddal",
+   "ko": "두 배",
+   "en": "double",
+   "ex": {
+    "t": "معدل البطالة مرتفع.",
+    "read": "muʿaddalu al-batāla murtafiʿ.",
+    "ko": "가격이 두 배가 되었어요.",
+    "en": "The price doubled."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "إِجْمَالِيّ",
+   "pos": "noun",
+   "read": "ijmāliyy",
+   "ko": "통계",
+   "en": "statistics",
+   "ex": {
+    "t": "المبلغ الإجمالي كبير.",
+    "read": "al-mablaghu al-ijmāliyyu kabīr.",
+    "ko": "통계는 놀라운 사실을 보여 줘요.",
+    "en": "The statistics reveal a surprising fact."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِسْتِطْلَاع",
+   "pos": "phrase",
+   "read": "istitlāʿ",
+   "ko": "비교하면",
+   "en": "compared with",
+   "ex": {
+    "t": "أظهر الاستطلاع ذلك.",
+    "read": "azhara al-āstitlāʿu dhalik.",
+    "ko": "작년과 비교하면 10% 늘었어요.",
+    "en": "Compared with last year, it rose by 10%."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "수치와 통계: نِصْف / ثُلُث / رُبْع · ضِعْف · نِسْبَة / مُعَدَّل / مُتَوَسِّط · أَغْلَبِيَّة / أَقَلِّيَّة · حَوَالَيْ / نَحْوَ",
+   "en": "Numbers and statistics: نصف / ثلث / ربع · ضعف · نسبة / معدل / متوسط · أغلبية / أقلية · حوالي / نحو"
+  },
+  "explain": {
+   "ko": "통계 표현은 수량과 비율을 정확히 말합니다. ① 분수: 'نصف'(1/2), 'ثلث'(1/3), 'ربع'(1/4), 'خمس'(1/5): 'ثلث الطلاب'(이다파 구조). ② 배수: 'ضعف'(2배), 'ثلاثة أضعاف'(3배). ③ 비율: 'بنسبة ٢٠٪ / نسبة الطلاب الذين ~ بلغت ٤٠٪'. ④ 평균: 'متوسط ~ / معدل ~ / في المتوسط'. ⑤ 다수·소수: 'الأغلبية / معظم / أقلية'. ⑥ 어림: 'حوالي / نحو / قرابة / ما يقارب + 수'. ⑦ 비교: 'أكثر من / أقل من / ما يزيد على / ما لا يقل عن ~'. 아랍어 숫자 규칙: 3~10은 반대 성의 단수 소유 구조, 11~99는 단수 목적격 명사('خمسة عشر طالبًا'). 이다파로 '~의 절반' 같은 구조를 만듭니다.",
+   "en": "Statistics phrases state quantity and proportion exactly. 1) Fractions: نصف (½), ثلث (⅓), ربع (¼), خمس (⅕) as in an iḍāfa: ثلث الطلاب. 2) Multiples: ضعف (twice), ثلاثة أضعاف (three times). 3) Percentages: بنسبة ٢٠٪ / بلغت نسبة الطلاب الذين ~ ٤٠٪. 4) Averages: متوسط ~ / معدل ~ / في المتوسط. 5) Majority/minority: الأغلبية / معظم / أقلية. 6) Approximation: حوالي / نحو / قرابة / ما يقارب + number. 7) Comparison: أكثر من / أقل من / ما يزيد على / ما لا يقل عن ~. Number rules: 3–10 take a plural genitive noun in opposite gender; 11–99 a singular accusative noun (خمسة عشر طالبًا)."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "نصف / ثلث / ربع",
+     "1/2 · 1/3 · 1/4",
+     "ثلث الطلاب نجحوا."
+    ],
+    [
+     "ضعف / أضعاف",
+     "~배",
+     "السعر ضعف ما كان."
+    ],
+    [
+     "نسبة / متوسط / معدل",
+     "비율·평균",
+     "متوسط الأجر ألفان."
+    ],
+    [
+     "الأغلبية / الأقلية",
+     "다수·소수",
+     "الأغلبية تؤيد."
+    ],
+    [
+     "حوالي / نحو / قرابة",
+     "대략",
+     "حوالي مئة شخص."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "분수는 이다파 구조입니다: ثلث الطلاب.",
+    "en": "Fractions are iḍāfa: ثلث الطلاب."
+   },
+   {
+    "ko": "11~99 뒤 명사는 단수 목적격입니다.",
+    "en": "After 11–99 use a singular accusative noun."
+   },
+   {
+    "ko": "'ما يزيد على'는 '~를 넘는'을 뜻합니다.",
+    "en": "ما يزيد على = more than."
+   }
+  ],
+  "examples": [
+   {
+    "t": "نصف الطلاب نجحوا.",
+    "read": "nisfu at-tullābi najahūā.",
+    "ko": "대다수의 학생이 찬성했어요.",
+    "en": "The majority of students agreed."
+   },
+   {
+    "t": "ثلث السكان من الشباب.",
+    "read": "thuluthu as-sukkāni mina ash-shabāb.",
+    "ko": "거의 절반이 응답했어요.",
+    "en": "Nearly half responded."
+   },
+   {
+    "t": "السعر ضعف ما كان عليه.",
+    "read": "as-siʿru diʿfu mā kāna ʿalayh.",
+    "ko": "약 20%가 늘었어요.",
+    "en": "It increased by around 20%."
+   },
+   {
+    "t": "متوسط الأجر ألفان دينار.",
+    "read": "mutawassitu al-ajri alfāni dīnār.",
+    "ko": "가격이 두 배가 되었어요.",
+    "en": "The price doubled."
+   },
+   {
+    "t": "حوالي خمسة عشر طالبا حضروا.",
+    "read": "hawālay khamsa ʿashara tāliban hadarūā.",
+    "ko": "작년과 비교하면 10% 늘었어요.",
+    "en": "Compared with last year, it rose by 10%."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الطلاب نجحوا. (half)",
+    "options": [
+     "نصف",
+     "ضعف",
+     "متوسط"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "السعر ___ ما كان. (twice)",
+    "options": [
+     "ضعف",
+     "نصف",
+     "ربع"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ الأجر ألفان دينار. (average)",
+    "options": [
+     "متوسط",
+     "ضعف",
+     "نصف"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "حضر حوالي خمسة عشر ___ .",
+    "options": [
+     "طالبًا",
+     "طلاب",
+     "طالب"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم نسبة النجاح؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 통계는 무엇을 보여 줘요?",
+     "en": "(Question) What do the statistics show?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "حوالي ثمانين بالمئة.",
+       "سأنجح أمس.",
+       "لا نسبة غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم عدد الحضور؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 응답자 중 몇 퍼센트가 찬성했어요?",
+     "en": "(Question) What percentage of respondents agreed?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "قرابة مئة شخص.",
+       "سيحضرون أمس.",
+       "لا عدد."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا أظهر الاستطلاع؟"
+      },
+      {
+       "s": "B",
+       "t": "أيد ثلثا المشاركين الفكرة، وعارضها ربعهم."
+      },
+      {
+       "s": "A",
+       "t": "وماذا عن الباقين؟"
+      },
+      {
+       "s": "B",
+       "t": "لم يحسموا رأيهم، وهم قرابة عشرة بالمئة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 설문 결과가 어때?\nB: 대다수의 학생이 만족했어. 소수만 불만이었지.\nA: 정확히 몇 퍼센트야?\nB: 약 80%가 만족했고, 작년과 비교하면 10% 올랐어.",
+     "en": "A: What are the survey results?\nB: The majority of students were satisfied. Only a minority were dissatisfied.\nA: Exactly what percentage?\nB: Around 80% were satisfied, up 10% compared with last year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم نسبة من لم يحسموا رأيهم؟",
+      "options": [
+       "قرابة عشرة بالمئة",
+       "نصف",
+       "ثلث"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "بلغ عدد سكان المدينة نحو مليون نسمة. ثلثهم من الشباب، ونصفهم يعمل في الخدمات. ومتوسط الدخل الشهري ألفان دينار. وارتفعت نسبة البطالة إلى ثمانية بالمئة، وهي ضعف ما كانت عليه قبل خمس سنوات."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 도시의 평균 연령은 35세입니다. 인구의 약 3분의 1은 20대이고 거의 절반이 대학을 졸업했습니다. 소수의 주민만 농업에 종사합니다. 지난 10년간 인구는 두 배가 되었습니다.",
+     "en": "The average age in this city is 35. Around a third of the population is in their twenties and nearly half are graduates. Only a minority work in agriculture. Over the last ten years the population has doubled."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما متوسط الدخل الشهري؟",
+      "options": [
+       "ألفان دينار",
+       "مئة دينار",
+       "عشرة آلاف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم عدد الحضور؟"
+      },
+      {
+       "s": "B",
+       "t": "حوالي خمسمئة شخص."
+      },
+      {
+       "s": "A",
+       "t": "وكم نسبة النساء؟"
+      },
+      {
+       "s": "B",
+       "t": "ما يقارب نصف الحضور."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 방송국입니다.\n전문가: 이번 설문에서는 약 천 명이 응답했습니다.\n기자: 응답자의 대다수는 어떤 의견이었나요?\n전문가: 약 70%가 찬성했습니다.",
+     "en": "Reporter: News station.\nExpert: In this survey around a thousand people responded.\nReporter: What was the view of the majority of respondents?\nExpert: Around 70% agreed."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "حضر حوالي ______ شخص",
+      "answers": [
+       "خمسمئة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "النساء ما يقارب ______ الحضور",
+      "answers": [
+       "نصف"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الطلاب نجحوا.\n2) السعر ___ ما كان.\n3) ___ الأجر ألفان دينار.",
+    "trans": {
+     "ko": "1) 대다수의 학생이 찬성했어요. 2) 거의 절반이 응답했어요. 3) 작년과 비교하면 10% 늘었어요.",
+     "en": "1) The majority of students agreed. 2) Nearly half responded. 3) Compared with last year, it rose by 10%."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الطلاب نجحوا.",
+      "options": [
+       "نصف",
+       "ضعف",
+       "متوسط"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "السعر ___ ما كان.",
+      "options": [
+       "ضعف",
+       "نصف",
+       "ربع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ الأجر ألفان دينار.",
+      "options": [
+       "متوسط",
+       "ضعف",
+       "نصف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "شارك في الاستطلاع (1) مئتي شخص. أيد (2) المشاركين الفكرة. و(3) فقط عارضوها.",
+    "trans": {
+     "ko": "이 도시의 평균 연령은 35세입니다. 인구의 약 3분의 1은 20대이고 거의 절반이 대학을 졸업했습니다. 소수의 주민만 농업에 종사합니다. 지난 10년간 인구는 두 배가 되었습니다.",
+     "en": "The average age in this city is 35. Around a third of the population is in their twenties and nearly half are graduates. Only a minority work in agriculture. Over the last ten years the population has doubled."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "حوالي",
+       "حول",
+       "حولي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ثلثا",
+       "ثلث",
+       "ثلاثة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أقلية",
+       "أقل",
+       "قليل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "تقرير\nبلغ عدد الطلاب في الجامعة عشرة آلاف طالب. تشكل الإناث نحو ستين بالمئة، أي أكثر من النصف. ومتوسط أعمار الطلاب اثنان وعشرون عامًا. وارتفع عدد الطلاب الأجانب إلى ضعف ما كان قبل ثلاث سنوات.",
+    "trans": {
+     "ko": "설문 결과\n응답자 1,000명 중 약 60%가 재택근무를 선호했다. 4분의 1은 사무실 근무를 선호했고 나머지는 의견이 없었다. 평균 근무 시간은 하루 7.5시간이었다.",
+     "en": "SURVEY RESULTS\nOf 1,000 respondents, around 60% preferred working from home. A quarter preferred the office and the rest had no opinion. The average working time was 7.5 hours a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم تقريبًا نسبة الإناث؟",
+      "options": [
+       "ستين بالمئة",
+       "عشرين بالمئة",
+       "خمسة بالمئة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا حدث للطلاب الأجانب؟",
+      "options": [
+       "تضاعف عددهم",
+       "قل عددهم",
+       "لم يتغير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "أظهر استطلاع أن أغلبية السكان راضية عن الخدمات. وقال ربعهم فقط إنهم يرغبون في تغيير. وبلغ عدد المشاركين ثلاثمئة.",
+    "trans": {
+     "ko": "지후네 반에서는 학생의 거의 3분의 2가 안경을 써요. 소수의 학생만 렌즈를 써요. 평균 시력은 0.7이에요.",
+     "en": "In Jihu's class nearly two thirds of the students wear glasses. Only a minority wear contact lenses. The average eyesight is 0.7."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "الأغلبية راضية عن الخدمات.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "عارض نصف المشاركين.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "أجري الاستطلاع في عمّان.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "نصف الطلاب نجحوا.",
+    "read": "nisfu at-tullābi najahūā.",
+    "ko": "통계는 뭘 보여 줘요?",
+    "en": "What do the statistics show?",
+    "situation": {
+     "ko": "통계를 물을 때",
+     "en": "Asking about statistics"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ثلث السكان من الشباب.",
+    "read": "thuluthu as-sukkāni mina ash-shabāb.",
+    "ko": "대다수의 학생이 찬성했어요.",
+    "en": "The majority of students agreed.",
+    "situation": {
+     "ko": "다수를 말할 때",
+     "en": "Describing a majority"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "السعر ضعف ما كان.",
+    "read": "as-siʿru diʿfu mā kān.",
+    "ko": "소수의 사람만 반대했어요.",
+    "en": "Only a minority objected.",
+    "situation": {
+     "ko": "소수를 말할 때",
+     "en": "Describing a minority"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "متوسط الأجر ألفان دينار.",
+    "read": "mutawassitu al-ajri alfāni dīnār.",
+    "ko": "거의 절반이 응답했어요.",
+    "en": "Nearly half responded.",
+    "situation": {
+     "ko": "근사치를 말할 때",
+     "en": "Approximating"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "الأغلبية تؤيد.",
+    "read": "al-aghlabiyya tu'ayyid.",
+    "ko": "약 20%가 늘었어요.",
+    "en": "It increased by around 20%.",
+    "situation": {
+     "ko": "비율을 말할 때",
+     "en": "Giving a percentage"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "حوالي مئة شخص.",
+    "read": "hawālay mi'a shakhs.",
+    "ko": "가격이 두 배가 되었어요.",
+    "en": "The price doubled.",
+    "situation": {
+     "ko": "배수를 말할 때",
+     "en": "Describing a multiple"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "قرابة عشرة في المئة.",
+    "read": "qurāba ʿashara fī al-mi'a.",
+    "ko": "작년과 비교하면 10% 늘었어요.",
+    "en": "Compared with last year, it rose by 10%.",
+    "situation": {
+     "ko": "비교할 때",
+     "en": "Making a comparison"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "ما يزيد على ألف مشارك.",
+    "read": "mā yazīdu ʿalā alfi mushārik.",
+    "ko": "평균 나이는 35세예요.",
+    "en": "The average age is 35.",
+    "situation": {
+     "ko": "평균을 말할 때",
+     "en": "Stating the average"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "نصف ~.",
+    "read": "nisfu ~.",
+    "ko": "대다수 / 소수",
+    "en": "the majority / a minority of + plural."
+   },
+   {
+    "id": "w2",
+    "t": "ضعف ~.",
+    "read": "diʿfu ~.",
+    "ko": "거의 / 약",
+    "en": "nearly / around / approximately + number."
+   },
+   {
+    "id": "w3",
+    "t": "متوسط ~.",
+    "read": "mutawassitu ~.",
+    "ko": "~의 3분의 1",
+    "en": "a third of / two thirds of …"
+   },
+   {
+    "id": "w4",
+    "t": "حوالي ~.",
+    "read": "hawālay ~.",
+    "ko": "~와 비교하면",
+    "en": "compared with / in comparison to …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "통계를 설명하는 4문장을 써 보세요. majority, minority, 분수나 비율, 평균을 사용하세요.",
+    "en": "Write 4 sentences about statistics, using majority, minority, a fraction or percentage, and an average."
+   },
+   "must_include": [
+    {
+     "label": "نصف / ثلث / ربع",
+     "match": [
+      "نصف",
+      "ثلث",
+      "ربع"
+     ]
+    },
+    {
+     "label": "ضعف",
+     "match": [
+      "ضعف"
+     ]
+    },
+    {
+     "label": "متوسط",
+     "match": [
+      "متوسط"
+     ]
+    },
+    {
+     "label": "حوالي",
+     "match": [
+      "حوالي"
+     ]
+    }
+   ],
+   "model": "شارك في الاستطلاع حوالي مئتي شخص. أيد ثلثا المشاركين الفكرة. متوسط الأعمار ثلاثون عاما. وبلغ عدد المعارضين ضعف ما كان عليه العام الماضي.",
+   "model_trans": {
+    "ko": "설문에 응답한 학생의 대다수가 온라인 수업에 만족했습니다. 소수의 학생만 불만이었습니다. 약 3분의 2가 하루 평균 두 시간 이상 사용했습니다. 작년과 비교하면 만족도는 10% 올랐습니다.",
+    "en": "The majority of students surveyed were satisfied with online classes. Only a minority were dissatisfied. Around two thirds used it for more than two hours a day on average. Compared with last year, satisfaction rose by 10%."
+   }
+  }
+ }
+}

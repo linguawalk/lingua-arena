@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "ar_b2_u04",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 4,
+  "concept": "B2.U04",
+  "status": "live",
+  "title": {
+   "target": "التعبيرات السببية والتكليف",
+   "ko": "사역과 have/get something done 심화",
+   "en": "Causative structures"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "جَعَلَ",
+   "pos": "verb",
+   "read": "jaʿala",
+   "ko": "수리하다",
+   "en": "repair",
+   "ex": {
+    "t": "جعلني أضحك.",
+    "read": "jaʿalanī adhak.",
+    "ko": "저는 컴퓨터를 수리받았어요.",
+    "en": "I had my computer repaired."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَجْبَرَ",
+   "pos": "verb",
+   "read": "ajbara",
+   "ko": "설치하다",
+   "en": "install",
+   "ex": {
+    "t": "أجبرتني الظروف على العودة.",
+    "read": "ajbaratnī az-zurūfu ʿalā al-ʿawda.",
+    "ko": "우리는 새 에어컨을 설치했어요.",
+    "en": "We had a new air conditioner installed."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "سَمَحَ",
+   "pos": "verb",
+   "read": "samaha",
+   "ko": "점검하다",
+   "en": "inspect",
+   "ex": {
+    "t": "سمح لي بالدخول.",
+    "read": "samaha lī biālddukhūl.",
+    "ko": "엔지니어가 기계를 점검해요.",
+    "en": "An engineer inspects the machine."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَمَرَ",
+   "pos": "noun",
+   "read": "amara",
+   "ko": "서비스 센터",
+   "en": "service centre",
+   "ex": {
+    "t": "أمر المدير بالتحقيق.",
+    "read": "amara al-mudīru biālttahqīq.",
+    "ko": "서비스 센터는 월요일에 열어요.",
+    "en": "The service centre opens on Mondays."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "أَصْلَحَ",
+   "pos": "verb",
+   "read": "aslaha",
+   "ko": "청소하다",
+   "en": "clean",
+   "ex": {
+    "t": "أصلح الميكانيكي السيارة.",
+    "read": "aslaha al-mīkānīkiyyu as-sayyāra.",
+    "ko": "집을 전문 업체에 청소받았어요.",
+    "en": "We had the house cleaned by professionals."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اِسْتَعَانَ بِـ",
+   "pos": "verb",
+   "read": "istaʿāna biـ",
+   "ko": "허락하다",
+   "en": "allow",
+   "ex": {
+    "t": "استعنت بخبير لترجمة العقد.",
+    "read": "istaʿantu bikhabīrin litarjama al-ʿaqd.",
+    "ko": "부모님은 제가 늦게까지 놀게 허락하세요.",
+    "en": "My parents let me stay out late."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "عَلَّمَ",
+   "pos": "verb",
+   "read": "ʿallama",
+   "ko": "강요하다",
+   "en": "force",
+   "ex": {
+    "t": "علمني أبي السباحة.",
+    "read": "ʿallamanī abī as-sibāha.",
+    "ko": "아무도 그에게 서명을 강요하지 않았어요.",
+    "en": "Nobody forced him to sign."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "أَطْعَمَ",
+   "pos": "verb",
+   "read": "atʿama",
+   "ko": "설득하다",
+   "en": "persuade",
+   "ex": {
+    "t": "أطعمت الأم طفلها.",
+    "read": "atʿamati al-ummu tiflahā.",
+    "ko": "그녀가 나를 설득해서 함께 가게 했어요.",
+    "en": "She got me to go with her."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "كَلَّفَ",
+   "pos": "phrase",
+   "read": "kallafa",
+   "ko": "하게 하다",
+   "en": "make sb do",
+   "ex": {
+    "t": "كلفني بإعداد التقرير.",
+    "read": "kallafanī bi'iʿdādi at-taqrīr.",
+    "ko": "그 영화는 나를 울게 했어요.",
+    "en": "The film made me cry."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مَكَّنَ",
+   "pos": "phrase",
+   "read": "makkana",
+   "ko": "주문 제작하다",
+   "en": "have made to order",
+   "ex": {
+    "t": "مكنتني الدورة من ذلك.",
+    "read": "makkanatnī ad-dawra min dhalik.",
+    "ko": "그 재킷은 주문 제작했어요.",
+    "en": "I had the jacket made to order."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "사역 구문: جَعَلَ + 목적어 + 현재형 · أَجْبَرَ عَلَى · سَمَحَ لِـ ~ بِـ · أَمَرَ بِـ · 사역형 (II·IV) · اِسْتَعَانَ بِـ",
+   "en": "Causatives: جعل + object + present · أجبر على · سمح لـ ~ بـ · أمر بـ · causative forms II/IV · استعان بـ"
+  },
+  "explain": {
+   "ko": "사역은 '누가 누구에게 시키다/하게 하다'를 나타냅니다. ① 'جعل + 목적어 + 현재형': 'جعلني أضحك'(나를 웃게 했다). ② 'أجبر / ألزم + 목적어 + على + 명사·مصدر': 'أجبرتني الظروف على العودة'. ③ 'سمح لـ ~ بـ + مصدر / أن'(허락하다), 'أمر ~ بـ / أن'(명하다), 'كلّف ~ بـ'(맡기다). ④ 형태 변화: II형 'علّم'(가르치다 = 배우게 하다), IV형 'أطعم / أخرج / أدخل'(먹이다·나가게 하다·들어가게 하다), 'مكّن'(할 수 있게 하다). ⑤ 'have something done'은 'استعان بـ ~ ليفعل / أصلح عند ~'로 풀거나 'جعل ~ يصلح'로 말합니다.",
+   "en": "Causatives say who makes or lets someone do something. 1) جعل + object + present: جعلني أضحك. 2) أجبر / ألزم + object + على + noun/verbal noun: أجبرتني الظروف على العودة. 3) سمح لـ ~ بـ + verbal noun / أن (allow), أمر ~ بـ / أن (order), كلّف ~ بـ (assign). 4) Derived forms: Form II علّم (teach = make learn), Form IV أطعم / أخرج / أدخل (feed / take out / bring in), مكّن (enable). 5) 'Have something done' is expressed with استعان بـ ~ ليفعل, أصلح عند ~, or جعل ~ يصلح."
+  },
+  "table": {
+   "head": [
+    "구조 / تركيب",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "جعل + 목적어 + 현재형",
+     "~가 ~하게 하다",
+     "جعلني أضحك."
+    ],
+    [
+     "أجبر ~ على ~",
+     "~에게 ~를 강요하다",
+     "أجبرتني الظروف على العودة."
+    ],
+    [
+     "سمح لـ ~ بـ ~",
+     "~에게 ~를 허락하다",
+     "سمح لي بالدخول."
+    ],
+    [
+     "II·IV형 사역",
+     "하게 하다",
+     "علّمني / أطعم / أدخل"
+    ],
+    [
+     "استعان بـ ~ ليـ ~",
+     "~에게 ~를 맡기다",
+     "استعنت بخبير ليترجم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'جعل' 뒤 동사는 현재형(접속법 아님)입니다.",
+    "en": "After جعل the verb is present, not subjunctive."
+   },
+   {
+    "ko": "'سمح'는 'لـ'로 사람, 'بـ'로 일을 나타냅니다.",
+    "en": "سمح takes لـ for the person and بـ for the act."
+   },
+   {
+    "ko": "사역형 동사는 직접 목적어를 하나 더 받습니다.",
+    "en": "Causative verbs take an extra object."
+   }
+  ],
+  "examples": [
+   {
+    "t": "جعلني الفيلم أبكي.",
+    "read": "jaʿalanī al-fīlmu abkī.",
+    "ko": "저는 컴퓨터를 수리받았어요.",
+    "en": "I had my computer repaired."
+   },
+   {
+    "t": "أجبرتني الظروف على العودة مبكرا.",
+    "read": "ajbaratnī az-zurūfu ʿalā al-ʿawda mubakkiran.",
+    "ko": "우리는 새 에어컨을 설치했어요.",
+    "en": "We got a new air conditioner installed."
+   },
+   {
+    "t": "سمح لي المدير بالسفر.",
+    "read": "samaha lī al-mudīru biālssafar.",
+    "ko": "그 영화는 나를 울게 했어요.",
+    "en": "The film made me cry."
+   },
+   {
+    "t": "استعنت بخبير ليترجم العقد.",
+    "read": "istaʿantu bikhabīrin liyutarjima al-ʿaqd.",
+    "ko": "부모님은 제가 늦게까지 놀게 허락하세요.",
+    "en": "My parents let me stay out late."
+   },
+   {
+    "t": "علمني أبي قيادة الدراجة.",
+    "read": "ʿallamanī abī qiyāda ad-darrāja.",
+    "ko": "그녀가 나를 설득해서 함께 가게 했어요.",
+    "en": "She got me to go with her."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الفيلم أبكي. (made me)",
+    "options": [
+     "جعلني",
+     "جعلت",
+     "جعل أنا"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "أجبرتني الظروف ___ العودة.",
+    "options": [
+     "على",
+     "في",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "سمح لي المدير ___ السفر.",
+    "options": [
+     "بـ",
+     "على",
+     "عن"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "استعنت بخبير ___ يترجم العقد.",
+    "options": [
+     "ليـ",
+     "ثم",
+     "قد"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل قمت بتصليح سيارتك بنفسك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 컴퓨터가 고장 나면 어떻게 하세요?",
+     "en": "(Question) What do you do when your computer breaks down?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، استعنت بميكانيكي ليصلحها.",
+       "نعم، سأصلحها غدًا.",
+       "لا أملك سيارة أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا جعلك تغير رأيك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 머리는 얼마나 자주 자르세요?",
+     "en": "(Question) How often do you have your hair cut?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أجبرتني الظروف على ذلك.",
+       "سأغير غدًا.",
+       "لا أعرف."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل أصلحت الحاسوب بنفسك؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، استعنت بتقني ليصلحه."
+      },
+      {
+       "s": "A",
+       "t": "وكم استغرق ذلك؟"
+      },
+      {
+       "s": "B",
+       "t": "سمح لي بأن أنتظر في المحل، وأنهى العمل في ساعة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 노트북이 고장 났어.\nB: 서비스 센터에서 고치게 하는 게 좋아. 나도 지난주에 수리받았어.\nA: 얼마나 걸렸어?\nB: 하루 만에 점검하고 고쳐 줬어. 수리비는 좀 들었지만.",
+     "en": "A: My laptop is broken.\nB: You should have it repaired at the service centre. I had mine repaired last week.\nA: How long did it take?\nB: They inspected and fixed it in one day. It cost a bit, though."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا فعل التقني؟",
+      "options": [
+       "أصلح الحاسوب في ساعة",
+       "رفض العمل",
+       "باع حاسوبًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "عندما كنت صغيرًا علمني جدي الصيد. كان يجعلني أنتظر ساعات في الهدوء. في البداية أجبرني ذلك على الصبر، ثم أحببته. اليوم أصطحب ابني، وأجعله يجرب بنفسه."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리는 지난달에 집을 전문 업체에 맡겨 청소받았어요. 새 에어컨도 설치했고 창문도 교체받았어요. 직접 하기에는 너무 힘들었기 때문이에요. 모든 일이 일주일 안에 끝났어요.",
+     "en": "Last month we had the house cleaned by professionals. We also had a new air conditioner installed and the windows replaced. It would have been too difficult to do ourselves. Everything was finished within a week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا علمه جده؟",
+      "options": [
+       "الصيد",
+       "السباحة",
+       "الرسم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أريد أن أجدد المطبخ."
+      },
+      {
+       "s": "B",
+       "t": "هل ستستعين بعامل ليركب الخزائن؟"
+      },
+      {
+       "s": "A",
+       "t": "نعم، وسأطلب منه أن يدهن الجدران أيضًا."
+      },
+      {
+       "s": "B",
+       "t": "سيكلف فريقنا بذلك غدًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 서비스 센터입니다.\n손님: 제 에어컨을 점검받고 싶어요.\n직원: 수요일에 엔지니어가 방문할 수 있습니다.\n손님: 비용은 얼마인가요?",
+     "en": "Staff: Service centre.\nGuest: I'd like to have my air conditioner inspected.\nStaff: An engineer can visit on Wednesday.\nGuest: How much will it cost?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يستعين بعامل ليركب ______",
+      "answers": [
+       "الخزائن"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "سيطلب منه أن يدهن ______",
+      "answers": [
+       "الجدران"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الفيلم أبكي.\n2) أجبرتني الظروف ___ العودة.\n3) سمح لي المدير ___ السفر.",
+    "trans": {
+     "ko": "1) 저는 컴퓨터를 수리받았어요. 2) 그 영화는 나를 울게 했어요. 3) 그녀가 나를 설득해서 함께 가게 했어요.",
+     "en": "1) I had my computer repaired. 2) The film made me cry. 3) She got me to go with her."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الفيلم أبكي.",
+      "options": [
+       "جعلني",
+       "جعلت",
+       "جعل أنا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أجبرتني الظروف ___ العودة.",
+      "options": [
+       "على",
+       "في",
+       "من"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "سمح لي المدير ___ السفر.",
+      "options": [
+       "بـ",
+       "على",
+       "عن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أردت تجديد بيتي، لذلك (1) بمهندس ليضع الخطة. (2) المهندس عمالًا ليركبوا الأرضية. وسمح لي (3) أن أتابع العمل كل يوم.",
+    "trans": {
+     "ko": "우리는 지난달에 집을 전문 업체에 맡겨 청소받았어요. 새 에어컨도 설치했고 창문도 교체받았어요. 직접 하기에는 너무 힘들었기 때문이에요. 모든 일이 일주일 안에 끝났어요.",
+     "en": "Last month we had the house cleaned by professionals. We also had a new air conditioner installed and the windows replaced. It would have been too difficult to do ourselves. Everything was finished within a week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "استعنت",
+       "أكلت",
+       "نمت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "كلف",
+       "أكل",
+       "نام"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "بأن",
+       "على",
+       "من"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "إعلان\nشركتنا تعلمك مهارات الحاسوب في ثلاثة أشهر. تمكنك الدورة من العمل في أي شركة. يعلمك مدرب خبير، ويسمح لك بالتدرب على أجهزتنا. سجل الآن واستفد من خصم خاص.",
+    "trans": {
+     "ko": "공지\n오는 금요일에 엔지니어가 건물의 엘리베이터를 점검할 예정입니다. 입주민 여러분은 그날 오전 10시부터 오후 2시까지 계단을 이용해 주세요. 불편을 드려 죄송합니다.",
+     "en": "NOTICE\nAn engineer will inspect the building's lift this Friday. Residents are asked to use the stairs from 10 a.m. to 2 p.m. that day. We apologise for the inconvenience."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا تمكن الدورة المتدرب منه؟",
+      "options": [
+       "العمل في أي شركة",
+       "فتح مطعم",
+       "السفر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كم مدة الدورة؟",
+      "options": [
+       "ثلاثة أشهر",
+       "سنة",
+       "أسبوع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "أجبر المطر الفريق على إلغاء المباراة. سمح الحكم للاعبين بالعودة إلى غرفة الملابس. وقال المدرب إن المباراة ستقام غدًا.",
+    "trans": {
+     "ko": "수미는 친구를 설득해서 함께 요리 수업에 등록하게 했어요. 처음에 친구는 망설였지만 첫 수업 후 즐거워했어요. 지금은 둘이 매주 함께 가요.",
+     "en": "Sumi got her friend to sign up for a cooking class with her. At first the friend hesitated but enjoyed the first class. Now they go together every week."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ألغيت المباراة بسبب المطر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "رفض الحكم عودة اللاعبين.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "حضر ألف مشجع.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "جعلني الفيلم أبكي.",
+    "read": "jaʿalanī al-fīlmu abkī.",
+    "ko": "컴퓨터가 고장 났는데 어떻게 하셨어요?",
+    "en": "Your computer broke down. What did you do?",
+    "situation": {
+     "ko": "문제 해결 방식을 물을 때",
+     "en": "Asking how a problem was solved"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أجبرتني الظروف على العودة.",
+    "read": "ajbaratnī az-zurūfu ʿalā al-ʿawda.",
+    "ko": "저는 컴퓨터를 수리받았어요.",
+    "en": "I had my computer repaired.",
+    "situation": {
+     "ko": "서비스를 받았을 때",
+     "en": "Saying you received a service"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "سمح لي بالدخول.",
+    "read": "samaha lī biālddukhūl.",
+    "ko": "우리는 새 에어컨을 설치했어요.",
+    "en": "We got a new air conditioner installed.",
+    "situation": {
+     "ko": "업체에 맡겼을 때",
+     "en": "Using a professional"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أمر المدير بالتحقيق.",
+    "read": "amara al-mudīru biālttahqīq.",
+    "ko": "그 영화는 나를 울게 했어요.",
+    "en": "The film made me cry.",
+    "situation": {
+     "ko": "감정을 유발했을 때",
+     "en": "Saying what caused a reaction"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "استعنت بخبير ليترجم العقد.",
+    "read": "istaʿantu bikhabīrin liyutarjima al-ʿaqd.",
+    "ko": "부모님은 제가 늦게까지 놀게 허락하세요.",
+    "en": "My parents let me stay out late.",
+    "situation": {
+     "ko": "허락을 말할 때",
+     "en": "Saying what is allowed"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "علمني أبي السباحة.",
+    "read": "ʿallamanī abī as-sibāha.",
+    "ko": "그녀가 나를 설득해서 함께 가게 했어요.",
+    "en": "She got me to go with her.",
+    "situation": {
+     "ko": "설득의 결과를 말할 때",
+     "en": "Describing persuasion"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "كلفني بإعداد التقرير.",
+    "read": "kallafanī bi'iʿdādi at-taqrīr.",
+    "ko": "저는 머리를 한 달에 한 번 자르게 해요.",
+    "en": "I have my hair cut once a month.",
+    "situation": {
+     "ko": "정기적인 서비스를 말할 때",
+     "en": "Talking about regular services"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "مكنتني الدورة من العمل.",
+    "read": "makkanatnī ad-dawra min al-ʿamal.",
+    "ko": "수리비는 얼마나 들었어요?",
+    "en": "How much did the repair cost?",
+    "situation": {
+     "ko": "비용을 물을 때",
+     "en": "Asking about the cost"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "جعلني ~ أ~.",
+    "read": "jaʿalanī ~ a~.",
+    "ko": "~을 (남에게) ~받다.",
+    "en": "have + object + past participle."
+   },
+   {
+    "id": "w2",
+    "t": "أجبرتني ~ على ~.",
+    "read": "ajbaratnī ~ ʿalā ~.",
+    "ko": "~하게 만들다.",
+    "en": "make + person + base verb."
+   },
+   {
+    "id": "w3",
+    "t": "سمح لي بـ~.",
+    "read": "samaha lī biـ~.",
+    "ko": "~하게 허락하다.",
+    "en": "let + person + base verb."
+   },
+   {
+    "id": "w4",
+    "t": "استعنت بـ~ ليـ~.",
+    "read": "istaʿantu biـ~ liyaـ~.",
+    "ko": "~하도록 설득하다/시키다.",
+    "en": "get + person + to + base verb."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "서비스를 받은 일이나 누군가에게 시킨 일을 사역 구조로 4문장 써 보세요.",
+    "en": "Write 4 sentences about services you had done or things you got people to do, using causative structures."
+   },
+   "must_include": [
+    {
+     "label": "جعلني",
+     "match": [
+      "جعلني"
+     ]
+    },
+    {
+     "label": "أجبرتني على",
+     "match": [
+      "أجبرتني",
+      "على"
+     ]
+    },
+    {
+     "label": "سمح لي بـ",
+     "match": [
+      "سمح لي"
+     ]
+    },
+    {
+     "label": "استعنت بـ",
+     "match": [
+      "استعنت"
+     ]
+    }
+   ],
+   "model": "جعلني ذلك الكتاب أفكر في عملي. أجبرتني الظروف على تغيير بيتي. استعنت بمهندس ليضع الخطة، وسمح لي المدير بالعمل من البيت.",
+   "model_trans": {
+    "ko": "지난주에 저는 노트북을 수리받았어요. 서비스 센터에서 하루 만에 점검하고 고쳐 줬어요. 부모님은 제가 직접 고치려 하지 않고 전문가에게 맡기게 하셨어요. 그래서 저는 다음에도 이렇게 하려고 해요.",
+    "en": "Last week I had my laptop repaired. The service centre inspected and fixed it in one day. My parents made me leave it to the experts rather than fix it myself. So I'll do the same next time."
+   }
+  }
+ }
+}

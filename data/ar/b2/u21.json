@@ -1,0 +1,846 @@
+{
+ "meta": {
+  "id": "ar_b2_u21",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 21,
+  "concept": "B2.U21",
+  "status": "live",
+  "title": {
+   "target": "بنية المقالة",
+   "ko": "에세이의 구조",
+   "en": "Essay structure"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مُقَدِّمَة",
+   "pos": "noun",
+   "read": "muqaddima",
+   "ko": "서론",
+   "en": "introduction",
+   "ex": {
+    "t": "كتبت مقدمة قصيرة.",
+    "read": "katabtu muqaddima qasīra.",
+    "ko": "서론에서 주제를 소개하세요.",
+    "en": "Introduce the topic in the introduction."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "فِكْرَة رَئِيسِيَّة",
+   "pos": "noun",
+   "read": "fikra ra'īsiyya",
+   "ko": "본론",
+   "en": "main body",
+   "ex": {
+    "t": "لكل فقرة فكرة رئيسية.",
+    "read": "likulli faqra fikra ra'īsiyya.",
+    "ko": "본론은 세 단락으로 구성돼요.",
+    "en": "The main body has three paragraphs."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "فَقْرَة",
+   "pos": "noun",
+   "read": "faqra",
+   "ko": "결론",
+   "en": "conclusion",
+   "ex": {
+    "t": "الفقرة الأولى تعرف بالموضوع.",
+    "read": "al-faqra al-ūlā tuʿarrifu biālmawdūʿ.",
+    "ko": "결론에서 요점을 정리해요.",
+    "en": "Sum up the main points in the conclusion."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "تَتَنَاوَل",
+   "pos": "noun",
+   "read": "tatanāwal",
+   "ko": "주제문",
+   "en": "topic sentence",
+   "ex": {
+    "t": "تتناول المقالة موضوع الهجرة.",
+    "read": "tatanāwalu al-maqāla mawdūʿa al-hijra.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "خَاتِمَة",
+   "pos": "noun",
+   "read": "khātima",
+   "ko": "논점",
+   "en": "argument",
+   "ex": {
+    "t": "تلخص الخاتمة الأفكار.",
+    "read": "tulakkhisu al-khātima al-afkār.",
+    "ko": "그의 논점은 분명했어요.",
+    "en": "His argument was clear."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَوَّلًا",
+   "pos": "verb",
+   "read": "awwalan",
+   "ko": "뒷받침하다",
+   "en": "support",
+   "ex": {
+    "t": "أولا، الموضوع مهم.",
+    "read": "awwalan, al-mawdūʿu muhimm.",
+    "ko": "예시로 주장을 뒷받침하세요.",
+    "en": "Support your claim with examples."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "بِاَلْإِضَافَةِ إِلَى",
+   "pos": "adv",
+   "read": "biāl'idāfa ilā",
+   "ko": "첫째로",
+   "en": "firstly",
+   "ex": {
+    "t": "بالإضافة إلى ذلك نجد حجة أخرى.",
+    "read": "biāl'idāfa ilā dhalika najidu hujja ukhrā.",
+    "ko": "첫째로 비용을 살펴보겠습니다.",
+    "en": "Firstly, let us look at the cost."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مِثَال",
+   "pos": "adv",
+   "read": "mithāl",
+   "ko": "게다가",
+   "en": "moreover",
+   "ex": {
+    "t": "على سبيل المثال المدرسة.",
+    "read": "ʿalā sabīli al-mithāli al-madrasa.",
+    "ko": "게다가 그 방법은 안전해요.",
+    "en": "Moreover, the method is safe."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "خُلَاصَة",
+   "pos": "phrase",
+   "read": "khulāsa",
+   "ko": "요약하면",
+   "en": "to sum up",
+   "ex": {
+    "t": "خلاصة القول أن الأمر ممكن.",
+    "read": "khulāsa al-qawli anna al-amra mumkin.",
+    "ko": "요약하면 그 계획은 실현 가능해요.",
+    "en": "To sum up, the plan is feasible."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَرْتِيب",
+   "pos": "noun",
+   "read": "tartīb",
+   "ko": "논제",
+   "en": "thesis",
+   "ex": {
+    "t": "رتبت أفكاري بالتسلسل.",
+    "read": "rattabtu afkārī biālttasalsul.",
+    "ko": "논제는 서론의 마지막에 써요.",
+    "en": "State your thesis at the end of the introduction."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "에세이 구조: تَتَنَاوَلُ هَذِهِ اَلْمَقَالَةُ ~ · أَوَّلًا / ثَانِيًا / وَأَخِيرًا · اَلْفِكْرَةُ اَلرَّئِيسِيَّة · وَفِي اَلْخِتَام · 주제문과 연결어",
+   "en": "Essay structure: تتناول هذه المقالة ~ · أولًا / ثانيًا / وأخيرًا · الفكرة الرئيسية · وفي الختام · topic sentences and linkers"
+  },
+  "explain": {
+   "ko": "논술은 '도입 – 본론 – 결론'의 틀을 가집니다. 도입: 주제 소개와 입장('تتناول هذه المقالة ~', 'سأناقش ~', 'في رأيي ~'). 본론: 문단마다 하나의 주제문 + 근거 + 예시. 순서 연결어: 'أولًا / ثانيًا / ثالثًا / وأخيرًا', 'بالإضافة إلى ذلك', 'كما أن ~'(또한), 'علاوة على ذلك'(게다가), 예시는 'على سبيل المثال', 'فمثلًا'. 결론: 'وفي الختام / خلاصة القول / ويمكن القول إن ~'로 요약하고 입장을 다시 밝힙니다. 한 문단에 한 생각, 연결어는 의미에 맞게 고르며 같은 연결어를 반복하지 않습니다. 정관사와 목적격(إن 뒤)을 점검합니다.",
+   "en": "An essay has introduction – body – conclusion. Introduction: present the topic and stance (تتناول هذه المقالة ~, سأناقش ~, في رأيي ~). Body: one topic sentence per paragraph + evidence + example. Sequencers: أولًا / ثانيًا / ثالثًا / وأخيرًا, بالإضافة إلى ذلك, كما أن ~ (also), علاوة على ذلك (moreover); examples: على سبيل المثال, فمثلًا. Conclusion: وفي الختام / خلاصة القول / ويمكن القول إن ~, summarising and restating the stance. One idea per paragraph; choose linkers by meaning and don't repeat them. Check definiteness and the accusative after إن."
+  },
+  "table": {
+   "head": [
+    "부분 / جزء",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "도입",
+     "تتناول هذه المقالة ~",
+     "تتناول المقالة موضوع الهجرة."
+    ],
+    [
+     "순서",
+     "أولًا / ثانيًا / وأخيرًا",
+     "أولًا، الموضوع مهم."
+    ],
+    [
+     "추가",
+     "بالإضافة إلى ذلك / علاوة على ذلك",
+     "علاوة على ذلك ~"
+    ],
+    [
+     "예시",
+     "على سبيل المثال",
+     "على سبيل المثال المدرسة."
+    ],
+    [
+     "결론",
+     "وفي الختام / خلاصة القول",
+     "خلاصة القول أن الأمر ممكن."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "문단마다 주제문으로 시작합니다.",
+    "en": "Start each paragraph with a topic sentence."
+   },
+   {
+    "ko": "결론에서 입장을 다시 밝힙니다.",
+    "en": "Restate your stance in the conclusion."
+   },
+   {
+    "ko": "연결어를 반복하지 않습니다.",
+    "en": "Don't repeat the same linker."
+   }
+  ],
+  "examples": [
+   {
+    "t": "تتناول هذه المقالة موضوع الهجرة.",
+    "read": "tatanāwalu hadhihi al-maqāla mawdūʿa al-hijra.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence."
+   },
+   {
+    "t": "أولا، الموضوع مهم للجميع.",
+    "read": "awwalan, al-mawdūʿu muhimmun liljamīʿ.",
+    "ko": "첫째로 비용을 살펴보겠습니다.",
+    "en": "Firstly, let us look at the cost."
+   },
+   {
+    "t": "علاوة على ذلك، توجد حجة أخرى.",
+    "read": "ʿalāwa ʿalā dhalika, tūjadu hujja ukhrā.",
+    "ko": "게다가 그 방법은 안전해요.",
+    "en": "Moreover, the method is safe."
+   },
+   {
+    "t": "على سبيل المثال، تستفيد المدارس.",
+    "read": "ʿalā sabīli al-mithāli, tastafīdu al-madāris.",
+    "ko": "예시로 주장을 뒷받침하세요.",
+    "en": "Support your claim with examples."
+   },
+   {
+    "t": "وفي الختام، يمكن القول إن الأمر ممكن.",
+    "read": "wafī al-khitāmi, yumkinu al-qawlu inna al-amra mumkin.",
+    "ko": "요약하면 그 계획은 실현 가능해요.",
+    "en": "To sum up, the plan is feasible."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ هذه المقالة موضوع الهجرة.",
+    "options": [
+     "تتناول",
+     "تناولت",
+     "أتناول"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ ، الموضوع مهم لكل الناس.",
+    "options": [
+     "أولًا",
+     "أخيرًا",
+     "لذلك"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "على ___ المثال، تستفيد المدارس.",
+    "options": [
+     "سبيل",
+     "سبب",
+     "سفر"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "وفي ___ ، يمكن القول إن الأمر ممكن.",
+    "options": [
+     "الختام",
+     "البداية",
+     "المثال"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تبدأ مقالة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 에세이는 어떻게 시작해야 해요?",
+     "en": "(Question) How should an essay begin?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بجملة تعرض الموضوع.",
+       "بنهاية.",
+       "بلا مقدمة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تنهي مقالة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 결론에는 무엇을 써야 해요?",
+     "en": "(Question) What should I write in the conclusion?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بخاتمة تلخص الأفكار.",
+       "بسؤال جديد.",
+       "بلا نهاية."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف رتبت مقالتك؟"
+      },
+      {
+       "s": "B",
+       "t": "بدأت بمقدمة تعرض الموضوع، ثم ثلاث فقرات لكل منها فكرة رئيسية."
+      },
+      {
+       "s": "A",
+       "t": "وكيف أنهيتها؟"
+      },
+      {
+       "s": "B",
+       "t": "بخاتمة تلخص الأفكار وتؤكد رأيي."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 에세이 구조를 모르겠어.\nB: 서론, 본론, 결론으로 나눠. 서론에서 주제를 소개하고 논제를 써.\nA: 본론은?\nB: 각 단락은 주제문으로 시작하고 예시로 뒷받침해.",
+     "en": "A: I don't know how to structure my essay.\nB: Split it into introduction, body and conclusion. Introduce the topic and state your thesis in the introduction.\nA: And the body?\nB: Start each paragraph with a topic sentence and support it with examples."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم فقرة في الجسم؟",
+      "options": [
+       "ثلاث",
+       "واحدة",
+       "عشر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تتناول مقالتي موضوع التعلم عن بعد. أولًا، يوفر الوقت والمال. ثانيًا، يتيح الوصول إلى مصادر متنوعة. علاوة على ذلك، يناسب العاملين. وفي الختام يمكن القول إن هذا النوع من التعلم مفيد بشروط."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "좋은 에세이는 세 부분으로 이루어집니다. 서론에서는 주제를 소개합니다. 본론에서는 각 단락마다 하나의 논점을 다룹니다. 결론에서는 요점을 요약하고 자신의 의견을 다시 말합니다.",
+     "en": "A good essay has three parts. In the introduction you present the topic. In the body each paragraph deals with one argument. In the conclusion you sum up the main points and restate your opinion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الميزة الأولى للتعلم عن بعد؟",
+      "options": [
+       "يوفر الوقت والمال",
+       "يزيد التكلفة",
+       "يمنع القراءة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل كتبت الفقرة الثانية؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، بدأتها بأولًا."
+      },
+      {
+       "s": "A",
+       "t": "وهل أضفت مثالًا؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، على سبيل المثال المدارس."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "선생님: 작문 수업입니다.\n학생: 본론은 몇 단락이 좋을까요?\n선생님: 보통 세 단락이 좋아요. 각 단락에는 주제문이 필요해요.\n학생: 알겠습니다.",
+     "en": "Teacher: Writing class.\nStudent: How many body paragraphs are best?\nTeacher: Usually three. Each paragraph needs a topic sentence.\nStudent: I see."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "بدأ الفقرة بـ ______",
+      "answers": [
+       "أولا",
+       "أولًا"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "على سبيل المثال ______",
+      "answers": [
+       "المدارس"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ هذه المقالة موضوع الهجرة.\n2) ___ ، الموضوع مهم لكل الناس.\n3) على ___ المثال، تستفيد المدارس.",
+    "trans": {
+     "ko": "1) 각 단락은 주제문으로 시작해요. 2) 첫째로 비용을 살펴보겠습니다. 3) 요약하면 그 계획은 실현 가능해요.",
+     "en": "1) Each paragraph begins with a topic sentence. 2) Firstly, let us look at the cost. 3) To sum up, the plan is feasible."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ هذه المقالة موضوع الهجرة.",
+      "options": [
+       "تتناول",
+       "تناولت",
+       "أتناول"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ ، الموضوع مهم لكل الناس.",
+      "options": [
+       "أولًا",
+       "أخيرًا",
+       "لذلك"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "على ___ المثال، تستفيد المدارس.",
+      "options": [
+       "سبيل",
+       "سبب",
+       "سفر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "بدأت بمقدمة قصيرة (1) الموضوع. ثم كتبت (2) فقرات. وفي (3) لخصت الأفكار.",
+    "trans": {
+     "ko": "좋은 에세이는 세 부분으로 이루어집니다. 서론에서는 주제를 소개합니다. 본론에서는 각 단락마다 하나의 논점을 다룹니다. 결론에서는 요점을 요약하고 자신의 의견을 다시 말합니다.",
+     "en": "A good essay has three parts. In the introduction you present the topic. In the body each paragraph deals with one argument. In the conclusion you sum up the main points and restate your opinion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "تعرض",
+       "تعرضت",
+       "أعرض"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ثلاث",
+       "ثلاثة",
+       "ثالث"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "الختام",
+       "البداية",
+       "المثال"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نصيحة للكتابة\nابدأ بمقدمة تعرض الموضوع وموقفك منه. ثم خصص لكل فكرة فقرة مستقلة تبدأ بجملة رئيسية. وأضف مثالًا يدعم كل حجة. وفي الختام لخص أفكارك وأعد تأكيد رأيك دون أن تضيف أفكارًا جديدة.",
+    "trans": {
+     "ko": "에세이 예시\n오늘날 많은 사람이 소셜 미디어를 사용합니다. 첫째로 소셜 미디어는 사람들을 연결해 줍니다. 둘째로 정보를 빠르게 공유할 수 있습니다. 그러나 개인 정보 문제도 있습니다. 결론적으로 장점이 단점보다 큽니다.",
+     "en": "SAMPLE ESSAY\nToday many people use social media. Firstly, it connects people. Secondly, information can be shared quickly. However, there are privacy problems too. In conclusion, the advantages outweigh the disadvantages."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بماذا نبدأ المقالة؟",
+      "options": [
+       "بمقدمة تعرض الموضوع",
+       "بخاتمة",
+       "بمثال"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا لا نفعل في الختام؟",
+      "options": [
+       "إضافة أفكار جديدة",
+       "تلخيص الأفكار",
+       "تأكيد الرأي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "كتبت ريم مقالة عن السفر. بدأتها بأولًا ثم ثانيًا. وأعطت أمثلة من رحلاتها. وأنهتها بخاتمة قصيرة.",
+    "trans": {
+     "ko": "지민은 에세이를 쓸 때 먼저 개요를 만들어요. 그다음 각 단락의 주제문을 정해요. 마지막으로 다시 읽으며 오류를 고쳐요.",
+     "en": "When Jimin writes an essay she first makes an outline. Then she decides the topic sentence for each paragraph. Finally she reads it again and corrects errors."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "كتبت ريم عن السفر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "لم تعط ريم أمثلة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "حصلت ريم على جائزة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "تتناول هذه المقالة موضوع الهجرة.",
+    "read": "tatanāwalu hadhihi al-maqāla mawdūʿa al-hijra.",
+    "ko": "에세이는 어떻게 시작해야 해요?",
+    "en": "How should an essay begin?",
+    "situation": {
+     "ko": "구조를 물을 때",
+     "en": "Asking about structure"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أولا، الموضوع مهم للجميع.",
+    "read": "awwalan, al-mawdūʿu muhimmun liljamīʿ.",
+    "ko": "서론에서 주제를 소개하고 논제를 쓰세요.",
+    "en": "Introduce the topic and state your thesis in the introduction.",
+    "situation": {
+     "ko": "서론을 쓸 때",
+     "en": "Writing an introduction"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ثانيا، يوفر الوقت والمال.",
+    "read": "thānīā, yuwaffiru al-waqta wālmāl.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence.",
+    "situation": {
+     "ko": "단락을 구성할 때",
+     "en": "Building a paragraph"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "علاوة على ذلك، توجد حجة أخرى.",
+    "read": "ʿalāwa ʿalā dhalika, tūjadu hujja ukhrā.",
+    "ko": "첫째로 비용을 살펴보겠습니다.",
+    "en": "Firstly, let us look at the cost.",
+    "situation": {
+     "ko": "순서를 나타낼 때",
+     "en": "Ordering points"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "على سبيل المثال المدارس.",
+    "read": "ʿalā sabīli al-mithāli al-madāris.",
+    "ko": "게다가 그 방법은 안전해요.",
+    "en": "Moreover, the method is safe.",
+    "situation": {
+     "ko": "점을 추가할 때",
+     "en": "Adding a point"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "وفي الختام، يمكن القول إن ~.",
+    "read": "wafī al-khitāmi, yumkinu al-qawlu inna ~.",
+    "ko": "예시로 주장을 뒷받침하세요.",
+    "en": "Support your claim with examples.",
+    "situation": {
+     "ko": "근거를 들 때",
+     "en": "Giving evidence"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "خلاصة القول أن الأمر ممكن.",
+    "read": "khulāsa al-qawli anna al-amra mumkin.",
+    "ko": "요약하면 그 계획은 실현 가능해요.",
+    "en": "To sum up, the plan is feasible.",
+    "situation": {
+     "ko": "결론을 쓸 때",
+     "en": "Concluding"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "لكل فقرة فكرة رئيسية.",
+    "read": "likulli faqra fikra ra'īsiyya.",
+    "ko": "마지막으로 다시 읽고 고치세요.",
+    "en": "Finally, read it again and correct it.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Finishing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "تتناول هذه المقالة ~.",
+    "read": "tatanāwalu hadhihi al-maqāla ~.",
+    "ko": "첫째로, 둘째로 …",
+    "en": "Firstly, … Secondly, … Finally, …"
+   },
+   {
+    "id": "w2",
+    "t": "أولا ~ ثانيا ~.",
+    "read": "awwalan ~ thānīā ~.",
+    "ko": "게다가 / 또한",
+    "en": "Moreover, / In addition, / Furthermore, …"
+   },
+   {
+    "id": "w3",
+    "t": "على سبيل المثال ~.",
+    "read": "ʿalā sabīli al-mithāli ~.",
+    "ko": "예를 들어",
+    "en": "For example, / For instance, …"
+   },
+   {
+    "id": "w4",
+    "t": "وفي الختام ~.",
+    "read": "wafī al-khitāmi ~.",
+    "ko": "요약하면",
+    "en": "To sum up, / In conclusion, …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "‘교복은 필요한가?’에 대한 에세이의 서론, 본론 한 단락, 결론을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences: an introduction, one body paragraph and a conclusion for the essay 'Are school uniforms necessary?'"
+   },
+   "must_include": [
+    {
+     "label": "تتناول",
+     "match": [
+      "تتناول"
+     ]
+    },
+    {
+     "label": "أولا / ثانيا",
+     "match": [
+      "أولا",
+      "ثانيا"
+     ]
+    },
+    {
+     "label": "على سبيل المثال",
+     "match": [
+      "على سبيل المثال"
+     ]
+    },
+    {
+     "label": "وفي الختام",
+     "match": [
+      "في الختام"
+     ]
+    }
+   ],
+   "model": "تتناول هذه المقالة موضوع التعلم عن بعد. أولا يوفر الوقت والمال. ثانيا يتيح مصادر متنوعة. على سبيل المثال المكتبات الرقمية. وفي الختام يمكن القول إنه مفيد بشروط.",
+   "model_trans": {
+    "ko": "교복은 많은 학교에서 오랫동안 이어져 온 제도입니다. 첫째로 교복은 학생들 사이의 불평등을 줄여 줍니다. 예를 들어 비싼 옷을 입을 필요가 없습니다. 요약하면 저는 교복이 필요하다고 생각합니다.",
+    "en": "School uniforms have been a long tradition in many schools. Firstly, uniforms reduce inequality between students. For example, nobody needs to wear expensive clothes. To sum up, I believe uniforms are necessary."
+   }
+  }
+ }
+}

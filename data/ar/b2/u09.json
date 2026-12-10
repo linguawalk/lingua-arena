@@ -1,0 +1,843 @@
+{
+ "meta": {
+  "id": "ar_b2_u09",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 9,
+  "concept": "B2.U09",
+  "status": "live",
+  "title": {
+   "target": "جمل الصلة المتقدمة",
+   "ko": "관계절 심화",
+   "en": "Advanced relative clauses"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اَلَّذِي",
+   "pos": "noun",
+   "read": "al-dhī",
+   "ko": "동료",
+   "en": "colleague",
+   "ex": {
+    "t": "الكتاب الذي قرأته ممتع.",
+    "read": "al-kitābu al-dhī qara'tuhu mumtiʿ.",
+    "ko": "함께 일하는 동료는 매우 친절해요.",
+    "en": "The colleague with whom I work is very kind."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مَنْ",
+   "pos": "verb",
+   "read": "man",
+   "ko": "기여하다",
+   "en": "contribute",
+   "ex": {
+    "t": "من درس نجح.",
+    "read": "man darasa najah.",
+    "ko": "그는 프로젝트에 크게 기여했어요.",
+    "en": "He contributed greatly to the project."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مَا",
+   "pos": "phrase",
+   "read": "mā",
+   "ko": "의존하다",
+   "en": "depend on",
+   "ex": {
+    "t": "ما قلته صحيح.",
+    "read": "mā qultahu sahīh.",
+    "ko": "그 결과는 날씨에 달려 있어요.",
+    "en": "The result depends on the weather."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "حَيْثُ",
+   "pos": "noun",
+   "read": "haythu",
+   "ko": "영향",
+   "en": "influence",
+   "ex": {
+    "t": "هذا المكان حيث تعارفنا.",
+    "read": "hadhā al-makānu haythu taʿārafnā.",
+    "ko": "내가 존경하는 사람의 영향을 받았어요.",
+    "en": "I was influenced by the person I admire."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "عَائِد",
+   "pos": "adj",
+   "read": "ʿā'id",
+   "ko": "최고의",
+   "en": "outstanding",
+   "ex": {
+    "t": "الضمير العائد يرجع إلى الموصوف.",
+    "read": "ad-damīru al-ʿā'idu yarjiʿu ilā al-mawsūf.",
+    "ko": "그는 최고의 성과를 냈어요.",
+    "en": "He achieved outstanding results."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اَلْمَوْصُول",
+   "pos": "verb",
+   "read": "al-mawsūl",
+   "ko": "대표하다",
+   "en": "represent",
+   "ex": {
+    "t": "الاسم الموصول يربط الجملتين.",
+    "read": "al-āsmu al-mawsūlu yarbitu al-jumlatayn.",
+    "ko": "그녀는 우리 팀을 대표해요.",
+    "en": "She represents our team."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "صِلَة",
+   "pos": "verb",
+   "read": "sila",
+   "ko": "제안하다",
+   "en": "propose",
+   "ex": {
+    "t": "جملة الصلة توضح المعنى.",
+    "read": "jumla as-sila tuwaddihu al-maʿnā.",
+    "ko": "그가 제안한 계획은 좋아요.",
+    "en": "The plan he proposed is good."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "تَحَدَّثَ إِلَى",
+   "pos": "noun",
+   "read": "tahaddatha ilā",
+   "ko": "참가자",
+   "en": "participant",
+   "ex": {
+    "t": "الرجل الذي تحدثت إليه طبيب.",
+    "read": "ar-rajulu al-dhī tahaddathtu ilayhi tabīb.",
+    "ko": "참가자들은 모두 학생이에요.",
+    "en": "The participants are all students."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِعْتَمَدَ عَلَى",
+   "pos": "adj",
+   "read": "iʿtamada ʿalā",
+   "ko": "재능 있는",
+   "en": "gifted",
+   "ex": {
+    "t": "الخطة التي اعتمدنا عليها نجحت.",
+    "read": "al-khutta al-tī iʿtamadnā ʿalayhā najahat.",
+    "ko": "재능 있는 학생이 많아요.",
+    "en": "There are many gifted students."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مَجْهُول",
+   "pos": "verb",
+   "read": "majhūl",
+   "ko": "설립하다",
+   "en": "found",
+   "ex": {
+    "t": "رجل مجهول طرق الباب.",
+    "read": "rajulun majhūlun taraqa al-bāb.",
+    "ko": "그 회사는 1990년에 설립되었어요.",
+    "en": "The company was founded in 1990."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "관계절 심화: اَلَّذِي + 대명사 · مَا / مَنْ 관계 명사 · 전치사 + 대명사 · حَيْثُ · 부정(非한정) 선행사",
+   "en": "Advanced relative clauses: الذي + resumptive pronoun · ما / من · preposition + pronoun · حيث · indefinite antecedent"
+  },
+  "explain": {
+   "ko": "아랍어 관계절은 선행사가 정관사를 가지면 'الذي / التي / اللذان / الذين / اللواتي'를 쓰고, 부정(정관사 없음)이면 관계사 없이 바로 문장을 붙입니다: 'الكتاب الذي قرأته'(그 책) vs 'كتاب قرأتُه'(내가 읽은 어떤 책). 관계절 안에는 선행사를 되가리키는 '귀속 대명사(ضمير عائد)'가 필요합니다: 'الرجل الذي تحدثتُ إليه'(إليه), 'الخطة التي اعتمدنا عليها'(عليها). 'ما'는 사물, 'من'은 사람을 가리키는 선행사 없는 관계사입니다: 'ما قلته صحيح', 'من درس نجح'. 장소는 'حيث', 시간은 'عندما'를 씁니다. 성·수는 선행사에 맞춥니다.",
+   "en": "In Arabic a relative clause uses الذي / التي / اللذان / الذين / اللواتي when the antecedent is definite, and no relative word when it is indefinite: الكتاب الذي قرأته (the book I read) vs كتاب قرأتُه (a book I read). The clause needs a resumptive pronoun (ضمير عائد) pointing back to the antecedent: الرجل الذي تحدثتُ إليه, الخطة التي اعتمدنا عليها. ما (things) and من (people) are antecedent-less relatives: ما قلته صحيح, من درس نجح. Place: حيث; time: عندما. Gender and number follow the antecedent."
+  },
+  "table": {
+   "head": [
+    "구조 / تركيب",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "정한정 + الذي + 문장 + ـه",
+     "~한 …",
+     "الكتاب الذي قرأته ممتع."
+    ],
+    [
+     "부정 + 문장(관계사 없음)",
+     "~한 어떤 …",
+     "كتاب قرأته ممتع."
+    ],
+    [
+     "전치사 + 대명사",
+     "~와 / ~에 …한",
+     "الرجل الذي تحدثت إليه."
+    ],
+    [
+     "ما / من",
+     "~하는 것 / ~하는 사람",
+     "من درس نجح."
+    ],
+    [
+     "حيث",
+     "~한 곳",
+     "المكان حيث تعارفنا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "정관사가 있을 때만 'الذي'를 씁니다.",
+    "en": "Use الذي only after a definite antecedent."
+   },
+   {
+    "ko": "관계절에 귀속 대명사를 꼭 넣습니다.",
+    "en": "Always include the resumptive pronoun."
+   },
+   {
+    "ko": "'ما'는 사물, 'من'은 사람입니다.",
+    "en": "ما = things, من = people."
+   }
+  ],
+  "examples": [
+   {
+    "t": "الكتاب الذي قرأته ممتع.",
+    "read": "al-kitābu al-dhī qara'tuhu mumtiʿ.",
+    "ko": "함께 일하는 동료는 매우 친절해요.",
+    "en": "The colleague with whom I work is very kind."
+   },
+   {
+    "t": "كتاب قرأته ممتع.",
+    "read": "kitābun qara'tuhu mumtiʿ.",
+    "ko": "우리가 어제 이야기한 계획은 훌륭해요.",
+    "en": "The plan (that) we talked about yesterday is excellent."
+   },
+   {
+    "t": "الرجل الذي تحدثت إليه طبيب.",
+    "read": "ar-rajulu al-dhī tahaddathtu ilayhi tabīb.",
+    "ko": "지난달 퇴직한 교수는 유명해요.",
+    "en": "The professor who retired last month is famous."
+   },
+   {
+    "t": "من درس نجح.",
+    "read": "man darasa najah.",
+    "ko": "시험을 보는 학생들은 교실 밖에서 기다리세요.",
+    "en": "Students taking the exam should wait outside."
+   },
+   {
+    "t": "هذا هو المكان حيث تعارفنا.",
+    "read": "hadhā huwa al-makānu haythu taʿārafnā.",
+    "ko": "그 사람은 내가 존경하는 분이에요.",
+    "en": "He is someone (whom) I respect."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "الكتاب ___ قرأته ممتع.",
+    "options": [
+     "الذي",
+     "التي",
+     "الذين"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "الرجل الذي تحدثت ___ طبيب.",
+    "options": [
+     "إليه",
+     "إليها",
+     "إليهم"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ درس نجح.",
+    "options": [
+     "من",
+     "ما",
+     "لو"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هذا هو المكان ___ تعارفنا.",
+    "options": [
+     "حيث",
+     "لن",
+     "ثم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من هو الرجل الذي تحدثت إليه؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 누구랑 같이 일해요?",
+     "en": "(Question) Who do you work with?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "هو الطبيب الذي يعالج أمي.",
+       "سأتحدث غدًا.",
+       "لا أعرف الدواء."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الكتاب الذي تنصحني به؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떤 사람을 존경해요?",
+     "en": "(Question) What kind of person do you admire?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أنصحك بالرواية التي قرأتها أمس.",
+       "قرأت غدًا.",
+       "لا أقرأ."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل رأيت الفيلم الذي حدثتك عنه؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، وهو من أجمل ما شاهدت."
+      },
+      {
+       "s": "A",
+       "t": "والممثل الذي أحببته؟"
+      },
+      {
+       "s": "B",
+       "t": "هو الذي لعب دور الأب."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 새 직장은 어때?\nB: 함께 일하는 동료들이 모두 재능 있는 사람들이야.\nA: 우리가 지난주에 얘기한 프로젝트는 어떻게 됐어?\nB: 곧 시작돼. 지난달에 합류한 신입이 벌써 큰 도움이 돼.",
+     "en": "A: How is your new job?\nB: The colleagues I work with are all gifted people.\nA: What happened to the project we talked about last week?\nB: It starts soon. The new employee who joined last month is already a big help."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من هو الممثل الذي أحبه B؟",
+      "options": [
+       "الذي لعب دور الأب",
+       "الذي لعب دور الابن",
+       "المخرج"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هذه هي المدينة حيث ولدت. البيت الذي سكنت فيه ما زال قائمًا. الجيران الذين عرفتهم انتقلوا إلى مدن أخرى. أما المقهى الذي كنا نلتقي فيه فقد أغلق. ومن يزرها اليوم يجدها تغيرت كثيرًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 상사는 제가 가장 존경하는 사람입니다. 그는 회사를 설립한 사람으로, 30년 넘게 일해 왔습니다. 그가 제안한 계획 덕분에 회사는 크게 성장했습니다. 저는 그에게서 많은 영향을 받았습니다.",
+     "en": "My boss is the person I admire most. He is the man who founded the company and has worked for over thirty years. The plan he proposed made the company grow greatly. I have been strongly influenced by him."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا حدث للمقهى؟",
+      "options": [
+       "أغلق",
+       "كبر",
+       "انتقل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أين الملف الذي طلبته؟"
+      },
+      {
+       "s": "B",
+       "t": "وضعته على المكتب الذي بجانب الباب."
+      },
+      {
+       "s": "A",
+       "t": "والخطة التي اعتمدنا عليها؟"
+      },
+      {
+       "s": "B",
+       "t": "هي في الدرج."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 인사팀입니다.\n손님: 지난달에 퇴직한 교수님과 이야기하고 싶어요.\n직원: 어떤 분이세요?\n손님: 우리 학과를 설립하신 분이에요.",
+     "en": "Staff: Human resources.\nGuest: I'd like to speak to the professor who retired last month.\nStaff: Which one is that?\nGuest: The one who founded our department."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "وضعته على ______ الذي بجانب الباب",
+      "answers": [
+       "المكتب"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الخطة في ______",
+      "answers": [
+       "الدرج"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) الكتاب ___ قرأته ممتع.\n2) الرجل الذي تحدثت ___ طبيب.\n3) ___ درس نجح.",
+    "trans": {
+     "ko": "1) 함께 일하는 동료는 매우 친절해요. 2) 우리가 어제 이야기한 계획은 훌륭해요. 3) 지난달 퇴직한 교수는 유명해요.",
+     "en": "1) The colleague with whom I work is very kind. 2) The plan we talked about yesterday is excellent. 3) The professor who retired last month is famous."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "الكتاب ___ قرأته ممتع.",
+      "options": [
+       "الذي",
+       "التي",
+       "الذين"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الرجل الذي تحدثت ___ طبيب.",
+      "options": [
+       "إليه",
+       "إليها",
+       "إليهم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ درس نجح.",
+      "options": [
+       "من",
+       "ما",
+       "لو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "هذه هي المدرسة (1) درست فيها. المعلمة (2) علمتني ما زالت تعمل هناك. (3) درس بجد حقق حلمه.",
+    "trans": {
+     "ko": "제 상사는 제가 가장 존경하는 사람입니다. 그는 회사를 설립한 사람으로, 30년 넘게 일해 왔습니다. 그가 제안한 계획 덕분에 회사는 크게 성장했습니다. 저는 그에게서 많은 영향을 받았습니다.",
+     "en": "My boss is the person I admire most. He is the man who founded the company and has worked for over thirty years. The plan he proposed made the company grow greatly. I have been strongly influenced by him."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "التي",
+       "الذي",
+       "الذين"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "التي",
+       "الذي",
+       "الذين"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "من",
+       "ما",
+       "لو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nالمدن التي نسكنها تؤثر في حياتنا. فالناس الذين يعيشون في المدن الهادئة أقل توترًا. أما من يسكن وسط الزحام فيحتاج إلى حدائق يلجأ إليها. وما يحتاجه الجميع هو مساحة خضراء.",
+    "trans": {
+     "ko": "대학 소개\n우리 대학은 1950년에 설립되었습니다. 이곳에서 공부하는 학생은 약 이만 명입니다. 졸업생들 중 일부는 세계 각지에서 활약하고 있으며, 그들 가운데 몇몇은 노벨상을 받았습니다.",
+     "en": "UNIVERSITY PROFILE\nOur university was founded in 1950. The students studying here number about twenty thousand. Some of the graduates are active all over the world, and a few of whom have won Nobel Prizes."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من أقل توترًا؟",
+      "options": [
+       "من يعيشون في المدن الهادئة",
+       "من يسكنون وسط الزحام",
+       "الأطفال"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الذي يحتاجه الجميع؟",
+      "options": [
+       "مساحة خضراء",
+       "سيارة",
+       "عمل جديد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "اشترى كريم السيارة التي رآها في الإعلان. الرجل الذي باعها له كان مهذبًا. والمكان الذي التقيا فيه كان قرب المطار.",
+    "trans": {
+     "ko": "지은은 그녀가 일하는 도서관을 좋아해요. 도서관을 설립한 사람은 그녀의 할아버지예요. 도서관에서 일하는 사람들은 모두 책을 좋아해요.",
+     "en": "Jieun likes the library where she works. The person who founded the library is her grandfather. The people working in the library all love books."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "اشترى كريم سيارة رآها في إعلان.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "باعه السيارة امرأة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "دفع كريم مبلغًا كبيرًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "الكتاب الذي قرأته ممتع.",
+    "read": "al-kitābu al-dhī qara'tuhu mumtiʿ.",
+    "ko": "누구랑 같이 일하세요?",
+    "en": "Who do you work with?",
+    "situation": {
+     "ko": "함께하는 사람을 물을 때",
+     "en": "Asking about a colleague"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "كتاب قرأته ممتع.",
+    "read": "kitābun qara'tuhu mumtiʿ.",
+    "ko": "함께 일하는 동료는 매우 친절해요.",
+    "en": "The colleague with whom I work is very kind.",
+    "situation": {
+     "ko": "격식 있게 말할 때",
+     "en": "Speaking formally"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "الرجل الذي تحدثت إليه طبيب.",
+    "read": "ar-rajulu al-dhī tahaddathtu ilayhi tabīb.",
+    "ko": "우리가 어제 이야기한 계획은 훌륭해요.",
+    "en": "The plan (that) we talked about yesterday is excellent.",
+    "situation": {
+     "ko": "목적격 관계사를 생략할 때",
+     "en": "Omitting the relative pronoun"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "الخطة التي اعتمدنا عليها نجحت.",
+    "read": "al-khutta al-tī iʿtamadnā ʿalayhā najahat.",
+    "ko": "지난달 퇴직한 교수는 유명해요.",
+    "en": "The professor who retired last month is famous.",
+    "situation": {
+     "ko": "사람을 설명할 때",
+     "en": "Describing a person"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "من درس نجح.",
+    "read": "man darasa najah.",
+    "ko": "시험을 보는 학생들은 밖에서 기다리세요.",
+    "en": "Students taking the exam should wait outside.",
+    "situation": {
+     "ko": "관계절을 줄일 때",
+     "en": "Reducing a relative clause"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ما قلته صحيح.",
+    "read": "mā qultahu sahīh.",
+    "ko": "그 회사는 1990년에 설립되어서 지금도 성장하고 있어요.",
+    "en": "The company, founded in 1990, is still growing.",
+    "situation": {
+     "ko": "삽입절로 설명할 때",
+     "en": "Adding information with commas"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هذا هو المكان حيث تعارفنا.",
+    "read": "hadhā huwa al-makānu haythu taʿārafnā.",
+    "ko": "그는 내가 아는 가장 재능 있는 사람이에요.",
+    "en": "He is the most gifted person (that) I know.",
+    "situation": {
+     "ko": "최상급과 함께 쓸 때",
+     "en": "After a superlative"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "الناس الذين عرفتهم رحلوا.",
+    "read": "an-nāsu al-dhīna ʿaraftuhum rahalūā.",
+    "ko": "그 사람이 바로 제가 이야기한 사람이에요.",
+    "en": "That's the person I was telling you about.",
+    "situation": {
+     "ko": "대화에서 가볍게 말할 때",
+     "en": "Informal speech"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "الذي ~ـه ~.",
+    "read": "al-dhī ~ـhu ~.",
+    "ko": "~와 함께 ~하는 …",
+    "en": "The + noun + with whom / with which …"
+   },
+   {
+    "id": "w2",
+    "t": "التي ~ إليها ~.",
+    "read": "al-tī ~ ilayhā ~.",
+    "ko": "~한 …",
+    "en": "The + noun + (that) + subject + verb."
+   },
+   {
+    "id": "w3",
+    "t": "من ~ ~.",
+    "read": "man ~ ~.",
+    "ko": "~하는 …",
+    "en": "The + noun + -ing / p.p. …"
+   },
+   {
+    "id": "w4",
+    "t": "ما ~ هو ~.",
+    "read": "mā ~ huwa ~.",
+    "ko": "~, 그리고 그것은 …",
+    "en": "…, which …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "관계절을 사용해 자신의 직장이나 학교를 4문장으로 소개해 보세요.",
+    "en": "Write 4 sentences introducing your workplace or school, using relative clauses."
+   },
+   "must_include": [
+    {
+     "label": "الذي / التي",
+     "match": [
+      "الذي",
+      "التي"
+     ]
+    },
+    {
+     "label": "ضمير عائد",
+     "match": [
+      "ه",
+      "ها",
+      "إليه",
+      "إليها"
+     ]
+    },
+    {
+     "label": "من / ما",
+     "match": [
+      "من",
+      "ما"
+     ]
+    }
+   ],
+   "model": "هذه هي المدينة التي ولدت فيها. البيت الذي سكنته ما زال قائما. الناس الذين عرفتهم انتقلوا إلى مدن أخرى. ومن يزرها اليوم يجدها تغيرت كثيرا.",
+   "model_trans": {
+    "ko": "제가 일하는 회사는 1990년에 설립되었어요. 함께 일하는 동료들은 모두 재능이 있는 사람들이에요. 우리가 지난주에 이야기한 프로젝트는 곧 시작됩니다. 지난달에 합류한 신입 사원은 벌써 큰 기여를 하고 있어요.",
+    "en": "The company I work for was founded in 1990. The colleagues with whom I work are all gifted people. The project we discussed last week will begin soon. The new employee who joined last month is already contributing a lot."
+   }
+  }
+ }
+}
