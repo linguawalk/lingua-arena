@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c2_u39",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 39,
+  "concept": "C2.U39",
+  "status": "live",
+  "title": {
+   "target": "اللغة القانونية: العقود والبنود",
+   "ko": "법률 영어: 계약과 조항",
+   "en": "Legal English: contracts and clauses"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اَلطَّرَفُ اَلْأَوَّل",
+   "pos": "adv",
+   "read": "at-tarafu al-awwal",
+   "ko": "이하",
+   "en": "hereinafter",
+   "ex": {
+    "t": "الطرف الأول.",
+    "read": "at-tarafu al-awwal.",
+    "ko": "이하 '매도인'이라 한다.",
+    "en": "Hereinafter referred to as the Seller."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "يَلْتَزِم",
+   "pos": "noun",
+   "read": "yaltazim",
+   "ko": "당사자",
+   "en": "party",
+   "ex": {
+    "t": "يلتزم بالسداد.",
+    "read": "yaltazimu biālssadād.",
+    "ko": "계약 당사자는 두 곳이에요.",
+    "en": "There are two parties to the contract."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بَنْد",
+   "pos": "modal",
+   "read": "band",
+   "ko": "~해야 한다 (의무)",
+   "en": "shall",
+   "ex": {
+    "t": "البند الثالث.",
+    "read": "al-bandu ath-thālith.",
+    "ko": "매도인은 상품을 인도해야 한다.",
+    "en": "The Seller shall deliver the goods."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "بَاطِل",
+   "pos": "verb",
+   "read": "bātil",
+   "ko": "면책하다",
+   "en": "indemnify",
+   "ex": {
+    "t": "يعد باطلا.",
+    "read": "yuʿaddu bātilan.",
+    "ko": "매도인은 구매자를 면책해야 한다.",
+    "en": "The Seller shall indemnify the Buyer."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بِمُوجِبِ",
+   "pos": "phrase",
+   "read": "bimūjibi",
+   "ko": "불가항력",
+   "en": "force majeure",
+   "ex": {
+    "t": "بموجب هذا العقد.",
+    "read": "bimūjibi hadhā al-ʿaqd.",
+    "ko": "불가항력 사유는 면책돼요.",
+    "en": "Force majeure events are excused."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مَسْؤُولِيَّة",
+   "pos": "phrase",
+   "read": "mas'ūliyya",
+   "ko": "준거법",
+   "en": "governing law",
+   "ex": {
+    "t": "تحمل المسؤولية.",
+    "read": "tahammulu al-mas'ūliyya.",
+    "ko": "준거법은 한국법이에요.",
+    "en": "The governing law is Korean law."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَعْوِيض",
+   "pos": "noun",
+   "read": "taʿwīd",
+   "ko": "계약 위반",
+   "en": "breach",
+   "ex": {
+    "t": "يلزم بالتعويض.",
+    "read": "yulzamu biālttaʿwīd.",
+    "ko": "계약 위반은 해지 사유예요.",
+    "en": "A breach is grounds for termination."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "فَسْخ",
+   "pos": "verb",
+   "read": "faskh",
+   "ko": "해지하다",
+   "en": "terminate",
+   "ex": {
+    "t": "فسخ العقد.",
+    "read": "faskhu al-ʿaqd.",
+    "ko": "당사자는 계약을 해지할 수 있어요.",
+    "en": "A party may terminate the contract."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "إِخْطَارٌ كِتَابِيّ",
+   "pos": "prep",
+   "read": "ikhtārun kitābiyy",
+   "ko": "~에도 불구하고",
+   "en": "notwithstanding",
+   "ex": {
+    "t": "إخطار كتابي.",
+    "read": "ikhtārun kitābiyy.",
+    "ko": "다른 규정에도 불구하고 이 조항이 우선해요.",
+    "en": "Notwithstanding any other provision, this clause prevails."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "سَارِي اَلْمَفْعُول",
+   "pos": "adj",
+   "read": "sārī al-mafʿūl",
+   "ko": "구속력 있는",
+   "en": "binding",
+   "ex": {
+    "t": "ساري المفعول.",
+    "read": "sārī al-mafʿūl.",
+    "ko": "이 계약은 구속력이 있어요.",
+    "en": "This agreement is binding."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "법률 영어: 계약과 조항: يَلْتَزِمُ اَلطَّرَفُ اَلْأَوَّلُ بِـ ~ · يَجُوزُ لِـ ~ أَنْ ~ · لَا يَجُوزُ ~ إِلَّا بِمُوَافَقَةٍ كِتَابِيَّة · فِي حَالِ ~ · يُعَدُّ ~ بَاطِلًا · بِمَوْجِبِ هَذَا اَلْعَقْد",
+   "en": "Legal language: contracts and clauses: يلتزم الطرف الأول بـ ~ · يجوز لـ ~ أن ~ · لا يجوز ~ إلا بموافقة كتابية · في حال ~ · يعد ~ باطلا · بموجب هذا العقد"
+  },
+  "explain": {
+   "ko": "계약 문서는 의무·허용·금지·조건을 정해진 틀로 씁니다. ① 의무: 'يلتزم الطرف الأول بـ ~ (+ 마스다르)'. ② 허용: 'يجوز للطرف الثاني أن + 접속법'. ③ 금지·조건: 'لا يجوز ~ إلا بموافقة كتابية مسبقة'. ④ 조건: 'في حال ~ / إذا ما ~ / شريطة أن ~'. ⑤ 효력: 'يعد باطلًا / يظل ساري المفعول / بموجب هذا العقد'. 'الطرف الأول/الثاني'로 당사자를 부르고, 모호한 대명사를 피합니다. 한 문장에 하나의 의무만 두고, 구어체 접속사는 쓰지 않습니다. 이 단원은 일반적인 어휘 학습이며 법률 자문이 아닙니다.",
+   "en": "Contracts use fixed frames for duty, permission, prohibition and condition. 1) Duty: يلتزم الطرف الأول بـ ~ (+ verbal noun). 2) Permission: يجوز للطرف الثاني أن + subjunctive. 3) Prohibition with condition: لا يجوز ~ إلا بموافقة كتابية مسبقة. 4) Condition: في حال ~ / إذا ما ~ / شريطة أن ~. 5) Effect: يعد باطلًا / يظل ساري المفعول / بموجب هذا العقد. Refer to parties as الطرف الأول/الثاني and avoid ambiguous pronouns. One duty per sentence; no colloquial conjunctions. This unit teaches general vocabulary and is not legal advice."
+  },
+  "table": {
+   "head": [
+    "기능 / وظيفة",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "의무",
+     "يلتزم ~ بـ ~",
+     "يلتزم بالسداد."
+    ],
+    [
+     "허용",
+     "يجوز لـ ~ أن ~",
+     "يجوز له أن ~"
+    ],
+    [
+     "금지",
+     "لا يجوز إلا بـ ~",
+     "لا يجوز إلا بموافقة."
+    ],
+    [
+     "조건",
+     "في حال ~ / شريطة أن ~",
+     "في حال التأخر ~"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "한 문장에 한 의무입니다.",
+    "en": "One duty per sentence."
+   },
+   {
+    "ko": "대명사를 피하고 당사자를 반복합니다.",
+    "en": "Repeat party names."
+   },
+   {
+    "ko": "법률 자문이 아닙니다.",
+    "en": "Not legal advice."
+   }
+  ],
+  "examples": [
+   {
+    "t": "يلتزم الطرف الأول بسداد المبلغ في موعده.",
+    "read": "yaltazimu at-tarafu al-awwalu bisadādi al-mablaghi fī mawʿidih.",
+    "ko": "계약 당사자는 두 곳이에요.",
+    "en": "There are two parties to the contract."
+   },
+   {
+    "t": "يجوز للطرف الثاني أن يفسخ العقد بإخطار كتابي.",
+    "read": "yajūzu lilttarafi ath-thānī an yafsakha al-ʿaqda bi'ikhtārin kitābiyy.",
+    "ko": "매도인은 상품을 인도해야 한다.",
+    "en": "The Seller shall deliver the goods."
+   },
+   {
+    "t": "لا يجوز التنازل عن العقد إلا بموافقة كتابية.",
+    "read": "lā yajūzu at-tanāzulu ʿani al-ʿaqdi illā bimuwāfaqa kitābiyya.",
+    "ko": "불가항력 사유는 면책돼요.",
+    "en": "Force majeure events are excused."
+   },
+   {
+    "t": "في حال التأخر يلزم بالتعويض.",
+    "read": "fī hāli at-ta'akkhuri yulzamu biālttaʿwīd.",
+    "ko": "준거법은 한국법이에요.",
+    "en": "The governing law is Korean law."
+   },
+   {
+    "t": "يعد أي شرط مخالف باطلا.",
+    "read": "yuʿaddu ayyu shartin mukhālifin bātilan.",
+    "ko": "이 계약은 구속력이 있어요.",
+    "en": "This agreement is binding."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الطرف الأول بسداد المبلغ في موعده.",
+    "options": [
+     "يلتزم",
+     "ملتزم",
+     "التزم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "يجوز للطرف الثاني ___ يفسخ العقد.",
+    "options": [
+     "أن",
+     "إن",
+     "لأن"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "لا يجوز التنازل ___ بموافقة كتابية.",
+    "options": [
+     "إلا",
+     "لا",
+     "أو"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "يعد أي شرط مخالف ___.",
+    "options": [
+     "باطلًا",
+     "باطل",
+     "بطلان"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما التزام الطرف الأول؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 계약서에서 shall은 무엇을 뜻하나요?",
+     "en": "(Question) What does 'shall' mean in a contract?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "سداد المبلغ في موعده.",
+       "سداد أمس غدًا.",
+       "لا التزام."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى يجوز فسخ العقد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 면책 조항이란 무엇인가요?",
+     "en": "(Question) What is an indemnity clause?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بإخطار كتابي.",
+       "بالصمت.",
+       "بلا ورق."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الذي يلتزم به الطرف الأول؟"
+      },
+      {
+       "s": "B",
+       "t": "يلتزم بسداد المبلغ في موعده."
+      },
+      {
+       "s": "A",
+       "t": "وماذا في حال التأخر؟"
+      },
+      {
+       "s": "B",
+       "t": "يلزم بالتعويض."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 계약서의 준거법은 어느 나라 법이야?\nB: 대한민국 법이야.\nA: 불가항력 조항도 있어?\nB: 응, 불가항력 사유로 인한 지연은 책임이 면제돼.",
+     "en": "A: Which country's law governs this contract?\nB: The laws of the Republic of Korea.\nA: Is there a force majeure clause too?\nB: Yes, delay caused by force majeure carries no liability."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا في حال التأخر؟",
+      "options": [
+       "يلزم بالتعويض",
+       "يعفى",
+       "يرقى"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "بموجب هذا العقد يلتزم الطرف الأول بتسليم البضاعة. ويجوز للطرف الثاني فسخ العقد بإخطار كتابي. ولا يجوز التنازل عن العقد إلا بموافقة كتابية. ويعد أي شرط مخالف باطلًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "법률 영어는 정확성과 모호함의 회피를 최우선으로 합니다. shall은 의무를, may는 권리를 나타내고, hereinafter, notwithstanding 같은 전통적 어휘가 쓰입니다. 계약서는 해석의 다툼을 줄이도록 문장이 길고 구조가 엄격합니다.",
+     "en": "Legal English gives first priority to precision and avoidance of ambiguity. Shall expresses obligation and may expresses right, and traditional vocabulary such as hereinafter and notwithstanding is used. Contracts have long sentences and strict structure so as to reduce disputes over interpretation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يعد الشرط المخالف؟",
+      "options": [
+       "باطلًا",
+       "ساري المفعول",
+       "إلزاميًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا نكتب الشروط بدقة؟"
+      },
+      {
+       "s": "B",
+       "t": "لنمنع الخلاف."
+      },
+      {
+       "s": "A",
+       "t": "وماذا نتجنب؟"
+      },
+      {
+       "s": "B",
+       "t": "الغموض."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "고객: 계약서를 먼저 검토해도 될까요?\n변호사: 물론입니다. 제3조를 보세요.\n고객: 이 조항은 무슨 뜻인가요?\n변호사: 위반 시 계약을 해지할 수 있다는 뜻입니다.",
+     "en": "Client: May I review the contract first?\nLawyer: Of course. Look at Clause 3.\nClient: What does this clause mean?\nLawyer: It means the contract may be terminated in case of breach."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "لنمنع ______",
+      "answers": [
+       "الخلاف"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نتجنب ______",
+      "answers": [
+       "الغموض"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الطرف الأول بسداد المبلغ في موعده.\n2) يجوز للطرف الثاني ___ يفسخ العقد.\n3) لا يجوز التنازل ___ بموافقة كتابية.",
+    "trans": {
+     "ko": "1) 계약 당사자는 두 곳이에요. 2) 매도인은 상품을 인도해야 한다. 3) 이 계약은 구속력이 있어요.",
+     "en": "1) There are two parties to the contract. 2) The Seller shall deliver the goods. 3) This agreement is binding."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الطرف الأول بسداد المبلغ في موعده.",
+      "options": [
+       "يلتزم",
+       "ملتزم",
+       "التزم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "يجوز للطرف الثاني ___ يفسخ العقد.",
+      "options": [
+       "أن",
+       "إن",
+       "لأن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لا يجوز التنازل ___ بموافقة كتابية.",
+      "options": [
+       "إلا",
+       "لا",
+       "أو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) هذا العقد يلتزم الطرف الأول بالتسليم. وفي (2) التأخر يلزم بالتعويض. ويعد الشرط المخالف (3).",
+    "trans": {
+     "ko": "매도인은 약정된 기일까지 상품을 인도해야 한다. 불가항력 사유로 인한 지연은 책임이 면제된다. 계약 위반 시 상대방은 계약을 해지할 수 있다.",
+     "en": "The Seller shall deliver the goods by the agreed date. Delay caused by force majeure shall not give rise to liability. In the event of breach, the other party may terminate this Agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بموجب",
+       "موجب",
+       "وجب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "حال",
+       "حالة",
+       "حول"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "باطلًا",
+       "باطل",
+       "بطلان"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "بنود\nالبند الأول: يلتزم الطرف الأول بتوريد المواد في الموعد المحدد. البند الثاني: يجوز للطرف الثاني فسخ العقد إذا تأخر التوريد أكثر من شهر. البند الثالث: لا يجوز تعديل هذا العقد إلا باتفاق كتابي يوقعه الطرفان.",
+    "trans": {
+     "ko": "법률 가이드\n계약서 읽는 법\n계약서는 정의 조항으로 시작해 의무, 권리, 면책, 해지, 준거법 순으로 이어집니다. shall은 의무를, may는 권리를 나타냅니다. 모호한 표현은 분쟁의 원인이 되므로 서명 전에 반드시 확인하세요.",
+     "en": "LEGAL GUIDE\nHow to read a contract\nA contract starts with definition clauses and continues with obligations, rights, indemnity, termination and governing law. Shall expresses obligation and may expresses right. Ambiguous wording can cause disputes, so always check it before signing."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى يجوز فسخ العقد؟",
+      "options": [
+       "إذا تأخر التوريد أكثر من شهر",
+       "في أي وقت",
+       "لا يجوز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كيف يعدل العقد؟",
+      "options": [
+       "باتفاق كتابي يوقعه الطرفان",
+       "شفويًا",
+       "بقرار أحادي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "وقع الطرفان العقد أمام شاهدين. وتسلم كل طرف نسخة. ثم بدأ التنفيذ.",
+    "trans": {
+     "ko": "가이드는 계약서가 정의 조항으로 시작한다고 본다. 가이드는 may가 의무를 나타낸다고 본다. 가이드는 서명 전에 모호한 표현을 확인하라고 한다.",
+     "en": "The guide says a contract starts with definition clauses. The guide says may expresses obligation. The guide says to check ambiguous wording before signing."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "وقع الطرفان العقد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "رفض أحدهما التوقيع.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "العقد لبيع بيت.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "يلتزم الطرف الأول بـ~.",
+    "read": "yaltazimu at-tarafu al-awwalu biـ~.",
+    "ko": "본 계약의 당사자는 이하 '매도인'과 '매수인'이라 한다.",
+    "en": "The parties to this Agreement are hereinafter referred to as the Seller and the Buyer.",
+    "situation": {
+     "ko": "정의 조항",
+     "en": "Definition clause"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "يجوز للطرف الثاني أن ~.",
+    "read": "yajūzu lilttarafi ath-thānī an ~.",
+    "ko": "매도인은 약정된 기일까지 상품을 인도해야 한다.",
+    "en": "The Seller shall deliver the goods by the agreed date.",
+    "situation": {
+     "ko": "의무 조항",
+     "en": "Obligation clause"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لا يجوز إلا بموافقة كتابية.",
+    "read": "lā yajūzu illā bimuwāfaqa kitābiyya.",
+    "ko": "매도인은 매수인에게 발생한 손실을 면책해야 한다.",
+    "en": "The Seller shall indemnify the Buyer against any loss incurred.",
+    "situation": {
+     "ko": "면책 조항",
+     "en": "Indemnity clause"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "في حال ~ يلزم بـ~.",
+    "read": "fī hāli ~ yulzamu biـ~.",
+    "ko": "불가항력 사유로 인한 지연은 책임이 면제된다.",
+    "en": "Delay caused by force majeure shall not give rise to liability.",
+    "situation": {
+     "ko": "불가항력 조항",
+     "en": "Force majeure clause"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "يعد باطلا.",
+    "read": "yuʿaddu bātilan.",
+    "ko": "다른 규정에도 불구하고 이 조항이 우선한다.",
+    "en": "Notwithstanding any other provision, this clause shall prevail.",
+    "situation": {
+     "ko": "우선 조항",
+     "en": "Priority clause"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "بموجب هذا العقد.",
+    "read": "bimūjibi hadhā al-ʿaqd.",
+    "ko": "계약 위반 시 상대방은 계약을 해지할 수 있다.",
+    "en": "In the event of breach, the other party may terminate this Agreement.",
+    "situation": {
+     "ko": "해지 조항",
+     "en": "Termination clause"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "إخطار كتابي.",
+    "read": "ikhtārun kitābiyy.",
+    "ko": "본 계약의 준거법은 대한민국 법으로 한다.",
+    "en": "This Agreement shall be governed by the laws of the Republic of Korea.",
+    "situation": {
+     "ko": "준거법 조항",
+     "en": "Governing law clause"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "ساري المفعول.",
+    "read": "sārī al-mafʿūl.",
+    "ko": "계약서는 모호함 없이 정확하게 써야 합니다.",
+    "en": "A contract must be drafted precisely and without ambiguity.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "يلتزم ~ بـ~.",
+    "read": "yaltazimu ~ biـ~.",
+    "ko": "이하 ~라 한다.",
+    "en": "hereinafter referred to as ..."
+   },
+   {
+    "id": "w2",
+    "t": "يجوز لـ~ أن ~.",
+    "read": "yajūzu liـ~ an ~.",
+    "ko": "~에도 불구하고.",
+    "en": "notwithstanding ..."
+   },
+   {
+    "id": "w3",
+    "t": "لا يجوز ~ إلا ~.",
+    "read": "lā yajūzu ~ illā ~.",
+    "ko": "~해야 한다 (의무).",
+    "en": "shall ..."
+   },
+   {
+    "id": "w4",
+    "t": "في حال ~.",
+    "read": "fī hāli ~.",
+    "ko": "~의 법에 따른다.",
+    "en": "be governed by the laws of ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "계약 조항 형식으로 의무, 면책, 준거법을 포함한 4문장을 써 보세요.",
+    "en": "Write four sentences in contract-clause style including an obligation, an indemnity and a governing-law clause."
+   },
+   "must_include": [
+    {
+     "label": "يلتزم ب",
+     "match": [
+      "يلتزم"
+     ]
+    },
+    {
+     "label": "يجوز ل أن",
+     "match": [
+      "يجوز ل"
+     ]
+    },
+    {
+     "label": "لا يجوز إلا",
+     "match": [
+      "لا يجوز",
+      "إلا"
+     ]
+    },
+    {
+     "label": "في حال",
+     "match": [
+      "في حال"
+     ]
+    }
+   ],
+   "model": "يلتزم الطرف الأول بالسداد، ويجوز للطرف الثاني أن يفسخ العقد. لا يجوز التعديل إلا بموافقة، وفي حال التأخر يلزم بالتعويض.",
+   "model_trans": {
+    "ko": "매도인은 약정된 기일까지 상품을 인도해야 한다. 매도인은 매수인이 입은 손실을 면책해야 한다. 불가항력 사유로 인한 지연은 책임을 지지 아니한다. 본 계약은 대한민국 법의 적용을 받는다.",
+    "en": "The Seller shall deliver the goods by the agreed date. The Seller shall indemnify the Buyer against any loss suffered. Delay caused by force majeure shall not give rise to liability. This Agreement shall be governed by the laws of the Republic of Korea."
+   }
+  }
+ }
+}

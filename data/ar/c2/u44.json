@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c2_u44",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 44,
+  "concept": "C2.U44",
+  "status": "live",
+  "title": {
+   "target": "محاضر الاجتماعات والمراسلات الرسمية",
+   "ko": "회의록과 공식 서신",
+   "en": "Minutes and formal correspondence"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِنْعَقَدَ",
+   "pos": "noun",
+   "read": "inʿaqada",
+   "ko": "회의록",
+   "en": "minutes",
+   "ex": {
+    "t": "انعقد الاجتماع.",
+    "read": "inʿaqada al-ājtimāʿ.",
+    "ko": "회의록은 이틀 안에 배포돼요.",
+    "en": "The minutes are circulated within two days."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "تَقَرَّرَ",
+   "pos": "phrase",
+   "read": "taqarrara",
+   "ko": "실행 사항",
+   "en": "action points",
+   "ex": {
+    "t": "تقرر تأجيل الموضوع.",
+    "read": "taqarrara ta'jīlu al-mawdūʿ.",
+    "ko": "실행 사항을 정리했어요.",
+    "en": "I listed the action points."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "أُحِيلَ",
+   "pos": "phrase",
+   "read": "uhīla",
+   "ko": "~하기 위해 편지를 씁니다",
+   "en": "I am writing to",
+   "ex": {
+    "t": "أحيل إلى لجنة.",
+    "read": "uhīla ilā lajna.",
+    "ko": "문의하고자 편지를 씁니다.",
+    "en": "I am writing to enquire."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "نُفِيدُكُمْ",
+   "pos": "phrase",
+   "read": "nufīdukum",
+   "ko": "첨부해 드립니다",
+   "en": "please find attached",
+   "ex": {
+    "t": "نفيدكم بأن ~.",
+    "read": "nufīdukum bi'anna ~.",
+    "ko": "보고서를 첨부해 드립니다.",
+    "en": "Please find attached the report."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بِنَاءً عَلَى",
+   "pos": "phrase",
+   "read": "binā'an ʿalā",
+   "ko": "경구(격식 있는 맺음말)",
+   "en": "yours faithfully",
+   "ex": {
+    "t": "بناء على طلبكم.",
+    "read": "binā'an ʿalā talabikum.",
+    "ko": "받는 사람을 모를 때는 yours faithfully로 맺어요.",
+    "en": "Use yours faithfully when you do not know the recipient."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "نَرْجُو",
+   "pos": "phrase",
+   "read": "narjū",
+   "ko": "유감스럽게도 알려 드립니다",
+   "en": "regret to inform",
+   "ex": {
+    "t": "نرجو التفضل.",
+    "read": "narjū at-tafaddul.",
+    "ko": "유감스럽게도 알려 드립니다.",
+    "en": "We regret to inform you."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مَحْضَر",
+   "pos": "noun",
+   "read": "mahdar",
+   "ko": "참석자",
+   "en": "attendee",
+   "ex": {
+    "t": "محضر الاجتماع.",
+    "read": "mahdaru al-ājtimāʿ.",
+    "ko": "참석자는 열 명이었어요.",
+    "en": "There were ten attendees."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "جَدْوَلُ أَعْمَال",
+   "pos": "phrase",
+   "read": "jadwalu aʿmāl",
+   "ko": "안건",
+   "en": "agenda item",
+   "ex": {
+    "t": "جدول الأعمال.",
+    "read": "jadwalu al-aʿmāl.",
+    "ko": "첫 안건은 예산이었어요.",
+    "en": "The first agenda item was the budget."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِعْتَمَدَ",
+   "pos": "verb",
+   "read": "iʿtamada",
+   "ko": "승인하다",
+   "en": "approve",
+   "ex": {
+    "t": "اعتمد المحضر.",
+    "read": "iʿtumida al-mahdar.",
+    "ko": "위원회는 계획을 승인했어요.",
+    "en": "The committee approved the plan."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "فَائِقُ اَلِاحْتِرَام",
+   "pos": "phrase",
+   "read": "fā'iqu al-āhtirām",
+   "ko": "회신을 기다리다",
+   "en": "look forward to your reply",
+   "ex": {
+    "t": "فائق الاحترام.",
+    "read": "fā'iqu al-āhtirām.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to your reply."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "회의록과 공식 서신: اِنْعَقَدَ اِجْتِمَاعٌ بِحُضُورِ ~ · تَقَرَّرَ ~ · أُحِيلَ ~ إِلَى ~ · بِنَاءً عَلَى ~ نُفِيدُكُمْ بِأَنَّ ~ · نَرْجُو اَلتَّفَضُّلَ بِـ ~ · وَتَفَضَّلُوا بِقَبُولِ فَائِقِ اَلِاحْتِرَام",
+   "en": "Minutes and formal correspondence: انعقد اجتماع بحضور ~ · تقرر ~ · أحيل ~ إلى ~ · بناء على ~ نفيدكم بأن ~ · نرجو التفضل بـ ~ · وتفضلوا بقبول فائق الاحترام"
+  },
+  "explain": {
+   "ko": "회의록과 공식 서신은 정해진 틀과 수동태를 씁니다. 회의록: 'انعقد الاجتماع بحضور ~ / ناقش المجتمعون ~ / تقرر ~ / أحيل ~ إلى ~ / اعتمد المحضر'. 서신: 서두 'تحية طيبة وبعد'(안부 인사 뒤 본론), 본문 'بناءً على ~ نفيدكم بأن ~ / نرجو التفضل بـ ~', 맺음 'وتفضلوا بقبول فائق الاحترام والتقدير'. 수동태는 행위자를 감추고 공식성을 높입니다. 'نفيدكم'은 '귀하에게 알립니다'로 격식 공문 어휘입니다. 날짜·번호·수신/발신을 정확히 쓰고, 한 문단에 하나의 사안만 다룹니다.",
+   "en": "Minutes and formal letters use set frames and the passive. Minutes: انعقد الاجتماع بحضور ~ / ناقش المجتمعون ~ / تقرر ~ / أحيل ~ إلى ~ / اعتمد المحضر. Letters: opening تحية طيبة وبعد (greeting then business), body بناءً على ~ نفيدكم بأن ~ / نرجو التفضل بـ ~, closing وتفضلوا بقبول فائق الاحترام والتقدير. The passive hides the agent and raises formality. نفيدكم ('we inform you') is formal official vocabulary. State date, reference number, sender and addressee exactly and keep one matter per paragraph."
+  },
+  "table": {
+   "head": [
+    "부분 / جزء",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "회의록",
+     "انعقد ~ / تقرر ~",
+     "تقرر تأجيل ~"
+    ],
+    [
+     "서두",
+     "تحية طيبة وبعد",
+     "—"
+    ],
+    [
+     "본문",
+     "بناءً على ~ نفيدكم",
+     "نفيدكم بأن ~"
+    ],
+    [
+     "맺음",
+     "وتفضلوا بقبول ~",
+     "فائق الاحترام"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "수동태로 공식성을 높입니다.",
+    "en": "Passive raises formality."
+   },
+   {
+    "ko": "한 문단에 한 사안입니다.",
+    "en": "One matter per paragraph."
+   },
+   {
+    "ko": "날짜·번호를 정확히 씁니다.",
+    "en": "State date and reference."
+   }
+  ],
+  "examples": [
+   {
+    "t": "انعقد الاجتماع بحضور جميع الأعضاء.",
+    "read": "inʿaqada al-ājtimāʿu bihudūri jamīʿi al-aʿdā'.",
+    "ko": "회의록은 이틀 안에 배포돼요.",
+    "en": "The minutes are circulated within two days."
+   },
+   {
+    "t": "تقرر تأجيل النظر في الموضوع.",
+    "read": "taqarrara ta'jīlu an-nazari fī al-mawdūʿ.",
+    "ko": "실행 사항을 정리했어요.",
+    "en": "I listed the action points."
+   },
+   {
+    "t": "أحيل الطلب إلى اللجنة المختصة.",
+    "read": "uhīla at-talabu ilā al-lajna al-mukhtassa.",
+    "ko": "문의하고자 편지를 씁니다.",
+    "en": "I am writing to enquire."
+   },
+   {
+    "t": "بناء على طلبكم نفيدكم بأن الموعد قد حدد.",
+    "read": "binā'an ʿalā talabikum nufīdukum bi'anna al-mawʿida qad huddid.",
+    "ko": "보고서를 첨부해 드립니다.",
+    "en": "Please find attached the report."
+   },
+   {
+    "t": "وتفضلوا بقبول فائق الاحترام والتقدير.",
+    "read": "watafaddalūā biqabūli fā'iqi al-āhtirāmi wālttaqdīr.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to your reply."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الاجتماع بحضور جميع الأعضاء.",
+    "options": [
+     "انعقد",
+     "عقد",
+     "عاقد"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ تأجيل النظر في الموضوع.",
+    "options": [
+     "تقرر",
+     "قرر",
+     "مقرر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "بناء على طلبكم ___ بأن الموعد قد حدد.",
+    "options": [
+     "نفيدكم",
+     "فاد",
+     "مفيد"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "وتفضلوا بقبول فائق ___ والتقدير.",
+    "options": [
+     "الاحترام",
+     "حرم",
+     "محترم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تقرر في الاجتماع؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의록에는 무엇을 기록하나요?",
+     "en": "(Question) What do you record in minutes?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "تقرر تأجيل النظر في الموضوع.",
+       "تقرر أمس غدًا.",
+       "لا اجتماع."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تختم الرسالة الرسمية؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 'Yours faithfully'는 언제 쓰나요?",
+     "en": "(Question) When do you use 'Yours faithfully'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "وتفضلوا بقبول فائق الاحترام.",
+       "وداعًا ثلاثة.",
+       "لا ختام."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا جاء في المحضر؟"
+      },
+      {
+       "s": "B",
+       "t": "تقرر تأجيل النظر في الموضوع."
+      },
+      {
+       "s": "A",
+       "t": "وإلى من أحيل؟"
+      },
+      {
+       "s": "B",
+       "t": "أحيل إلى اللجنة المختصة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 편지를 어떻게 시작해야 할까?\nB: I am writing to enquire about로 시작해.\nA: 첨부 파일은?\nB: Please find attached라고 써.",
+     "en": "A: How should I begin the letter?\nB: Begin with 'I am writing to enquire about'.\nA: And the attachment?\nB: Write 'Please find attached'."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "إلى من أحيل الموضوع؟",
+      "options": [
+       "اللجنة المختصة",
+       "المدير",
+       "الصحافة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "انعقد الاجتماع بحضور جميع الأعضاء. وناقش المجتمعون جدول الأعمال. وتقرر تأجيل النظر في الميزانية إلى الأسبوع القادم. واعتمد المحضر في نهاية الجلسة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "공식 서신은 정해진 형식과 격식 있는 표현을 따릅니다. 수신인을 알면 Yours sincerely, 모르면 Yours faithfully로 맺습니다. 회의록은 참석자, 안건, 결정, 실행 사항을 객관적이고 간결하게 기록하며 현재 또는 과거 시제의 수동태를 즐겨 씁니다.",
+     "en": "Formal correspondence follows a set format and formal expressions. When the recipient is known, close with Yours sincerely; when unknown, with Yours faithfully. Minutes record attendees, agenda items, decisions and action points objectively and concisely, often using the passive in the present or past tense."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى اعتمد المحضر؟",
+      "options": [
+       "في نهاية الجلسة",
+       "في البداية",
+       "لم يعتمد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف أبدأ الرسالة؟"
+      },
+      {
+       "s": "B",
+       "t": "بتحية طيبة وبعد."
+      },
+      {
+       "s": "A",
+       "t": "وكيف أنهيها؟"
+      },
+      {
+       "s": "B",
+       "t": "بفائق الاحترام والتقدير."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "비서: 회의록은 언제까지 배포할까요?\n의장: 이틀 안에 부탁드립니다.\n비서: 실행 사항은 어떻게 기록할까요?\n의장: 담당자와 기한을 함께 적어 주세요.",
+     "en": "Secretary: By when should I circulate the minutes?\nChair: Within two days, please.\nSecretary: How should I record the action points?\nChair: Please include the person responsible and the deadline."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "بتحية طيبة ______",
+      "answers": [
+       "وبعد"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "بفائق الاحترام و______",
+      "answers": [
+       "التقدير"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الاجتماع بحضور جميع الأعضاء.\n2) ___ تأجيل النظر في الموضوع.\n3) بناء على طلبكم ___ بأن الموعد قد حدد.",
+    "trans": {
+     "ko": "1) 회의록은 이틀 안에 배포돼요. 2) 실행 사항을 정리했어요. 3) 보고서를 첨부해 드립니다.",
+     "en": "1) The minutes are circulated within two days. 2) I listed the action points. 3) Please find attached the report."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الاجتماع بحضور جميع الأعضاء.",
+      "options": [
+       "انعقد",
+       "عقد",
+       "عاقد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ تأجيل النظر في الموضوع.",
+      "options": [
+       "تقرر",
+       "قرر",
+       "مقرر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بناء على طلبكم ___ بأن الموعد قد حدد.",
+      "options": [
+       "نفيدكم",
+       "فاد",
+       "مفيد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أحيل الطلب (1) اللجنة المختصة. واعتمد (2) في نهاية الجلسة. ونرجو (3) بالرد.",
+    "trans": {
+     "ko": "위원회는 계획을 승인하기로 결정했다. 참석자는 열 명이었다. 실행 사항은 담당자와 기한과 함께 기록되었다.",
+     "en": "The committee resolved to approve the plan. There were ten attendees. The action points were recorded with the person responsible and the deadline."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "إلى",
+       "على",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "المحضر",
+       "حضر",
+       "حاضر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "التفضل",
+       "فضل",
+       "فاضل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "رسالة رسمية\nتحية طيبة وبعد، بناءً على اجتماع اللجنة المنعقد يوم الأحد، نفيدكم بأنه تقرر قبول طلبكم من حيث المبدأ. ونرجو التفضل بتزويدنا بالأوراق المطلوبة قبل نهاية الشهر. وتفضلوا بقبول فائق الاحترام والتقدير.",
+    "trans": {
+     "ko": "업무 가이드\n공식 서신 쓰기\n서신은 I am writing to ...로 목적을 밝히며 시작하세요. 본문은 간결하게 쓰고 첨부 파일이 있으면 알려 주세요. 수신인을 모르면 Yours faithfully로 맺으세요.",
+     "en": "BUSINESS GUIDE\nWriting formal letters\nBegin a letter by stating its purpose with I am writing to ... Keep the body concise and mention any attachments. If the recipient is unknown, close with Yours faithfully."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما قرار اللجنة؟",
+      "options": [
+       "قبول الطلب من حيث المبدأ",
+       "رفض الطلب",
+       "تأجيل الاجتماع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يطلب من المرسل إليه؟",
+      "options": [
+       "تزويد اللجنة بالأوراق",
+       "الحضور",
+       "الدفع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "وصل إلى الشركة كتاب رسمي. أحاله المدير إلى قسم الشؤون القانونية. ورد القسم خلال أسبوع.",
+    "trans": {
+     "ko": "가이드는 서신을 목적을 밝히며 시작하라고 한다. 가이드는 수신인을 모를 때 Yours sincerely로 맺으라고 한다. 가이드는 본문을 간결하게 쓰라고 한다.",
+     "en": "The guide says to begin a letter by stating its purpose. The guide says to close with Yours sincerely when the recipient is unknown. The guide says to keep the body concise."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "أحيل الكتاب إلى قسم قانوني.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "أهمل الكتاب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الشركة في الدوحة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "انعقد الاجتماع بحضور ~.",
+    "read": "inʿaqada al-ājtimāʿu bihudūri ~.",
+    "ko": "위원회는 예산안을 승인하기로 결정했습니다.",
+    "en": "The committee resolved to approve the budget proposal.",
+    "situation": {
+     "ko": "회의록에서 결정을 기록할 때",
+     "en": "Recording a decision in minutes"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "تقرر ~.",
+    "read": "taqarrara ~.",
+    "ko": "실행 사항은 담당자와 기한과 함께 기록되었습니다.",
+    "en": "The action points were recorded with the person responsible and the deadline.",
+    "situation": {
+     "ko": "실행 사항을 기록할 때",
+     "en": "Recording action points"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "أحيل ~ إلى ~.",
+    "read": "uhīla ~ ilā ~.",
+    "ko": "문의하고자 이 편지를 씁니다.",
+    "en": "I am writing to enquire about the position.",
+    "situation": {
+     "ko": "서신을 시작할 때",
+     "en": "Opening a letter"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "نفيدكم بأن ~.",
+    "read": "nufīdukum bi'anna ~.",
+    "ko": "보고서를 첨부해 드립니다.",
+    "en": "Please find attached the report for your review.",
+    "situation": {
+     "ko": "첨부를 안내할 때",
+     "en": "Mentioning attachments"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "نرجو التفضل بـ~.",
+    "read": "narjū at-tafaddula biـ~.",
+    "ko": "지원해 주셔서 감사하지만 유감스럽게도 알려 드립니다.",
+    "en": "Thank you for applying, but we regret to inform you of our decision.",
+    "situation": {
+     "ko": "거절을 전할 때",
+     "en": "Delivering a refusal"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "فائق الاحترام والتقدير.",
+    "read": "fā'iqu al-āhtirāmi wālttaqdīr.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to hearing from you.",
+    "situation": {
+     "ko": "서신을 마칠 때",
+     "en": "Closing a letter"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "اعتمد المحضر.",
+    "read": "iʿtumida al-mahdar.",
+    "ko": "수신인을 모를 때는 'Dear Sir or Madam'과 'Yours faithfully'를 씁니다.",
+    "en": "When the recipient is unknown, use 'Dear Sir or Madam' and 'Yours faithfully'.",
+    "situation": {
+     "ko": "서신 형식",
+     "en": "Letter format"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "جدول الأعمال.",
+    "read": "jadwalu al-aʿmāl.",
+    "ko": "회의록은 객관적이고 간결해야 합니다.",
+    "en": "Minutes must be objective and concise.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "انعقد ~ بحضور ~.",
+    "read": "inʿaqada ~ bihudūri ~.",
+    "ko": "~하기 위해 편지를 씁니다.",
+    "en": "I am writing to ..."
+   },
+   {
+    "id": "w2",
+    "t": "تقرر ~.",
+    "read": "taqarrara ~.",
+    "ko": "첨부해 드립니다.",
+    "en": "Please find attached ..."
+   },
+   {
+    "id": "w3",
+    "t": "نفيدكم بأن ~.",
+    "read": "nufīdukum bi'anna ~.",
+    "ko": "유감스럽게도 알려 드립니다.",
+    "en": "We regret to inform you ..."
+   },
+   {
+    "id": "w4",
+    "t": "نرجو التفضل بـ~.",
+    "read": "narjū at-tafaddula biـ~.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to hearing from you."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "회의록 형식으로 결정, 실행 사항, 다음 회의를 4문장으로 써 보세요.",
+    "en": "Write four sentences in minutes style covering a decision, action points and the next meeting."
+   },
+   "must_include": [
+    {
+     "label": "انعقد",
+     "match": [
+      "انعقد"
+     ]
+    },
+    {
+     "label": "تقرر",
+     "match": [
+      "تقرر"
+     ]
+    },
+    {
+     "label": "نفيدكم بأن",
+     "match": [
+      "نفيدكم بأن"
+     ]
+    },
+    {
+     "label": "نرجو التفضل",
+     "match": [
+      "نرجو التفضل"
+     ]
+    }
+   ],
+   "model": "انعقد الاجتماع وتقرر التأجيل. نفيدكم بأن الموعد حدد، ونرجو التفضل بالرد.",
+   "model_trans": {
+    "ko": "위원회는 예산안을 승인하기로 결정했습니다. 재무 담당자는 다음 주까지 수정안을 제출해야 합니다. 실행 사항은 담당자와 기한과 함께 기록되었습니다. 다음 회의는 다음 달 첫째 주에 열립니다.",
+    "en": "The committee resolved to approve the budget proposal. The finance officer is to submit a revised version by next week. The action points were recorded with the person responsible and the deadline. The next meeting will be held in the first week of next month."
+   }
+  }
+ }
+}

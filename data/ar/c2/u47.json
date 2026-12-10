@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ar_c2_u47",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 47,
+  "concept": "C2.U47",
+  "status": "live",
+  "title": {
+   "target": "الترجمة وما يستعصي على النقل",
+   "ko": "번역과 번역 불가능한 뉘앙스",
+   "en": "Translation and untranslatable nuance"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "تَرْجَمَةٌ حَرْفِيَّة",
+   "pos": "noun",
+   "read": "tarjama harfiyya",
+   "ko": "대응어",
+   "en": "equivalent",
+   "ex": {
+    "t": "ترجمة حرفية.",
+    "read": "tarjama harfiyya.",
+    "ko": "한 단어로 된 대응어가 없어요.",
+    "en": "There is no one-word equivalent."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بِاَلْمَعْنَى",
+   "pos": "phrase",
+   "read": "biālmaʿnā",
+   "ko": "번역 중 사라지다",
+   "en": "lost in translation",
+   "ex": {
+    "t": "ترجمة بالمعنى.",
+    "read": "tarjama biālmaʿnā.",
+    "ko": "뉘앙스가 번역 중 사라졌어요.",
+    "en": "The nuance was lost in translation."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مُرَادِف",
+   "pos": "noun",
+   "read": "murādif",
+   "ko": "함축 의미",
+   "en": "connotation",
+   "ex": {
+    "t": "لا مرادف دقيقا.",
+    "read": "lā murādifa daqīqan.",
+    "ko": "그 단어는 부정적 함축이 있어요.",
+    "en": "That word has negative connotations."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "نَكْهَة",
+   "pos": "noun",
+   "read": "nakha",
+   "ko": "뉘앙스",
+   "en": "nuance",
+   "ex": {
+    "t": "فقد نكهته.",
+    "read": "faqada nakhatahu.",
+    "ko": "미묘한 뉘앙스를 놓쳤어요.",
+    "en": "I missed the subtle nuance."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "يَصْعُب",
+   "pos": "verb",
+   "read": "yasʿub",
+   "ko": "옮기다",
+   "en": "render",
+   "ex": {
+    "t": "يصعب نقله.",
+    "read": "yasʿubu naqluhu.",
+    "ko": "그는 시를 영어로 옮겼어요.",
+    "en": "He rendered the poem into English."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مُتَرْجِم",
+   "pos": "adj",
+   "read": "mutarjim",
+   "ko": "원문에 충실한",
+   "en": "faithful",
+   "ex": {
+    "t": "مترجم ماهر.",
+    "read": "mutarjimun māhir.",
+    "ko": "번역은 원문에 충실해요.",
+    "en": "The translation is faithful to the original."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "لُغَةٌ مَصْدَر",
+   "pos": "phrase",
+   "read": "lugha masdar",
+   "ko": "직역",
+   "en": "literal translation",
+   "ex": {
+    "t": "اللغة المصدر.",
+    "read": "al-lugha al-masdar.",
+    "ko": "직역은 어색하게 들려요.",
+    "en": "A literal translation sounds awkward."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "لُغَةٌ هَدَف",
+   "pos": "phrase",
+   "read": "lugha hadaf",
+   "ko": "의역",
+   "en": "free translation",
+   "ex": {
+    "t": "اللغة الهدف.",
+    "read": "al-lugha al-hadaf.",
+    "ko": "의역이 더 자연스러워요.",
+    "en": "A free translation is more natural."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "سِيَاق",
+   "pos": "adj",
+   "read": "siyāq",
+   "ko": "번역 불가능한",
+   "en": "untranslatable",
+   "ex": {
+    "t": "بحسب السياق.",
+    "read": "bihasabi as-siyāq.",
+    "ko": "그 단어는 번역 불가능해요.",
+    "en": "That word is untranslatable."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَصَرُّف",
+   "pos": "phrase",
+   "read": "tasarruf",
+   "ko": "문화적 맥락",
+   "en": "cultural context",
+   "ex": {
+    "t": "تصرف محمود.",
+    "read": "tasarrufun mahmūd.",
+    "ko": "문화적 맥락을 고려하세요.",
+    "en": "Consider the cultural context."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "번역과 번역 불가능한 뉘앙스: يَصْعُبُ نَقْلُ ~ · لَا مُرَادِفَ دَقِيقًا لِـ ~ · تَرْجَمَةٌ حَرْفِيَّة · تَرْجَمَةٌ بِاَلْمَعْنَى · يَفْقِدُ ~ نَكْهَتَهُ · أُفَضِّلُ ~ عَلَى ~",
+   "en": "Translation and untranslatable nuance: يصعب نقل ~ · لا مرادف دقيقا لـ ~ · ترجمة حرفية · ترجمة بالمعنى · يفقد ~ نكهته · أفضل ~ على ~"
+  },
+  "explain": {
+   "ko": "번역은 낱말이 아니라 의미·효과를 옮기는 일입니다. ① 직역(ترجمة حرفية) vs 의역(ترجمة بالمعنى): 관용구는 의역이 안전합니다. ② 번역 불가: 'يصعب نقل هذه العبارة لأنها مرتبطة بثقافة ~'. ③ 손실: 'يفقد النص نكهته / تضيع الإيحاءات'. ④ 선택: 'أفضل ~ على ~ لأنه أقرب إلى روح النص'. ⑤ 보완: 'يمكن الاستعانة بشرح في الهامش'. 아랍어 번역자는 원문에 없는 설명을 본문에 넣지 않고 각주로 처리합니다. 낱말마다 사전 대응어를 찾기보다 문맥(السياق)에 맞는 선택을 합니다. 정확성과 자연스러움의 균형이 목표입니다.",
+   "en": "Translation carries meaning and effect, not words. 1) Literal (ترجمة حرفية) vs by meaning (ترجمة بالمعنى): idioms are safer by meaning. 2) Untranslatable: يصعب نقل هذه العبارة لأنها مرتبطة بثقافة ~. 3) Loss: يفقد النص نكهته / تضيع الإيحاءات. 4) Choice: أفضل ~ على ~ لأنه أقرب إلى روح النص. 5) Compensation: يمكن الاستعانة بشرح في الهامش. A translator keeps explanations out of the text and puts them in a footnote. Choose by context (السياق) rather than dictionary equivalents. The aim is a balance of accuracy and naturalness."
+  },
+  "table": {
+   "head": [
+    "선택 / خيار",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "직역",
+     "ترجمة حرفية",
+     "낱말 대 낱말"
+    ],
+    [
+     "의역",
+     "ترجمة بالمعنى",
+     "의미 중심"
+    ],
+    [
+     "불가",
+     "يصعب نقل ~",
+     "يصعب نقله"
+    ],
+    [
+     "보완",
+     "شرح في الهامش",
+     "각주 설명"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "관용구는 의역합니다.",
+    "en": "Translate idioms by meaning."
+   },
+   {
+    "ko": "각주로 보완합니다.",
+    "en": "Compensate with footnotes."
+   },
+   {
+    "ko": "맥락에 맞춥니다.",
+    "en": "Match the context."
+   }
+  ],
+  "examples": [
+   {
+    "t": "يصعب نقل هذه العبارة لارتباطها بثقافة معينة.",
+    "read": "yasʿubu naqlu hadhihi al-ʿibāra liārtibātihā bithaqāfa muʿayyana.",
+    "ko": "한 단어로 된 대응어가 없어요.",
+    "en": "There is no one-word equivalent."
+   },
+   {
+    "t": "الترجمة الحرفية تفقد النص نكهته.",
+    "read": "at-tarjama al-harfiyya tufqidu an-nassa nakhatah.",
+    "ko": "뉘앙스가 번역 중 사라졌어요.",
+    "en": "The nuance was lost in translation."
+   },
+   {
+    "t": "أفضل الترجمة بالمعنى في الأمثال.",
+    "read": "ufaddilu at-tarjama biālmaʿnā fī al-amthāl.",
+    "ko": "그 단어는 부정적 함축이 있어요.",
+    "en": "That word has negative connotations."
+   },
+   {
+    "t": "لا مرادف دقيقا لهذه الكلمة في اللغة الهدف.",
+    "read": "lā murādifa daqīqan lihadhihi al-kalima fī al-lugha al-hadaf.",
+    "ko": "직역은 어색하게 들려요.",
+    "en": "A literal translation sounds awkward."
+   },
+   {
+    "t": "يمكن شرح المراد في الهامش.",
+    "read": "yumkinu sharhu al-murādi fī al-hāmish.",
+    "ko": "문화적 맥락을 고려하세요.",
+    "en": "Consider the cultural context."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ نقل هذه العبارة لارتباطها بثقافة معينة.",
+    "options": [
+     "يصعب",
+     "صعب",
+     "صعوبة"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "الترجمة الحرفية تفقد النص ___.",
+    "options": [
+     "نكهته",
+     "نكهة",
+     "نكه"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أفضل الترجمة ___ المعنى في الأمثال.",
+    "options": [
+     "بـ",
+     "عن",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لا ___ دقيقًا لهذه الكلمة في اللغة الهدف.",
+    "options": [
+     "مرادف",
+     "مرادفًا",
+     "مرادفة"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تترجم المثل؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 번역 불가능한 단어란 무엇인가요?",
+     "en": "(Question) What is an untranslatable word?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أترجمه بالمعنى لا حرفيًا.",
+       "أترجمه أمس غدًا.",
+       "لا ترجمة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا يصعب نقل بعض الكلمات؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 직역과 의역의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between literal and free translation?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لارتباطها بثقافة معينة.",
+       "لقصرها.",
+       "لا سبب."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ترجمت العبارة حرفيًا؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، ترجمتها بالمعنى."
+      },
+      {
+       "s": "A",
+       "t": "لماذا؟"
+      },
+      {
+       "s": "B",
+       "t": "لأن الحرفية تفقدها نكهتها."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 시는 번역하기 어렵지?\nB: 응, 뉘앙스가 번역 중에 사라지거든.\nA: 어떻게 옮기면 좋을까?\nB: 문화적 맥락을 고려해서 의역해야 해.",
+     "en": "A: Is this poem hard to translate?\nB: Yes, the nuance gets lost in translation.\nA: How should I render it?\nB: Consider the cultural context and use a free translation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا تفقد الترجمة الحرفية؟",
+      "options": [
+       "النكهة",
+       "الورق",
+       "الاسم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يصعب نقل بعض العبارات لارتباطها بالثقافة. فلا يوجد لها مرادف دقيق في اللغة الهدف. ولذلك يلجأ المترجم إلى الترجمة بالمعنى، ويضيف شرحًا في الهامش عند الحاجة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "번역자는 원문에 충실함과 자연스러움 사이에서 균형을 잡아야 합니다. 직역은 원문의 구조를 살리지만 어색할 수 있고, 의역은 자연스럽지만 원문에서 멀어질 수 있습니다. 번역하기 어려운 단어는 문화적 맥락을 이해해야 제대로 옮길 수 있습니다.",
+     "en": "A translator must balance fidelity to the original with naturalness. A literal translation preserves the structure of the original but may sound awkward, while a free translation is natural but may drift from the original. Hard-to-translate words can be rendered properly only by understanding the cultural context."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين يضيف المترجم الشرح؟",
+      "options": [
+       "في الهامش",
+       "في العنوان",
+       "في الغلاف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما أهم مبدأ في الترجمة؟"
+      },
+      {
+       "s": "B",
+       "t": "نقل المعنى."
+      },
+      {
+       "s": "A",
+       "t": "وماذا نراعي؟"
+      },
+      {
+       "s": "B",
+       "t": "السياق."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "번역가: 이 단어는 한 단어로 옮길 수 없습니다.\n편집자: 어떻게 하실 건가요?\n번역가: 주석을 달아 설명하겠습니다.\n편집자: 좋은 생각입니다.",
+     "en": "Translator: This word cannot be rendered in a single word.\nEditor: What will you do?\nTranslator: I will explain it with a note.\nEditor: That's a good idea."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "نقل ______",
+      "answers": [
+       "المعنى"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نراعي ______",
+      "answers": [
+       "السياق"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ نقل هذه العبارة لارتباطها بثقافة معينة.\n2) الترجمة الحرفية تفقد النص ___.\n3) أفضل الترجمة ___ المعنى في الأمثال.",
+    "trans": {
+     "ko": "1) 한 단어로 된 대응어가 없어요. 2) 뉘앙스가 번역 중 사라졌어요. 3) 직역은 어색하게 들려요.",
+     "en": "1) There is no one-word equivalent. 2) The nuance was lost in translation. 3) A literal translation sounds awkward."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ نقل هذه العبارة لارتباطها بثقافة معينة.",
+      "options": [
+       "يصعب",
+       "صعب",
+       "صعوبة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الترجمة الحرفية تفقد النص ___.",
+      "options": [
+       "نكهته",
+       "نكهة",
+       "نكه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أفضل الترجمة ___ المعنى في الأمثال.",
+      "options": [
+       "بـ",
+       "عن",
+       "على"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "لا (1) دقيقًا لهذه الكلمة. ونشرحها في (2). ونراعي (3).",
+    "trans": {
+     "ko": "그는 시를 영어로 충실하게 옮겼다. 그러나 한 단어는 대응어가 없어 주석을 달았다. 번역 불가능해 보이는 단어는 문화를 잘 보여 준다.",
+     "en": "He rendered the poem faithfully into English. But one word had no equivalent, so he added a note. Words that seem untranslatable show a culture well."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "مرادف",
+       "رديف",
+       "راد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "الهامش",
+       "هامش",
+       "همش"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "السياق",
+       "ساق",
+       "سائق"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "خواطر مترجم\nكلما ترجمت نصًا أدبيًا أدركت أن الكلمات لا تنتقل وحدها. فبعض التعابير مشحونة بتاريخ لا يملكه القارئ الأجنبي، فيصعب نقلها دون خسارة. وفي هذه الحال أوازن بين الأمانة والطلاقة، وقد أضيف شرحًا في الهامش بدل أن أثقل النص.",
+    "trans": {
+     "ko": "번역 칼럼\n번역의 딜레마\n번역자는 원문에 충실함과 자연스러움 사이에서 갈등한다. 직역은 어색하고 의역은 원문에서 멀어질 수 있다. 훌륭한 번역은 문화적 맥락을 이해하는 데서 시작한다.",
+     "en": "TRANSLATION COLUMN\nThe translator's dilemma\nA translator is torn between fidelity to the original and naturalness. A literal translation is awkward and a free translation may drift from the original. A fine translation begins with understanding cultural context."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الذي يصعب نقله؟",
+      "options": [
+       "التعابير المشحونة بتاريخ",
+       "الأرقام",
+       "الأسماء الجغرافية"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بماذا يوازن المترجم؟",
+      "options": [
+       "الأمانة والطلاقة",
+       "السرعة والثمن",
+       "الورق والحبر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ترجم الطالب المثل حرفيًا. فلم يفهمه القراء. فأعاد ترجمته بالمعنى.",
+    "trans": {
+     "ko": "칼럼은 번역자가 충실함과 자연스러움 사이에서 갈등한다고 본다. 칼럼은 직역이 언제나 자연스럽다고 한다. 칼럼은 훌륭한 번역이 문화적 맥락 이해에서 시작한다고 본다.",
+     "en": "The column says translators are torn between fidelity and naturalness. The column says literal translation is always natural. The column says a fine translation begins with understanding cultural context."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "أعاد الطالب الترجمة بالمعنى.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "فهم القراء الترجمة الحرفية.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "المثل عن المطر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "يصعب نقل ~.",
+    "read": "yasʿubu naqlu ~.",
+    "ko": "한국어의 '정'에는 영어에 정확한 대응어가 없습니다.",
+    "en": "The Korean word 'jeong' has no exact English equivalent.",
+    "situation": {
+     "ko": "번역의 한계",
+     "en": "A limit of translation"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لا مرادف دقيقا لـ~.",
+    "read": "lā murādifa daqīqan liـ~.",
+    "ko": "시의 뉘앙스는 번역 중에 쉽게 사라집니다.",
+    "en": "The nuance of a poem is easily lost in translation.",
+    "situation": {
+     "ko": "번역의 어려움",
+     "en": "Difficulty of translation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ترجمة حرفية.",
+    "read": "tarjama harfiyya.",
+    "ko": "두 단어는 뜻은 같지만 함축 의미가 다릅니다.",
+    "en": "The two words mean the same but differ in connotation.",
+    "situation": {
+     "ko": "함축을 비교할 때",
+     "en": "Comparing connotation"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "ترجمة بالمعنى.",
+    "read": "tarjama biālmaʿnā.",
+    "ko": "직역은 어색하므로 의역이 필요할 때가 있습니다.",
+    "en": "A literal translation sounds awkward, so a free translation is sometimes needed.",
+    "situation": {
+     "ko": "번역 방식",
+     "en": "Translation strategy"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "يفقد النص نكهته.",
+    "read": "yafqidu an-nassu nakhatahu.",
+    "ko": "번역자는 원문의 의미와 자연스러움 사이에서 균형을 잡아야 합니다.",
+    "en": "A translator must balance fidelity to the original with naturalness.",
+    "situation": {
+     "ko": "번역자의 과제",
+     "en": "The translator's task"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أفضل ~ على ~.",
+    "read": "ufaddilu ~ ʿalā ~.",
+    "ko": "문화적 맥락을 이해하지 못하면 오역하기 쉽습니다.",
+    "en": "Without understanding the cultural context, one easily mistranslates.",
+    "situation": {
+     "ko": "맥락의 중요성",
+     "en": "Importance of context"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "شرح في الهامش.",
+    "read": "sharhun fī al-hāmish.",
+    "ko": "그는 시를 영어로 충실하게 옮겼습니다.",
+    "en": "He rendered the poem faithfully into English.",
+    "situation": {
+     "ko": "번역을 묘사할 때",
+     "en": "Describing a translation"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "بحسب السياق.",
+    "read": "bihasabi as-siyāq.",
+    "ko": "번역 불가능해 보이는 단어일수록 문화를 잘 보여 줍니다.",
+    "en": "The more untranslatable a word seems, the better it shows a culture.",
+    "situation": {
+     "ko": "흥미로운 점을 말할 때",
+     "en": "Making an interesting point"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "يصعب نقل ~.",
+    "read": "yasʿubu naqlu ~.",
+    "ko": "~에 대응어가 없다.",
+    "en": "have no equivalent in ..."
+   },
+   {
+    "id": "w2",
+    "t": "لا مرادف ~.",
+    "read": "lā murādifa ~.",
+    "ko": "~에 충실하다.",
+    "en": "be faithful to ..."
+   },
+   {
+    "id": "w3",
+    "t": "يفقد ~ نكهته.",
+    "read": "yafqidu ~ nakhatahu.",
+    "ko": "번역 중 사라지다.",
+    "en": "be lost in translation"
+   },
+   {
+    "id": "w4",
+    "t": "أفضل ~ على ~.",
+    "read": "ufaddilu ~ ʿalā ~.",
+    "ko": "문화적 맥락.",
+    "en": "cultural context"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "번역하기 어려운 단어를 하나 골라 그 뉘앙스와 번역 전략을 4문장으로 설명해 보세요.",
+    "en": "Choose a hard-to-translate word and explain its nuance and a translation strategy in four sentences."
+   },
+   "must_include": [
+    {
+     "label": "يصعب نقل",
+     "match": [
+      "يصعب نقل"
+     ]
+    },
+    {
+     "label": "لا مرادف",
+     "match": [
+      "لا مرادف"
+     ]
+    },
+    {
+     "label": "يفقد نكهته",
+     "match": [
+      "يفقد",
+      "نكهته"
+     ]
+    },
+    {
+     "label": "أفضل على",
+     "match": [
+      "أفضل",
+      "على"
+     ]
+    }
+   ],
+   "model": "يصعب نقل بعض العبارات ولا مرادف دقيقا لها. الترجمة الحرفية يفقد النص نكهته، وأفضل الترجمة بالمعنى على الحرفية.",
+   "model_trans": {
+    "ko": "한국어의 '정'에는 영어에 정확한 대응어가 없습니다. 이 단어에는 애정과 유대의 함축이 담겨 있습니다. 직역하면 뉘앙스가 번역 중에 사라지므로 의역이나 주석이 필요합니다. 번역자는 문화적 맥락을 고려해야 합니다.",
+    "en": "The Korean word 'jeong' has no exact English equivalent. It carries connotations of affection and bonds. A literal translation means the nuance is lost in translation, so a free translation or a note is needed. The translator must consider the cultural context."
+   }
+  }
+ }
+}

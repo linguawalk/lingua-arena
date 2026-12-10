@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c2_u33",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 33,
+  "concept": "C2.U33",
+  "status": "live",
+  "title": {
+   "target": "المناظرة: الرد والتسليم",
+   "ko": "토론: 반박과 양보",
+   "en": "Debate: rebuttal and concession"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "أُسَلِّمُ بِـ",
+   "pos": "noun",
+   "read": "usallimu biـ",
+   "ko": "반박",
+   "en": "rebuttal",
+   "ex": {
+    "t": "أسلم بأن التكلفة مرتفعة.",
+    "read": "usallimu bi'anna at-taklifa murtafiʿa.",
+    "ko": "그는 짧고 날카로운 반박을 했어요.",
+    "en": "He gave a short, sharp rebuttal."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "يَرِدُ",
+   "pos": "verb",
+   "read": "yaridu",
+   "ko": "인정하다(양보)",
+   "en": "concede",
+   "ex": {
+    "t": "يرد على ذلك بأن ~.",
+    "read": "yaridu ʿalā dhalika bi'anna ~.",
+    "ko": "저는 그 점을 인정합니다.",
+    "en": "I concede that point."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "جُزْئِيًّا",
+   "pos": "verb",
+   "read": "juz'iyyan",
+   "ko": "가정하다",
+   "en": "grant",
+   "ex": {
+    "t": "أتفق جزئيا.",
+    "read": "attafiqu juz'iyyan.",
+    "ko": "그 점이 맞다고 치더라도, 결론은 달라지지 않아요.",
+    "en": "Granted that point, the conclusion does not change."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لَا أُوَافِقُ",
+   "pos": "phrase",
+   "read": "lā uwāfiqu",
+   "ko": "그렇다 하더라도",
+   "en": "be that as it may",
+   "ex": {
+    "t": "لا أوافق على ذلك.",
+    "read": "lā uwāfiqu ʿalā dhalik.",
+    "ko": "그렇다 하더라도 비용이 문제예요.",
+    "en": "Be that as it may, the cost is a problem."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "هَبْ أَنَّ",
+   "pos": "prep",
+   "read": "hab anna",
+   "ko": "~에도 불구하고",
+   "en": "notwithstanding",
+   "ex": {
+    "t": "هب أن ذلك صحيح.",
+    "read": "hab anna dhalika sahīh.",
+    "ko": "비판에도 불구하고 계획은 진행됐어요.",
+    "en": "The plan went ahead notwithstanding the criticism."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اِعْتِرَاض",
+   "pos": "phrase",
+   "read": "iʿtirād",
+   "ko": "종합적으로 보면",
+   "en": "on balance",
+   "ex": {
+    "t": "اعتراض وجيه.",
+    "read": "iʿtirādun wajīh.",
+    "ko": "종합적으로 보면 이 정책은 유익해요.",
+    "en": "On balance, this policy is beneficial."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَفْنِيد",
+   "pos": "noun",
+   "read": "tafnīd",
+   "ko": "논거",
+   "en": "argument",
+   "ex": {
+    "t": "تفنيد الحجة.",
+    "read": "tafnīdu al-hujja.",
+    "ko": "그의 논거는 탄탄해요.",
+    "en": "His argument is solid."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُحَاوِر",
+   "pos": "noun",
+   "read": "muhāwir",
+   "ko": "약점",
+   "en": "weakness",
+   "ex": {
+    "t": "محاور ذكي.",
+    "read": "muhāwirun dhakiyy.",
+    "ko": "상대 논증의 약점을 짚었어요.",
+    "en": "I pointed out the weakness of the opposing argument."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مَوْقِف",
+   "pos": "phrase",
+   "read": "mawqif",
+   "ko": "반론을 제기하다",
+   "en": "raise an objection",
+   "ex": {
+    "t": "موقف واضح.",
+    "read": "mawqifun wādih.",
+    "ko": "저는 한 가지 반론을 제기하겠습니다.",
+    "en": "I will raise one objection."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَنَازُل",
+   "pos": "adj",
+   "read": "tanāzul",
+   "ko": "설득력 있는",
+   "en": "compelling",
+   "ex": {
+    "t": "تنازل محسوب.",
+    "read": "tanāzulun mahsūb.",
+    "ko": "그의 증거는 설득력 있어요.",
+    "en": "His evidence is compelling."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "토론: 반박과 양보: أُسَلِّمُ بِأَنَّ ~ غَيْرَ أَنَّ ~ · يَرِدُ عَلَى ذَلِكَ بِأَنَّ ~ · أَتَّفِقُ مَعَهُ جُزْئِيًّا · لَا أَوَافِقُ عَلَى ~ · هَبْ أَنَّ ~",
+   "en": "Debate: rebuttal and concession: أسلم بأن ~ غير أن ~ · يرد على ذلك بأن ~ · أتفق معه جزئيا · لا أوافق على ~ · هب أن ~"
+  },
+  "explain": {
+   "ko": "토론은 양보와 반박의 기술입니다. 양보: 'أسلم بأن ~ غير أن ~'(~임은 인정하지만 ~), 'هب أن ~'(~라고 가정해 보자), 'أتفق معه جزئيًا'. 반박: 'يرد على ذلك بأن ~'(이에 대해 ~라고 답할 수 있다), 'لا أوافق على ~ لأن ~', 'هذا الاعتراض وجيه لكنه يغفل ~'. 구조: 상대 주장 요약 → 양보 → 반박 → 근거. '그러나'를 문장마다 쓰지 않고 'غير أن / على أن / بيد أن'로 바꿔 씁니다. 상대의 가장 강한 논거를 먼저 인정해야 신뢰를 얻습니다. 사람이 아니라 주장을 겨냥합니다.",
+   "en": "Debate is the art of conceding and rebutting. Concede: أسلم بأن ~ غير أن ~ (I grant that ~ but ~), هب أن ~ (suppose ~), أتفق معه جزئيًا. Rebut: يرد على ذلك بأن ~ (one may reply that ~), لا أوافق على ~ لأن ~, هذا الاعتراض وجيه لكنه يغفل ~. Structure: summarise their claim → concede → rebut → evidence. Vary 'but' with غير أن / على أن / بيد أن rather than repeating it. Granting their strongest point first wins trust. Aim at the claim, not the person."
+  },
+  "table": {
+   "head": [
+    "기능 / وظيفة",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "양보",
+     "أسلم بأن ~",
+     "أسلم بأن التكلفة عالية."
+    ],
+    [
+     "가정",
+     "هب أن ~",
+     "هب أن ذلك صحيح."
+    ],
+    [
+     "반박",
+     "يرد على ذلك بأن ~",
+     "يرد على ذلك بأن ~"
+    ],
+    [
+     "부분 동의",
+     "أتفق جزئيًا",
+     "أتفق معه جزئيًا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "가장 강한 논거를 먼저 인정합니다.",
+    "en": "Grant the strongest point first."
+   },
+   {
+    "ko": "'غير أن / بيد أن'로 바꿔 씁니다.",
+    "en": "Vary 'but'."
+   },
+   {
+    "ko": "주장을 겨냥합니다.",
+    "en": "Aim at the claim."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أسلم بأن التكلفة مرتفعة غير أن العائد أكبر.",
+    "read": "usallimu bi'anna at-taklifa murtafiʿa ghayra anna al-ʿā'ida akbar.",
+    "ko": "그는 짧고 날카로운 반박을 했어요.",
+    "en": "He gave a short, sharp rebuttal."
+   },
+   {
+    "t": "هب أن ما يقوله صحيح.",
+    "read": "hab anna mā yaqūluhu sahīh.",
+    "ko": "저는 그 점을 인정합니다.",
+    "en": "I concede that point."
+   },
+   {
+    "t": "يرد على ذلك بأن الأرقام تشير إلى غيره.",
+    "read": "yaridu ʿalā dhalika bi'anna al-arqāma tushīru ilā ghayrih.",
+    "ko": "그렇다 하더라도 비용이 문제예요.",
+    "en": "Be that as it may, the cost is a problem."
+   },
+   {
+    "t": "أتفق معه جزئيا.",
+    "read": "attafiqu maʿahu juz'iyyan.",
+    "ko": "종합적으로 보면 이 정책은 유익해요.",
+    "en": "On balance, this policy is beneficial."
+   },
+   {
+    "t": "هذا اعتراض وجيه لكنه يغفل الجانب الآخر.",
+    "read": "hadhā iʿtirādun wajīhun lakinnahu yughfilu al-jāniba al-ākhar.",
+    "ko": "그의 증거는 설득력 있어요.",
+    "en": "His evidence is compelling."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أسلم ___ التكلفة مرتفعة غير أن العائد أكبر.",
+    "options": [
+     "بأن",
+     "عن",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ أن ما يقوله صحيح.",
+    "options": [
+     "هب",
+     "هبة",
+     "وهب"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "يرد على ذلك ___ الأرقام تشير إلى غيره.",
+    "options": [
+     "بأن",
+     "عن",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هذا اعتراض وجيه لكنه ___ الجانب الآخر.",
+    "options": [
+     "يغفل",
+     "غفل",
+     "غافل"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل توافق على الاقتراح؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 상대의 주장을 어떻게 일부 인정하며 반박할 수 있나요?",
+     "en": "(Question) How can you rebut a claim while conceding part of it?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أتفق جزئيًا.",
+       "أتفق أمس غدًا.",
+       "لا اقتراح يأكل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف ترد على هذا الاعتراض؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 'on balance'는 언제 쓰나요?",
+     "en": "(Question) When do you use 'on balance'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أسلم بوجاهته غير أنه يغفل جانبًا.",
+       "أرد ثلاثة.",
+       "لا اعتراض."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "التكلفة مرتفعة جدًا."
+      },
+      {
+       "s": "B",
+       "t": "أسلم بذلك، غير أن العائد أكبر."
+      },
+      {
+       "s": "A",
+       "t": "وإن لم يتحقق العائد؟"
+      },
+      {
+       "s": "B",
+       "t": "هب أنه لم يتحقق، فالتجربة تفيد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그의 비판을 어떻게 생각해?\nB: 비용 문제는 인정하지만, 그렇다 하더라도 이익이 더 커.\nA: 증거는 있어?\nB: 응, 설득력 있는 자료가 있어.",
+     "en": "A: What do you think of his criticism?\nB: I concede the cost issue, but, be that as it may, the benefits are greater.\nA: Is there evidence?\nB: Yes, there is compelling data."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يقول B عن التكلفة؟",
+      "options": [
+       "أسلم بذلك",
+       "لا أصدق",
+       "هي صغيرة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يبدأ المناظر الجيد بتلخيص رأي خصمه. ثم يسلم بما فيه من وجاهة. وبعد ذلك يرد بحجة أقوى. ولا يستعمل لكن في كل جملة بل ينوع بين غير أن وبيد أن."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "좋은 토론은 상대를 이기는 것이 아니라 논점을 명확히 하는 것입니다. 상대의 좋은 점을 인정한 뒤 약점을 짚으면 신뢰를 얻습니다. 마지막에는 종합적으로 판단해 결론을 제시합니다.",
+     "en": "A good debate is not about defeating the opponent but about clarifying the points. Conceding the opponent's good points before pointing out weaknesses wins trust. In the end, you present a conclusion based on an overall judgement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بماذا يبدأ المناظر الجيد؟",
+      "options": [
+       "بتلخيص رأي خصمه",
+       "برفع الصوت",
+       "بالنكتة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف نكسب الثقة في المناظرة؟"
+      },
+      {
+       "s": "B",
+       "t": "بالاعتراف بنقاط القوة عند الخصم."
+      },
+      {
+       "s": "A",
+       "t": "ثم؟"
+      },
+      {
+       "s": "B",
+       "t": "نرد بالدليل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의장: 반박해 주시겠습니까?\n토론자: 상대방의 지적을 일부 인정합니다.\n의장: 그렇다면 결론은요?\n토론자: 종합적으로 보면 여전히 찬성입니다.",
+     "en": "Chair: Would you like to respond?\nDebater: I concede part of the opponent's point.\nChair: Then what is your conclusion?\nDebater: On balance, I am still in favour."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "بالاعتراف بنقاط ______",
+      "answers": [
+       "القوة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نرد ب______",
+      "answers": [
+       "الدليل",
+       "بالدليل"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أسلم ___ التكلفة مرتفعة غير أن العائد أكبر.\n2) ___ أن ما يقوله صحيح.\n3) يرد على ذلك ___ الأرقام تشير إلى غيره.",
+    "trans": {
+     "ko": "1) 그는 짧고 날카로운 반박을 했어요. 2) 저는 그 점을 인정합니다. 3) 종합적으로 보면 이 정책은 유익해요.",
+     "en": "1) He gave a short, sharp rebuttal. 2) I concede that point. 3) On balance, this policy is beneficial."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أسلم ___ التكلفة مرتفعة غير أن العائد أكبر.",
+      "options": [
+       "بأن",
+       "عن",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ أن ما يقوله صحيح.",
+      "options": [
+       "هب",
+       "هبة",
+       "وهب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "يرد على ذلك ___ الأرقام تشير إلى غيره.",
+      "options": [
+       "بأن",
+       "عن",
+       "من"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أتفق معه (1). و(2) اعتراض وجيه. لكنه (3) الجانب الآخر.",
+    "trans": {
+     "ko": "비판에도 불구하고 계획은 진행되었다. 의원은 비용 문제를 인정했지만, 장기적 이익이 더 크다고 주장했다. 그의 증거는 설득력 있었다.",
+     "en": "The plan went ahead notwithstanding the criticism. The councillor conceded the cost issue but argued that the long-term benefits were greater. His evidence was compelling."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "جزئيًا",
+       "جزء",
+       "جزئي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "هذا",
+       "هذه",
+       "هنا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "يغفل",
+       "غفل",
+       "غافل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مناظرة\nقال المناظر الأول إن الدراسة المنزلية تضر بالتواصل. فأجاب الثاني: أسلم بوجاهة ذلك، غير أن الأرقام تشير إلى تحسن النتائج. هب أن التواصل يضعف، أفلا يعوضه الإنترنت؟ ثم أنهى بأن الحل في المزج بين الأسلوبين.",
+    "trans": {
+     "ko": "토론 가이드\n품위 있는 반박\n반박하기 전에 상대의 논점을 정확히 요약하세요. 인정할 부분은 인정하고, 그렇다 하더라도 왜 결론이 달라지지 않는지 설명하세요. 마지막에는 종합적으로 판단한 결론을 제시하세요.",
+     "en": "DEBATE GUIDE\nGraceful rebuttal\nBefore rebutting, summarise the opponent's point accurately. Concede what should be conceded, and explain why, be that as it may, the conclusion does not change. At the end, give a conclusion based on an overall judgement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بماذا أجاب المناظر الثاني؟",
+      "options": [
+       "سلم بالوجاهة ثم رد بالأرقام",
+       "رفض كل شيء",
+       "سكت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الحل في رأيه؟",
+      "options": [
+       "المزج بين الأسلوبين",
+       "إلغاء الدراسة",
+       "التأجيل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "قالت لينا إن الرحلة مكلفة. فأجاب سامي أنه يسلم بذلك. غير أنه رأى أنها مفيدة جدًا.",
+    "trans": {
+     "ko": "가이드는 반박 전에 상대의 논점을 요약하라고 한다. 가이드는 상대의 주장을 절대 인정하지 말라고 한다. 가이드는 종합적인 결론을 제시하라고 한다.",
+     "en": "The guide says to summarise the opponent's point before rebutting. The guide says never to concede the opponent's claim. The guide says to give an overall conclusion."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سلم سامي بأن الرحلة مكلفة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "رفض سامي كلام لينا كله.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الرحلة إلى تونس.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "أسلم بأن ~ غير أن ~.",
+    "read": "usallimu bi'anna ~ ghayra anna ~.",
+    "ko": "저는 상대방의 지적을 일부 인정합니다.",
+    "en": "I concede part of my opponent's point.",
+    "situation": {
+     "ko": "양보할 때",
+     "en": "Making a concession"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "هب أن ~.",
+    "read": "hab anna ~.",
+    "ko": "그 점이 맞다고 치더라도, 결론은 달라지지 않습니다.",
+    "en": "Granted that point, the conclusion does not change.",
+    "situation": {
+     "ko": "양보 후 반박",
+     "en": "Rebuttal after concession"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "يرد على ذلك بأن ~.",
+    "read": "yaridu ʿalā dhalika bi'anna ~.",
+    "ko": "그렇다 하더라도 비용 문제는 남습니다.",
+    "en": "Be that as it may, the problem of cost remains.",
+    "situation": {
+     "ko": "반전을 말할 때",
+     "en": "Turning the argument"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أتفق معه جزئيا.",
+    "read": "attafiqu maʿahu juz'iyyan.",
+    "ko": "비판에도 불구하고 계획은 진행되었습니다.",
+    "en": "The plan went ahead notwithstanding the criticism.",
+    "situation": {
+     "ko": "양보를 말할 때",
+     "en": "Expressing concession"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "هذا اعتراض وجيه.",
+    "read": "hadhā iʿtirādun wajīh.",
+    "ko": "저는 상대 논증의 약점 한 가지를 짚겠습니다.",
+    "en": "I will point out one weakness in the opposing argument.",
+    "situation": {
+     "ko": "반박을 시작할 때",
+     "en": "Starting a rebuttal"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "بيد أن ~.",
+    "read": "bayda anna ~.",
+    "ko": "저는 한 가지 반론을 제기하고 싶습니다.",
+    "en": "I would like to raise one objection.",
+    "situation": {
+     "ko": "이의를 제기할 때",
+     "en": "Raising an objection"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا أوافق على ~.",
+    "read": "lā uwāfiqu ʿalā ~.",
+    "ko": "종합적으로 보면 이 정책의 이익이 비용보다 큽니다.",
+    "en": "On balance, the benefits of this policy outweigh its costs.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "يغفل الجانب الآخر.",
+    "read": "yughfilu al-jāniba al-ākhar.",
+    "ko": "좋은 토론자는 상대의 좋은 논점을 인정할 줄 압니다.",
+    "en": "A good debater can acknowledge the opponent's good points.",
+    "situation": {
+     "ko": "태도를 말할 때",
+     "en": "Describing attitude"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أسلم بأن ~.",
+    "read": "usallimu bi'anna ~.",
+    "ko": "~를 인정하다.",
+    "en": "concede ..."
+   },
+   {
+    "id": "w2",
+    "t": "هب أن ~.",
+    "read": "hab anna ~.",
+    "ko": "~라고 치더라도.",
+    "en": "granted that ..."
+   },
+   {
+    "id": "w3",
+    "t": "يرد على ذلك بأن ~.",
+    "read": "yaridu ʿalā dhalika bi'anna ~.",
+    "ko": "~에도 불구하고.",
+    "en": "notwithstanding ..."
+   },
+   {
+    "id": "w4",
+    "t": "غير أن ~.",
+    "read": "ghayra anna ~.",
+    "ko": "종합적으로 보면.",
+    "en": "on balance"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "상대 주장을 일부 인정하고 반박한 뒤 결론을 말하는 4문장을 써 보세요.",
+    "en": "Write four sentences that concede part of an opponent's claim, rebut it and conclude."
+   },
+   "must_include": [
+    {
+     "label": "أسلم بأن",
+     "match": [
+      "أسلم بأن"
+     ]
+    },
+    {
+     "label": "هب أن",
+     "match": [
+      "هب أن"
+     ]
+    },
+    {
+     "label": "يرد على ذلك",
+     "match": [
+      "يرد على ذلك"
+     ]
+    },
+    {
+     "label": "غير أن",
+     "match": [
+      "غير أن"
+     ]
+    }
+   ],
+   "model": "أسلم بأن التكلفة مرتفعة غير أن العائد أكبر. هب أن ذلك صحيح، فيرد على ذلك بأن الأرقام تشير إلى غيره.",
+   "model_trans": {
+    "ko": "저는 비용이 크다는 점은 인정합니다. 그렇다 하더라도 장기적 이익은 그 비용을 넘어섭니다. 비판에도 불구하고 증거는 설득력 있습니다. 종합적으로 보면 이 정책을 채택해야 합니다.",
+    "en": "I concede that the cost is high. Be that as it may, the long-term benefits outweigh that cost. Notwithstanding the criticism, the evidence is compelling. On balance, this policy should be adopted."
+   }
+  }
+ }
+}

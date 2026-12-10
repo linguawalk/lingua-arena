@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c2_u34",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 34,
+  "concept": "C2.U34",
+  "status": "live",
+  "title": {
+   "target": "القراءة النقدية: التحيز والنبرة والإيحاء",
+   "ko": "비판적 읽기: 편향·어조·함축",
+   "en": "Critical reading: bias, tone, implication"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "تَحَيُّز",
+   "pos": "noun",
+   "read": "tahayyuz",
+   "ko": "편향",
+   "en": "bias",
+   "ex": {
+    "t": "تحيز واضح.",
+    "read": "tahayyuzun wādih.",
+    "ko": "그 기사에는 편향이 있어요.",
+    "en": "The article shows bias."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "نَبْرَة",
+   "pos": "noun",
+   "read": "nabra",
+   "ko": "어조",
+   "en": "tone",
+   "ex": {
+    "t": "نبرة ساخرة.",
+    "read": "nabra sākhira.",
+    "ko": "글의 어조는 비판적이에요.",
+    "en": "The tone of the text is critical."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "إِيحَاء",
+   "pos": "phrase",
+   "read": "īhā'",
+   "ko": "감정적 어휘",
+   "en": "loaded language",
+   "ex": {
+    "t": "إيحاء ضمني.",
+    "read": "īhā'un dimniyy.",
+    "ko": "감정적 어휘는 독자를 유도해요.",
+    "en": "Loaded language steers the reader."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "يَنْحَازُ",
+   "pos": "verb",
+   "read": "yanhāzu",
+   "ko": "암시하다",
+   "en": "imply",
+   "ex": {
+    "t": "ينحاز إلى طرف.",
+    "read": "yanhāzu ilā taraf.",
+    "ko": "필자는 정부가 거짓말한다고 암시해요.",
+    "en": "The writer implies the government is lying."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "تَنْطَوِي",
+   "pos": "verb",
+   "read": "tantawī",
+   "ko": "추론하다",
+   "en": "infer",
+   "ex": {
+    "t": "تنطوي على مبالغة.",
+    "read": "tantawī ʿalā mubālagha.",
+    "ko": "독자는 의도를 추론해요.",
+    "en": "The reader infers the intention."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مُفْرَدَاتٌ مُحَمَّلَة",
+   "pos": "noun",
+   "read": "mufradātun muhammala",
+   "ko": "누락",
+   "en": "omission",
+   "ex": {
+    "t": "مفردات محملة بالقيم.",
+    "read": "mufradātun muhammala biālqiyam.",
+    "ko": "중요한 사실의 누락이 편향을 만들어요.",
+    "en": "The omission of key facts creates bias."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِنْتِقَاء",
+   "pos": "adj",
+   "read": "intiqā'",
+   "ko": "객관적인",
+   "en": "objective",
+   "ex": {
+    "t": "انتقاء الأدلة.",
+    "read": "intiqā'u al-adilla.",
+    "ko": "그 보도는 객관적이었어요.",
+    "en": "The report was objective."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "إِغْفَال",
+   "pos": "adj",
+   "read": "ighfāl",
+   "ko": "선택적인",
+   "en": "selective",
+   "ex": {
+    "t": "إغفال رأي آخر.",
+    "read": "ighfālu ra'yin ākhar.",
+    "ko": "그는 선택적으로 인용했어요.",
+    "en": "He quoted selectively."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "حِيَاد",
+   "pos": "noun",
+   "read": "hiyād",
+   "ko": "속뜻",
+   "en": "undertone",
+   "ex": {
+    "t": "حياد زائف.",
+    "read": "hiyādun zā'if.",
+    "ko": "그의 말에는 비난의 속뜻이 있어요.",
+    "en": "His words carry an undertone of blame."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِسْتِنْتَاج",
+   "pos": "noun",
+   "read": "istintāj",
+   "ko": "출처",
+   "en": "provenance",
+   "ex": {
+    "t": "استنتاج ضمني.",
+    "read": "istintājun dimniyy.",
+    "ko": "자료의 출처를 확인하세요.",
+    "en": "Check the provenance of the source."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "비판적 읽기: 편향·어조·함축: اَلتَّحَيُّز · اَلنَّبْرَة · اَلْإِيحَاء · يُوحِي بِـ ~ · يَنْحَازُ إِلَى ~ · تَنْطَوِي عَلَى ~ · يَصِفُ ~ بِـ ~",
+   "en": "Critical reading: bias, tone, implication: التحيز · النبرة · الإيحاء · يوحي بـ ~ · ينحاز إلى ~ · تنطوي على ~ · يصف ~ بـ ~"
+  },
+  "explain": {
+   "ko": "비판적 읽기는 글이 '무엇을 말하는가'뿐 아니라 '어떻게 말하는가'를 봅니다. ① 편향: 'ينحاز النص إلى ~ / يغفل رأيًا آخر / ينتقي الأدلة'. ② 어조: 'نبرة ساخرة / جادة / متعاطفة'. ③ 함축: 'يوحي استعمال ~ بأن ~ / تنطوي العبارة على حكم'. ④ 가치가 실린 어휘: '명백한 성공' vs '그저 운'. 분석 문형: 'يصف الكاتب ~ بـ ~ مما يوحي بأن ~'(작가가 ~을 ~라 묘사해 ~임을 암시한다). 질문 목록: 누가 썼는가, 무엇이 빠졌는가, 어떤 단어가 감정을 싣는가. 편향을 발견해도 사실 자체가 틀렸다고 단정하지 않습니다.",
+   "en": "Critical reading looks at how a text speaks, not only what it says. 1) Bias: ينحاز النص إلى ~ / يغفل رأيًا آخر / ينتقي الأدلة. 2) Tone: نبرة ساخرة / جادة / متعاطفة. 3) Implication: يوحي استعمال ~ بأن ~ / تنطوي العبارة على حكم. 4) Loaded vocabulary: 'clear success' vs 'mere luck'. Analytic pattern: يصف الكاتب ~ بـ ~ مما يوحي بأن ~. Checklist: who wrote it, what is left out, which words carry feeling. Finding bias does not prove the facts are wrong."
+  },
+  "table": {
+   "head": [
+    "측면 / جانب",
+    "표현 / تعبير",
+    "질문 / Question"
+   ],
+   "rows": [
+    [
+     "편향",
+     "ينحاز إلى ~",
+     "무엇이 빠졌나?"
+    ],
+    [
+     "어조",
+     "نبرة ساخرة",
+     "어떤 톤인가?"
+    ],
+    [
+     "함축",
+     "يوحي بـ ~",
+     "무엇을 암시하나?"
+    ],
+    [
+     "어휘",
+     "مفردات محملة",
+     "감정을 실은 단어는?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "편향이 있다고 사실이 틀린 것은 아닙니다.",
+    "en": "Bias ≠ false facts."
+   },
+   {
+    "ko": "빠진 것을 묻습니다.",
+    "en": "Ask what is missing."
+   },
+   {
+    "ko": "가치어를 찾습니다.",
+    "en": "Find loaded words."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ينحاز النص إلى طرف واحد ويغفل رأيا آخر.",
+    "read": "yanhāzu an-nassu ilā tarafin wāhidin wayughfilu ra'yan ākhar.",
+    "ko": "그 기사에는 편향이 있어요.",
+    "en": "The article shows bias."
+   },
+   {
+    "t": "تبدو النبرة ساخرة من المعارضة.",
+    "read": "tabdū an-nabra sākhira mina al-muʿārada.",
+    "ko": "감정적 어휘는 독자를 유도해요.",
+    "en": "Loaded language steers the reader."
+   },
+   {
+    "t": "يوحي استعمال كلمة مجرد بالتقليل من الشأن.",
+    "read": "yūhī istiʿmālu kalima mujarradi biālttaqlīli mina ash-sha'n.",
+    "ko": "필자는 정부가 거짓말한다고 암시해요.",
+    "en": "The writer implies the government is lying."
+   },
+   {
+    "t": "تنطوي العبارة على حكم مسبق.",
+    "read": "tantawī al-ʿibāra ʿalā hukmin musbaq.",
+    "ko": "중요한 사실의 누락이 편향을 만들어요.",
+    "en": "The omission of key facts creates bias."
+   },
+   {
+    "t": "يصف الكاتب القرار بالمتهور مما يوحي برفضه.",
+    "read": "yasifu al-kātibu al-qarāra biālmutahawwiri mimmā yūhī birafdih.",
+    "ko": "그는 선택적으로 인용했어요.",
+    "en": "He quoted selectively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "ينحاز النص ___ طرف واحد.",
+    "options": [
+     "إلى",
+     "عن",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "تبدو ___ ساخرة من المعارضة.",
+    "options": [
+     "النبرة",
+     "نبر",
+     "منبر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "تنطوي العبارة ___ حكم مسبق.",
+    "options": [
+     "على",
+     "في",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "يصف الكاتب القرار ___ المتهور.",
+    "options": [
+     "بـ",
+     "في",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما نبرة المقال؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 감정적 어휘란 무엇인가요?",
+     "en": "(Question) What is loaded language?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ساخرة من المعارضة.",
+       "ساخرة أمس غدًا.",
+       "لا نبرة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل النص محايد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) imply와 infer의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between imply and infer?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، ينحاز إلى طرف.",
+       "نعم ثلاثة.",
+       "لا نص."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل المقال محايد؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، ينحاز إلى طرف ويغفل رأيًا آخر."
+      },
+      {
+       "s": "A",
+       "t": "وكيف عرفت؟"
+      },
+      {
+       "s": "B",
+       "t": "من مفرداته المحملة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 기사는 객관적일까?\nB: 아니, 한쪽 입장만 소개하고 감정적 어휘를 써.\nA: 누락된 사실도 있어?\nB: 응, 중요한 통계가 빠져 있어.",
+     "en": "A: Is this article objective?\nB: No, it introduces only one side and uses loaded language.\nA: Are any facts omitted?\nB: Yes, key statistics are missing."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف عرف B الانحياز؟",
+      "options": [
+       "من مفرداته المحملة",
+       "من عنوانه",
+       "من طوله"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ننظر في النص نظرة نقدية فنسأل من كتبه وما الذي أغفله. وننتبه إلى النبرة والمفردات المحملة بالقيم. ويوحي استعمال كلمة مجرد بالتقليل. ولا يعني التحيز أن المعلومات كلها خاطئة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "비판적 읽기는 글이 무엇을 말하는지뿐 아니라 어떻게, 왜 말하는지를 살피는 일입니다. 편향, 어조, 감정적 어휘, 누락을 분석하면 필자가 직접 말하지 않은 함축까지 추론할 수 있습니다. 출처와 목적을 확인하는 것이 출발점입니다.",
+     "en": "Critical reading is examining not only what a text says but how and why it says it. By analysing bias, tone, loaded language and omission, you can infer implications the writer did not state directly. Checking the source and purpose is the starting point."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هل التحيز يعني أن كل المعلومات خاطئة؟",
+      "options": [
+       "لا",
+       "نعم",
+       "أحيانًا فقط"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما أول سؤال نطرحه؟"
+      },
+      {
+       "s": "B",
+       "t": "من الكاتب؟"
+      },
+      {
+       "s": "A",
+       "t": "وبعده؟"
+      },
+      {
+       "s": "B",
+       "t": "ما الذي أغفله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교사: 이 글의 어조를 어떻게 보나요?\n학생: 겉으로는 중립이지만 비판적입니다.\n교사: 그 근거는요?\n학생: 감정적 어휘와 선택적 인용입니다.",
+     "en": "Teacher: How do you read the tone of this text?\nStudent: It is outwardly neutral but critical.\nTeacher: What is your evidence?\nStudent: The loaded language and selective quotation."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "من ______؟",
+      "answers": [
+       "الكاتب"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "ما الذي ______؟",
+      "answers": [
+       "أغفله"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ينحاز النص ___ طرف واحد.\n2) تنطوي العبارة ___ حكم مسبق.\n3) يصف الكاتب القرار ___ المتهور.",
+    "trans": {
+     "ko": "1) 그 기사에는 편향이 있어요. 2) 감정적 어휘는 독자를 유도해요. 3) 중요한 사실의 누락이 편향을 만들어요.",
+     "en": "1) The article shows bias. 2) Loaded language steers the reader. 3) The omission of key facts creates bias."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ينحاز النص ___ طرف واحد.",
+      "options": [
+       "إلى",
+       "عن",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "تنطوي العبارة ___ حكم مسبق.",
+      "options": [
+       "على",
+       "في",
+       "من"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "يصف الكاتب القرار ___ المتهور.",
+      "options": [
+       "بـ",
+       "في",
+       "على"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "تبدو (1) ساخرة. ويوحي استعمال كلمة (2) بالتقليل. وينتقي الكاتب (3) التي تخدم رأيه.",
+    "trans": {
+     "ko": "필자는 직접 말하지 않고 암시한다. 그는 자신에게 유리한 부분만 선택적으로 인용한다. 독자는 필자의 의도를 추론해야 한다.",
+     "en": "The writer does not say it directly but implies it. He quotes selectively only the parts that favour him. The reader must infer the writer's intention."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "النبرة",
+       "نبر",
+       "منبر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "مجرد",
+       "جرد",
+       "مجرم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "الأدلة",
+       "دليل",
+       "دل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nفي هذا التقرير يصف الصحفي المتظاهرين بالفوضويين ويصف الحكومة بالحازمة. وتوحي هذه المفردات بنبرة منحازة، مع أن الأرقام التي ذكرها صحيحة. غير أنه أغفل رأي المتظاهرين نفسه. وهكذا لا يكفي صدق المعلومات ما لم تكتمل الصورة.",
+    "trans": {
+     "ko": "미디어 리터러시\n뉴스를 비판적으로 읽기\n뉴스는 완전히 객관적이지 않을 수 있습니다. 같은 사건도 어떤 단어를 쓰고 무엇을 빼느냐에 따라 다른 인상을 줍니다. 출처와 목적을 확인하고 여러 매체를 비교하세요.",
+     "en": "MEDIA LITERACY\nReading the news critically\nNews may not be perfectly objective. The same event gives different impressions depending on which words are used and what is left out. Check the source and purpose, and compare several outlets."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا فعل الصحفي؟",
+      "options": [
+       "وصف الطرفين بمفردات منحازة",
+       "نقل رأي الجميع",
+       "اعتذر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هل الأرقام صحيحة؟",
+      "options": [
+       "نعم",
+       "لا",
+       "لا نعرف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "قرأت منى مقالًا عن الحي. ولاحظت أنه ينتقي صورًا سلبية فقط. فطلبت مصدرًا آخر.",
+    "trans": {
+     "ko": "글은 뉴스가 완전히 객관적이지 않을 수 있다고 본다. 글은 한 매체만 믿으라고 권한다. 글은 여러 매체를 비교하라고 한다.",
+     "en": "The text says news may not be perfectly objective. The text advises trusting one outlet only. The text says to compare several outlets."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "لاحظت منى انتقاء صور سلبية.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "أعجبها المقال تمامًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الحي قديم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ينحاز إلى طرف واحد.",
+    "read": "yanhāzu ilā tarafin wāhid.",
+    "ko": "그 기사는 한쪽 입장만 소개해 편향을 드러냅니다.",
+    "en": "The article introduces only one side and so reveals bias.",
+    "situation": {
+     "ko": "편향을 지적할 때",
+     "en": "Pointing out bias"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "نبرة ساخرة.",
+    "read": "nabra sākhira.",
+    "ko": "'폭도'와 '시위대'는 같은 사람들을 다르게 부릅니다.",
+    "en": "'Mob' and 'protesters' name the same people differently.",
+    "situation": {
+     "ko": "감정적 어휘",
+     "en": "Loaded language"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "يوحي بـ~.",
+    "read": "yūhī biـ~.",
+    "ko": "필자는 직접 말하지 않고 암시합니다.",
+    "en": "The writer does not say it directly but implies it.",
+    "situation": {
+     "ko": "암시를 설명할 때",
+     "en": "Explaining implication"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "تنطوي على حكم مسبق.",
+    "read": "tantawī ʿalā hukmin musbaq.",
+    "ko": "독자는 글에서 필자의 의도를 추론합니다.",
+    "en": "The reader infers the writer's intention from the text.",
+    "situation": {
+     "ko": "추론을 설명할 때",
+     "en": "Explaining inference"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "يصف ~ بـ~.",
+    "read": "yasifu ~ biـ~.",
+    "ko": "중요한 사실이 누락되면 인상이 왜곡됩니다.",
+    "en": "When key facts are omitted, the impression is distorted.",
+    "situation": {
+     "ko": "누락을 지적할 때",
+     "en": "Pointing out omission"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "مفردات محملة.",
+    "read": "mufradātun muhammala.",
+    "ko": "그는 자신의 입장에 유리한 부분만 선택적으로 인용했습니다.",
+    "en": "He quoted only the parts that favoured his position.",
+    "situation": {
+     "ko": "선택적 인용",
+     "en": "Selective quotation"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "يغفل رأيا آخر.",
+    "read": "yughfilu ra'yan ākhar.",
+    "ko": "글의 어조는 비판적이지만 겉으로는 중립을 가장합니다.",
+    "en": "The tone of the text is critical but outwardly feigns neutrality.",
+    "situation": {
+     "ko": "어조를 분석할 때",
+     "en": "Analysing tone"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "ينتقي الأدلة.",
+    "read": "yantaqī al-adilla.",
+    "ko": "비판적 독자는 출처와 목적을 먼저 확인합니다.",
+    "en": "A critical reader first checks the source and purpose.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ينحاز إلى ~.",
+    "read": "yanhāzu ilā ~.",
+    "ko": "직접 말하지 않고 암시하다.",
+    "en": "imply rather than state"
+   },
+   {
+    "id": "w2",
+    "t": "تنطوي ~ على ~.",
+    "read": "tantawī ~ ʿalā ~.",
+    "ko": "~에서 ~을 추론하다.",
+    "en": "infer ... from ..."
+   },
+   {
+    "id": "w3",
+    "t": "يصف ~ بـ~.",
+    "read": "yasifu ~ biـ~.",
+    "ko": "선택적으로 인용하다.",
+    "en": "quote selectively"
+   },
+   {
+    "id": "w4",
+    "t": "يوحي ~ بـ~.",
+    "read": "yūhī ~ biـ~.",
+    "ko": "출처를 확인하다.",
+    "en": "check the source"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 기사의 편향, 어조, 누락을 분석하는 4문장을 써 보세요.",
+    "en": "Write four sentences analysing the bias, tone and omissions of an imaginary article."
+   },
+   "must_include": [
+    {
+     "label": "ينحاز إلى",
+     "match": [
+      "ينحاز إلى"
+     ]
+    },
+    {
+     "label": "تنطوي على",
+     "match": [
+      "تنطوي على"
+     ]
+    },
+    {
+     "label": "يصف ب",
+     "match": [
+      "يصف"
+     ]
+    },
+    {
+     "label": "يوحي ب",
+     "match": [
+      "يوحي"
+     ]
+    }
+   ],
+   "model": "ينحاز إلى طرف، وتنطوي على حكم مسبق. يصف الكاتب الخصم بالمتهور مما يوحي برفضه.",
+   "model_trans": {
+    "ko": "그 기사는 한쪽 입장만 소개해 편향을 드러내요. 감정적 어휘를 써서 독자를 유도해요. 중요한 통계를 누락해서 인상이 왜곡돼요. 비판적 독자는 출처를 먼저 확인해야 해요.",
+    "en": "The article introduces only one side and so reveals bias. It uses loaded language to steer the reader. By omitting key statistics, it distorts the impression. A critical reader should first check the source."
+   }
+  }
+ }
+}

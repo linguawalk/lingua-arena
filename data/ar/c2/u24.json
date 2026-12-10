@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c2_u24",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 24,
+  "concept": "C2.U24",
+  "status": "live",
+  "title": {
+   "target": "أصول الكلمات وتغير المعنى",
+   "ko": "어원과 의미 변화",
+   "en": "Etymology and semantic change"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "أَصْل",
+   "pos": "noun",
+   "read": "asl",
+   "ko": "어원",
+   "en": "etymology",
+   "ex": {
+    "t": "أصل الكلمة.",
+    "read": "aslu al-kalima.",
+    "ko": "그 단어의 어원은 라틴어예요.",
+    "en": "The etymology of that word is Latin."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "سَيَّارَة",
+   "pos": "phrase",
+   "read": "sayyāra",
+   "ko": "의미 변화",
+   "en": "semantic change",
+   "ex": {
+    "t": "كانت السيارة قافلة.",
+    "read": "kānati as-sayyāra qāfila.",
+    "ko": "단어의 의미 변화는 자연스러운 현상이에요.",
+    "en": "Semantic change is a natural phenomenon."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "قِطَار",
+   "pos": "noun",
+   "read": "qitār",
+   "ko": "의미 확대",
+   "en": "broadening",
+   "ex": {
+    "t": "قطار الإبل.",
+    "read": "qitāru al-ibil.",
+    "ko": "'dog'는 의미 확대의 예예요.",
+    "en": "'Dog' is an example of broadening."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "هَاتِف",
+   "pos": "noun",
+   "read": "hātif",
+   "ko": "의미 축소",
+   "en": "narrowing",
+   "ex": {
+    "t": "هاتف خفي.",
+    "read": "hātifun khafiyy.",
+    "ko": "'meat'는 의미 축소의 예예요.",
+    "en": "'Meat' is an example of narrowing."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "اِتَّسَعَ",
+   "pos": "noun",
+   "read": "ittasaʿa",
+   "ko": "의미 상승",
+   "en": "amelioration",
+   "ex": {
+    "t": "اتسع المعنى.",
+    "read": "ittasaʿa al-maʿnā.",
+    "ko": "'knight'는 의미 상승의 예예요.",
+    "en": "'Knight' shows amelioration."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اِنْحَصَرَ",
+   "pos": "noun",
+   "read": "inhasara",
+   "ko": "의미 하락",
+   "en": "pejoration",
+   "ex": {
+    "t": "انحصر المعنى.",
+    "read": "inhasara al-maʿnā.",
+    "ko": "'silly'는 의미 하락의 예예요.",
+    "en": "'Silly' shows pejoration."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِنْتَقَلَ",
+   "pos": "verb",
+   "read": "intaqala",
+   "ko": "기원하다",
+   "en": "originate",
+   "ex": {
+    "t": "انتقل معناها.",
+    "read": "intaqala maʿnāhā.",
+    "ko": "그 말은 고대 영어에서 기원했어요.",
+    "en": "The word originated in Old English."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَجَاز",
+   "pos": "verb",
+   "read": "majāz",
+   "ko": "진화하다",
+   "en": "evolve",
+   "ex": {
+    "t": "استعمال مجازي.",
+    "read": "istiʿmālun majāziyy.",
+    "ko": "언어는 끊임없이 진화해요.",
+    "en": "Language evolves constantly."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِقْتِرَاض",
+   "pos": "adj",
+   "read": "iqtirād",
+   "ko": "고어",
+   "en": "archaic",
+   "ex": {
+    "t": "اقتراض لغوي.",
+    "read": "iqtirādun lughawiyy.",
+    "ko": "그 단어는 지금은 고어예요.",
+    "en": "That word is archaic now."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَعْرِيب",
+   "pos": "verb",
+   "read": "taʿrīb",
+   "ko": "차용하다",
+   "en": "borrow",
+   "ex": {
+    "t": "تعريب الكلمات.",
+    "read": "taʿrību al-kalimāt.",
+    "ko": "영어는 프랑스어에서 많은 단어를 차용했어요.",
+    "en": "English borrowed many words from French."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "어원과 의미 변화: سَيَّارَة · قِطَار · هَاتِف · اِنْتَقَلَ مِنْ ~ إِلَى ~ · أَصْلُهَا ~ · اِتَّسَعَ مَعْنَاهَا · اِنْحَصَرَ مَعْنَاهَا",
+   "en": "Etymology and semantic change: سيارة · قطار · هاتف · انتقل من ~ إلى ~ · أصلها ~ · اتسع معناها · انحصر معناها"
+  },
+  "explain": {
+   "ko": "단어의 의미는 시간이 지나며 변합니다. ① 확장: 'سيارة'은 본래 '여행하는 대상(隊商)'(قافلة)였으나 지금은 '자동차'가 되었습니다. ② 이동: 'قطار'는 '낙타 행렬'에서 '기차'로. ③ 의미의 은유적 이동: 'هاتف'는 '보이지 않는 곳에서 부르는 목소리'에서 '전화기'로. ④ 차용·아랍화: 'تعريب'(외래어를 아랍어로 만드는 일)과 'اقتراض'. 표현: 'أصل الكلمة ~ ثم اتسع معناها فصارت ~', 'انتقل معنى ~ من ~ إلى ~'. 어원을 단정할 때는 'يرجح أن ~ / يقال إن ~'로 불확실성을 표시합니다.",
+   "en": "Word meanings change over time. 1) Widening: سيارة originally meant a travelling company (قافلة) and now means 'car'. 2) Shift: قطار from a line of camels to a 'train'. 3) Metaphorical shift: هاتف from a voice calling from out of sight to 'telephone'. 4) Borrowing and Arabisation: تعريب and اقتراض. Patterns: أصل الكلمة ~ ثم اتسع معناها فصارت ~, انتقل معنى ~ من ~ إلى ~. When asserting an etymology, mark uncertainty with يرجح أن ~ / يقال إن ~."
+  },
+  "table": {
+   "head": [
+    "단어 / كلمة",
+    "원래 / أصل",
+    "현재 / اليوم"
+   ],
+   "rows": [
+    [
+     "سيارة",
+     "قافلة",
+     "자동차"
+    ],
+    [
+     "قطار",
+     "낙타 행렬",
+     "기차"
+    ],
+    [
+     "هاتف",
+     "보이지 않는 음성",
+     "전화"
+    ],
+    [
+     "تعريب",
+     "외래어 순화",
+     "아랍어화"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "어원은 단정을 피합니다.",
+    "en": "Hedge etymologies."
+   },
+   {
+    "ko": "의미 확장과 축소를 구분합니다.",
+    "en": "Distinguish widening and narrowing."
+   },
+   {
+    "ko": "사전으로 확인합니다.",
+    "en": "Verify in a dictionary."
+   }
+  ],
+  "examples": [
+   {
+    "t": "كانت السيارة في الأصل قافلة مسافرة.",
+    "read": "kānati as-sayyāra fī al-asli qāfila musāfira.",
+    "ko": "그 단어의 어원은 라틴어예요.",
+    "en": "The etymology of that word is Latin."
+   },
+   {
+    "t": "انتقل معنى القطار من قطار الإبل إلى السكة الحديدية.",
+    "read": "intaqala maʿnā al-qitāri min qitāri al-ibili ilā as-sikka al-hadīdiyya.",
+    "ko": "nice는 원래 '어리석은'이라는 뜻이었어요.",
+    "en": "Nice originally meant 'foolish'."
+   },
+   {
+    "t": "يقولون إن الهاتف كان صوتا خفيا.",
+    "read": "yaqūlūna inna al-hātifa kāna sawtan khafiyyan.",
+    "ko": "영어는 프랑스어에서 많은 단어를 차용했어요.",
+    "en": "English borrowed many words from French."
+   },
+   {
+    "t": "اتسع معنى الكلمة مع الزمن.",
+    "read": "ittasaʿa maʿnā al-kalima maʿa az-zaman.",
+    "ko": "그 단어는 지금은 고어예요.",
+    "en": "That word is archaic now."
+   },
+   {
+    "t": "يرجح أن أصلها آرامي.",
+    "read": "yurajjahu anna aslahā ārāmiyy.",
+    "ko": "언어는 끊임없이 진화해요.",
+    "en": "Language evolves constantly."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "كانت السيارة في الأصل ___ مسافرة.",
+    "options": [
+     "قافلة",
+     "قفل",
+     "قافل"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "انتقل معنى القطار من قطار الإبل ___ السكة الحديدية.",
+    "options": [
+     "إلى",
+     "على",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ معنى الكلمة مع الزمن.",
+    "options": [
+     "اتسع",
+     "وسع",
+     "واسع"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "يرجح ___ أصلها آرامي.",
+    "options": [
+     "أن",
+     "إن",
+     "لأن"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما أصل كلمة سيارة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) nice는 원래 무슨 뜻이었나요?",
+     "en": "(Question) What did 'nice' originally mean?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "كانت تعني القافلة المسافرة.",
+       "تعني أمس غدًا.",
+       "لا أصل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تغير معنى الكلمة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 언어가 왜 변하나요?",
+     "en": "(Question) Why does language change?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، اتسع معناها.",
+       "لا ثلاثة.",
+       "لا كلمة تأكل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من أين جاءت كلمة قطار؟"
+      },
+      {
+       "s": "B",
+       "t": "من قطار الإبل."
+      },
+      {
+       "s": "A",
+       "t": "وهل انتقل المعنى؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، إلى السكة الحديدية."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: awful이 원래 무슨 뜻인지 알아?\nB: '경외심을 일으키는'이라는 뜻이었대.\nA: 지금은 '끔찍한'이잖아.\nB: 응, 의미가 하락한 거지.",
+     "en": "A: Do you know what awful originally meant?\nB: Apparently 'inspiring awe'.\nA: Now it means 'terrible'.\nB: Yes, it has undergone pejoration."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من أين جاءت كلمة قطار؟",
+      "options": [
+       "قطار الإبل",
+       "الطائرة",
+       "السفينة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تتغير معاني الكلمات بمرور الزمن. فالسيارة كانت قافلة مسافرة، والقطار كان صفًا من الإبل. ويقول بعضهم إن الهاتف كان صوتًا خفيًا. غير أن الأصل لا يعرف دائمًا بدقة، فيرجح ولا يجزم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "단어의 의미는 시간이 지나며 바뀝니다. 의미가 넓어지거나 좁아지고, 좋아지거나 나빠지기도 합니다. 어원을 알면 단어가 어떻게 변해 왔는지 이해할 수 있고, 현재의 뉘앙스도 더 잘 파악할 수 있습니다.",
+     "en": "The meanings of words change over time. They broaden or narrow, and improve or worsen. Knowing etymology lets you understand how words have changed and grasp present nuances better."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هل يعرف الأصل دائمًا بدقة؟",
+      "options": [
+       "لا",
+       "نعم",
+       "أحيانًا فقط في الطب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما التعريب؟"
+      },
+      {
+       "s": "B",
+       "t": "نقل الكلمة الأجنبية إلى العربية."
+      },
+      {
+       "s": "A",
+       "t": "مثل ماذا؟"
+      },
+      {
+       "s": "B",
+       "t": "كلمات كثيرة في الطب."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "학생: 이 단어는 고어인가요?\n교수: 네, 지금은 거의 쓰이지 않습니다.\n학생: 어원은 무엇인가요?\n교수: 고대 영어에서 기원한 것으로 알려져 있습니다.",
+     "en": "Student: Is this word archaic?\nProfessor: Yes, it is rarely used now.\nStudent: What is its etymology?\nProfessor: It is known to have originated in Old English."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "نقل الكلمة الأجنبية إلى ______",
+      "answers": [
+       "العربية"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "كلمات كثيرة في ______",
+      "answers": [
+       "الطب"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) كانت السيارة في الأصل ___ مسافرة.\n2) انتقل المعنى ___ السكة الحديدية.\n3) ___ معنى الكلمة مع الزمن.",
+    "trans": {
+     "ko": "1) 그 단어의 어원은 라틴어예요. 2) nice는 원래 어리석은이라는 뜻이었어요. 3) 영어는 프랑스어에서 단어를 차용했어요.",
+     "en": "1) The etymology of that word is Latin. 2) Nice originally meant 'foolish'. 3) English borrowed words from French."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كانت السيارة في الأصل ___ مسافرة.",
+      "options": [
+       "قافلة",
+       "قفل",
+       "قافل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "انتقل المعنى ___ السكة الحديدية.",
+      "options": [
+       "إلى",
+       "على",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ معنى الكلمة مع الزمن.",
+      "options": [
+       "اتسع",
+       "وسع",
+       "واسع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) أن أصلها آرامي. و(2) بعضهم إن الهاتف كان صوتًا خفيًا. وللتعريب (3) كبير.",
+    "trans": {
+     "ko": "silly는 원래 '행복한'에 가까운 뜻이었다. 시간이 지나면서 '어리석은'으로 의미가 하락했다. 이처럼 단어의 의미는 시대와 함께 변한다.",
+     "en": "Silly originally meant something close to 'happy'. Over time its meaning worsened to 'foolish'. In this way, the meanings of words change with the times."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "يرجح",
+       "رجح",
+       "راجح"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "يقول",
+       "قال",
+       "قائل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "دور",
+       "أدوار",
+       "دائر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nلا تثبت الكلمات على معنى واحد. فالقطار كان صفًا من الإبل ثم صار مركبة حديدية، والسيارة كانت قافلة ثم صارت آلة بمحرك. وتسمى هذه الظاهرة اتساع المعنى أو انتقاله. وتعين دراسة الأصول على فهم تاريخ المجتمع الذي استعمل الكلمة.",
+    "trans": {
+     "ko": "언어 칼럼\n단어의 일생\n단어는 태어나고 변하고 때로는 죽는다. 영어는 프랑스어와 라틴어에서 많은 단어를 빌려 왔고, 일부는 의미가 크게 바뀌었다. 어원을 알면 오늘의 뉘앙스가 한결 선명해진다.",
+     "en": "LANGUAGE COLUMN\nThe life of a word\nWords are born, change and sometimes die. English has borrowed many words from French and Latin, and some have changed greatly in meaning. Knowing etymology makes today's nuance much clearer."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا كان القطار قبل؟",
+      "options": [
+       "صفًا من الإبل",
+       "طائرة",
+       "سفينة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما فائدة دراسة الأصول؟",
+      "options": [
+       "فهم تاريخ المجتمع",
+       "تقصير الكلمات",
+       "تغيير النحو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "سأل الطفل جده عن كلمة هاتف. فقال الجد إنها كانت صوتًا خفيًا. ثم أراه هاتفه.",
+    "trans": {
+     "ko": "칼럼은 단어가 태어나고 변하고 때로는 죽는다고 본다. 칼럼은 영어가 외래어를 전혀 차용하지 않았다고 한다. 칼럼은 어원을 알면 뉘앙스가 선명해진다고 본다.",
+     "en": "The column says words are born, change and sometimes die. The column says English has borrowed no foreign words. The column says knowing etymology makes nuance clearer."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سأل الطفل جده.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "لم يجبه الجد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الجد يسكن في الريف.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كانت السيارة قافلة.",
+    "read": "kānati as-sayyāra qāfila.",
+    "ko": "nice는 원래 '어리석은'이라는 뜻이었습니다.",
+    "en": "Nice originally meant 'foolish'.",
+    "situation": {
+     "ko": "의미 변화의 예",
+     "en": "An example of semantic change"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "انتقل معناها إلى ~.",
+    "read": "intaqala maʿnāhā ilā ~.",
+    "ko": "silly는 원래 '행복한'에 가까운 뜻이었습니다.",
+    "en": "Silly originally meant something close to 'happy'.",
+    "situation": {
+     "ko": "의미 하락의 예",
+     "en": "An example of pejoration"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "اتسع المعنى.",
+    "read": "ittasaʿa al-maʿnā.",
+    "ko": "awful은 원래 '경외심을 일으키는'이라는 뜻이었습니다.",
+    "en": "Awful originally meant 'inspiring awe'.",
+    "situation": {
+     "ko": "의미 변화의 예",
+     "en": "An example of change"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "يرجح أن أصلها ~.",
+    "read": "yurajjahu anna aslahā ~.",
+    "ko": "meat는 원래 모든 음식을 뜻했지만 지금은 고기만 가리킵니다.",
+    "en": "Meat once meant all food, but now it refers to flesh only.",
+    "situation": {
+     "ko": "의미 축소의 예",
+     "en": "An example of narrowing"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "يقال إن ~.",
+    "read": "yuqālu inna ~.",
+    "ko": "영어는 프랑스어와 라틴어에서 많은 단어를 차용했습니다.",
+    "en": "English has borrowed many words from French and Latin.",
+    "situation": {
+     "ko": "차용을 말할 때",
+     "en": "Speaking of borrowing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "اقتراض لغوي.",
+    "read": "iqtirādun lughawiyy.",
+    "ko": "어원은 단어의 역사를 보여 줍니다.",
+    "en": "Etymology shows the history of a word.",
+    "situation": {
+     "ko": "어원을 설명할 때",
+     "en": "Explaining etymology"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "تعريب الكلمات.",
+    "read": "taʿrību al-kalimāt.",
+    "ko": "언어는 끊임없이 진화합니다.",
+    "en": "Language evolves constantly.",
+    "situation": {
+     "ko": "언어의 본질을 말할 때",
+     "en": "Stating the nature of language"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "استعمال مجازي.",
+    "read": "istiʿmālun majāziyy.",
+    "ko": "고어는 현대 영어에서는 거의 쓰이지 않습니다.",
+    "en": "Archaic words are rarely used in modern English.",
+    "situation": {
+     "ko": "고어를 설명할 때",
+     "en": "Describing archaic words"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "كانت ~ في الأصل ~.",
+    "read": "kānat ~ fī al-asli ~.",
+    "ko": "원래 ~라는 뜻이었다.",
+    "en": "originally meant ..."
+   },
+   {
+    "id": "w2",
+    "t": "انتقل معنى ~ من ~ إلى ~.",
+    "read": "intaqala maʿnā ~ min ~ ilā ~.",
+    "ko": "~에서 차용하다.",
+    "en": "borrow ... from ..."
+   },
+   {
+    "id": "w3",
+    "t": "يرجح أن ~.",
+    "read": "yurajjahu anna ~.",
+    "ko": "~의 어원은 ~이다.",
+    "en": "The etymology of ... is ..."
+   },
+   {
+    "id": "w4",
+    "t": "يقال إن ~.",
+    "read": "yuqālu inna ~.",
+    "ko": "의미가 확대/축소되다.",
+    "en": "broaden / narrow in meaning"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "어원이나 의미 변화를 보여 주는 단어 두 개를 골라 4문장으로 설명해 보세요.",
+    "en": "Choose two words that show etymology or semantic change and explain them in four sentences."
+   },
+   "must_include": [
+    {
+     "label": "في الأصل",
+     "match": [
+      "في الأصل"
+     ]
+    },
+    {
+     "label": "انتقل معنى",
+     "match": [
+      "انتقل معنى"
+     ]
+    },
+    {
+     "label": "يرجح أن",
+     "match": [
+      "يرجح أن"
+     ]
+    },
+    {
+     "label": "يقال إن",
+     "match": [
+      "يقال إن"
+     ]
+    }
+   ],
+   "model": "كانت السيارة في الأصل قافلة، وانتقل معنى القطار من قطار الإبل إلى السكة. يرجح أن أصل كلمة آرامي، ويقال إن الهاتف كان صوتا خفيا.",
+   "model_trans": {
+    "ko": "nice는 원래 '어리석은'이라는 뜻이었어요. 시간이 지나면서 '친절한'이라는 뜻으로 바뀌었어요. meat는 원래 모든 음식을 뜻했지만 지금은 고기만 가리켜요. 언어는 끊임없이 진화해요.",
+    "en": "Nice originally meant 'foolish'. Over time it changed to mean 'kind'. Meat once meant all food, but now it refers to flesh only. Language evolves constantly."
+   }
+  }
+ }
+}

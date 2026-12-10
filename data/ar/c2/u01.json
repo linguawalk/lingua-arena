@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c2_u01",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 1,
+  "concept": "C2.U01",
+  "status": "live",
+  "title": {
+   "target": "الاحتمال واليقين: موقف المتكلم",
+   "ko": "미묘한 양태와 인식적 태도",
+   "en": "Subtle modality and epistemic stance"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لَعَلَّ",
+   "pos": "adj",
+   "read": "laʿalla",
+   "ko": "그럴 법한",
+   "en": "plausible",
+   "ex": {
+    "t": "لعله وصل.",
+    "read": "laʿallahu wasala.",
+    "ko": "그의 설명은 그럴 법하게 들려요.",
+    "en": "His explanation sounds plausible."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "رُبَّمَا",
+   "pos": "adv",
+   "read": "rubbamā",
+   "ko": "의심할 여지 없이",
+   "en": "undoubtedly",
+   "ex": {
+    "t": "ربما تأخر.",
+    "read": "rubbamā ta'akkhara.",
+    "ko": "그녀는 의심할 여지 없이 가장 유능한 후보예요.",
+    "en": "She is undoubtedly the most capable candidate."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "لَا بُدَّ",
+   "pos": "adj",
+   "read": "lā budda",
+   "ko": "개연성이 높은",
+   "en": "probable",
+   "ex": {
+    "t": "لا بد من التحقق.",
+    "read": "lā budda mina at-tahaqquq.",
+    "ko": "합의에 이를 가능성이 높아요.",
+    "en": "An agreement is highly probable."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مُحْتَمَل",
+   "pos": "verb",
+   "read": "muhtamal",
+   "ko": "추측하다",
+   "en": "surmise",
+   "ex": {
+    "t": "أمر محتمل.",
+    "read": "amrun muhtamal.",
+    "ko": "나는 그가 이미 떠났다고 추측했어요.",
+    "en": "I surmised that he had already left."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "يُرَجَّح",
+   "pos": "phrase",
+   "read": "yurajjah",
+   "ko": "~일 수밖에 없다",
+   "en": "be bound to",
+   "ex": {
+    "t": "يرجح ذلك.",
+    "read": "yurajjahu dhalik.",
+    "ko": "이렇게 노력했으니 성공할 수밖에 없어요.",
+    "en": "With this much effort, she is bound to succeed."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "لَا يُعْقَل",
+   "pos": "phrase",
+   "read": "lā yuʿqal",
+   "ko": "~일 리가 없다",
+   "en": "can't possibly",
+   "ex": {
+    "t": "لا يعقل هذا.",
+    "read": "lā yuʿqalu hadhā.",
+    "ko": "그가 그 사실을 알았을 리가 없어요.",
+    "en": "He can't possibly have known."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "يَقِين",
+   "pos": "phrase",
+   "read": "yaqīn",
+   "ko": "단정하다",
+   "en": "conclude with certainty",
+   "ex": {
+    "t": "على يقين تام.",
+    "read": "ʿalā yaqīnin tāmm.",
+    "ko": "증거만으로 단정할 수는 없어요.",
+    "en": "One cannot conclude with certainty from the evidence alone."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "شَكّ",
+   "pos": "phrase",
+   "read": "shakk",
+   "ko": "충분히 ~할 만하다",
+   "en": "might well",
+   "ex": {
+    "t": "لا شك في ذلك.",
+    "read": "lā shakka fī dhalik.",
+    "ko": "그 제안은 거절당할 만도 해요.",
+    "en": "The proposal might well be rejected."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِسْتِنْتَاج",
+   "pos": "adj",
+   "read": "istintāj",
+   "ko": "미심쩍은",
+   "en": "dubious",
+   "ex": {
+    "t": "استنتاج منطقي.",
+    "read": "istintājun mantiqiyy.",
+    "ko": "그 통계는 출처가 미심쩍어요.",
+    "en": "The statistics come from a dubious source."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَحَفُّظ",
+   "pos": "noun",
+   "read": "tahaffuz",
+   "ko": "단호한 확신",
+   "en": "conviction",
+   "ex": {
+    "t": "قاله بتحفظ.",
+    "read": "qālahu bitahaffuz.",
+    "ko": "그녀는 확신을 갖고 말했어요.",
+    "en": "She spoke with conviction."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "미묘한 양태와 인식적 태도: لَعَلَّ ~ · رُبَّمَا ~ · لَا بُدَّ أَنَّ ~ · مِنَ اَلْمُحْتَمَلِ أَنْ ~ · لَا يُعْقَلُ أَنْ ~ · يُرَجَّحُ أَنَّ ~",
+   "en": "Subtle modality and epistemic stance: لعل ~ · ربما ~ · لا بد أن ~ · من المحتمل أن ~ · لا يعقل أن ~ · يرجح أن ~"
+  },
+  "explain": {
+   "ko": "C2에서는 확신의 정도를 미세하게 조절합니다. 약한 추측: 'ربما / لعل + 문장'. 강한 추론: 'لا بد أن ~ / لا ريب أن ~'(~임이 틀림없다). 가능성: 'من المحتمل أن + 접속법 / يحتمل أن ~'. 개연성 우세: 'يرجح أن ~'. 불가능에 가까움: 'لا يعقل أن + 접속법 / يستبعد أن ~'. 'لعل'은 '인나 자매'로 뒤 명사가 대격(لعله)이고, 'من المحتمل أن' 뒤는 접속법 동사, 'يرجح أن'은 'أنّ'(대격)을 취해 문장을 이끕니다. 화자의 근거(소문·증거·직관)를 함께 쓰면 태도가 분명해집니다.",
+   "en": "At C2 you tune certainty finely. Weak guess: ربما / لعل + clause. Strong inference: لا بد أن ~ / لا ريب أن ~. Possibility: من المحتمل أن + subjunctive / يحتمل أن ~. Likelihood: يرجح أن ~. Near impossibility: لا يعقل أن + subjunctive / يستبعد أن ~. لعل is an inna-sister so a noun after it is accusative (لعله); من المحتمل أن takes a subjunctive verb; يرجح أن uses أنّ with an accusative subject. State your evidence (rumour, proof, intuition) to make stance clear."
+  },
+  "table": {
+   "head": [
+    "확신도 / درجة",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "약한 추측",
+     "ربما / لعل",
+     "لعله وصل."
+    ],
+    [
+     "강한 추론",
+     "لا بد أن ~",
+     "لا بد أنه نسي."
+    ],
+    [
+     "가능성",
+     "من المحتمل أن ~",
+     "من المحتمل أن تتأخر."
+    ],
+    [
+     "거의 불가능",
+     "لا يعقل أن ~",
+     "لا يعقل أن يفعلها."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'لعل' 뒤 명사는 대격입니다.",
+    "en": "A noun after لعل is accusative."
+   },
+   {
+    "ko": "'من المحتمل أن' 뒤는 접속법입니다.",
+    "en": "من المحتمل أن takes the subjunctive."
+   },
+   {
+    "ko": "근거를 함께 밝힙니다.",
+    "en": "State the evidence."
+   }
+  ],
+  "examples": [
+   {
+    "t": "لعله وصل بالفعل.",
+    "read": "laʿallahu wasala biālfiʿl.",
+    "ko": "그녀는 지금쯤 도착했을 법해요.",
+    "en": "She ought to have arrived by now."
+   },
+   {
+    "t": "لا بد أنه نسي الموعد.",
+    "read": "lā budda annahu nasiya al-mawʿid.",
+    "ko": "그가 그 일을 혼자 했을 리가 없어요.",
+    "en": "He can't possibly have done it alone."
+   },
+   {
+    "t": "من المحتمل أن تتأخر النتيجة.",
+    "read": "mina al-muhtamali an tata'akkhara an-natīja.",
+    "ko": "그 계획은 실패할 수밖에 없어요.",
+    "en": "The plan is bound to fail."
+   },
+   {
+    "t": "لا يعقل أن يفعلها وحده.",
+    "read": "lā yuʿqalu an yafʿalahā wahdah.",
+    "ko": "그 소문은 사실일 수도 있어요.",
+    "en": "The rumour might well be true."
+   },
+   {
+    "t": "يرجح أن السبب تقني.",
+    "read": "yurajjahu anna as-sababa tiqniyy.",
+    "ko": "그들은 이미 결정을 내렸을 거예요.",
+    "en": "They will have made their decision by now."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ وصل بالفعل.",
+    "options": [
+     "لعله",
+     "لعل",
+     "لعلي"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "لا ___ أنه نسي الموعد.",
+    "options": [
+     "بد",
+     "بدا",
+     "يبد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "من المحتمل ___ تتأخر النتيجة.",
+    "options": [
+     "أن",
+     "إن",
+     "لأن"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لا ___ أن يفعلها وحده.",
+    "options": [
+     "يعقل",
+     "عقل",
+     "معقول"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا لم يصل أحمد بعد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 왜 아직 도착하지 않았을까요?",
+     "en": "(Question) Why hasn't he arrived yet?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لعله علق في الزحام.",
+       "وصل أمس غدًا.",
+       "هذا أحمد."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما سبب هذا الخطأ في رأيك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 소문이 사실일까요?",
+     "en": "(Question) Could the rumour be true?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "يرجح أنه خطأ في الإدخال.",
+       "الخطأ ثلاثة.",
+       "لا خطأ يأكل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا غاب خالد اليوم؟"
+      },
+      {
+       "s": "B",
+       "t": "لا بد أنه مريض."
+      },
+      {
+       "s": "A",
+       "t": "لا يعقل أن يغيب دون إخبار."
+      },
+      {
+       "s": "B",
+       "t": "لعله نسي هاتفه."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 보고서가 아직 안 왔어.\nB: 지금쯤이면 도착했어야 하는데.\nA: 메일이 스팸함에 들어갔을 수도 있어.\nB: 그럴 만도 해. 확인해 볼게.",
+     "en": "A: The report hasn't come yet.\nB: It ought to have arrived by now.\nA: It might well have gone into the spam folder.\nB: That's quite possible. I'll check."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما تخمين B الأول؟",
+      "options": [
+       "أنه مريض",
+       "أنه سافر",
+       "أنه استقال"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يرجح الخبراء أن السبب تقني. ومن المحتمل أن يستغرق الإصلاح أسبوعًا. ولا يعقل أن يحدث ذلك دون تحذير، لكن لا شيء مؤكد حتى الآن."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "확신의 정도를 구별하는 것은 정확한 영어의 핵심입니다. 확실할 때는 must나 be bound to를, 가능성을 열어 둘 때는 might well을, 불가능하다고 볼 때는 can't possibly를 씁니다. 근거가 약하다면 단정하지 말고 신중하게 표현하세요.",
+     "en": "Distinguishing degrees of certainty is central to precise English. Use must or be bound to when you are sure, might well when you leave a possibility open, and can't possibly when you rule something out. If the evidence is weak, avoid asserting and express yourself cautiously."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم قد يستغرق الإصلاح؟",
+      "options": [
+       "أسبوعًا",
+       "يومًا",
+       "شهرًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل سينجح المشروع؟"
+      },
+      {
+       "s": "B",
+       "t": "من المحتمل ذلك."
+      },
+      {
+       "s": "A",
+       "t": "وما الشرط؟"
+      },
+      {
+       "s": "B",
+       "t": "لا بد من دعم كاف."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 이번 합의가 실현될까요?\n전문가: 협상 분위기를 보면 곧 발표될 가능성이 높습니다.\n기자: 반대 의견은 없나요?\n전문가: 일부 반발은 있을 수 있지만 막을 수는 없을 겁니다.",
+     "en": "Reporter: Will this agreement actually happen?\nExpert: Judging by the mood of the talks, an announcement is highly probable.\nReporter: Is there no opposition?\nExpert: Some resistance is possible, but it cannot stop it."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "من المحتمل ______",
+      "answers": [
+       "ذلك"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لا بد من دعم ______",
+      "answers": [
+       "كاف"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ وصل بالفعل.\n2) لا ___ أنه نسي الموعد.\n3) لا ___ أن يفعلها وحده.",
+    "trans": {
+     "ko": "1) 그녀는 지금쯤 도착했을 법해요. 2) 그가 혼자 했을 리가 없어요. 3) 그 계획은 실패할 수밖에 없어요.",
+     "en": "1) She ought to have arrived by now. 2) He can't possibly have done it alone. 3) The plan is bound to fail."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ وصل بالفعل.",
+      "options": [
+       "لعله",
+       "لعل",
+       "لعلي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لا ___ أنه نسي الموعد.",
+      "options": [
+       "بد",
+       "بدا",
+       "يبد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لا ___ أن يفعلها وحده.",
+      "options": [
+       "يعقل",
+       "عقل",
+       "معقول"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) أن تتأخر النتيجة بسبب الضغط. و(2) أن السبب تقني. ولا (3) أن يكون الخطأ متعمدًا.",
+    "trans": {
+     "ko": "그 연구자는 새 이론이 의심할 여지 없이 기존 가설보다 설득력 있다고 주장했다. 그러나 동료들은 자료의 출처가 미심쩍다고 반박했다. 어느 쪽이 옳든 논쟁은 한동안 계속될 수밖에 없을 것이다.",
+     "en": "The researcher claimed that the new theory was undoubtedly more persuasive than the old hypothesis. Colleagues, however, retorted that the source of the data was dubious. Whichever side is right, the debate is bound to continue for some time."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "من المحتمل",
+       "من المحتمل أن",
+       "محتمل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "يرجح",
+       "رجح",
+       "راجح"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "يعقل",
+       "عقل",
+       "معقول"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "تقرير\nتأخر الشحنة ثلاثة أيام. يرجح المسؤولون أن السبب عاصفة أغلقت الميناء، ومن المحتمل أن تصل الأسبوع القادم. أما الشائعة التي تقول إن الشركة أفلست فلا يعقل أن تكون صحيحة، فالحسابات سليمة.",
+    "trans": {
+     "ko": "분석 기사\n합의의 가능성\n협상이 막바지에 접어들면서 최종 합의의 가능성이 높아지고 있다. 일부 의원들이 반대할 수는 있으나 과반을 막기는 어려울 것이다. 다만 세부 조항이 바뀔 수도 있어 단정은 이르다.",
+     "en": "ANALYSIS\nThe prospects for agreement\nAs the talks enter their final stage, the likelihood of a final agreement is rising. Some legislators may object, but blocking a majority will be difficult. Even so, details may still change, so it is too early to be certain."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما سبب التأخر المرجح؟",
+      "options": [
+       "عاصفة أغلقت الميناء",
+       "إفلاس الشركة",
+       "إضراب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما رأي التقرير في الشائعة؟",
+      "options": [
+       "لا يعقل أن تكون صحيحة",
+       "مؤكدة",
+       "لا علاقة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "غاب زميلي عن العمل أسبوعًا دون إنذار. لا بد أن أمرًا طارئًا شغله. وعاد اليوم ولم يشرح شيئًا.",
+    "trans": {
+     "ko": "기사는 최종 합의 가능성이 높아지고 있다고 본다. 기사는 합의가 이미 서명되었다고 말한다. 기사는 세부 조항이 바뀔 수 있다고 본다.",
+     "en": "The article thinks a final agreement is becoming more likely. The article says the agreement has already been signed. The article thinks details may still change."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "غاب الزميل أسبوعًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "شرح الزميل السبب كاملًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "يعمل الزميل في الميناء.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "لعله وصل بالفعل.",
+    "read": "laʿallahu wasala biālfiʿl.",
+    "ko": "그 합의는 곧 발표될 것으로 보입니다.",
+    "en": "The agreement is likely to be announced shortly.",
+    "situation": {
+     "ko": "가능성이 높다고 말할 때",
+     "en": "Saying something is likely"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لا بد أنه نسي.",
+    "read": "lā budda annahu nasiya.",
+    "ko": "그가 그런 실수를 했을 리가 없어요.",
+    "en": "He can't possibly have made such a mistake.",
+    "situation": {
+     "ko": "강한 부정 추론을 할 때",
+     "en": "Strong negative deduction"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "من المحتمل أن يتأخر.",
+    "read": "mina al-muhtamali an yata'akkhara.",
+    "ko": "이 정도 준비라면 그들은 성공할 수밖에 없어요.",
+    "en": "With this much preparation, they are bound to succeed.",
+    "situation": {
+     "ko": "필연적 결과를 말할 때",
+     "en": "Stating an inevitable result"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لا يعقل أن يحدث ذلك.",
+    "read": "lā yuʿqalu an yahdutha dhalik.",
+    "ko": "그 제안은 충분히 거절당할 만합니다.",
+    "en": "The proposal might well be rejected.",
+    "situation": {
+     "ko": "가능성을 인정하되 단정하지 않을 때",
+     "en": "Allowing a possibility without asserting"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "يرجح أن السبب تقني.",
+    "read": "yurajjahu anna as-sababa tiqniyy.",
+    "ko": "지금쯤이면 소식이 왔어야 하는데요.",
+    "en": "We ought to have heard something by now.",
+    "situation": {
+     "ko": "기대에 비추어 추론할 때",
+     "en": "Reasoning from expectation"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ربما كان الأمر كذلك.",
+    "read": "rubbamā kāna al-amru kadhalik.",
+    "ko": "증거만으로 단정하기는 어렵습니다.",
+    "en": "It is difficult to be certain on the evidence alone.",
+    "situation": {
+     "ko": "신중하게 판단을 유보할 때",
+     "en": "Withholding judgement"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا شك في ذلك.",
+    "read": "lā shakka fī dhalik.",
+    "ko": "그것은 단순한 우연이 아니었을지도 모릅니다.",
+    "en": "It may not have been mere coincidence.",
+    "situation": {
+     "ko": "과거에 대한 가능성을 제시할 때",
+     "en": "Suggesting a past possibility"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "أستبعد ذلك تماما.",
+    "read": "astabʿidu dhalika tamāman.",
+    "ko": "그의 말이 사실이라면 상황은 훨씬 심각합니다.",
+    "en": "If what he says is true, the situation is far graver.",
+    "situation": {
+     "ko": "조건으로 확신을 조정할 때",
+     "en": "Adjusting certainty with a condition"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "لعله ~.",
+    "read": "laʿallahu ~.",
+    "ko": "~일 수밖에 없다.",
+    "en": "... is bound to ..."
+   },
+   {
+    "id": "w2",
+    "t": "لا بد أنه ~.",
+    "read": "lā budda annahu ~.",
+    "ko": "~했을 리가 없다.",
+    "en": "... can't possibly have ..."
+   },
+   {
+    "id": "w3",
+    "t": "من المحتمل أن ~.",
+    "read": "mina al-muhtamali an ~.",
+    "ko": "~일 만도 하다.",
+    "en": "... might well ..."
+   },
+   {
+    "id": "w4",
+    "t": "يرجح أن ~.",
+    "read": "yurajjahu anna ~.",
+    "ko": "지금쯤 ~했어야 한다.",
+    "en": "... ought to have ... by now."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "확신의 정도를 달리하는 조동사를 사용해 어떤 사건의 원인에 대한 추론을 4문장으로 써 보세요.",
+    "en": "Write four sentences reasoning about the cause of an event, using modals of different degrees of certainty."
+   },
+   "must_include": [
+    {
+     "label": "لعله",
+     "match": [
+      "لعله",
+      "لعلها"
+     ]
+    },
+    {
+     "label": "لا بد أنه",
+     "match": [
+      "لا بد أن"
+     ]
+    },
+    {
+     "label": "من المحتمل أن",
+     "match": [
+      "من المحتمل أن"
+     ]
+    },
+    {
+     "label": "يرجح أن",
+     "match": [
+      "يرجح أن"
+     ]
+    }
+   ],
+   "model": "لعله تأخر بسبب الزحام، ولا بد أنه سيصل قريبا. من المحتمل أن يبدأ الاجتماع متأخرا، ويرجح أن السبب تقني.",
+   "model_trans": {
+    "ko": "서버가 갑자기 멈췄어요. 업데이트가 원인일 수도 있어요. 하지만 개발팀이 테스트를 건너뛰었을 리는 없어요. 로그를 확인하면 곧 원인이 드러날 수밖에 없어요. 지금쯤 담당자가 알고 있어야 하는데요.",
+    "en": "The server stopped suddenly. The update might well be the cause. But the developers can't possibly have skipped the tests. Once we check the logs, the cause is bound to emerge. Whoever is in charge ought to know by now."
+   }
+  }
+ }
+}

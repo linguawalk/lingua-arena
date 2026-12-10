@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c2_u02",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 2,
+  "concept": "C2.U02",
+  "status": "live",
+  "title": {
+   "target": "الشرط المختلط والشرط الضمني",
+   "ko": "혼합 조건문과 암시된 조건",
+   "en": "Mixed conditionals and implied conditions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لَوْ",
+   "pos": "phrase",
+   "read": "law",
+   "ko": "~이 아니었다면",
+   "en": "but for",
+   "ex": {
+    "t": "لو درست لنجحت.",
+    "read": "law darastu lanajaht.",
+    "ko": "당신의 도움이 아니었다면 실패했을 거예요.",
+    "en": "But for your help, we would have failed."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لَوْلَا",
+   "pos": "adv",
+   "read": "lawlā",
+   "ko": "그렇지 않았다면",
+   "en": "otherwise",
+   "ex": {
+    "t": "لولا المطر لخرجنا.",
+    "read": "lawlā al-mataru lakharajnā.",
+    "ko": "서둘러야 해요. 그렇지 않으면 놓칠 거예요.",
+    "en": "We must hurry; otherwise we'll miss it."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "وَإِلَّا",
+   "pos": "conj",
+   "read": "wa'illā",
+   "ko": "~라고 가정하면",
+   "en": "supposing",
+   "ex": {
+    "t": "اسرع وإلا فاتك القطار.",
+    "read": "isriʿ wa'illā fātaka al-qitār.",
+    "ko": "비가 온다고 가정하면 어떻게 하죠?",
+    "en": "Supposing it rains, what shall we do?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِدَّخَر",
+   "pos": "conj",
+   "read": "iddakhar",
+   "ko": "~하는 한",
+   "en": "provided that",
+   "ex": {
+    "t": "ادخر مالا.",
+    "read": "iddakhara mālan.",
+    "ko": "비용을 낸다면 사용해도 좋아요.",
+    "en": "You may use it provided that you pay the costs."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مُرْتَاح",
+   "pos": "phrase",
+   "read": "murtāh",
+   "ko": "만약 ~이 없었다면",
+   "en": "were it not for",
+   "ex": {
+    "t": "أنا مرتاح.",
+    "read": "anā murtāh.",
+    "ko": "그의 지원이 없다면 우리는 문을 닫았을 거예요.",
+    "en": "Were it not for his support, we would have closed."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَصْغَى",
+   "pos": "noun",
+   "read": "asghā",
+   "ko": "결과",
+   "en": "consequence",
+   "ex": {
+    "t": "أصغى للنصيحة.",
+    "read": "asghā lilnnasīha.",
+    "ko": "그 결정은 심각한 결과를 낳았어요.",
+    "en": "The decision had serious consequences."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "وَقَعَ فِي اَلْخَطَإ",
+   "pos": "adj",
+   "read": "waqaʿa fī al-khata'",
+   "ko": "가정적인",
+   "en": "hypothetical",
+   "ex": {
+    "t": "وقع في الخطإ.",
+    "read": "waqaʿa fī al-khata'.",
+    "ko": "그건 순전히 가정적인 질문이에요.",
+    "en": "That is a purely hypothetical question."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "فَشِلَ",
+   "pos": "phrase",
+   "read": "fashila",
+   "ko": "돌이켜 보면",
+   "en": "in hindsight",
+   "ex": {
+    "t": "فشل المشروع.",
+    "read": "fashila al-mashrūʿ.",
+    "ko": "돌이켜 보면 그 계약은 실수였어요.",
+    "en": "In hindsight, the contract was a mistake."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "لَوْ كَانَ",
+   "pos": "adj",
+   "read": "law kāna",
+   "ko": "오늘날까지 이어지는",
+   "en": "lingering",
+   "ex": {
+    "t": "لو كان هنا.",
+    "read": "law kāna hunā.",
+    "ko": "그 사건의 영향은 지금도 남아 있어요.",
+    "en": "The effects of that event are still lingering."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "نَدِمَ",
+   "pos": "phrase",
+   "read": "nadima",
+   "ko": "기회를 놓치다",
+   "en": "miss the boat",
+   "ex": {
+    "t": "ندم كثيرا.",
+    "read": "nadima kathīran.",
+    "ko": "그때 투자하지 않아서 기회를 놓쳤어요.",
+    "en": "I missed the boat by not investing then."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "혼합 조건문과 암시된 조건: لَوْ كُنْتُ ~ لَكُنْتُ ~ · لَوْ لَمْ ~ لَمَا ~ · لَوْلَا ~ · وَإِلَّا ~ · لَوْ أَنَّ ~",
+   "en": "Mixed and implied conditionals: لو كنت ~ لكنت ~ · لو لم ~ لما ~ · لولا ~ · وإلا ~ · لو أن ~"
+  },
+  "explain": {
+   "ko": "혼합 조건문은 과거의 가정이 현재에 미치는 결과를 말합니다. 'لو كنتُ قد ادخرتُ لكنتُ الآن مرتاحًا'(그때 저축했더라면 지금 편할 텐데). 구조: 조건절 'لو + 완료'와 귀결절 'ل + كان + 시간 표지'. 부정 귀결은 'لما + 완료'입니다: 'لو لم يكن مريضًا لحضر اليوم'. 암시된 조건: 'لولا + 명사 + ل~'(~이 없었다면), 'وإلا + 완료'(그러지 않으면). 'لو أنّ + 명사 대격'은 격식체입니다. 가정의 시제를 구분하는 부사('الآن / آنذاك')를 쓰면 혼합 시제가 분명해집니다.",
+   "en": "Mixed conditionals link a past hypothetical to a present result. لو كنتُ قد ادخرتُ لكنتُ الآن مرتاحًا (had I saved, I'd be comfortable now). Structure: condition لو + perfect, result ل + كان + a time marker. Negative result uses لما + perfect: لو لم يكن مريضًا لحضر اليوم. Implied conditions: لولا + noun + ل~ (were it not for), وإلا + perfect (otherwise). لو أنّ + accusative noun is formal. Time adverbs (الآن / آنذاك) make the mixed tenses clear."
+  },
+  "table": {
+   "head": [
+    "유형 / نوع",
+    "구조 / بنية",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "혼합",
+     "لو + 완료 ... لكنت الآن",
+     "لو ادخرت لكنت الآن مرتاحًا."
+    ],
+    [
+     "부정 귀결",
+     "لو لم ... لما",
+     "لو لم يمرض لما غاب."
+    ],
+    [
+     "암시",
+     "لولا + 명사",
+     "لولا مساعدتك لفشلت."
+    ],
+    [
+     "그렇지 않으면",
+     "وإلا + 완료",
+     "أسرع وإلا فاتك القطار."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "귀결절은 'ل'로 시작합니다.",
+    "en": "The result clause starts with ل."
+   },
+   {
+    "ko": "'لولا' 뒤 명사는 주격입니다.",
+    "en": "A noun after لولا is nominative."
+   },
+   {
+    "ko": "시간 표지로 혼합 시제를 보입니다.",
+    "en": "Time markers show mixed tenses."
+   }
+  ],
+  "examples": [
+   {
+    "t": "لو كنت قد ادخرت لكنت الآن مرتاحا.",
+    "read": "law kuntu qadi iddakhartu lakuntu al-āna murtāhan.",
+    "ko": "그때 그 직장을 받아들였다면 지금 런던에 살고 있을 거예요.",
+    "en": "If I had taken that job, I would be living in London now."
+   },
+   {
+    "t": "لو لم يكن مريضا لحضر اليوم.",
+    "read": "law lam yakun marīdan lahadara al-yawm.",
+    "ko": "당신의 도움이 아니었다면 우리는 실패했을 거예요.",
+    "en": "But for your help, we would have failed."
+   },
+   {
+    "t": "لولا مساعدتك لفشلت.",
+    "read": "lawlā musāʿadatuka lafashiltu.",
+    "ko": "그의 지원이 없다면 우리는 지금 문을 닫았을 거예요.",
+    "en": "Were it not for his support, we would have closed by now."
+   },
+   {
+    "t": "التزم بالموعد وإلا خسرت الفرصة.",
+    "read": "al-tazim biālmawʿidi wa'illā khasirta al-fursa.",
+    "ko": "서둘러요. 그렇지 않으면 기차를 놓칠 거예요.",
+    "en": "Hurry up; otherwise we'll miss the train."
+   },
+   {
+    "t": "لو أنك أصغيت لما وقعت في الخطإ.",
+    "read": "law annaka asghayta lamā waqaʿta fī al-khata'.",
+    "ko": "비가 온다고 가정하면, 행사를 안으로 옮겨야 할까요?",
+    "en": "Supposing it rains, should we move the event indoors?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "لو كنت ادخرت ___ الآن مرتاحًا.",
+    "options": [
+     "لكنت",
+     "كنت",
+     "لكان"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ مساعدتك لفشلت.",
+    "options": [
+     "لولا",
+     "لو",
+     "لن"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "التزم بالموعد ___ خسرت الفرصة.",
+    "options": [
+     "وإلا",
+     "ولكن",
+     "وكأن"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لو أنك أصغيت ___ وقعت في الخطأ.",
+    "options": [
+     "لما",
+     "لن",
+     "لا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا كنت ستفعل لو لم تمرض؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 결정을 돌이켜 보면 어떻게 생각하세요?",
+     "en": "(Question) How do you see that decision in hindsight?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لو لم أمرض لسافرت.",
+       "سافرت غدًا أمس.",
+       "لا مرض يسافر."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تقول لصديقك الذي تأخر؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그때 투자했다면 어떻게 됐을까요?",
+     "en": "(Question) What would have happened if you had invested then?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لو خرجت أبكر لوصلت في الموعد.",
+       "خرجت أمس غدًا.",
+       "لا خروج."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف نجحت في المشروع؟"
+      },
+      {
+       "s": "B",
+       "t": "لولا مساعدة زميلي لفشلت."
+      },
+      {
+       "s": "A",
+       "t": "ولو لم يساعدك؟"
+      },
+      {
+       "s": "B",
+       "t": "لكنت الآن أبحث عن عمل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그때 그 회사에 들어갔다면 지금 어땠을까?\nB: 아마 해외에서 일하고 있겠지.\nA: 하지만 네 친구가 말려 주지 않았다면?\nB: 그랬다면 큰 실수를 했을 거야.",
+     "en": "A: What if you had joined that company back then?\nB: I'd probably be working abroad now.\nA: But if your friend hadn't talked you out of it?\nB: Then I would have made a big mistake."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا كان سيحدث لـ B بدون مساعدة؟",
+      "options": [
+       "كان يبحث عن عمل",
+       "كان يسافر",
+       "كان ينجح أكثر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو درست بجد في الجامعة لكنت اليوم مهندسًا. لكني أحببت اللعب. ولولا نصيحة والدي لتركت الدراسة نهائيًا. والآن أقول لطلابي: ادرسوا وإلا ندمتم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "혼합 조건문은 과거의 조건이 현재에 영향을 줄 때 씁니다. 형식은 if + 과거완료, would + 동사원형입니다. 또한 but for나 were it not for, otherwise처럼 if 없이 조건을 암시하는 표현도 자주 쓰입니다.",
+     "en": "Mixed conditionals are used when a past condition affects the present. The form is if + past perfect, would + base verb. Expressions that imply a condition without if, such as but for, were it not for and otherwise, are also common."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من نصح المتكلم بعدم ترك الدراسة؟",
+      "options": [
+       "والده",
+       "صديقه",
+       "معلمه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تندم على قرارك؟"
+      },
+      {
+       "s": "B",
+       "t": "لو بقيت في المدينة لما عرفت زوجتي."
+      },
+      {
+       "s": "A",
+       "t": "إذن لا ندم؟"
+      },
+      {
+       "s": "B",
+       "t": "لولا ذلك القرار لضاعت فرصتي."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "상담사: 그때 이직을 거절했던 걸 후회하세요?\n의뢰인: 돌이켜 보면 그랬던 것 같아요.\n상담사: 그 결정이 지금에 영향을 주었나요?\n의뢰인: 그렇죠. 받아들였다면 지금 승진했을 거예요.",
+     "en": "Counsellor: Do you regret refusing that job change?\nClient: In hindsight, I think I do.\nCounsellor: Has that decision affected you today?\nClient: Yes. Had I accepted, I would have been promoted by now."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "لو بقيت في المدينة لما عرفت ______",
+      "answers": [
+       "زوجتي"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لولا ذلك القرار لضاعت ______",
+      "answers": [
+       "فرصتي"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) لو كنت ادخرت ___ الآن مرتاحًا.\n2) ___ مساعدتك لفشلت.\n3) التزم بالموعد ___ خسرت الفرصة.",
+    "trans": {
+     "ko": "1) 그때 그 직장을 받아들였다면 지금 런던에 살 거예요. 2) 당신의 도움이 아니었다면 실패했을 거예요. 3) 서둘러요. 그렇지 않으면 놓칠 거예요.",
+     "en": "1) If I had taken that job, I would be living in London now. 2) But for your help, we would have failed. 3) Hurry up; otherwise we'll miss it."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لو كنت ادخرت ___ الآن مرتاحًا.",
+      "options": [
+       "لكنت",
+       "كنت",
+       "لكان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ مساعدتك لفشلت.",
+      "options": [
+       "لولا",
+       "لو",
+       "لن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "التزم بالموعد ___ خسرت الفرصة.",
+      "options": [
+       "وإلا",
+       "ولكن",
+       "وكأن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "لو (1) هنا لساعدتنا اليوم. و(2) مساعدتك لفشلنا. أسرعوا (3) فاتكم القطار.",
+    "trans": {
+     "ko": "그 회사는 오래전에 폐업했을 것이다. 그러나 창업자의 끈질긴 노력이 없었다면 지금의 성공은 불가능했을 것이다. 돌이켜 보면 그 위기가 오히려 회사를 단단하게 만들었다.",
+     "en": "The company would have shut down long ago. But for the founder's persistence, today's success would have been impossible. In hindsight, that crisis actually made the company stronger."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "كنت",
+       "تكون",
+       "كان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "لولا",
+       "لو",
+       "لن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "وإلا",
+       "ولكن",
+       "وكأن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nيندم كثيرون على قرارات اتخذوها. لو ادخر المرء جزءًا من راتبه لكان اليوم أكثر أمانًا، ولو لم يتسرع في الشراء لما وقع في الدين. غير أن الندم لا يغير الماضي، ولولا تلك الأخطاء لما تعلم المرء الحذر.",
+    "trans": {
+     "ko": "칼럼\n선택의 무게\n우리는 가끔 다른 선택을 했더라면 삶이 어땠을지 상상한다. 그러나 가정은 현실을 바꾸지 못한다. 중요한 것은 과거의 선택을 이해하고 현재의 선택에 책임을 지는 것이다.",
+     "en": "COLUMN\nThe weight of choice\nWe sometimes imagine how our lives would have turned out had we chosen otherwise. But supposition does not change reality. What matters is understanding past choices and taking responsibility for present ones."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما فائدة الأخطاء بحسب المقال؟",
+      "options": [
+       "تعلم الحذر",
+       "زيادة الدين",
+       "لا فائدة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا لو لم يتسرع المرء؟",
+      "options": [
+       "لما وقع في الدين",
+       "لربح كثيرًا",
+       "لسافر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "لو بدأت سلمى التدريب مبكرًا لفازت اليوم. لكنها انشغلت بدراستها. وقالت إنها لو أعادت الزمن لتدربت أكثر.",
+    "trans": {
+     "ko": "필자는 다른 선택을 상상하곤 한다고 말한다. 필자는 가정이 현실을 바꾼다고 믿는다. 필자는 현재의 선택에 책임지라고 한다.",
+     "en": "The writer says we sometimes imagine other choices. The writer believes supposition changes reality. The writer urges taking responsibility for present choices."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "لم تبدأ سلمى مبكرًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "فازت سلمى اليوم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سلمى لاعبة سباحة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "لو كنت قد ادخرت لكنت مرتاحا.",
+    "read": "law kuntu qadi iddakhartu lakuntu murtāhan.",
+    "ko": "그때 더 열심히 공부했다면 지금 의사가 되어 있을 거예요.",
+    "en": "If I had studied harder then, I would be a doctor now.",
+    "situation": {
+     "ko": "과거 조건과 현재 결과를 연결할 때",
+     "en": "Past condition, present result"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لو لم يمرض لحضر.",
+    "read": "law lam yamrad lahadar.",
+    "ko": "그 투자가 없었다면 회사는 지금 존재하지 않을 거예요.",
+    "en": "But for that investment, the company wouldn't exist today.",
+    "situation": {
+     "ko": "~이 아니었다면을 쓸 때",
+     "en": "Using 'but for'"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لولا مساعدتك لفشلت.",
+    "read": "lawlā musāʿadatuka lafashilt.",
+    "ko": "지도를 가져왔어야 해요. 그렇지 않으면 길을 잃을 거예요.",
+    "en": "We should take a map; otherwise we'll get lost.",
+    "situation": {
+     "ko": "암시된 조건 otherwise",
+     "en": "Implied condition with 'otherwise'"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "اسرع وإلا فاتك القطار.",
+    "read": "isriʿ wa'illā fātaka al-qitār.",
+    "ko": "비용을 부담하신다면 시설을 사용하셔도 좋습니다.",
+    "en": "You may use the facilities provided that you cover the costs.",
+    "situation": {
+     "ko": "조건을 제한할 때",
+     "en": "Setting a condition"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لو أنك أصغيت لما ندمت.",
+    "read": "law annaka asghayta lamā nadimt.",
+    "ko": "가정해 보세요. 모두가 같은 시간에 퇴근한다면 어떻게 될까요?",
+    "en": "Supposing everyone left at the same time, what would happen?",
+    "situation": {
+     "ko": "가정을 제시할 때",
+     "en": "Posing a supposition"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لو كان هنا لساعدنا.",
+    "read": "law kāna hunā lasāʿadanā.",
+    "ko": "그가 더 신중했더라면 지금쯤 팀장일 텐데요.",
+    "en": "Had he been more careful, he would be team leader by now.",
+    "situation": {
+     "ko": "도치 조건문",
+     "en": "An inverted conditional"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لولا المطر لخرجنا.",
+    "read": "lawlā al-mataru lakharajnā.",
+    "ko": "돌이켜 보면 그 결정이 지금의 문제를 낳은 거예요.",
+    "en": "In hindsight, that decision is what created today's problems.",
+    "situation": {
+     "ko": "후회와 현재 영향을 연결할 때",
+     "en": "Linking regret to present effect"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "لكنت الآن في بيتي.",
+    "read": "lakuntu al-āna fī baytī.",
+    "ko": "당신이 말해 주지 않았다면 저는 영원히 몰랐을 거예요.",
+    "en": "Had you not told me, I would never have known.",
+    "situation": {
+     "ko": "부정 조건을 쓸 때",
+     "en": "A negative condition"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "لو كنت ~ لكنت ~.",
+    "read": "law kuntu ~ lakuntu ~.",
+    "ko": "~했더라면 지금 ~일 텐데.",
+    "en": "If I had ..., I would be ... now."
+   },
+   {
+    "id": "w2",
+    "t": "لولا ~ لـ~.",
+    "read": "lawlā ~ laـ~.",
+    "ko": "~이 아니었다면 ~했을 것이다.",
+    "en": "But for ..., ... would have ..."
+   },
+   {
+    "id": "w3",
+    "t": "~ وإلا ~.",
+    "read": "~ wa'illā ~.",
+    "ko": "~하지 않으면 ~할 것이다.",
+    "en": "..., otherwise ..."
+   },
+   {
+    "id": "w4",
+    "t": "لو لم ~ لما ~.",
+    "read": "law lam ~ lamā ~.",
+    "ko": "~라고 가정하면 ~?",
+    "en": "Supposing ..., ...?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "혼합 조건문과 but for / otherwise를 사용해 과거의 선택과 현재의 결과를 4문장으로 써 보세요.",
+    "en": "Write four sentences about a past choice and its present result, using mixed conditionals and but for / otherwise."
+   },
+   "must_include": [
+    {
+     "label": "لو كنت",
+     "match": [
+      "لو كنت"
+     ]
+    },
+    {
+     "label": "لولا",
+     "match": [
+      "لولا"
+     ]
+    },
+    {
+     "label": "وإلا",
+     "match": [
+      "وإلا"
+     ]
+    },
+    {
+     "label": "لو لم لما",
+     "match": [
+      "لو لم",
+      "لما"
+     ]
+    }
+   ],
+   "model": "لو كنت ادخرت لكنت الآن مرتاحا. لولا مساعدتك لفشلت، فلو لم تساعدني لما نجحت. اسرع وإلا ندمت.",
+   "model_trans": {
+    "ko": "그때 대학원에 진학했다면 지금 연구자가 되어 있을 거예요. 하지만 선배의 조언이 없었다면 저는 취업을 선택했을 거예요. 지금은 이 일이 만족스러워요. 다만 시간을 더 배워 두었어야 해요. 그렇지 않으면 이 자리에 없었을 거예요.",
+    "en": "If I had gone to graduate school, I would be a researcher now. But for my senior's advice, I would have chosen a job. I am content with this work now. Still, I had to learn more in time; otherwise I wouldn't be here."
+   }
+  }
+ }
+}

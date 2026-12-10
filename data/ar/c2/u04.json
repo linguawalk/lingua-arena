@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ar_c2_u04",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 4,
+  "concept": "C2.U04",
+  "status": "live",
+  "title": {
+   "target": "الأساليب الأدبية: التأكيد والتقديم والتعجب",
+   "ko": "문학적 도치와 강조 구조",
+   "en": "Literary inversion and emphatic structures"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مَا كَادَ",
+   "pos": "phrase",
+   "read": "mā kāda",
+   "ko": "어떤 상황에서도 ~하지 않다",
+   "en": "under no circumstances",
+   "ex": {
+    "t": "ما كاد يصل.",
+    "read": "mā kāda yasilu.",
+    "ko": "어떤 상황에서도 문을 열면 안 돼요.",
+    "en": "Under no circumstances should the door be opened."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لَقَدْ",
+   "pos": "phrase",
+   "read": "laqad",
+   "ko": "~하자마자",
+   "en": "no sooner ... than",
+   "ex": {
+    "t": "لقد نجحنا.",
+    "read": "laqad najahnā.",
+    "ko": "그녀는 도착하자마자 전화가 울렸어요.",
+    "en": "No sooner had she arrived than the phone rang."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "كَمْ مِنْ",
+   "pos": "phrase",
+   "read": "kam min",
+   "ko": "~뿐만 아니라",
+   "en": "not only ... but also",
+   "ex": {
+    "t": "كم من ليلة.",
+    "read": "kam min layla.",
+    "ko": "그는 똑똑할 뿐만 아니라 친절했어요.",
+    "en": "Not only was he clever, but he was also kind."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لَا يَكَادُ",
+   "pos": "phrase",
+   "read": "lā yakādu",
+   "ko": "결코 ~하지 않다",
+   "en": "never before",
+   "ex": {
+    "t": "لا يكاد يصدق.",
+    "read": "lā yakādu yusaddaq.",
+    "ko": "이렇게 아름다운 곳은 본 적이 없어요.",
+    "en": "Never before had I seen such a beautiful place."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "اَلسَّاهِر",
+   "pos": "phrase",
+   "read": "as-sāhir",
+   "ko": "전혀 알지 못하다",
+   "en": "little did one know",
+   "ex": {
+    "t": "الساهر المتعب.",
+    "read": "as-sāhiru al-mutʿab.",
+    "ko": "그는 그것이 마지막인 줄 전혀 몰랐어요.",
+    "en": "Little did he know it was the last time."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مَهْمَا",
+   "pos": "adj",
+   "read": "mahmā",
+   "ko": "엄청난",
+   "en": "tremendous",
+   "ex": {
+    "t": "مهما طال الليل.",
+    "read": "mahmā tāla al-layl.",
+    "ko": "그 소식은 엄청난 충격이었어요.",
+    "en": "The news was a tremendous shock."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "جُدْرَان",
+   "pos": "phrase",
+   "read": "judrān",
+   "ko": "거의 ~하지 않다",
+   "en": "hardly ever",
+   "ex": {
+    "t": "للجدران آذان.",
+    "read": "liljudrāni ādhān.",
+    "ko": "그는 거의 웃지 않아요.",
+    "en": "Hardly ever does he smile."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "عَاصِفَة",
+   "pos": "phrase",
+   "read": "ʿāsifa",
+   "ko": "~해서야 비로소",
+   "en": "only then",
+   "ex": {
+    "t": "عاصفة هوجاء.",
+    "read": "ʿāsifa hawjā'.",
+    "ko": "그제야 나는 진실을 깨달았어요.",
+    "en": "Only then did I realise the truth."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِرْتَعَشَ",
+   "pos": "adj",
+   "read": "irtaʿasha",
+   "ko": "장엄한",
+   "en": "majestic",
+   "ex": {
+    "t": "ارتعش جسده.",
+    "read": "irtaʿasha jasaduhu.",
+    "ko": "산은 장엄하게 솟아 있었어요.",
+    "en": "The mountain rose majestic above us."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِنْهَمَرَ",
+   "pos": "verb",
+   "read": "inhamara",
+   "ko": "압도하다",
+   "en": "overwhelm",
+   "ex": {
+    "t": "انهمر المطر.",
+    "read": "inhamara al-matar.",
+    "ko": "그 풍경은 나를 압도했어요.",
+    "en": "The view overwhelmed me."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "문학적 도치와 강조 구조: مَا كَادَ ~ حَتَّى ~ · لَئِنْ ~ لَقَدْ ~ · كَمْ مِنْ ~ · لَا يَكَادُ ~ · حَتَّى إِنَّ ~ لَـ~",
+   "en": "Literary inversion and emphatic structures: ما كاد ~ حتى ~ · لئن ~ لقد ~ · كم من ~ · لا يكاد ~ · حتى إن ~ لـ~"
+  },
+  "explain": {
+   "ko": "문학적 산문은 어순과 허사를 바꿔 강조합니다. ① 'ما كاد + 미완료 + حتى + 완료'(~하자마자 ~했다): 'ما كاد يصل حتى بدأ المطر'. ② 'لا يكاد + 미완료'(좀처럼 ~하지 못한다): 'لا يكاد يصدق ما حدث'. ③ 'كم من + 속격 명사'(얼마나 많은 ~이던가): 'كم من ليلة قضيناها ساهرين!'. ④ 'لئن ~ لقد ~'(비록 ~일지라도 ~했다): 'لئن نجح لقد كلفه الكثير'. ⑤ 'حتى إن ~ ل~'. 'كاد' 뒤 동사는 미완료(접속법 아님)이고 'ما كاد'의 'حتى' 뒤는 완료입니다. 감탄과 과장이 문학적 효과를 만들므로 일반 글에서는 절제합니다.",
+   "en": "Literary prose raises emphasis through word order and particles. 1) ما كاد + imperfect + حتى + perfect (no sooner ~ than ~): ما كاد يصل حتى بدأ المطر. 2) لا يكاد + imperfect (barely): لا يكاد يصدق ما حدث. 3) كم من + genitive noun (how many ~!): كم من ليلة قضيناها ساهرين!. 4) لئن ~ لقد ~ (though ~, yet ~): لئن نجح لقد كلفه الكثير. 5) حتى إن ~ ل~. The verb after كاد is imperfect and after حتى in ما كاد ~ حتى is perfect. Emphasis and exclamation make the literary effect, so use them sparingly in ordinary writing."
+  },
+  "table": {
+   "head": [
+    "구조 / بنية",
+    "예 / مثال",
+    "뜻 / Meaning"
+   ],
+   "rows": [
+    [
+     "ما كاد ~ حتى ~",
+     "ما كاد يصل حتى بدأ المطر.",
+     "~하자마자"
+    ],
+    [
+     "لا يكاد",
+     "لا يكاد يصدق.",
+     "좀처럼 ~ 못한다"
+    ],
+    [
+     "كم من + 명사",
+     "كم من ليلة!",
+     "얼마나 많은"
+    ],
+    [
+     "لئن ~ لقد ~",
+     "لئن نجح لقد تعب.",
+     "비록 ~일지라도"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ما كاد' 뒤 'حتى' 다음은 완료입니다.",
+    "en": "After ما كاد ~ حتى comes the perfect."
+   },
+   {
+    "ko": "'كم من' 뒤 명사는 속격입니다.",
+    "en": "كم من takes a genitive noun."
+   },
+   {
+    "ko": "일상 글에서는 절제합니다.",
+    "en": "Use sparingly in everyday writing."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ما كاد يصل حتى بدأ المطر.",
+    "read": "mā kāda yasilu hattā bada'a al-matar.",
+    "ko": "어떤 상황에서도 이 문을 열어서는 안 됩니다.",
+    "en": "Under no circumstances should this door be opened."
+   },
+   {
+    "t": "لا يكاد يصدق ما حدث.",
+    "read": "lā yakādu yusaddaqu mā hadath.",
+    "ko": "그녀는 도착하자마자 전화가 울렸어요.",
+    "en": "No sooner had she arrived than the phone rang."
+   },
+   {
+    "t": "كم من ليلة قضيناها ساهرين!",
+    "read": "kam min layla qadaynāhā sāhirīn!",
+    "ko": "그는 똑똑할 뿐만 아니라 매우 겸손했어요.",
+    "en": "Not only was he brilliant, but he was also very modest."
+   },
+   {
+    "t": "لئن نجح في الأمر لقد كلفه الكثير.",
+    "read": "la'in najaha fī al-amri laqad kallafahu al-kathīr.",
+    "ko": "그제야 나는 모든 것을 깨달았어요.",
+    "en": "Only then did I understand everything."
+   },
+   {
+    "t": "حتى إن الجدران لتسمع.",
+    "read": "hattā inna al-judrāna latasmaʿ.",
+    "ko": "그 놀라움이 너무 컸기 때문에 아무도 말을 하지 못했어요.",
+    "en": "So great was the surprise that nobody could speak."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "ما كاد يصل ___ بدأ المطر.",
+    "options": [
+     "حتى",
+     "لكن",
+     "ثم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "لا ___ يصدق ما حدث.",
+    "options": [
+     "يكاد",
+     "كاد",
+     "أكاد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "كم ___ ليلة قضيناها ساهرين!",
+    "options": [
+     "من",
+     "في",
+     "عن"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لئن نجح ___ كلفه الكثير.",
+    "options": [
+     "لقد",
+     "إنه",
+     "ثم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى بدأ المطر؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 소식을 들었을 때 어떻게 반응했나요?",
+     "en": "(Question) How did you react when you heard the news?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ما كدنا نخرج حتى بدأ.",
+       "بدأ غدًا أمس.",
+       "لا مطر يبدأ."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تصف ما حدث؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그곳에 들어갈 수 있나요?",
+     "en": "(Question) Is it possible to go in there?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا يكاد يصدق ما حدث.",
+       "حدث ثلاثة.",
+       "لا حدث."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا حدث عند وصولك؟"
+      },
+      {
+       "s": "B",
+       "t": "ما كدت أصل حتى انقطعت الكهرباء."
+      },
+      {
+       "s": "A",
+       "t": "لا يكاد يصدق!"
+      },
+      {
+       "s": "B",
+       "t": "كم من مرة حدث ذلك!"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그가 들어오자마자 모두 조용해졌어.\nB: 무슨 일이야?\nA: 그가 그렇게 화낸 것을 본 적이 없었거든.\nB: 그제야 나는 상황이 심각하다는 걸 알았어.",
+     "en": "A: No sooner had he walked in than everyone went quiet.\nB: What happened?\nA: I had never seen him so angry.\nB: Only then did I realise how serious it was."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا حدث عند وصول B؟",
+      "options": [
+       "انقطعت الكهرباء",
+       "بدأ المطر",
+       "تأخر القطار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما كاد القطار يتحرك حتى بدأت العاصفة. وكم من مسافر ظن أنها ستنتهي سريعًا. غير أنها طالت حتى إن الشوارع غمرتها المياه. ولئن نجا الجميع فقد خسروا الكثير."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "도치는 문어체에서 문장에 힘을 주는 장치입니다. 부정이나 제한의 부사가 문장 앞에 오면 조동사가 주어 앞으로 이동합니다. 이 구조는 소설과 연설에서 특히 효과적이지만, 일상 대화에서는 어색할 수 있습니다.",
+     "en": "Inversion gives force to literary prose. When a negative or restrictive adverb opens a sentence, the auxiliary moves before the subject. The structure is especially effective in fiction and speeches, but it can sound stilted in everyday conversation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا حدث للشوارع؟",
+      "options": [
+       "غمرتها المياه",
+       "أغلقت",
+       "جفت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما كاد الفجر يطل حتى استيقظت."
+      },
+      {
+       "s": "B",
+       "t": "وماذا رأيت؟"
+      },
+      {
+       "s": "A",
+       "t": "لا أكاد أصف ما رأيت."
+      },
+      {
+       "s": "B",
+       "t": "كم هذا عجيب!"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "작가: 이 장면에 긴장감을 더하고 싶어요.\n편집자: 인물이 모른다는 점을 암시하세요.\n작가: 예를 들면요?\n편집자: '그는 그것이 마지막인 줄 전혀 몰랐다'처럼요.",
+     "en": "Writer: I want to add tension to this scene.\nEditor: Hint that the character doesn't know.\nWriter: For example?\nEditor: Something like 'Little did he know it was the last time.'"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "ما كاد الفجر يطل حتى ______",
+      "answers": [
+       "استيقظت"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لا أكاد ______ ما رأيت",
+      "answers": [
+       "أصف"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ما كاد يصل ___ بدأ المطر.\n2) لا ___ يصدق ما حدث.\n3) لئن نجح ___ كلفه الكثير.",
+    "trans": {
+     "ko": "1) 어떤 상황에서도 열면 안 돼요. 2) 그녀는 도착하자마자 전화가 울렸어요. 3) 그제야 나는 모든 것을 깨달았어요.",
+     "en": "1) Under no circumstances should it be opened. 2) No sooner had she arrived than the phone rang. 3) Only then did I understand everything."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما كاد يصل ___ بدأ المطر.",
+      "options": [
+       "حتى",
+       "لكن",
+       "ثم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لا ___ يصدق ما حدث.",
+      "options": [
+       "يكاد",
+       "كاد",
+       "أكاد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لئن نجح ___ كلفه الكثير.",
+      "options": [
+       "لقد",
+       "إنه",
+       "ثم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) كاد القطار يتحرك حتى بدأت العاصفة. و(2) من مسافر انتظر! ولا (3) يصدق ما رأينا.",
+    "trans": {
+     "ko": "그가 연설을 마치자마자 청중이 기립했다. 그러나 그는 그 연설이 자신의 삶을 바꾸리라는 것은 전혀 알지 못했다. 그날 이후 그는 전혀 다른 길을 걷게 되었다.",
+     "en": "No sooner had he finished the speech than the audience rose. But little did he know that it would change his life. From that day he walked a very different path."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "ما",
+       "لا",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "كم",
+       "كيف",
+       "كل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "يكاد",
+       "كاد",
+       "أكاد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقطع أدبي\nما كاد المساء يهبط حتى خرجت الأشباح من أطلال القرية. وكم من حكاية روتها الجدات عن تلك الليالي! لا يكاد المرء يصدق أن الحجارة نفسها كانت يومًا بيوتًا عامرة. ولئن نسيها الناس فقد ظلت الريح تذكرها.",
+    "trans": {
+     "ko": "단편 소설\n마지막 열차\n밤은 깊어 있었다. 그가 역에 도착했을 때 열차는 이미 떠난 뒤였다. 그제야 그는 시간표가 바뀐 것을 깨달았다. 그렇게 외로운 밤은 일찍이 없었다.",
+     "en": "SHORT STORY\nThe last train\nIt was deep into the night. By the time he reached the station, the train had already left. Only then did he realise the timetable had changed. Never before had he known such a lonely night."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا ظلت الريح تفعل؟",
+      "options": [
+       "تذكر الأطلال",
+       "تهدمها",
+       "تنساها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الذي لا يكاد يصدقه المرء؟",
+      "options": [
+       "أن الحجارة كانت بيوتًا",
+       "أن الريح قوية",
+       "أن الجدات تروي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ما كادت سلمى تفتح الباب حتى سمعت صوتًا غريبًا. ارتعشت يداها. ولم تجد أحدًا في البيت.",
+    "trans": {
+     "ko": "소설은 밤이 깊은 때를 배경으로 한다. 그는 열차에 제때 탔다. 그는 시간표가 바뀐 것을 뒤늦게 깨달았다.",
+     "en": "The story is set late at night. He caught the train in time. He realised late that the timetable had changed."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سمعت سلمى صوتًا غريبًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "وجدت أحدًا في البيت.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "كان الوقت ليلًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ما كاد يصل حتى بدأ المطر.",
+    "read": "mā kāda yasilu hattā bada'a al-matar.",
+    "ko": "이렇게 아름다운 풍경은 본 적이 없었어요.",
+    "en": "Never before had I seen such a beautiful landscape.",
+    "situation": {
+     "ko": "부정 부사 도치",
+     "en": "Inversion after a negative adverb"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لا يكاد يصدق ما حدث.",
+    "read": "lā yakādu yusaddaqu mā hadath.",
+    "ko": "그는 재능이 있을 뿐만 아니라 근면하기도 했습니다.",
+    "en": "Not only was he talented, but he was also hard-working.",
+    "situation": {
+     "ko": "not only 도치",
+     "en": "Not only with inversion"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "كم من ليلة قضيناها!",
+    "read": "kam min layla qadaynāhā!",
+    "ko": "어떤 경우에도 비밀번호를 공유해서는 안 됩니다.",
+    "en": "Under no circumstances should you share your password.",
+    "situation": {
+     "ko": "금지를 강하게 말할 때",
+     "en": "A strong prohibition"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لئن نجح لقد تعب.",
+    "read": "la'in najaha laqad taʿib.",
+    "ko": "그가 연설을 마치자마자 박수가 터졌습니다.",
+    "en": "No sooner had he finished the speech than applause erupted.",
+    "situation": {
+     "ko": "연속 사건을 극적으로 말할 때",
+     "en": "Dramatic sequence"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "حتى إن الجدران لتسمع.",
+    "read": "hattā inna al-judrāna latasmaʿ.",
+    "ko": "그는 그것이 마지막 만남이 될 줄은 전혀 몰랐습니다.",
+    "en": "Little did he know that it would be their last meeting.",
+    "situation": {
+     "ko": "서사에서 반전을 암시할 때",
+     "en": "Foreshadowing in narrative"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "انهمر المطر غزيرا.",
+    "read": "inhamara al-mataru ghazīran.",
+    "ko": "그제야 비로소 상황의 심각성을 깨달았습니다.",
+    "en": "Only then did we realise how serious the situation was.",
+    "situation": {
+     "ko": "깨달음의 순간을 강조할 때",
+     "en": "Highlighting a moment of realisation"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ارتعش جسده من البرد.",
+    "read": "irtaʿasha jasaduhu mina al-bard.",
+    "ko": "그 충격이 너무 커서 그녀는 말을 잇지 못했습니다.",
+    "en": "So great was her shock that she could not continue.",
+    "situation": {
+     "ko": "정도를 극적으로 강조할 때",
+     "en": "Emphasising degree"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "مهما طال الليل فللفجر موعد.",
+    "read": "mahmā tāla al-laylu falilfajri mawʿid.",
+    "ko": "그는 거의 웃는 법이 없었습니다.",
+    "en": "Rarely did he smile.",
+    "situation": {
+     "ko": "빈도를 문어체로 말할 때",
+     "en": "Literary frequency"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ما كاد ~ حتى ~.",
+    "read": "mā kāda ~ hattā ~.",
+    "ko": "~하자마자 ~했다.",
+    "en": "No sooner had ... than ..."
+   },
+   {
+    "id": "w2",
+    "t": "لا يكاد ~.",
+    "read": "lā yakādu ~.",
+    "ko": "~뿐만 아니라 ~도.",
+    "en": "Not only did/was ..., but ..."
+   },
+   {
+    "id": "w3",
+    "t": "كم من ~!",
+    "read": "kam min ~!",
+    "ko": "어떤 경우에도 ~해서는 안 된다.",
+    "en": "Under no circumstances should ..."
+   },
+   {
+    "id": "w4",
+    "t": "لئن ~ لقد ~.",
+    "read": "la'in ~ laqad ~.",
+    "ko": "그제야 ~했다.",
+    "en": "Only then did ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "부정 부사 도치(never, only then, not only, no sooner)를 사용해 극적인 순간을 4문장으로 써 보세요.",
+    "en": "Write four sentences describing a dramatic moment using negative-adverb inversion (never, only then, not only, no sooner)."
+   },
+   "must_include": [
+    {
+     "label": "ما كاد حتى",
+     "match": [
+      "ما كاد",
+      "حتى"
+     ]
+    },
+    {
+     "label": "لا يكاد",
+     "match": [
+      "لا يكاد"
+     ]
+    },
+    {
+     "label": "كم من",
+     "match": [
+      "كم من"
+     ]
+    },
+    {
+     "label": "لئن لقد",
+     "match": [
+      "لئن",
+      "لقد"
+     ]
+    }
+   ],
+   "model": "ما كاد القطار يتحرك حتى بدأ المطر. كم من مسافر انتظر، ولا يكاد يصدق ما رأى، ولئن نجا الجميع فقد خسروا الكثير.",
+   "model_trans": {
+    "ko": "나는 그 건물에 들어서자마자 이상한 정적을 느꼈어요. 그렇게 조용한 곳은 본 적이 없었어요. 그제야 나는 무언가 잘못됐음을 깨달았어요. 어떤 일이 닥칠지는 전혀 몰랐어요.",
+    "en": "No sooner had I entered the building than I felt an eerie silence. Never before had I known such a quiet place. Only then did I realise something was wrong. Little did I know what was coming."
+   }
+  }
+ }
+}

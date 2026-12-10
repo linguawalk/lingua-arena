@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c2_u38",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 38,
+  "concept": "C2.U38",
+  "status": "live",
+  "title": {
+   "target": "التوثيق والإحالة إلى المصادر",
+   "ko": "인용과 출처 표기",
+   "en": "Citing and attributing sources"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِقْتِبَاس",
+   "pos": "phrase",
+   "read": "iqtibās",
+   "ko": "~에 따르면",
+   "en": "according to",
+   "ex": {
+    "t": "اقتباس مباشر.",
+    "read": "iqtibāsun mubāshir.",
+    "ko": "연구에 따르면 수면은 중요해요.",
+    "en": "According to the study, sleep matters."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "إِحَالَة",
+   "pos": "verb",
+   "read": "ihāla",
+   "ko": "인용하다(출처를 밝히다)",
+   "en": "cite",
+   "ex": {
+    "t": "إحالة مرجعية.",
+    "read": "ihāla marjiʿiyya.",
+    "ko": "논문에서는 출처를 인용해야 해요.",
+    "en": "Papers must cite their sources."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مَرْجِع",
+   "pos": "verb",
+   "read": "marjiʿ",
+   "ko": "직접 인용하다",
+   "en": "quote",
+   "ex": {
+    "t": "مرجع موثوق.",
+    "read": "marjiʿun mawthūq.",
+    "ko": "그는 원문을 직접 인용했어요.",
+    "en": "He quoted the original directly."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "هَامِش",
+   "pos": "phrase",
+   "read": "hāmish",
+   "ko": "~의 표현을 빌리면",
+   "en": "in the words of",
+   "ex": {
+    "t": "في الهامش.",
+    "read": "fī al-hāmish.",
+    "ko": "그녀의 표현을 빌리면 변화는 느려요.",
+    "en": "In the words of the author, change is slow."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "يَنْقُل",
+   "pos": "phrase",
+   "read": "yanqul",
+   "ko": "~가 지적했듯",
+   "en": "as noted by",
+   "ex": {
+    "t": "ينقل عن مصدر.",
+    "read": "yanqulu ʿan masdar.",
+    "ko": "스미스가 지적했듯 이 개념은 모호해요.",
+    "en": "As noted by Smith, the concept is vague."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "يُنْسَب",
+   "pos": "noun",
+   "read": "yunsab",
+   "ko": "참고문헌",
+   "en": "bibliography",
+   "ex": {
+    "t": "ينسب إليه.",
+    "read": "yunsabu ilayh.",
+    "ko": "참고문헌을 마지막에 정리하세요.",
+    "en": "List the bibliography at the end."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَوْثِيق",
+   "pos": "noun",
+   "read": "tawthīq",
+   "ko": "각주",
+   "en": "footnote",
+   "ex": {
+    "t": "توثيق المصادر.",
+    "read": "tawthīqu al-masādir.",
+    "ko": "각주에 출처를 적었어요.",
+    "en": "I gave the source in a footnote."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اِنْتِحَال",
+   "pos": "verb",
+   "read": "intihāl",
+   "ko": "출처를 밝히다",
+   "en": "acknowledge",
+   "ex": {
+    "t": "انتحال علمي.",
+    "read": "intihālun ʿilmiyy.",
+    "ko": "출처를 반드시 밝혀야 해요.",
+    "en": "You must acknowledge your sources."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "أَمَانَةٌ عِلْمِيَّة",
+   "pos": "phrase",
+   "read": "amāna ʿilmiyya",
+   "ko": "2차 자료",
+   "en": "secondary source",
+   "ex": {
+    "t": "أمانة علمية.",
+    "read": "amāna ʿilmiyya.",
+    "ko": "2차 자료는 1차 자료를 해석해요.",
+    "en": "A secondary source interprets a primary source."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "طَبْعَة",
+   "pos": "phrase",
+   "read": "tabʿa",
+   "ko": "인용 형식",
+   "en": "citation style",
+   "ex": {
+    "t": "الطبعة الثانية.",
+    "read": "at-tabʿa ath-thāniya.",
+    "ko": "학과의 인용 형식을 따르세요.",
+    "en": "Follow the department's citation style."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "인용과 출처 표기: وَرَدَ فِي ~ · يَنْقُلُ عَنْ ~ · عَلَى حَدِّ تَعْبِيرِ ~ · اِقْتِبَاسٌ مُبَاشِر · إِحَالَةٌ مَرْجِعِيَّة · يُنْسَبُ إِلَى ~",
+   "en": "Citing and attributing sources: ورد في ~ · ينقل عن ~ · على حد تعبير ~ · اقتباس مباشر · إحالة مرجعية · ينسب إلى ~"
+  },
+  "explain": {
+   "ko": "출처 표기는 학문적 정직(الأمانة العلمية)의 핵심입니다. ① 직접 인용: 따옴표 안에 원문을 쓰고 'وَرَدَ في ~ / جاء في ~'으로 출처를 밝힙니다. ② 간접 인용: 'ينقل عن ~ / يرى فلان أن ~'. ③ 귀속: 'يُنسَب هذا القول إلى ~'(출처가 불확실할 때). ④ 표현 인용: 'على حد تعبير ~'. ⑤ 각주·서지: 'إحالة مرجعية'. 표절(انتحال)은 남의 말·생각을 출처 없이 쓰는 것입니다. 긴 직접 인용은 줄이고, 필요한 한 구절만 인용한 뒤 자기 말로 설명합니다. 출처가 불확실하면 'يُقال إن ~'로 신중히 씁니다.",
+   "en": "Attribution is the core of academic honesty (الأمانة العلمية). 1) Direct quotation: original in quotation marks, source given with ورد في ~ / جاء في ~. 2) Indirect: ينقل عن ~ / يرى فلان أن ~. 3) Attribution: يُنسب هذا القول إلى ~ (when the source is uncertain). 4) Phrase quotation: على حد تعبير ~. 5) Footnote/bibliography: إحالة مرجعية. Plagiarism (انتحال) is using others' words or ideas without credit. Keep long quotations short: quote one phrase and explain in your own words. If the source is uncertain, write يُقال إن ~ carefully."
+  },
+  "table": {
+   "head": [
+    "유형 / نوع",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "직접",
+     "ورد في ~",
+     "ورد في المرجع ~"
+    ],
+    [
+     "간접",
+     "ينقل عن ~",
+     "ينقل عن مصدر ~"
+    ],
+    [
+     "귀속",
+     "ينسب إلى ~",
+     "ينسب إلى ~"
+    ],
+    [
+     "표현",
+     "على حد تعبير ~",
+     "على حد تعبيره ~"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "인용은 짧게 합니다.",
+    "en": "Keep quotations short."
+   },
+   {
+    "ko": "출처가 불확실하면 귀속을 신중히 씁니다.",
+    "en": "Hedge uncertain attribution."
+   },
+   {
+    "ko": "표절을 피합니다.",
+    "en": "Avoid plagiarism."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ورد في التقرير أن النسبة ٣٠٪.",
+    "read": "warada fī at-taqrīri anna an-nisba ٣٠٪.",
+    "ko": "연구에 따르면 수면은 중요해요.",
+    "en": "According to the study, sleep matters."
+   },
+   {
+    "t": "ينقل الباحث عن مصدر موثوق.",
+    "read": "yanqulu al-bāhithu ʿan masdarin mawthūq.",
+    "ko": "논문에서는 출처를 인용해야 해요.",
+    "en": "Papers must cite their sources."
+   },
+   {
+    "t": "ينسب هذا القول إلى حكيم قديم.",
+    "read": "yunsabu hadhā al-qawlu ilā hakīmin qadīm.",
+    "ko": "그는 원문을 직접 인용했어요.",
+    "en": "He quoted the original directly."
+   },
+   {
+    "t": "على حد تعبيره، الأمر مسألة وقت.",
+    "read": "ʿalā haddi taʿbīrihi, al-amru mas'ala waqt.",
+    "ko": "스미스가 지적했듯 이 개념은 모호해요.",
+    "en": "As noted by Smith, the concept is vague."
+   },
+   {
+    "t": "تذكر الإحالة في الهامش.",
+    "read": "tudhkaru al-ihāla fī al-hāmish.",
+    "ko": "학과의 인용 형식을 따르세요.",
+    "en": "Follow the department's citation style."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ في التقرير أن النسبة ٣٠٪.",
+    "options": [
+     "ورد",
+     "ورود",
+     "وارد"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "ينقل الباحث ___ مصدر موثوق.",
+    "options": [
+     "عن",
+     "على",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ينسب هذا القول ___ حكيم قديم.",
+    "options": [
+     "إلى",
+     "على",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "على ___ تعبيره، الأمر مسألة وقت.",
+    "options": [
+     "حد",
+     "حدٍّ",
+     "حدود"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من قال هذه العبارة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 직접 인용과 간접 인용의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between direct and indirect quotation?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ينسب إلى حكيم قديم.",
+       "قالها أمس غدًا.",
+       "لا قائل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تذكر المصدر؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 참고문헌은 왜 필요한가요?",
+     "en": "(Question) Why is a bibliography necessary?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بالإحالة في الهامش.",
+       "بالصمت.",
+       "بلا كتاب."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من أين أخذت الرقم؟"
+      },
+      {
+       "s": "B",
+       "t": "ورد في تقرير رسمي."
+      },
+      {
+       "s": "A",
+       "t": "وهل نقلته نصًا؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، لخصته وذكرت الإحالة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 문장은 출처를 밝혀야 할까?\nB: 응, 다른 사람의 아이디어니까 반드시 밝혀야 해.\nA: 어떻게 쓰면 돼?\nB: 'According to Smith'로 시작하고 참고문헌에 넣어.",
+     "en": "A: Do I need to cite a source for this sentence?\nB: Yes, it's someone else's idea, so you must.\nA: How do I write it?\nB: Begin with 'According to Smith' and add it to the bibliography."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف نقل B الرقم؟",
+      "options": [
+       "لخصه وذكر الإحالة",
+       "نقله حرفيًا",
+       "اخترعه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يُنسب هذا القول إلى حكيم قديم، لكن لا يعرف مصدره بدقة. ولذلك نقول يقال إنه قاله. أما الأرقام فنذكر مصدرها في الهامش. ومن نقل دون أن يذكر فقد وقع في الانتحال."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "출처를 밝히는 것은 학문적 정직성의 기본입니다. 직접 인용은 원문 그대로 따옴표 안에 쓰고, 간접 인용은 자신의 말로 바꾸어 쓰되 출처를 밝힙니다. 마지막에는 일관된 형식으로 참고문헌을 정리해야 합니다.",
+     "en": "Acknowledging sources is the basis of academic honesty. A direct quotation is written in the original words inside quotation marks, while an indirect one is put in your own words with the source acknowledged. At the end, the bibliography must be arranged in a consistent style."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الانتحال؟",
+      "options": [
+       "النقل دون ذكر المصدر",
+       "الاقتباس بذكر المصدر",
+       "التلخيص"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الأمانة العلمية؟"
+      },
+      {
+       "s": "B",
+       "t": "ذكر المصدر."
+      },
+      {
+       "s": "A",
+       "t": "ومتى نستعمل الاقتباس المباشر؟"
+      },
+      {
+       "s": "B",
+       "t": "عندما تكون العبارة فريدة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "편집자: 이 단락의 출처가 없습니다.\n저자: 어디에 넣어야 하나요?\n편집자: 문장 끝에 각주를 다세요.\n저자: 알겠습니다. 참고문헌에도 추가하겠습니다.",
+     "en": "Editor: This paragraph has no source.\nAuthor: Where should I put it?\nEditor: Add a footnote at the end of the sentence.\nAuthor: Understood. I'll add it to the bibliography too."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الأمانة العلمية: ذكر ______",
+      "answers": [
+       "المصدر"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "عندما تكون العبارة ______",
+      "answers": [
+       "فريدة"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ في التقرير أن النسبة ٣٠٪.\n2) ينقل الباحث ___ مصدر موثوق.\n3) ينسب هذا القول ___ حكيم قديم.",
+    "trans": {
+     "ko": "1) 연구에 따르면 수면은 중요해요. 2) 논문에서는 출처를 인용해야 해요. 3) 스미스가 지적했듯 이 개념은 모호해요.",
+     "en": "1) According to the study, sleep matters. 2) Papers must cite their sources. 3) As noted by Smith, the concept is vague."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ في التقرير أن النسبة ٣٠٪.",
+      "options": [
+       "ورد",
+       "ورود",
+       "وارد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ينقل الباحث ___ مصدر موثوق.",
+      "options": [
+       "عن",
+       "على",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ينسب هذا القول ___ حكيم قديم.",
+      "options": [
+       "إلى",
+       "على",
+       "في"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "ذكرنا المصدر في (1). ومن نقل دون ذكر وقع في (2). والأمانة (3) أساس البحث.",
+    "trans": {
+     "ko": "그는 원문을 직접 인용했다. 그녀의 표현을 빌리면 변화는 느리다. 모든 출처는 참고문헌에 밝혀야 한다.",
+     "en": "He quoted the original directly. In the words of the author, change is slow. All sources must be acknowledged in the bibliography."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "الهامش",
+       "هامش",
+       "همش"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "الانتحال",
+       "نحل",
+       "منتحل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "العلمية",
+       "علم",
+       "عالم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "إرشادات\nعند الاقتباس المباشر ضع النص بين علامتي تنصيص واذكر مصدره في الهامش. وإذا لخصت فكرة غيرك فأحل إلى صاحبها أيضًا. أما إذا لم تتأكد من نسبة قول إلى قائله فاكتب يقال إنه لفلان. فالانتحال يهدم الثقة بالباحث مهما كان عمله متقنًا.",
+    "trans": {
+     "ko": "대학 지침\n표절을 피하는 법\n다른 사람의 아이디어나 문장을 쓸 때는 반드시 출처를 밝히세요. 직접 인용은 따옴표를 쓰고, 바꿔 쓰기는 의미를 바꾸지 마세요. 학과가 요구하는 인용 형식을 일관되게 따르세요.",
+     "en": "UNIVERSITY GUIDELINES\nHow to avoid plagiarism\nWhen using other people's ideas or sentences, always acknowledge the source. Use quotation marks for direct quotation, and do not change the meaning when paraphrasing. Follow the citation style your department requires consistently."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا نفعل عند الاقتباس المباشر؟",
+      "options": [
+       "نضعه بين علامتي تنصيص ونذكر مصدره",
+       "نغيره",
+       "نخفيه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يهدم الانتحال؟",
+      "options": [
+       "الثقة بالباحث",
+       "الأوراق",
+       "اللغة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "اقتبس الطالب جملة من كتاب. ووضعها بين علامتي تنصيص. وذكر الكتاب في الهامش.",
+    "trans": {
+     "ko": "지침은 다른 사람의 아이디어를 쓸 때 출처를 밝히라고 한다. 지침은 직접 인용에 따옴표를 쓰지 말라고 한다. 지침은 인용 형식을 일관되게 따르라고 한다.",
+     "en": "The guidelines say to acknowledge the source when using others' ideas. The guidelines say not to use quotation marks for direct quotation. The guidelines say to follow the citation style consistently."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ذكر الطالب المصدر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "نسب الجملة إلى نفسه.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الكتاب قديم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ورد في التقرير أن ~.",
+    "read": "warada fī at-taqrīri anna ~.",
+    "ko": "연구에 따르면 수면 부족은 집중력을 떨어뜨립니다.",
+    "en": "According to the study, lack of sleep reduces concentration.",
+    "situation": {
+     "ko": "출처를 밝힐 때",
+     "en": "Attributing a claim"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ينقل عن مصدر.",
+    "read": "yanqulu ʿan masdar.",
+    "ko": "저는 그의 논문을 참고문헌에 인용했습니다.",
+    "en": "I cited his paper in the bibliography.",
+    "situation": {
+     "ko": "인용을 말할 때",
+     "en": "Citing"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ينسب هذا القول إلى ~.",
+    "read": "yunsabu hadhā al-qawlu ilā ~.",
+    "ko": "그는 원문을 큰따옴표로 직접 인용했습니다.",
+    "en": "He quoted the original directly in double quotation marks.",
+    "situation": {
+     "ko": "직접 인용",
+     "en": "Direct quotation"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "على حد تعبيره.",
+    "read": "ʿalā haddi taʿbīrih.",
+    "ko": "스미스가 지적했듯 이 개념은 모호합니다.",
+    "en": "As noted by Smith, the concept is vague.",
+    "situation": {
+     "ko": "간접 인용",
+     "en": "Indirect attribution"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "إحالة مرجعية.",
+    "read": "ihāla marjiʿiyya.",
+    "ko": "그녀의 표현을 빌리면 변화는 느립니다.",
+    "en": "In the words of the author, change is slow.",
+    "situation": {
+     "ko": "표현을 빌릴 때",
+     "en": "Borrowing a phrase"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "اقتباس مباشر.",
+    "read": "iqtibāsun mubāshir.",
+    "ko": "다른 사람의 아이디어를 쓸 때는 반드시 출처를 밝히세요.",
+    "en": "When you use someone else's ideas, always acknowledge the source.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أمانة علمية.",
+    "read": "amāna ʿilmiyya.",
+    "ko": "2차 자료는 1차 자료를 해석한 것입니다.",
+    "en": "A secondary source is an interpretation of a primary source.",
+    "situation": {
+     "ko": "자료를 구분할 때",
+     "en": "Distinguishing sources"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "انتحال علمي.",
+    "read": "intihālun ʿilmiyy.",
+    "ko": "학과가 요구하는 인용 형식을 일관되게 따르세요.",
+    "en": "Follow the citation style your department requires consistently.",
+    "situation": {
+     "ko": "형식을 말할 때",
+     "en": "Stating a requirement"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ورد في ~ أن ~.",
+    "read": "warada fī ~ anna ~.",
+    "ko": "~에 따르면.",
+    "en": "according to ..."
+   },
+   {
+    "id": "w2",
+    "t": "ينقل عن ~.",
+    "read": "yanqulu ʿan ~.",
+    "ko": "~가 지적했듯.",
+    "en": "as noted by ..."
+   },
+   {
+    "id": "w3",
+    "t": "ينسب ~ إلى ~.",
+    "read": "yunsabu ~ ilā ~.",
+    "ko": "출처를 밝히다.",
+    "en": "acknowledge the source"
+   },
+   {
+    "id": "w4",
+    "t": "على حد تعبير ~.",
+    "read": "ʿalā haddi taʿbīri ~.",
+    "ko": "일관되게 따르다.",
+    "en": "follow consistently"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "출처를 밝히는 표현을 세 가지 이상 사용해 4문장을 써 보세요.",
+    "en": "Write four sentences using at least three attribution expressions."
+   },
+   "must_include": [
+    {
+     "label": "ورد في",
+     "match": [
+      "ورد في"
+     ]
+    },
+    {
+     "label": "ينقل عن",
+     "match": [
+      "ينقل عن"
+     ]
+    },
+    {
+     "label": "ينسب إلى",
+     "match": [
+      "ينسب إلى"
+     ]
+    },
+    {
+     "label": "على حد تعبير",
+     "match": [
+      "على حد تعبير"
+     ]
+    }
+   ],
+   "model": "ورد في التقرير أن النسبة مرتفعة، وينقل عن مصدر موثوق. ينسب إلى حكيم، وعلى حد تعبير الباحث الأمر مسألة وقت.",
+   "model_trans": {
+    "ko": "연구에 따르면 수면 부족은 집중력을 떨어뜨립니다. 스미스가 지적했듯 이 효과는 청소년에게 특히 큽니다. 한 학자의 표현을 빌리면 수면은 학습의 기초입니다. 모든 출처는 참고문헌에 밝혀야 합니다.",
+    "en": "According to the study, lack of sleep reduces concentration. As noted by Smith, this effect is especially large in adolescents. In the words of one scholar, sleep is the foundation of learning. All sources must be acknowledged in the bibliography."
+   }
+  }
+ }
+}

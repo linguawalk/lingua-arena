@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c2_u28",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 28,
+  "concept": "C2.U28",
+  "status": "live",
+  "title": {
+   "target": "صوت الراوي والكلام المنقول الحر",
+   "ko": "서술 시점과 자유간접화법",
+   "en": "Narrative voice and free indirect discourse"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "رَاوٍ عَلِيم",
+   "pos": "noun",
+   "read": "rāwin ʿalīm",
+   "ko": "서술자",
+   "en": "narrator",
+   "ex": {
+    "t": "راو عليم بكل شيء.",
+    "read": "rāwin ʿalīmun bikulli shay'.",
+    "ko": "서술자는 사건을 회상해요.",
+    "en": "The narrator recalls the events."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "ضَمِيرُ اَلْمُتَكَلِّم",
+   "pos": "phrase",
+   "read": "damīru al-mutakallim",
+   "ko": "시점",
+   "en": "point of view",
+   "ex": {
+    "t": "يروي بضمير المتكلم.",
+    "read": "yarwī bidamīri al-mutakallim.",
+    "ko": "이 소설은 1인칭 시점이에요.",
+    "en": "The novel is in the first-person point of view."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مُنَاجَاة",
+   "pos": "adj",
+   "read": "munājāa",
+   "ko": "전지적인",
+   "en": "omniscient",
+   "ex": {
+    "t": "مناجاة داخلية.",
+    "read": "munājāa dākhiliyya.",
+    "ko": "전지적 서술자는 모든 인물의 속마음을 알아요.",
+    "en": "An omniscient narrator knows every character's mind."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِلْتِفَات",
+   "pos": "phrase",
+   "read": "al-tifāt",
+   "ko": "신뢰할 수 없는 서술자",
+   "en": "unreliable narrator",
+   "ex": {
+    "t": "التفات بلاغي.",
+    "read": "al-tifātun balāghiyy.",
+    "ko": "그는 신뢰할 수 없는 서술자예요.",
+    "en": "He is an unreliable narrator."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "خُيِّلَ إِلَيْهِ",
+   "pos": "phrase",
+   "read": "khuyyila ilayhi",
+   "ko": "자유간접화법",
+   "en": "free indirect discourse",
+   "ex": {
+    "t": "خيل إليه أنه يسمع.",
+    "read": "khuyyila ilayhi annahu yasmaʿ.",
+    "ko": "작가는 자유간접화법을 즐겨 써요.",
+    "en": "The author favours free indirect discourse."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "تَسَاءَلَ",
+   "pos": "phrase",
+   "read": "tasā'ala",
+   "ko": "내적 독백",
+   "en": "interior monologue",
+   "ex": {
+    "t": "تساءل في نفسه.",
+    "read": "tasā'ala fī nafsih.",
+    "ko": "그 장면은 내적 독백으로 이루어져 있어요.",
+    "en": "The scene is made of interior monologue."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "حَدَّثَ نَفْسَه",
+   "pos": "noun",
+   "read": "haddatha nafsah",
+   "ko": "초점 인물",
+   "en": "focaliser",
+   "ex": {
+    "t": "حدث نفسه.",
+    "read": "haddatha nafsahu.",
+    "ko": "초점 인물은 장면을 해석해요.",
+    "en": "The focaliser interprets the scene."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "وِجْهَةُ نَظَر",
+   "pos": "verb",
+   "read": "wijha nazar",
+   "ko": "거리를 두다",
+   "en": "distance",
+   "ex": {
+    "t": "وجهة نظر الراوي.",
+    "read": "wijha nazari ar-rāwī.",
+    "ko": "서술자는 인물과 거리를 두고 있어요.",
+    "en": "The narrator keeps a distance from the character."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مَنْظُور",
+   "pos": "verb",
+   "read": "manzūr",
+   "ko": "은연중에 드러나다",
+   "en": "betray",
+   "ex": {
+    "t": "منظور ذاتي.",
+    "read": "manzūrun dhātiyy.",
+    "ko": "그의 말은 불안을 은연중에 드러냈어요.",
+    "en": "His words betrayed anxiety."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِنْتِقَال",
+   "pos": "phrase",
+   "read": "intiqāl",
+   "ko": "이중적 목소리",
+   "en": "double voice",
+   "ex": {
+    "t": "انتقال سلس.",
+    "read": "intiqālun salis.",
+    "ko": "이 문장에는 이중적 목소리가 있어요.",
+    "en": "This sentence has a double voice."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "서술 시점과 자유간접화법: اَلرَّاوِي اَلْعَلِيم · ضَمِيرُ اَلْمُتَكَلِّم · اَلْمُنَاجَاةُ اَلدَّاخِلِيَّة · اَلْاِلْتِفَات · كَأَنَّهُ يَقُول ~ · خُيِّلَ إِلَيْهِ أَنَّ ~",
+   "en": "Narrative voice and free indirect discourse: الراوي العليم · ضمير المتكلم · المناجاة الداخلية · الالتفات · كأنه يقول ~ · خيل إليه أن ~"
+  },
+  "explain": {
+   "ko": "서술 시점은 누가 보고 말하는가를 정합니다. ① 전지적 화자(الراوي العليم): 인물의 속마음까지 서술. ② 1인칭(ضمير المتكلم): 'خرجت وأنا أفكر ~'. ③ 자유간접화법: 인용 부호·'قال' 없이 인물의 생각이 화자의 문장에 스며듭니다. 'خرج من البيت. أيمكن أن تكون قد نسيت؟' 또는 'خيل إليه أنه ضيع الفرصة، فلماذا لم يتكلم؟'. ④ '내적 독백(المناجاة الداخلية)'과 아랍 수사학의 '이틀리파트(الالتفات)'(인칭 전환). 시제와 인칭이 인물 쪽으로 기울어지므로 독자는 문맥으로 알아차립니다. 시점 전환은 갑작스럽지 않게 문단 경계에서 합니다.",
+   "en": "Narrative voice decides who sees and speaks. 1) Omniscient narrator (الراوي العليم): reports even inner thoughts. 2) First person (ضمير المتكلم): خرجت وأنا أفكر ~. 3) Free indirect discourse: no quotation marks or قال; the character's thought seeps into the narrator's sentence: خرج من البيت. أيمكن أن تكون قد نسيت؟ or خيل إليه أنه ضيع الفرصة، فلماذا لم يتكلم؟. 4) Inner monologue (المناجاة الداخلية) and the Arabic rhetorical iltifāt (shift of person). Tense and person lean toward the character, so readers infer from context. Make shifts of viewpoint at paragraph boundaries, not abruptly."
+  },
+  "table": {
+   "head": [
+    "시점 / منظور",
+    "특징 / خاصية",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "전지적",
+     "속마음 서술",
+     "علم أنها كاذبة."
+    ],
+    [
+     "1인칭",
+     "ضمير المتكلم",
+     "خرجت أفكر."
+    ],
+    [
+     "자유간접",
+     "따옴표 없음",
+     "خيل إليه ~"
+    ],
+    [
+     "독백",
+     "المناجاة",
+     "تساءل في نفسه."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "시점 전환은 문단 경계에서 합니다.",
+    "en": "Shift at paragraph breaks."
+   },
+   {
+    "ko": "인용 부호 없이 생각을 섞습니다.",
+    "en": "No quote marks for free indirect."
+   },
+   {
+    "ko": "문맥으로 독자가 알아차립니다.",
+    "en": "Readers infer from context."
+   }
+  ],
+  "examples": [
+   {
+    "t": "علم الراوي أنها تكذب.",
+    "read": "ʿalima ar-rāwī annahā takdhib.",
+    "ko": "서술자는 사건을 회상해요.",
+    "en": "The narrator recalls the events."
+   },
+   {
+    "t": "خرجت من البيت وأنا أفكر في كلامها.",
+    "read": "kharajtu mina al-bayti wa'anā ufakkiru fī kalāmihā.",
+    "ko": "이 소설은 1인칭 시점이에요.",
+    "en": "The novel is in the first-person point of view."
+   },
+   {
+    "t": "خيل إليه أنه أضاع الفرصة؛ فلماذا لم يتكلم؟",
+    "read": "khuyyila ilayhi annahu adāʿa al-fursa; falimādhā lam yatakallam?",
+    "ko": "그는 신뢰할 수 없는 서술자예요.",
+    "en": "He is an unreliable narrator."
+   },
+   {
+    "t": "تساءل في نفسه: أهذا هو الحق؟",
+    "read": "tasā'ala fī nafsihi: ahadhā huwa al-haqq?",
+    "ko": "작가는 자유간접화법을 즐겨 써요.",
+    "en": "The author favours free indirect discourse."
+   },
+   {
+    "t": "كأنه يقول لنفسه إن الأمر انتهى.",
+    "read": "ka'annahu yaqūlu linafsihi inna al-amra intahā.",
+    "ko": "서술자는 인물과 거리를 두고 있어요.",
+    "en": "The narrator keeps a distance from the character."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ إليه أنه أضاع الفرصة.",
+    "options": [
+     "خيل",
+     "خال",
+     "مخيل"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "تساءل في ___: أهذا هو الحق؟",
+    "options": [
+     "نفسه",
+     "نفس",
+     "أنفس"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "خرجت من البيت وأنا ___ في كلامها.",
+    "options": [
+     "أفكر",
+     "فكر",
+     "تفكير"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "كأنه ___ لنفسه إن الأمر انتهى.",
+    "options": [
+     "يقول",
+     "قال",
+     "قائل"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من يروي القصة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 신뢰할 수 없는 서술자란 무엇인가요?",
+     "en": "(Question) What is an unreliable narrator?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "راو عليم يعرف كل شيء.",
+       "راو أمس غدًا.",
+       "لا راوي."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يتكلم البطل بصوت عال؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 자유간접화법이란 무엇인가요?",
+     "en": "(Question) What is free indirect discourse?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، يتساءل في نفسه.",
+       "نعم ثلاثة.",
+       "لا بطل يأكل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف عرفنا أفكاره؟"
+      },
+      {
+       "s": "B",
+       "t": "عبر المناجاة الداخلية."
+      },
+      {
+       "s": "A",
+       "t": "وهل هناك علامات اقتباس؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، بل يختلط صوته بصوت الراوي."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 소설은 누구의 시점이야?\nB: 1인칭 서술자야.\nA: 그가 믿을 만해?\nB: 아니, 신뢰할 수 없는 서술자여서 독자를 오도해.",
+     "en": "A: Whose point of view is this novel?\nB: A first-person narrator.\nA: Is he reliable?\nB: No, he is an unreliable narrator who misleads the reader."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف عرفنا أفكاره؟",
+      "options": [
+       "عبر المناجاة الداخلية",
+       "عبر الحوار",
+       "عبر الرسائل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "خرج خالد من البيت ثقيل الخطى. خيل إليه أنه أضاع الفرصة، فلماذا لم يتكلم؟ وكانت الشمس تغيب وراء المنازل. ثم تساءل في نفسه إن كان قد أخطأ. هكذا تتداخل أصوات الراوي والشخصية."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "서술의 시점은 독자의 이해를 좌우합니다. 1인칭은 친밀하지만 제한적이고, 전지적 시점은 모든 것을 알지만 거리가 있습니다. 자유간접화법은 서술자와 인물의 목소리를 섞어 인물의 생각을 직접 따옴표 없이 전달합니다.",
+     "en": "The choice of narrative viewpoint shapes the reader's understanding. First person is intimate but limited, and the omniscient viewpoint knows everything but is distant. Free indirect discourse blends the voices of narrator and character, conveying a character's thoughts directly without quotation marks."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما شعور خالد؟",
+      "options": [
+       "أنه أضاع الفرصة",
+       "الفرح",
+       "الجوع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما الكلام المنقول الحر؟"
+      },
+      {
+       "s": "B",
+       "t": "أفكار الشخصية بلا علامات اقتباس."
+      },
+      {
+       "s": "A",
+       "t": "ولماذا يستخدم؟"
+      },
+      {
+       "s": "B",
+       "t": "ليقرب القارئ منها."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 이 문장은 누구의 목소리인가요?\n학생: 서술자와 인물의 목소리가 섞여 있습니다.\n교수: 그렇죠. 무엇이라고 부르나요?\n학생: 자유간접화법입니다.",
+     "en": "Professor: Whose voice is this sentence?\nStudent: The narrator's and character's voices are blended.\nProfessor: Right. What is it called?\nStudent: Free indirect discourse."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "أفكار الشخصية بلا علامات ______",
+      "answers": [
+       "اقتباس"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "ليقرب ______ منها",
+      "answers": [
+       "القارئ"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ إليه أنه أضاع الفرصة.\n2) تساءل في ___: أهذا هو الحق؟\n3) خرجت من البيت وأنا ___ في كلامها.",
+    "trans": {
+     "ko": "1) 서술자는 사건을 회상해요. 2) 이 소설은 1인칭 시점이에요. 3) 그는 신뢰할 수 없는 서술자예요.",
+     "en": "1) The narrator recalls the events. 2) The novel is in the first-person point of view. 3) He is an unreliable narrator."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ إليه أنه أضاع الفرصة.",
+      "options": [
+       "خيل",
+       "خال",
+       "مخيل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "تساءل في ___: أهذا هو الحق؟",
+      "options": [
+       "نفسه",
+       "نفس",
+       "أنفس"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "خرجت من البيت وأنا ___ في كلامها.",
+      "options": [
+       "أفكر",
+       "فكر",
+       "تفكير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "يعرف (1) العليم أفكار الشخصية. وتظهر (2) الداخلية بلا اقتباس. ويحدث (3) عند تغير الضمير.",
+    "trans": {
+     "ko": "그녀는 편지를 열어 보았다. 이게 정말 가능한 일인가? 이 문장에는 서술자와 인물의 이중적 목소리가 있다. 독자는 그녀의 생각을 직접 따라간다.",
+     "en": "She opened the letter. Could this really be possible? This sentence has the double voice of narrator and character. The reader follows her thoughts directly."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "الراوي",
+       "راو",
+       "رواية"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "المناجاة",
+       "ناج",
+       "مناج"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "الالتفات",
+       "التفت",
+       "ملتفت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نقد\nيمزج الكاتب في هذه الرواية بين صوته وصوت بطلته من غير علامات اقتباس. تمشي سلمى في الشارع، ثم نقرأ: لماذا لم تقل له شيئًا؟ ألأنها خافت؟ فلا نعرف هل السؤال لها أم للراوي. وهذا الغموض يقرب القارئ من نفسها ويمنحه دورًا في التأويل.",
+    "trans": {
+     "ko": "문학 칼럼\n누구의 목소리인가\n자유간접화법은 서술자와 인물의 경계를 흐린다. 따옴표 없이 인물의 생각이 서술에 스며들기 때문이다. 그래서 독자는 누구의 판단인지 끊임없이 질문하게 된다.",
+     "en": "LITERARY COLUMN\nWhose voice is it?\nFree indirect discourse blurs the boundary between narrator and character. A character's thoughts seep into the narration without quotation marks. So readers keep asking whose judgement it is."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بماذا يتميز أسلوب الكاتب؟",
+      "options": [
+       "مزج صوته بصوت البطلة",
+       "الحوار الطويل",
+       "الوصف الجغرافي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يمنح الغموض القارئ؟",
+      "options": [
+       "دورًا في التأويل",
+       "ملخصًا",
+       "نهاية"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مشت ليلى في الشارع. ألم يكن عليها أن تتكلم؟ ثم عادت إلى البيت صامتة.",
+    "trans": {
+     "ko": "칼럼은 자유간접화법이 서술자와 인물의 경계를 흐린다고 본다. 칼럼은 자유간접화법이 따옴표를 반드시 쓴다고 한다. 칼럼은 독자가 누구의 판단인지 질문하게 된다고 본다.",
+     "en": "The column says free indirect discourse blurs the boundary between narrator and character. The column says free indirect discourse always uses quotation marks. The column says readers ask whose judgement it is."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "عادت ليلى صامتة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "تكلمت ليلى كثيرًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "كانت ليلى طالبة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "علم الراوي أنها تكذب.",
+    "read": "ʿalima ar-rāwī annahā takdhib.",
+    "ko": "이 소설은 1인칭 서술자의 시점으로 전개됩니다.",
+    "en": "The novel unfolds from the point of view of a first-person narrator.",
+    "situation": {
+     "ko": "시점을 설명할 때",
+     "en": "Explaining point of view"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "خرجت وأنا أفكر.",
+    "read": "kharajtu wa'anā ufakkir.",
+    "ko": "전지적 서술자는 모든 인물의 속마음을 압니다.",
+    "en": "An omniscient narrator knows the inner thoughts of every character.",
+    "situation": {
+     "ko": "전지적 시점",
+     "en": "Omniscient narration"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "خيل إليه أن ~.",
+    "read": "khuyyila ilayhi anna ~.",
+    "ko": "신뢰할 수 없는 서술자는 독자를 오도합니다.",
+    "en": "An unreliable narrator misleads the reader.",
+    "situation": {
+     "ko": "서술자의 한계",
+     "en": "Limits of the narrator"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "تساءل في نفسه.",
+    "read": "tasā'ala fī nafsih.",
+    "ko": "자유간접화법은 서술자와 인물의 목소리를 섞습니다.",
+    "en": "Free indirect discourse blends the narrator's and character's voices.",
+    "situation": {
+     "ko": "자유간접화법 설명",
+     "en": "Explaining free indirect discourse"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "كأنه يقول لنفسه ~.",
+    "read": "ka'annahu yaqūlu linafsih ~.",
+    "ko": "그녀는 이제 어떻게 해야 하나? 이런 곤란한 처지에 빠지다니.",
+    "en": "What was she to do now? What a predicament to find herself in.",
+    "situation": {
+     "ko": "자유간접화법 예",
+     "en": "Example of free indirect discourse"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "مناجاة داخلية.",
+    "read": "munājāa dākhiliyya.",
+    "ko": "서술자는 인물과 거리를 두며 아이러니를 만들어 냅니다.",
+    "en": "The narrator keeps a distance from the character and creates irony.",
+    "situation": {
+     "ko": "거리와 아이러니",
+     "en": "Distance and irony"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "التفات بلاغي.",
+    "read": "al-tifātun balāghiyy.",
+    "ko": "그의 변명은 오히려 불안을 은연중에 드러냈습니다.",
+    "en": "His excuses rather betrayed his anxiety.",
+    "situation": {
+     "ko": "서술을 분석할 때",
+     "en": "Analysing narration"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "وجهة نظر الراوي.",
+    "read": "wijha nazari ar-rāwī.",
+    "ko": "시점의 선택은 독자의 이해를 좌우합니다.",
+    "en": "The choice of viewpoint shapes the reader's understanding.",
+    "situation": {
+     "ko": "핵심을 말할 때",
+     "en": "Stating the point"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "خيل إليه أن ~.",
+    "read": "khuyyila ilayhi anna ~.",
+    "ko": "~의 시점에서.",
+    "en": "from the point of view of ..."
+   },
+   {
+    "id": "w2",
+    "t": "تساءل في نفسه ~.",
+    "read": "tasā'ala fī nafsihi ~.",
+    "ko": "서술자와 인물의 목소리를 섞다.",
+    "en": "blend the narrator's and character's voices"
+   },
+   {
+    "id": "w3",
+    "t": "كأنه يقول ~.",
+    "read": "ka'annahu yaqūlu ~.",
+    "ko": "독자를 오도하다.",
+    "en": "mislead the reader"
+   },
+   {
+    "id": "w4",
+    "t": "الراوي العليم ~.",
+    "read": "ar-rāwī al-ʿalīm ~.",
+    "ko": "거리를 두다.",
+    "en": "keep a distance from ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "같은 장면을 1인칭, 3인칭, 자유간접화법으로 나누어 3문장 + 설명 1문장으로 써 보세요.",
+    "en": "Write the same scene in first person, third person and free indirect discourse (three sentences plus one explanatory sentence)."
+   },
+   "must_include": [
+    {
+     "label": "خيل إليه",
+     "match": [
+      "خيل إليه"
+     ]
+    },
+    {
+     "label": "تساءل في نفسه",
+     "match": [
+      "تساءل في نفسه"
+     ]
+    },
+    {
+     "label": "كأنه يقول",
+     "match": [
+      "كأنه يقول"
+     ]
+    },
+    {
+     "label": "الراوي العليم",
+     "match": [
+      "الراوي العليم"
+     ]
+    }
+   ],
+   "model": "الراوي العليم يعرف أفكاره، فخيل إليه أنه أضاع الفرصة. تساءل في نفسه كأنه يقول إن الأمر انتهى.",
+   "model_trans": {
+    "ko": "1인칭: 나는 편지를 열어 보고 숨을 멈췄다. 3인칭: 그녀는 편지를 열어 보고 숨을 멈췄다. 자유간접화법: 그녀는 편지를 열어 보았다. 이게 정말 가능한 일인가? 서술자와 인물의 목소리가 섞이는 방식이다.",
+    "en": "First person: I opened the letter and held my breath. Third person: She opened the letter and held her breath. Free indirect discourse: She opened the letter. Could this really be possible? The narrator's and character's voices blend."
+   }
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c2_u32",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 32,
+  "concept": "C2.U32",
+  "status": "live",
+  "title": {
+   "target": "الإقناع والمغالطات المنطقية",
+   "ko": "설득과 논리적 오류",
+   "en": "Persuasion and logical fallacies"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مُغَالَطَة",
+   "pos": "phrase",
+   "read": "mughālata",
+   "ko": "허수아비 논증",
+   "en": "straw man",
+   "ex": {
+    "t": "ارتكب مغالطة.",
+    "read": "irtakaba mughālata.",
+    "ko": "그는 허수아비 논증을 사용했어요.",
+    "en": "He used a straw man argument."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "تَعْمِيمٌ مُتَسَرِّع",
+   "pos": "phrase",
+   "read": "taʿmīmun mutasarriʿ",
+   "ko": "인신공격",
+   "en": "ad hominem",
+   "ex": {
+    "t": "تعميم متسرع.",
+    "read": "taʿmīmun mutasarriʿ.",
+    "ko": "인신공격은 논점을 흐려요.",
+    "en": "An ad hominem attack distracts from the point."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "شَخْصَنَة",
+   "pos": "phrase",
+   "read": "shakhsana",
+   "ko": "미끄러운 경사",
+   "en": "slippery slope",
+   "ex": {
+    "t": "شخصنة النقاش.",
+    "read": "shakhsana an-niqāsh.",
+    "ko": "그건 미끄러운 경사 논증이에요.",
+    "en": "That is a slippery slope argument."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِحْتِكَام",
+   "pos": "phrase",
+   "read": "ihtikām",
+   "ko": "흑백 논리",
+   "en": "false dilemma",
+   "ex": {
+    "t": "احتكام إلى السلطة.",
+    "read": "ihtikāmun ilā as-sulta.",
+    "ko": "흑백 논리는 선택지를 제한해요.",
+    "en": "A false dilemma limits the choices."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مُنْحَدَرٌ زَلِق",
+   "pos": "phrase",
+   "read": "munhadarun zaliq",
+   "ko": "논점 선취",
+   "en": "begging the question",
+   "ex": {
+    "t": "منحدر زلق.",
+    "read": "munhadarun zaliq.",
+    "ko": "그 주장은 논점을 선취해요.",
+    "en": "That claim begs the question."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "لَا يَلْزَمُ",
+   "pos": "noun",
+   "read": "lā yalzamu",
+   "ko": "오류",
+   "en": "fallacy",
+   "ex": {
+    "t": "لا يلزم من ذلك.",
+    "read": "lā yalzamu min dhalik.",
+    "ko": "그 주장에는 오류가 있어요.",
+    "en": "The argument contains a fallacy."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "سَبَبِيَّة",
+   "pos": "noun",
+   "read": "sababiyya",
+   "ko": "전제",
+   "en": "premise",
+   "ex": {
+    "t": "علاقة سببية.",
+    "read": "ʿalāqa sababiyya.",
+    "ko": "전제가 틀리면 결론도 틀려요.",
+    "en": "If the premise is false, the conclusion fails."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اِرْتِبَاط",
+   "pos": "adj",
+   "read": "irtibāt",
+   "ko": "타당한",
+   "en": "valid",
+   "ex": {
+    "t": "ارتباط لا سببية.",
+    "read": "irtibātun lā sababiyya.",
+    "ko": "그 추론은 타당해요.",
+    "en": "The reasoning is valid."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَضْلِيل",
+   "pos": "verb",
+   "read": "tadlīl",
+   "ko": "반박하다",
+   "en": "refute",
+   "ex": {
+    "t": "حجة مضللة.",
+    "read": "hujja mudallila.",
+    "ko": "그는 주장을 반박했어요.",
+    "en": "He refuted the claim."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِسْتِنْتَاج",
+   "pos": "adj",
+   "read": "istintāj",
+   "ko": "교묘한",
+   "en": "specious",
+   "ex": {
+    "t": "استنتاج خاطئ.",
+    "read": "istintājun khāti'.",
+    "ko": "그건 그럴듯하지만 교묘한 주장이에요.",
+    "en": "It is a plausible but specious argument."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "설득과 논리적 오류: مُغَالَطَة · تَعْمِيمٌ مُتَسَرِّع · هَجْمَةٌ عَلَى اَلشَّخْص · اَلْاِحْتِكَامُ إِلَى اَلسُّلْطَة · اَلْمُنْحَدَرُ اَلزَّلِق · لَا يَلْزَمُ مِنْ ~ أَنَّ ~",
+   "en": "Persuasion and logical fallacies: مغالطة · تعميم متسرع · هجمة على الشخص · الاحتكام إلى السلطة · المنحدر الزلق · لا يلزم من ~ أن ~"
+  },
+  "explain": {
+   "ko": "논리적 오류를 이름 붙여 식별합니다. ① 성급한 일반화: 'تعميم متسرع'—몇 사례로 전체 단정. ② 인신공격: 'هجوم على الشخص / شخصنة النقاش'—주장 대신 사람을 공격. ③ 권위에의 호소: 'الاحتكام إلى السلطة'. ④ 미끄러운 경사: 'المنحدر الزلق'—사소한 한 걸음이 파국으로 이어진다는 주장. ⑤ 상관과 인과 혼동: 'ارتباط لا يعني سببية'. 반박 문형: 'لا يلزم من ~ أن ~'(~에서 ~가 필연적으로 따르지 않는다), 'هذه مغالطة لأن ~'. 비판은 사람이 아니라 논증 구조를 겨냥합니다. 상대의 주장을 가장 강한 형태로 이해한 뒤 반박합니다.",
+   "en": "Name fallacies to spot them. 1) Hasty generalisation: تعميم متسرع. 2) Ad hominem: هجوم على الشخص / شخصنة النقاش. 3) Appeal to authority: الاحتكام إلى السلطة. 4) Slippery slope: المنحدر الزلق. 5) Confusing correlation with cause: ارتباط لا يعني سببية. Rebuttal patterns: لا يلزم من ~ أن ~ (it does not follow that), هذه مغالطة لأن ~. Aim criticism at the argument's structure, not the person. State the opponent's claim in its strongest form before rebutting."
+  },
+  "table": {
+   "head": [
+    "오류 / مغالطة",
+    "뜻 / Meaning",
+    "반박 / رد"
+   ],
+   "rows": [
+    [
+     "تعميم متسرع",
+     "소수 사례 일반화",
+     "العينة صغيرة."
+    ],
+    [
+     "شخصنة",
+     "사람 공격",
+     "ناقش الفكرة."
+    ],
+    [
+     "احتكام للسلطة",
+     "권위 호소",
+     "أين الدليل؟"
+    ],
+    [
+     "منحدر زلق",
+     "연쇄 파국 주장",
+     "لا يلزم ذلك."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "사람이 아니라 논증을 비판합니다.",
+    "en": "Criticise the argument."
+   },
+   {
+    "ko": "상관은 인과가 아닙니다.",
+    "en": "Correlation is not cause."
+   },
+   {
+    "ko": "상대 주장을 정확히 요약합니다.",
+    "en": "State the claim fairly."
+   }
+  ],
+  "examples": [
+   {
+    "t": "هذا تعميم متسرع من حالتين فقط.",
+    "read": "hadhā taʿmīmun mutasarriʿun min hālatayni faqat.",
+    "ko": "그는 허수아비 논증을 사용했어요.",
+    "en": "He used a straw man argument."
+   },
+   {
+    "t": "لا تشخصن النقاش وناقش الفكرة.",
+    "read": "lā tushakhsini an-niqāsha wanāqishi al-fikra.",
+    "ko": "인신공격은 논점을 흐려요.",
+    "en": "An ad hominem attack distracts from the point."
+   },
+   {
+    "t": "احتكم إلى رأي شخص مشهور دون دليل.",
+    "read": "ihtakama ilā ra'yi shakhsin mashhūrin dūna dalīl.",
+    "ko": "흑백 논리는 선택지를 제한해요.",
+    "en": "A false dilemma limits the choices."
+   },
+   {
+    "t": "لا يلزم من هذه الخطوة أن تقع الكارثة.",
+    "read": "lā yalzamu min hadhihi al-khutwa an taqaʿa al-kāritha.",
+    "ko": "그 주장은 논점을 선취해요.",
+    "en": "That claim begs the question."
+   },
+   {
+    "t": "الارتباط لا يعني سببية.",
+    "read": "al-ārtibātu lā yaʿnī sababiyya.",
+    "ko": "그는 그 주장을 반박했어요.",
+    "en": "He refuted the claim."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "هذا ___ متسرع من حالتين فقط.",
+    "options": [
+     "تعميم",
+     "عموم",
+     "عام"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "لا ___ من هذه الخطوة أن تقع الكارثة.",
+    "options": [
+     "يلزم",
+     "لزم",
+     "لازم"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "احتكم إلى ___ شخص مشهور دون دليل.",
+    "options": [
+     "رأي",
+     "راء",
+     "رؤية"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "الارتباط لا يعني ___.",
+    "options": [
+     "سببية",
+     "سبب",
+     "سببي"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل هذا دليل كاف؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 허수아비 논증이란 무엇인가요?",
+     "en": "(Question) What is a straw man argument?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، حالتان لا تكفيان.",
+       "كاف أمس غدًا.",
+       "لا دليل يأكل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف ترد على الهجوم الشخصي؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 흑백 논리란 무엇인가요?",
+     "en": "(Question) What is a false dilemma?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أطلب مناقشة الفكرة.",
+       "أرد ثلاثة.",
+       "لا هجوم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أنت صغير فلا تفهم."
+      },
+      {
+       "s": "B",
+       "t": "هذه شخصنة، ناقش الفكرة."
+      },
+      {
+       "s": "A",
+       "t": "لكن الجميع يعرف ذلك."
+      },
+      {
+       "s": "B",
+       "t": "لا يلزم من ذلك أنه صحيح."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그는 상대의 말을 왜곡해서 비판했어.\nB: 허수아비 논증이네.\nA: 그리고 상대를 인신공격까지 했어.\nB: 그렇다면 논점은 전혀 반박하지 못한 거야.",
+     "en": "A: He distorted his opponent's words and then criticised them.\nB: That is a straw man.\nA: And he even attacked the person.\nB: Then he never refuted the actual point."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما اسم رد A الأول؟",
+      "options": [
+       "شخصنة",
+       "تعميم",
+       "منحدر زلق"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من أشهر المغالطات التعميم المتسرع، كأن نحكم على مدينة بحادثتين. ومنها شخصنة النقاش والاحتكام إلى السلطة. ويجب ألا نخلط بين الارتباط والسببية. وأفضل رد أن نقول لا يلزم من هذا ذلك."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "논리적 오류는 그럴듯해 보이지만 타당하지 않은 추론입니다. 허수아비 논증은 상대의 주장을 왜곡하고, 인신공격은 사람을 공격하며, 흑백 논리는 선택지를 두 개로 제한합니다. 오류를 알면 남의 설득을 비판적으로 평가하고 내 논증도 점검할 수 있습니다.",
+     "en": "Logical fallacies are reasonings that seem plausible but are not valid. A straw man distorts the opponent's claim, an ad hominem attacks the person, and a false dilemma limits the choices to two. Knowing fallacies lets you evaluate others' persuasion critically and check your own arguments."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما مثال التعميم المتسرع؟",
+      "options": [
+       "الحكم على مدينة بحادثتين",
+       "قراءة كتاب",
+       "شراء كتاب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف نكشف المغالطة؟"
+      },
+      {
+       "s": "B",
+       "t": "بتسميتها."
+      },
+      {
+       "s": "A",
+       "t": "ثم؟"
+      },
+      {
+       "s": "B",
+       "t": "نطلب الدليل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "사회자: 이 주장에서 어떤 오류가 보이나요?\n패널: 논점을 선취하고 있습니다.\n사회자: 어떤 의미인가요?\n패널: 증명할 결론을 이미 전제로 삼고 있다는 뜻입니다.",
+     "en": "Moderator: Which fallacy do you see in this claim?\nPanelist: It begs the question.\nModerator: What does that mean?\nPanelist: It already takes the conclusion to be proved as its premise."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "بتسميتها",
+      "answers": [
+       "بتسميتها"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نطلب ______",
+      "answers": [
+       "الدليل"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) هذا ___ متسرع من حالتين فقط.\n2) لا ___ من هذه الخطوة أن تقع الكارثة.\n3) الارتباط لا يعني ___.",
+    "trans": {
+     "ko": "1) 그는 허수아비 논증을 사용했어요. 2) 인신공격은 논점을 흐려요. 3) 흑백 논리는 선택지를 제한해요.",
+     "en": "1) He used a straw man argument. 2) An ad hominem attack distracts from the point. 3) A false dilemma limits the choices."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هذا ___ متسرع من حالتين فقط.",
+      "options": [
+       "تعميم",
+       "عموم",
+       "عام"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لا ___ من هذه الخطوة أن تقع الكارثة.",
+      "options": [
+       "يلزم",
+       "لزم",
+       "لازم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الارتباط لا يعني ___.",
+      "options": [
+       "سببية",
+       "سبب",
+       "سببي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "لا تشخصن (1) وناقش الفكرة. وانتبه إلى (2) إلى السلطة. فهذه (3) منطقية.",
+    "trans": {
+     "ko": "그 주장은 그럴듯하지만 교묘하다. 전제는 증명되지 않았고 결론은 이미 전제에 들어 있다. 이런 논점 선취는 설득력을 떨어뜨린다.",
+     "en": "The claim is plausible but specious. The premise has not been proved, and the conclusion is already contained in it. Such begging the question weakens the persuasion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "النقاش",
+       "ناقش",
+       "منقش"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "الاحتكام",
+       "حكم",
+       "حاكم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "مغالطة",
+       "مغالط",
+       "غلط"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nتبدو بعض الحجج مقنعة وهي واهية. فمن يقول إن كل الشباب كسالى لأنه قابل اثنين منهم يقع في تعميم متسرع. ومن يرد على فكرة بالطعن في صاحبها يشخصن النقاش. ومن يخلط بين ارتباط وسبب يقفز إلى استنتاج غير مبرر. وأول الطريق إلى الإقناع أن نعرف هذه الأخطاء.",
+    "trans": {
+     "ko": "논리 칼럼\n오류를 알아보는 눈\n미끄러운 경사 논증은 작은 양보가 곧 재앙을 부른다고 주장한다. 그러나 각 단계가 실제로 일어나는지 증명하지 않는다면 그것은 오류다. 비판적 독자는 연결 고리를 하나씩 확인한다.",
+     "en": "LOGIC COLUMN\nAn eye for fallacies\nA slippery slope argument claims that a small concession will soon bring disaster. But if it does not show that each step will actually occur, it is a fallacy. A critical reader checks the links one by one."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يفعل من يطعن في صاحب الفكرة؟",
+      "options": [
+       "يشخصن النقاش",
+       "يقدم دليلًا",
+       "يوافق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما أول الطريق إلى الإقناع؟",
+      "options": [
+       "معرفة الأخطاء",
+       "رفع الصوت",
+       "كثرة الأمثلة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "قال زياد إن القطط تجلب الحظ لأن جاره ربح بعد شرائها. فرد أخوه أن الارتباط لا يعني سببية.",
+    "trans": {
+     "ko": "칼럼은 미끄러운 경사 논증이 작은 양보가 재앙을 부른다고 주장한다고 본다. 칼럼은 그 논증이 항상 타당하다고 본다. 칼럼은 비판적 독자가 연결 고리를 하나씩 확인한다고 본다.",
+     "en": "The column says a slippery slope argument claims a small concession will bring disaster. The column says such arguments are always valid. The column says a critical reader checks the links one by one."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "رد الأخ بأن الارتباط لا يعني سببية.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "وافق الأخ زياد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "جار زياد يملك قطتين.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هذا تعميم متسرع.",
+    "read": "hadhā taʿmīmun mutasarriʿ.",
+    "ko": "그는 상대의 주장을 왜곡해 허수아비 논증을 만들었습니다.",
+    "en": "He distorted his opponent's claim to create a straw man.",
+    "situation": {
+     "ko": "허수아비 논증",
+     "en": "Straw man"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لا تشخصن النقاش.",
+    "read": "lā tushakhsini an-niqāsh.",
+    "ko": "그의 비판은 논점이 아니라 사람을 공격하는 인신공격입니다.",
+    "en": "His criticism attacks the person, not the point: an ad hominem.",
+    "situation": {
+     "ko": "인신공격",
+     "en": "Ad hominem"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لا يلزم من ذلك ~.",
+    "read": "lā yalzamu min dhalika ~.",
+    "ko": "그 논증은 작은 양보가 곧 재앙이 된다는 미끄러운 경사입니다.",
+    "en": "That argument is a slippery slope: a small concession leads to disaster.",
+    "situation": {
+     "ko": "미끄러운 경사",
+     "en": "Slippery slope"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "الارتباط لا يعني سببية.",
+    "read": "al-ārtibātu lā yaʿnī sababiyya.",
+    "ko": "그는 찬성 아니면 반대라는 흑백 논리를 폈습니다.",
+    "en": "He presented a false dilemma: either for or against.",
+    "situation": {
+     "ko": "흑백 논리",
+     "en": "False dilemma"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "هذه مغالطة.",
+    "read": "hadhihi mughālata.",
+    "ko": "그 주장은 증명해야 할 결론을 전제에 이미 담고 있습니다.",
+    "en": "The claim assumes in its premise the conclusion it must prove.",
+    "situation": {
+     "ko": "논점 선취",
+     "en": "Begging the question"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "اطلب الدليل.",
+    "read": "itlubi ad-dalīl.",
+    "ko": "전제가 틀리면 아무리 타당한 추론도 결론이 틀립니다.",
+    "en": "If a premise is false, even valid reasoning yields a false conclusion.",
+    "situation": {
+     "ko": "논증을 평가할 때",
+     "en": "Evaluating arguments"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ناقش الفكرة.",
+    "read": "nāqishi al-fikra.",
+    "ko": "그럴듯해 보이지만 그 주장은 교묘합니다.",
+    "en": "The claim seems plausible but is specious.",
+    "situation": {
+     "ko": "비판할 때",
+     "en": "Criticising"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "استنتاج خاطئ.",
+    "read": "istintājun khāti'.",
+    "ko": "논증을 반박할 때는 오류의 유형을 구체적으로 지적하세요.",
+    "en": "When refuting an argument, name the specific type of fallacy.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "هذا ~ متسرع.",
+    "read": "hadhā ~ mutasarriʿ.",
+    "ko": "논점이 아니라 사람을 공격하다.",
+    "en": "attack the person, not the point"
+   },
+   {
+    "id": "w2",
+    "t": "لا يلزم من ~ أن ~.",
+    "read": "lā yalzamu min ~ anna ~.",
+    "ko": "전제가 틀리면 결론도 틀리다.",
+    "en": "If the premise is false, the conclusion fails"
+   },
+   {
+    "id": "w3",
+    "t": "الارتباط لا يعني ~.",
+    "read": "al-ārtibātu lā yaʿnī ~.",
+    "ko": "선택지를 제한하다.",
+    "en": "limit the choices"
+   },
+   {
+    "id": "w4",
+    "t": "هذه مغالطة لأن ~.",
+    "read": "hadhihi mughālata li'anna ~.",
+    "ko": "오류를 지적하다.",
+    "en": "point out a fallacy"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "논리적 오류를 두 가지 이상 지적하며 한 주장을 4문장으로 반박해 보세요.",
+    "en": "Refute a claim in four sentences, pointing out at least two logical fallacies."
+   },
+   "must_include": [
+    {
+     "label": "تعميم متسرع",
+     "match": [
+      "تعميم متسرع"
+     ]
+    },
+    {
+     "label": "لا يلزم من",
+     "match": [
+      "لا يلزم من"
+     ]
+    },
+    {
+     "label": "الارتباط لا يعني",
+     "match": [
+      "الارتباط لا يعني"
+     ]
+    },
+    {
+     "label": "مغالطة لأن",
+     "match": [
+      "مغالطة لأن"
+     ]
+    }
+   ],
+   "model": "هذا تعميم متسرع، ولا يلزم من حالتين أن القاعدة صحيحة. الارتباط لا يعني سببية، وهذه مغالطة لأن العينة صغيرة.",
+   "model_trans": {
+    "ko": "그의 주장에는 두 가지 오류가 있어요. 우선 그는 반대자를 공격하는 인신공격을 했어요. 또한 찬성 아니면 반대라는 흑백 논리를 폈어요. 오류의 유형을 지적해야 반박이 명확해져요.",
+    "en": "His argument contains two fallacies. First, he made an ad hominem attack on his opponent. Second, he presented a false dilemma: either for or against. Naming the type of fallacy makes the refutation clear."
+   }
+  }
+ }
+}

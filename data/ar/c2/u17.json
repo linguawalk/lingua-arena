@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c2_u17",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 17,
+  "concept": "C2.U17",
+  "status": "live",
+  "title": {
+   "target": "التلطيف بالنفي والاستهانة بالوصف",
+   "ko": "절제와 완서법",
+   "en": "Understatement and litotes"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لَا بَأْسَ بِه",
+   "pos": "phrase",
+   "read": "lā ba'sa bih",
+   "ko": "나쁘지 않은",
+   "en": "not bad",
+   "ex": {
+    "t": "عمل لا بأس به.",
+    "read": "ʿamalun lā ba'sa bih.",
+    "ko": "이 계획 나쁘지 않아요.",
+    "en": "This plan isn't bad."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لَيْسَ سَيِّئًا",
+   "pos": "phrase",
+   "read": "laysa sayyi'an",
+   "ko": "약간 문제",
+   "en": "a bit of a problem",
+   "ex": {
+    "t": "الأداء ليس سيئا.",
+    "read": "al-adā'u laysa sayyi'an.",
+    "ko": "마감이 약간 문제예요.",
+    "en": "The deadline is a bit of a problem."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "غَيْرُ قَلِيل",
+   "pos": "phrase",
+   "read": "ghayru qalīl",
+   "ko": "~와 다르지 않은",
+   "en": "not unlike",
+   "ex": {
+    "t": "عدد غير قليل.",
+    "read": "ʿadadun ghayru qalīl.",
+    "ko": "그의 방식은 내 방식과 다르지 않아요.",
+    "en": "His method is not unlike mine."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لَا يَخْلُو مِنْ",
+   "pos": "phrase",
+   "read": "lā yakhlū min",
+   "ko": "없는 것보다 낫다",
+   "en": "not without",
+   "ex": {
+    "t": "لا يخلو من عيوب.",
+    "read": "lā yakhlū min ʿuyūb.",
+    "ko": "그 계획은 위험이 없지 않아요.",
+    "en": "The plan is not without risk."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "لَيْسَ بِاَلْهَيِّن",
+   "pos": "phrase",
+   "read": "laysa biālhayyin",
+   "ko": "거절하지 않다",
+   "en": "I wouldn't say no",
+   "ex": {
+    "t": "أمر ليس بالهين.",
+    "read": "amrun laysa biālhayyin.",
+    "ko": "커피 한잔 마다하지 않을게요.",
+    "en": "I wouldn't say no to a coffee."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مُوَفَّق",
+   "pos": "adj",
+   "read": "muwaffaq",
+   "ko": "상당한",
+   "en": "considerable",
+   "ex": {
+    "t": "لم يكن موفقا.",
+    "read": "lam yakun muwaffaqan.",
+    "ko": "상당한 노력이 필요했어요.",
+    "en": "It took considerable effort."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "بِلَا شَكّ",
+   "pos": "adj",
+   "read": "bilā shakk",
+   "ko": "절제된",
+   "en": "restrained",
+   "ex": {
+    "t": "نجاح بلا شك.",
+    "read": "najāhun bilā shakk.",
+    "ko": "그의 반응은 절제되어 있었어요.",
+    "en": "His reaction was restrained."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "نَوْعًا مَا",
+   "pos": "phrase",
+   "read": "nawʿan mā",
+   "ko": "꽤 괜찮은",
+   "en": "rather good",
+   "ex": {
+    "t": "نوعا ما جيد.",
+    "read": "nawʿan mā jayyid.",
+    "ko": "결과는 꽤 괜찮았어요.",
+    "en": "The result was rather good."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "إِلَى حَدٍّ مَا",
+   "pos": "phrase",
+   "read": "ilā haddin mā",
+   "ko": "조금도 ~않다",
+   "en": "not in the least",
+   "ex": {
+    "t": "إلى حد ما.",
+    "read": "ilā haddin mā.",
+    "ko": "나는 조금도 놀라지 않았어요.",
+    "en": "I was not in the least surprised."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِسْتِخْفَاف",
+   "pos": "phrase",
+   "read": "istikhfāf",
+   "ko": "무시할 수 없는",
+   "en": "not negligible",
+   "ex": {
+    "t": "استخفاف بالأمر.",
+    "read": "istikhfāfun biāl'amr.",
+    "ko": "그 비용은 무시할 수 없어요.",
+    "en": "The cost is not negligible."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "절제와 완서법: لَا بَأْسَ بِهِ · لَيْسَ سَيِّئًا · غَيْرُ قَلِيل · لَا يَخْلُو مِنْ ~ · لَيْسَ بِاَلْهَيِّن · لَمْ يَكُنْ مُوَفَّقًا",
+   "en": "Understatement and litotes: لا بأس به · ليس سيئا · غير قليل · لا يخلو من ~ · ليس بالهين · لم يكن موفقا"
+  },
+  "explain": {
+   "ko": "완서법(litotes)은 부정어로 긍정을 약화·우회해 표현하는 수사입니다. 'لا بأس به'(나쁘지 않다 = 괜찮다), 'ليس سيئًا'(나쁘지 않다 = 꽤 좋다), 'غير قليل'(적지 않은), 'لا يخلو من ~'(~이 없지 않다), 'ليس بالهين'(쉽지 않다 = 매우 어렵다), 'لم يكن موفقًا'(성공적이지 못했다 = 실패). 'ليس + 형용사 + 목적격'은 부정 어감이지만 의미는 완곡한 긍정/부정입니다. 'لا يخلو من'은 '~가 전혀 없지 않다'로 '~도 있다'는 뜻입니다. 격식 글에서 비판을 부드럽게 할 때 유용합니다.",
+   "en": "Litotes weakens or softens a statement by negating its opposite. لا بأس به (not bad = fine), ليس سيئًا (quite good), غير قليل (not a few = many), لا يخلو من ~ (not without ~ = has some), ليس بالهين (not easy = very hard), لم يكن موفقًا (was not successful = failed). The negated form sounds negative but the meaning is a mild positive or negative. لا يخلو من means 'it does contain some'. Useful for softening criticism in formal writing."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "표면 / Surface",
+    "실제 / Real"
+   ],
+   "rows": [
+    [
+     "لا بأس به",
+     "나쁘지 않다",
+     "괜찮다"
+    ],
+    [
+     "غير قليل",
+     "적지 않다",
+     "많다"
+    ],
+    [
+     "لا يخلو من ~",
+     "~가 없지 않다",
+     "~가 있다"
+    ],
+    [
+     "ليس بالهين",
+     "쉽지 않다",
+     "매우 어렵다"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "비판을 부드럽게 합니다.",
+    "en": "Softens criticism."
+   },
+   {
+    "ko": "'لا يخلو من'은 '~도 있다'입니다.",
+    "en": "لا يخلو من means has some."
+   },
+   {
+    "ko": "과용하면 불분명해집니다.",
+    "en": "Overuse blurs meaning."
+   }
+  ],
+  "examples": [
+   {
+    "t": "الأداء ليس سيئا بالمرة.",
+    "read": "al-adā'u laysa sayyi'an biālmarra.",
+    "ko": "이 계획은 나쁘지 않아요.",
+    "en": "This plan isn't bad."
+   },
+   {
+    "t": "حضر عدد غير قليل من الناس.",
+    "read": "hadara ʿadadun ghayru qalīlin mina an-nās.",
+    "ko": "마감이 약간 문제예요.",
+    "en": "The deadline is a bit of a problem."
+   },
+   {
+    "t": "الخطة لا تخلو من عيوب.",
+    "read": "al-khutta lā takhlū min ʿuyūb.",
+    "ko": "그 계획은 위험이 없지 않아요.",
+    "en": "The plan is not without risk."
+   },
+   {
+    "t": "أمر ليس بالهين إقناع الجميع.",
+    "read": "amrun laysa biālhayyini iqnāʿu al-jamīʿ.",
+    "ko": "커피 한잔 마다하지 않을게요.",
+    "en": "I wouldn't say no to a coffee."
+   },
+   {
+    "t": "لم يكن القرار موفقا.",
+    "read": "lam yakuni al-qarāru muwaffaqan.",
+    "ko": "그 비용은 무시할 수 없어요.",
+    "en": "The cost is not negligible."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "عمل ___ بأس به.",
+    "options": [
+     "لا",
+     "لم",
+     "ليس"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "حضر عدد ___ قليل.",
+    "options": [
+     "غير",
+     "لا",
+     "ما"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "الخطة لا ___ من عيوب.",
+    "options": [
+     "تخلو",
+     "تخل",
+     "خالية"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لم يكن القرار ___.",
+    "options": [
+     "موفقًا",
+     "موفق",
+     "توفيق"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما رأيك في الفيلم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 발표가 어땠나요?",
+     "en": "(Question) How was the presentation?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ليس سيئًا بالمرة.",
+       "الفيلم أمس غدًا.",
+       "لا فيلم يأكل."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم حضر من الناس؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 새 일정은 괜찮을까요?",
+     "en": "(Question) Is the new schedule okay?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "عدد غير قليل.",
+       "عدد ثلاثة أمس.",
+       "لا ناس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف كان العرض؟"
+      },
+      {
+       "s": "B",
+       "t": "لا بأس به، لكنه لا يخلو من أخطاء."
+      },
+      {
+       "s": "A",
+       "t": "وهل كان الجمهور كبيرًا؟"
+      },
+      {
+       "s": "B",
+       "t": "عدد غير قليل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그 발표 어땠어?\nB: 나쁘지 않았어. 다만 시간이 약간 문제였지.\nA: 위험은 없었어?\nB: 위험이 없지는 않았지만, 결과는 꽤 괜찮았어.",
+     "en": "A: How was that presentation?\nB: Not bad. The timing was a bit of a problem, though.\nA: Were there any risks?\nB: It wasn't without risk, but the result was rather good."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف كان العرض؟",
+      "options": [
+       "لا بأس به مع أخطاء",
+       "ممتازًا بلا أخطاء",
+       "سيئًا جدًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لم يكن القرار موفقًا، لكن النتائج ليست سيئة. والخطة لا تخلو من عيوب، غير أن عدد المستفيدين غير قليل. وإقناع الجميع بها أمر ليس بالهين."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영국식 영어는 절제를 즐깁니다. not bad는 매우 좋다는 뜻일 수 있고, a bit of a problem은 큰 문제를 뜻할 수 있습니다. 이중 부정인 not unlike나 not without는 단정을 피하면서 신중하게 말하는 방법입니다.",
+     "en": "British English enjoys understatement. Not bad can mean very good, and a bit of a problem can mean a serious one. Double negatives such as not unlike and not without are ways of speaking cautiously while avoiding assertion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما رأي المتحدث في إقناع الجميع؟",
+      "options": [
+       "ليس بالهين",
+       "سهل",
+       "مستحيل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف وجدت الكتاب؟"
+      },
+      {
+       "s": "B",
+       "t": "لا بأس به."
+      },
+      {
+       "s": "A",
+       "t": "هل أعجبك؟"
+      },
+      {
+       "s": "B",
+       "t": "ليس سيئًا بالمرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "상사: 이 제안은 어떻게 생각하세요?\n직원: 나쁘지 않다고 생각합니다. 다만 비용이 문제입니다.\n상사: 비용이 무시할 수 없나요?\n직원: 네, 결코 작지 않습니다.",
+     "en": "Boss: What do you think of this proposal?\nStaff member: I think it's not bad. The cost is a problem, though.\nBoss: Is the cost not negligible?\nStaff member: Yes, it's by no means small."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "لا ______ به",
+      "answers": [
+       "بأس"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "ليس ______ بالمرة",
+      "answers": [
+       "سيئا",
+       "سيئًا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) عمل ___ بأس به.\n2) حضر عدد ___ قليل.\n3) الخطة لا ___ من عيوب.",
+    "trans": {
+     "ko": "1) 이 계획은 나쁘지 않아요. 2) 마감이 약간 문제예요. 3) 그 계획은 위험이 없지 않아요.",
+     "en": "1) This plan isn't bad. 2) The deadline is a bit of a problem. 3) The plan is not without risk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "عمل ___ بأس به.",
+      "options": [
+       "لا",
+       "لم",
+       "ليس"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "حضر عدد ___ قليل.",
+      "options": [
+       "غير",
+       "لا",
+       "ما"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الخطة لا ___ من عيوب.",
+      "options": [
+       "تخلو",
+       "تخل",
+       "خالية"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "لم يكن القرار (1). لكن النتائج (2) سيئة. وإقناع الجميع أمر ليس (3).",
+    "trans": {
+     "ko": "그의 반응은 놀라울 만큼 절제되어 있었다. 그는 결과가 꽤 괜찮다고만 말했다. 그러나 그의 표정은 그가 매우 기뻐하고 있음을 보여 주었다.",
+     "en": "His reaction was remarkably restrained. He only said the result was rather good. His expression, however, showed he was very pleased."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "موفقًا",
+       "موفق",
+       "توفيق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ليست",
+       "ليس",
+       "لست"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "بالهين",
+       "هين",
+       "هينًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نقد\nالرواية لا بأس بها، لكنها لا تخلو من ثغرات في البناء. وعدد غير قليل من الشخصيات يبدو بلا دور. غير أن اللغة ليست سيئة بالمرة، وبعض المشاهد ليس بالهين نسيانها.",
+    "trans": {
+     "ko": "영국 문화\n말하지 않는 기술\n영국인은 흔히 감정을 줄여 말한다. '나쁘지 않다'는 사실상 극찬일 수 있다. 외국인은 이 완서법을 이해하기 어려울 수 있으므로 억양과 맥락을 함께 살펴야 한다.",
+     "en": "BRITISH CULTURE\nThe art of saying less\nThe British often understate their feelings. 'Not bad' can in effect be high praise. Foreigners may find this understatement hard to grasp, so tone and context must be read together."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما رأي الناقد في الرواية؟",
+      "options": [
+       "لا بأس بها مع ثغرات",
+       "ممتازة",
+       "سيئة تمامًا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما رأيه في اللغة؟",
+      "options": [
+       "ليست سيئة",
+       "سيئة",
+       "معقدة جدًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "عرض المخرج فيلمه الجديد. ولم يكن موفقًا في النهاية. لكن التصوير لم يكن سيئًا.",
+    "trans": {
+     "ko": "글은 영국인이 흔히 감정을 줄여 말한다고 본다. 글은 '나쁘지 않다'가 항상 비판이라고 한다. 글은 억양과 맥락을 함께 살펴야 한다고 본다.",
+     "en": "The text says the British often understate their feelings. The text says 'Not bad' is always criticism. The text says tone and context must be read together."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "لم تكن النهاية موفقة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "أعجبت النهاية الجميع.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الفيلم عن الحرب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "لا بأس به.",
+    "read": "lā ba'sa bihi.",
+    "ko": "이 계획은 나쁘지 않습니다.",
+    "en": "This plan isn't at all bad.",
+    "situation": {
+     "ko": "완곡한 칭찬을 할 때",
+     "en": "Understated praise"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ليس سيئا.",
+    "read": "laysa sayyi'an.",
+    "ko": "납기가 약간 문제가 될 수 있습니다.",
+    "en": "The delivery date could be a bit of a problem.",
+    "situation": {
+     "ko": "문제를 가볍게 말할 때",
+     "en": "Understating a problem"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "عدد غير قليل.",
+    "read": "ʿadadun ghayru qalīl.",
+    "ko": "그 계획에는 위험이 없지 않습니다.",
+    "en": "The plan is not without risk.",
+    "situation": {
+     "ko": "이중 부정으로 말할 때",
+     "en": "Using a double negative"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لا يخلو من عيوب.",
+    "read": "lā yakhlū min ʿuyūb.",
+    "ko": "그의 반응은 놀라울 만큼 절제되어 있었습니다.",
+    "en": "His reaction was remarkably restrained.",
+    "situation": {
+     "ko": "절제된 반응을 말할 때",
+     "en": "Describing restraint"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أمر ليس بالهين.",
+    "read": "amrun laysa biālhayyin.",
+    "ko": "그 비용은 결코 무시할 수 없습니다.",
+    "en": "The cost is by no means negligible.",
+    "situation": {
+     "ko": "중요함을 에둘러 말할 때",
+     "en": "Indirectly stressing importance"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لم يكن موفقا.",
+    "read": "lam yakun muwaffaqan.",
+    "ko": "저는 휴가를 마다하지 않겠습니다.",
+    "en": "I wouldn't say no to a holiday.",
+    "situation": {
+     "ko": "속마음을 재치 있게 말할 때",
+     "en": "Expressing desire wittily"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "إلى حد ما.",
+    "read": "ilā haddin mā.",
+    "ko": "그의 말투는 내 말투와 다르지 않습니다.",
+    "en": "His tone is not unlike mine.",
+    "situation": {
+     "ko": "유사성을 에둘러 말할 때",
+     "en": "Indirect similarity"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "نوعا ما جيد.",
+    "read": "nawʿan mā jayyid.",
+    "ko": "그 결과는 꽤 괜찮았습니다.",
+    "en": "The result was rather good.",
+    "situation": {
+     "ko": "칭찬을 줄여 말할 때",
+     "en": "Moderate praise"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "لا بأس بـ~.",
+    "read": "lā ba'sa biـ~.",
+    "ko": "나쁘지 않다.",
+    "en": "not bad / not at all bad"
+   },
+   {
+    "id": "w2",
+    "t": "ليس ~.",
+    "read": "laysa ~.",
+    "ko": "~이 없지 않다.",
+    "en": "not without ..."
+   },
+   {
+    "id": "w3",
+    "t": "غير قليل.",
+    "read": "ghayru qalīl.",
+    "ko": "~와 다르지 않다.",
+    "en": "not unlike ..."
+   },
+   {
+    "id": "w4",
+    "t": "لا يخلو من ~.",
+    "read": "lā yakhlū min ~.",
+    "ko": "~을 마다하지 않겠다.",
+    "en": "I wouldn't say no to ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "절제와 완서법을 사용해 평가를 4문장으로 써 보세요.",
+    "en": "Write a four-sentence evaluation using understatement and litotes."
+   },
+   "must_include": [
+    {
+     "label": "لا بأس به",
+     "match": [
+      "لا بأس"
+     ]
+    },
+    {
+     "label": "ليس",
+     "match": [
+      "ليس"
+     ]
+    },
+    {
+     "label": "غير قليل",
+     "match": [
+      "غير قليل"
+     ]
+    },
+    {
+     "label": "لا يخلو من",
+     "match": [
+      "لا يخلو من"
+     ]
+    }
+   ],
+   "model": "العمل لا بأس به وليس سيئا، وعدد المستفيدين غير قليل. لكنه لا يخلو من عيوب.",
+   "model_trans": {
+    "ko": "전반적으로 그 계획은 나쁘지 않아요. 다만 일정이 약간 문제예요. 위험이 없지 않지만, 득이 더 커 보여요. 저는 시도해 보는 것을 마다하지 않겠어요.",
+    "en": "Overall, the plan isn't bad. The schedule, though, is a bit of a problem. It is not without risk, but the gains seem greater. I wouldn't say no to giving it a try."
+   }
+  }
+ }
+}

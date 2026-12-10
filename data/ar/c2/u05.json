@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c2_u05",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 5,
+  "concept": "C2.U05",
+  "status": "live",
+  "title": {
+   "target": "الحال والجمل الحالية في النثر الأدبي",
+   "ko": "분사구문과 문학적 산문",
+   "en": "Participle and absolute constructions in literary prose"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "حَال",
+   "pos": "phrase",
+   "read": "hāl",
+   "ko": "마침내",
+   "en": "at long last",
+   "ex": {
+    "t": "جاء مسرعا.",
+    "read": "jā'a musriʿan.",
+    "ko": "마침내 그들은 정상에 도착했어요.",
+    "en": "At long last they reached the summit."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مُتَأَمِّل",
+   "pos": "adv",
+   "read": "muta'ammil",
+   "ko": "조용히",
+   "en": "quietly",
+   "ex": {
+    "t": "وقف متأملا.",
+    "read": "waqafa muta'ammilan.",
+    "ko": "그녀는 조용히 문을 닫았어요.",
+    "en": "She quietly closed the door."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "وَاثِق",
+   "pos": "verb",
+   "read": "wāthiq",
+   "ko": "멈추어 서다",
+   "en": "pause",
+   "ex": {
+    "t": "مشت واثقة.",
+    "read": "mashat wāthiqa.",
+    "ko": "그는 잠시 멈추어 숨을 골랐어요.",
+    "en": "He paused to catch his breath."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَنْهَكَهُ",
+   "pos": "verb",
+   "read": "anhakahu",
+   "ko": "주저하다",
+   "en": "hesitate",
+   "ex": {
+    "t": "أنهكه التعب.",
+    "read": "anhakahu at-taʿab.",
+    "ko": "그는 대답하기 전에 주저했어요.",
+    "en": "He hesitated before answering."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "أَذْيَال",
+   "pos": "phrase",
+   "read": "adhyāl",
+   "ko": "뒤돌아보다",
+   "en": "glance back",
+   "ex": {
+    "t": "يجر أذيال الخيبة.",
+    "read": "yajurru adhyāla al-khayba.",
+    "ko": "그녀는 떠나며 한 번 뒤돌아보았어요.",
+    "en": "She glanced back as she left."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "غَابَ",
+   "pos": "phrase",
+   "read": "ghāba",
+   "ko": "~을 고려하면",
+   "en": "all things considered",
+   "ex": {
+    "t": "غابت الشمس.",
+    "read": "ghābati ash-shams.",
+    "ko": "모든 것을 고려하면 훌륭한 성과예요.",
+    "en": "All things considered, it is a fine result."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تِلَال",
+   "pos": "phrase",
+   "read": "tilāl",
+   "ko": "~에 따라",
+   "en": "depending on",
+   "ex": {
+    "t": "خلف التلال.",
+    "read": "khalfa at-tilāl.",
+    "ko": "날씨에 따라 계획이 바뀔 수 있어요.",
+    "en": "Plans may change depending on the weather."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "حَائِر",
+   "pos": "conj",
+   "read": "hā'ir",
+   "ko": "~하기 때문에",
+   "en": "given that",
+   "ex": {
+    "t": "نظر حائرا.",
+    "read": "nazara hā'iran.",
+    "ko": "그가 경험이 많다는 점을 감안하면 믿을 만해요.",
+    "en": "Given that he is experienced, he is reliable."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مُنْكَسِر",
+   "pos": "phrase",
+   "read": "munkasir",
+   "ko": "어둠 속에서",
+   "en": "in the half-light",
+   "ex": {
+    "t": "عاد منكسرا.",
+    "read": "ʿāda munkasiran.",
+    "ko": "어스름 속에서 그는 길을 찾았어요.",
+    "en": "In the half-light he found the path."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مُطْرِق",
+   "pos": "adj",
+   "read": "mutriq",
+   "ko": "집중한",
+   "en": "intent",
+   "ex": {
+    "t": "جلس مطرقا.",
+    "read": "jalasa mutriqan.",
+    "ko": "그는 책에 몰두해 있었어요.",
+    "en": "He was intent on his book."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "분사·절대 구문과 문학적 산문: وَقَفَ مُتَأَمِّلًا ~ · وَاَلشَّمْسُ تَغِيبُ · وَقَدْ أَنْهَكَهُ ~ · رَافِعًا رَأْسَهُ · يَجُرُّ أَذْيَالَ ~",
+   "en": "Participle and absolute constructions: وقف متأملا ~ · والشمس تغيب · وقد أنهكه ~ · رافعا رأسه · يجر أذيال ~"
+  },
+  "explain": {
+   "ko": "문학적 산문은 부대 상황을 '하르(حال)'로 압축합니다. ① 단어 하르: 'وقف متأملًا البحر'(바다를 응시하며 섰다)—능동분사 대격. ② 주어+동사 하르: 'جلسنا والشمس تغيب'—'واو الحال + 명사절/미완료'. ③ 완료 하르: 'غادر المكان وقد أنهكه التعب'—'واو + قد + 완료'. ④ 연속 하르: 'مشت واثقةً رافعةً رأسها'. 하르는 항상 비한정 대격이며 주어의 성·수에 일치합니다. 'يجر أذيال الخيبة'(실망을 끌고) 같은 정형구는 은유적 하르입니다. 한 문장에 하르가 세 개를 넘으면 리듬이 무거워집니다.",
+   "en": "Literary prose compresses circumstances into the ḥāl. 1) Single-word ḥāl: وقف متأملًا البحر (stood contemplating the sea) — an accusative active participle. 2) Clause ḥāl: جلسنا والشمس تغيب — wāw al-ḥāl + nominal clause or imperfect. 3) Perfect ḥāl: غادر المكان وقد أنهكه التعب — wāw + qad + perfect. 4) Chained ḥāl: مشت واثقةً رافعةً رأسها. A ḥāl is indefinite accusative and agrees with its owner in gender and number. Set phrases like يجر أذيال الخيبة are figurative ḥāl. More than three ḥāl in one sentence weighs the rhythm down."
+  },
+  "table": {
+   "head": [
+    "종류 / نوع",
+    "구조 / بنية",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "단어 하르",
+     "능동분사 대격",
+     "وقف متأملًا."
+    ],
+    [
+     "명사절 하르",
+     "واو + 명사 + 미완료",
+     "والشمس تغيب."
+    ],
+    [
+     "완료 하르",
+     "واو + قد + 완료",
+     "وقد أنهكه التعب."
+    ],
+    [
+     "연속 하르",
+     "분사 + 분사",
+     "واثقةً رافعةً رأسها."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "하르는 비한정 대격입니다.",
+    "en": "ḥāl is indefinite accusative."
+   },
+   {
+    "ko": "소유자와 성·수가 일치합니다.",
+    "en": "It agrees in gender and number."
+   },
+   {
+    "ko": "셋을 넘기지 않습니다.",
+    "en": "Keep to three at most."
+   }
+  ],
+  "examples": [
+   {
+    "t": "وقف متأملا البحر.",
+    "read": "waqafa muta'ammilan al-bahr.",
+    "ko": "편지를 다 쓰고 나서 그녀는 창가로 갔어요.",
+    "en": "Having finished the letter, she went to the window."
+   },
+   {
+    "t": "غادر المكان وقد أنهكه التعب.",
+    "read": "ghādara al-makāna waqad anhakahu at-taʿab.",
+    "ko": "문이 열려 있어서 바람이 들어왔어요.",
+    "en": "The door being open, the wind blew in."
+   },
+   {
+    "t": "جلسنا والشمس تغيب خلف التلال.",
+    "read": "jalasnā wālsshamsu taghību khalfa at-tilāl.",
+    "ko": "날씨가 허락한다면 우리는 내일 떠날 거예요.",
+    "en": "Weather permitting, we will leave tomorrow."
+   },
+   {
+    "t": "عاد خائبا يجر أذيال الخيبة.",
+    "read": "ʿāda khā'iban yajurru adhyāla al-khayba.",
+    "ko": "잠시 멈춘 뒤 그는 천천히 대답했어요.",
+    "en": "Pausing for a moment, he answered slowly."
+   },
+   {
+    "t": "مشت واثقة رافعة رأسها.",
+    "read": "mashat wāthiqa rāfiʿa ra'sahā.",
+    "ko": "모든 것을 고려하면 그것은 훌륭한 결과예요.",
+    "en": "All things considered, it is an excellent result."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "وقف ___ البحر.",
+    "options": [
+     "متأملًا",
+     "متأمل",
+     "متأملٌ"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "غادر المكان ___ أنهكه التعب.",
+    "options": [
+     "وقد",
+     "فقد",
+     "لقد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "جلسنا ___ تغيب خلف التلال.",
+    "options": [
+     "والشمس",
+     "الشمس",
+     "للشمس"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "مشت ___ رافعة رأسها.",
+    "options": [
+     "واثقة",
+     "واثق",
+     "واثقًا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف عاد الرجل؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의가 끝난 뒤 무엇을 했나요?",
+     "en": "(Question) What did you do after the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "عاد خائبًا.",
+       "عاد أمس غدًا.",
+       "لا عودة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف دخلت الفتاة القاعة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 소풍은 어떻게 되나요?",
+     "en": "(Question) What about the picnic?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "دخلت واثقة.",
+       "دخلت ثلاثة.",
+       "لا قاعة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف كان وجه الأب عند عودته؟"
+      },
+      {
+       "s": "B",
+       "t": "عاد منكسرًا يجر أذيال الخيبة."
+      },
+      {
+       "s": "A",
+       "t": "وماذا فعل؟"
+      },
+      {
+       "s": "B",
+       "t": "جلس صامتًا مطرقًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 보고서를 다 읽었어?\nB: 응, 다 읽고 나서 의견을 정리했어.\nA: 그럼 내일 회의에서 발표할 수 있겠네.\nB: 날씨가 나빠서 교통이 막히지 않는다면 말이야.",
+     "en": "A: Have you read the report?\nB: Yes; having read it, I organised my views.\nA: So you can present at tomorrow's meeting.\nB: Traffic permitting, that is."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف جلس الأب؟",
+      "options": [
+       "صامتًا مطرقًا",
+       "ضاحكًا",
+       "غاضبًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "وقف الصياد على الشاطئ متأملًا الأفق. والشمس تغيب خلف التلال وقد لونت السماء بالأحمر. ثم مشى بطيئًا يحمل شباكه، وفي قلبه رضا هادئ."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "분사구문은 문장을 간결하게 만들고 문학적 산문에 우아한 흐름을 줍니다. 완료 분사구문(having + 과거분사)은 앞선 행동을 나타내고, 독립 분사구문은 주어가 다른 분사구를 이끕니다. 주어를 분명히 하여 오해를 피하세요.",
+     "en": "Participle clauses make sentences concise and give literary prose an elegant flow. A perfect participle clause (having + past participle) shows an earlier action, and an absolute construction introduces a participle phrase with its own subject. Make the subject clear to avoid misreading."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين وقف الصياد؟",
+      "options": [
+       "على الشاطئ",
+       "في السوق",
+       "في القارب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "دخلت واثقة رافعة رأسها."
+      },
+      {
+       "s": "B",
+       "t": "وماذا فعل الحضور؟"
+      },
+      {
+       "s": "A",
+       "t": "صمتوا مبهورين."
+      },
+      {
+       "s": "B",
+       "t": "وكيف خرجت؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "작가: 이 장면의 문장이 너무 길어요.\n편집자: 분사구문으로 줄여 보세요.\n작가: 예를 들면요?\n편집자: '문을 닫고 나서, 그는 조용히 떠났다'처럼요.",
+     "en": "Writer: The sentences in this scene are too long.\nEditor: Try shortening them with participle clauses.\nWriter: For example?\nEditor: Something like 'Having closed the door, he left quietly.'"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دخلت واثقة رافعة ______",
+      "answers": [
+       "رأسها"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "صمتوا ______",
+      "answers": [
+       "مبهورين"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) وقف ___ البحر.\n2) غادر المكان ___ أنهكه التعب.\n3) مشت ___ رافعة رأسها.",
+    "trans": {
+     "ko": "1) 편지를 다 쓰고 나서 그녀는 창가로 갔어요. 2) 문이 열려 있어서 바람이 들어왔어요. 3) 날씨가 허락한다면 내일 떠날 거예요.",
+     "en": "1) Having finished the letter, she went to the window. 2) The door being open, the wind blew in. 3) Weather permitting, we will leave tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "وقف ___ البحر.",
+      "options": [
+       "متأملًا",
+       "متأمل",
+       "متأملٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "غادر المكان ___ أنهكه التعب.",
+      "options": [
+       "وقد",
+       "فقد",
+       "لقد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "مشت ___ رافعة رأسها.",
+      "options": [
+       "واثقة",
+       "واثق",
+       "واثقًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "عاد الصياد (1) الأفق. وجلس (2) الشمس تغيب. وانصرف (3) رأسه.",
+    "trans": {
+     "ko": "문이 열리자 그는 어둠 속으로 걸음을 옮겼다. 잠시 멈추어 귀를 기울인 뒤, 그는 천천히 앞으로 나아갔다. 모든 것을 감안하면 그것은 현명한 선택이었다.",
+     "en": "The door having opened, he stepped into the dark. Pausing to listen, he moved slowly forward. All things considered, it was a wise choice."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "متأملًا",
+       "متأمل",
+       "تأمل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "والشمس",
+       "الشمس",
+       "للشمس"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "رافعًا",
+       "رافع",
+       "رفع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقطع أدبي\nوقفت الأم عند الباب تنتظر ابنها وقد أنهكها السهر. وكانت الريح تعبث بثوبها والليل يزداد برودة. وحين رأته قادمًا بعيدًا ركضت إليه باكية فرحة، تضمه إلى صدرها كأنها لا تصدق.",
+    "trans": {
+     "ko": "단편 소설\n귀향\n오랜 여행을 마치고 그는 마침내 고향에 돌아왔다. 어스름 속에서 낯익은 길을 더듬으며 그는 집으로 향했다. 문이 열려 있었다. 숨을 고르며 그는 천천히 안으로 들어갔다.",
+     "en": "SHORT STORY\nHomecoming\nHaving ended a long journey, he at long last returned to his hometown. Feeling his way along the familiar path in the half-light, he headed home. The door was open. Catching his breath, he stepped slowly inside."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف وقفت الأم؟",
+      "options": [
+       "تنتظر وقد أنهكها السهر",
+       "نائمة",
+       "غاضبة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كيف ركضت إلى ابنها؟",
+      "options": [
+       "باكية فرحة",
+       "غاضبة",
+       "هادئة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "عاد الجندي إلى قريته منهكًا. وقفت أمه تنتظره والدموع في عينيها. فضمته طويلًا.",
+    "trans": {
+     "ko": "이야기의 주인공은 긴 여행을 마치고 돌아왔다. 문은 잠겨 있었다. 그는 천천히 안으로 들어갔다.",
+     "en": "The protagonist returned after a long journey. The door was locked. He stepped slowly inside."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "عاد الجندي منهكًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "لم تنتظره أمه.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "القرية على الجبل.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "وقف متأملا البحر.",
+    "read": "waqafa muta'ammilan al-bahr.",
+    "ko": "보고서를 다 읽고 나서 그는 결론을 내렸습니다.",
+    "en": "Having read the report, he reached a conclusion.",
+    "situation": {
+     "ko": "완료된 행동 뒤의 행동을 말할 때",
+     "en": "An action after a completed one"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "غادر وقد أنهكه التعب.",
+    "read": "ghādara waqad anhakahu at-taʿab.",
+    "ko": "문이 닫혀 있었기 때문에 우리는 뒷문으로 들어갔습니다.",
+    "en": "The front door being locked, we entered by the back.",
+    "situation": {
+     "ko": "독립 분사구문으로 이유를 말할 때",
+     "en": "Absolute construction for reason"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "جلسنا والشمس تغيب.",
+    "read": "jalasnā wālsshamsu taghīb.",
+    "ko": "날씨가 허락한다면 행사는 야외에서 열립니다.",
+    "en": "Weather permitting, the event will be held outdoors.",
+    "situation": {
+     "ko": "조건을 간결하게 나타낼 때",
+     "en": "A concise condition"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "عاد خائبا.",
+    "read": "ʿāda khā'iban.",
+    "ko": "발걸음을 멈춘 채 그녀는 뒤를 돌아보았습니다.",
+    "en": "Stopping in her tracks, she glanced back.",
+    "situation": {
+     "ko": "동시 동작을 묘사할 때",
+     "en": "Describing simultaneous action"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "مشت واثقة رافعة رأسها.",
+    "read": "mashat wāthiqa rāfiʿa ra'sahā.",
+    "ko": "모든 것을 감안하면 우리의 선택은 옳았습니다.",
+    "en": "All things considered, our choice was the right one.",
+    "situation": {
+     "ko": "종합 판단을 나타낼 때",
+     "en": "A summing-up judgement"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "جلس مطرقا صامتا.",
+    "read": "jalasa mutriqan sāmitan.",
+    "ko": "어스름 속에서 길을 더듬으며 그는 걸음을 옮겼습니다.",
+    "en": "Feeling his way through the half-light, he moved on.",
+    "situation": {
+     "ko": "문학적 묘사를 할 때",
+     "en": "Literary description"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "نظر حائرا إلى الأفق.",
+    "read": "nazara hā'iran ilā al-ufuq.",
+    "ko": "경험이 풍부하기 때문에 그는 신뢰받았습니다.",
+    "en": "Being experienced, he was trusted.",
+    "situation": {
+     "ko": "이유를 간결하게 나타낼 때",
+     "en": "A brief reason"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "انصرف يجر أذيال الخيبة.",
+    "read": "insarafa yajurru adhyāla al-khayba.",
+    "ko": "위기를 넘기고 나서야 그들은 안도했습니다.",
+    "en": "The crisis having passed, they finally relaxed.",
+    "situation": {
+     "ko": "완료 후 상태를 묘사할 때",
+     "en": "A state after completion"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "وقف متأملا ~.",
+    "read": "waqafa muta'ammilan ~.",
+    "ko": "~하고 나서 ~했다.",
+    "en": "Having p.p., S + V."
+   },
+   {
+    "id": "w2",
+    "t": "~ وقد ~.",
+    "read": "~ waqad ~.",
+    "ko": "~이 ~하기 때문에 ~.",
+    "en": "N + being/p.p., S + V."
+   },
+   {
+    "id": "w3",
+    "t": "جلسنا والشمس ~.",
+    "read": "jalasnā wālsshamsu ~.",
+    "ko": "~이 허락한다면.",
+    "en": "Weather/Time permitting, ..."
+   },
+   {
+    "id": "w4",
+    "t": "~ رافعا رأسه.",
+    "read": "~ rāfiʿan ra'sahu.",
+    "ko": "~하며 ~했다.",
+    "en": "-ing, S + V."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "완료 분사구문과 독립 분사구문을 사용해 한 장면을 4문장으로 묘사해 보세요.",
+    "en": "Describe a scene in four sentences using perfect participle and absolute constructions."
+   },
+   "must_include": [
+    {
+     "label": "متأملا",
+     "match": [
+      "متأملا"
+     ]
+    },
+    {
+     "label": "وقد",
+     "match": [
+      "وقد"
+     ]
+    },
+    {
+     "label": "والشمس",
+     "match": [
+      "والشمس"
+     ]
+    },
+    {
+     "label": "رافعا",
+     "match": [
+      "رافعا",
+      "رافعة"
+     ]
+    }
+   ],
+   "model": "وقف الرجل متأملا البحر والشمس تغيب خلف التلال، وقد أنهكه التعب. ثم عاد رافعا رأسه واثقا.",
+   "model_trans": {
+    "ko": "편지를 다 쓰고 나서 그녀는 창가로 갔어요. 비가 그쳐서 거리는 고요했어요. 잠시 멈추어 숨을 고른 뒤 그녀는 문을 열었어요. 날씨가 허락한다면 산책을 나갈 생각이었어요.",
+    "en": "Having finished the letter, she went to the window. The rain having stopped, the street was still. Pausing to catch her breath, she opened the door. Weather permitting, she meant to go for a walk."
+   }
+  }
+ }
+}
