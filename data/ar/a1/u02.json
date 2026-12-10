@@ -1,0 +1,843 @@
+{
+ "meta": {
+  "id": "ar_a1_u02",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 2,
+  "concept": "A1.U02",
+  "status": "live",
+  "title": {
+   "target": "الأرقام والعمر",
+   "ko": "숫자와 나이",
+   "en": "Numbers and age"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "وَاحِد",
+   "pos": "num",
+   "read": "wāhid",
+   "ko": "하나(1)",
+   "en": "one",
+   "ex": {
+    "t": "عندي أخ واحد.",
+    "read": "ʿindī akh wāhid.",
+    "ko": "저는 남자 형제가 한 명 있어요.",
+    "en": "I have one brother."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اِثْنَان",
+   "pos": "num",
+   "read": "ithnān",
+   "ko": "둘(2)",
+   "en": "two",
+   "ex": {
+    "t": "عندي أختان.",
+    "read": "ʿindī ukhtān.",
+    "ko": "저는 자매가 두 명 있어요.",
+    "en": "I have two sisters."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "ثَلَاثَة",
+   "pos": "num",
+   "read": "thalātha",
+   "ko": "셋(3)",
+   "en": "three",
+   "ex": {
+    "t": "عمرها ثلاث سنوات.",
+    "read": "ʿumruhā thalāth sanawāt.",
+    "ko": "그 아이는 세 살이에요.",
+    "en": "She is three years old."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَرْبَعَة",
+   "pos": "num",
+   "read": "arbaʿa",
+   "ko": "넷(4)",
+   "en": "four",
+   "ex": {
+    "t": "نحن أربعة.",
+    "read": "nahnu arbaʿa.",
+    "ko": "우리는 네 명이에요.",
+    "en": "We are four."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "خَمْسَة",
+   "pos": "num",
+   "read": "khamsa",
+   "ko": "다섯(5)",
+   "en": "five",
+   "ex": {
+    "t": "عنده خمسة كتب.",
+    "read": "ʿindahu khamsa kutub.",
+    "ko": "그는 책이 다섯 권 있어요.",
+    "en": "He has five books."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "عَشَرَة",
+   "pos": "num",
+   "read": "ʿashara",
+   "ko": "열(10)",
+   "en": "ten",
+   "ex": {
+    "t": "عمري عشر سنوات.",
+    "read": "ʿumrī ʿashr sanawāt.",
+    "ko": "저는 열 살이에요.",
+    "en": "I am ten years old."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "عِشْرُون",
+   "pos": "num",
+   "read": "ʿishrūn",
+   "ko": "스물(20)",
+   "en": "twenty",
+   "ex": {
+    "t": "أخي عمره عشرون.",
+    "read": "akhī ʿumruhu ʿishrūn.",
+    "ko": "제 형은 스무 살이에요.",
+    "en": "My brother is twenty."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "سَنَة",
+   "pos": "noun",
+   "read": "sana",
+   "ko": "살, ~세 (나이)",
+   "en": "years old",
+   "ex": {
+    "t": "عمري خمس وعشرون سنة.",
+    "read": "ʿumrī khams waʿishrūn sana.",
+    "ko": "저는 스물다섯 살이에요.",
+    "en": "I am twenty-five years old."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "كَمْ",
+   "pos": "adv",
+   "read": "kam",
+   "ko": "몇 (수를 물을 때)",
+   "en": "how many",
+   "ex": {
+    "t": "كم صديقا عندك؟",
+    "read": "kam sadīqan ʿindak?",
+    "ko": "친구가 몇 명 있어요?",
+    "en": "How many friends do you have?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "كَمْ عُمْرُك",
+   "pos": "adv",
+   "read": "kam ʿumruk",
+   "ko": "몇 살",
+   "en": "how old",
+   "ex": {
+    "t": "كم عمرك؟",
+    "read": "kam ʿumruk?",
+    "ko": "몇 살이에요?",
+    "en": "How old are you?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "숫자와 나이: عمري + 숫자 · أنا عمري ~ سنة (be동사 없음)",
+   "en": "Numbers and age: عمري + number · أنا عمري ~ سنة (no 'be')"
+  },
+  "explain": {
+   "ko": "아랍어에서 나이는 'عمري + 숫자'(내 나이는 ~)로 말하며 be동사는 쓰지 않습니다. 묻는 말은 'كم عمرك؟'입니다. 1·2는 명사 뒤에서 명사와 성을 맞추는 형용사처럼 쓰고(أخ واحد, أختان), 3~10은 명사와 성이 반대인 숫자를 명사 앞에 둡니다(ثلاث سنوات: سنة가 여성이어서 ثلاث). 수 이름은 외우되, A1에서는 20까지와 나이 말하기를 목표로 합니다.",
+   "en": "Age is said with عمري + number (my age is ~), with no 'be'. Ask with كم عمرك؟ (how old are you?). One and two follow the noun like adjectives (أخ واحد, أختان); 3–10 come before the noun with the opposite gender (ثلاث سنوات, because سنة is feminine). In A1 aim for numbers up to 20 and saying your age."
+  },
+  "table": {
+   "head": [
+    "숫자 / رقم",
+    "남성 / مذكر",
+    "여성 / مؤنث"
+   ],
+   "rows": [
+    [
+     "1",
+     "واحد",
+     "واحدة"
+    ],
+    [
+     "2",
+     "اثنان",
+     "اثنتان"
+    ],
+    [
+     "3",
+     "ثلاثة",
+     "ثلاث"
+    ],
+    [
+     "4",
+     "أربعة",
+     "أربع"
+    ],
+    [
+     "5",
+     "خمسة",
+     "خمس"
+    ],
+    [
+     "10",
+     "عشرة",
+     "عشر"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "나이: 'عمري عشر سنوات' 또는 'أنا عمري عشر سنوات'.",
+    "en": "Age: عمري عشر سنوات or أنا عمري عشر سنوات."
+   },
+   {
+    "ko": "묻기: 'كم عمرك؟'(남자에게) · 'كم عمرك؟'(여자에게도 같은 글자, 발음만 -ki).",
+    "en": "Asking: كم عمرك؟ (spelling is the same for both genders; only the vowel at the end differs)."
+   },
+   {
+    "ko": "'كم'은 '몇 ~'로, 뒤에 복수 대신 단수 목적격이 옵니다: كم صديقًا؟",
+    "en": "كم means 'how many'; it is followed by a singular accusative noun: كم صديقًا؟"
+   }
+  ],
+  "examples": [
+   {
+    "t": "عمري عشر سنوات.",
+    "read": "ʿumrī ʿashr sanawāt.",
+    "ko": "저는 열 살이에요.",
+    "en": "I am ten years old."
+   },
+   {
+    "t": "كم عمرك؟",
+    "read": "kam ʿumruk?",
+    "ko": "당신은 몇 살이에요?",
+    "en": "How old are you?"
+   },
+   {
+    "t": "عمرها عشرون سنة.",
+    "read": "ʿumruhā ʿishrūn sana.",
+    "ko": "그녀는 스무 살이에요.",
+    "en": "She is twenty years old."
+   },
+   {
+    "t": "عندنا أخوان.",
+    "read": "ʿindanā akhawān.",
+    "ko": "우리는 형제가 두 명 있어요.",
+    "en": "We have two brothers."
+   },
+   {
+    "t": "عندهم خمسة أصدقاء.",
+    "read": "ʿindahum khamsa asdiqā'.",
+    "ko": "그들은 친구가 다섯 명 있어요.",
+    "en": "They have five friends."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "عمري ___ سنوات.",
+    "options": [
+     "عشر",
+     "عشرة",
+     "عشرون"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "كم ___؟",
+    "options": [
+     "عمرك",
+     "عمر",
+     "اسمك"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "عمرها ___ سنة.",
+    "options": [
+     "عشرون",
+     "عشرة",
+     "ثلاثة"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "عندي ___ أخوات.",
+    "options": [
+     "ثلاث",
+     "ثلاثة",
+     "ثلاثون"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم عمرك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 몇 살이에요?",
+     "en": "(Question) How old are you?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "عمري عشرون سنة.",
+       "اسمي توم.",
+       "أنا من كوريا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندك إخوة أو أخوات؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 형제가 있어요?",
+     "en": "(Question) Do you have any brothers or sisters?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، عندي أخوان.",
+       "أنا طالب.",
+       "عمري عشر سنوات."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مرحبًا، كم عمرك؟"
+      },
+      {
+       "s": "B",
+       "t": "عمري عشرون سنة. وأنت؟"
+      },
+      {
+       "s": "A",
+       "t": "عمري خمس وعشرون سنة. هل عندك إخوة؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، عندي أخوان كبيران."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 안녕하세요, 몇 살이에요?\nB: 스무 살이에요. 당신은요?\nA: 저는 스물다섯 살이에요. 형제가 있어요?\nB: 네, 저는 형이 두 명 있어요.",
+     "en": "A: Hi, how old are you?\nB: I'm twenty. And you?\nA: I'm twenty-five. Do you have any siblings?\nB: Yes, I have two older brothers."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم عمر المتحدث B؟",
+      "options": [
+       "20",
+       "25",
+       "10"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مرحبًا. اسمي يونا. عمري عشر سنوات. عندي خمسة أصدقاء."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요. 제 이름은 유나예요. 저는 열 살이에요. 저는 친구가 다섯 명 있어요.",
+     "en": "Hello. My name is Yuna. I am ten years old. I have five friends."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم صديقًا عند يونا؟",
+      "options": [
+       "3",
+       "5",
+       "10"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما اسمك؟"
+      },
+      {
+       "s": "B",
+       "t": "إيميلي."
+      },
+      {
+       "s": "A",
+       "t": "كم عمرك؟"
+      },
+      {
+       "s": "B",
+       "t": "عمري خمس وعشرون سنة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "접수원: 이름이 뭐예요?\n손님: 에밀리예요.\n접수원: 몇 살이에요?\n손님: 스물다섯 살이에요.",
+     "en": "Receptionist: What's your name?\nGuest: Emily.\nReceptionist: How old are you?\nGuest: I'm twenty-five."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الاسم: ______",
+      "answers": [
+       "إيميلي"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "العمر: ______",
+      "answers": [
+       "خمس وعشرون"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) عمري ___ سنوات.\n2) عمرها خمس وعشرون ___.\n3) كم ___؟",
+    "trans": {
+     "ko": "1) 저는 열 살이에요. 2) 그녀는 스물다섯 살이에요. 3) 몇 살이에요?",
+     "en": "1) I am ten years old. 2) She is twenty-five years old. 3) How old are you?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "عمري ___ سنوات.",
+      "options": [
+       "عشر",
+       "عشرة",
+       "ثلاثة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "عمرها خمس وعشرون ___.",
+      "options": [
+       "سنة",
+       "سنوات",
+       "أخ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كم ___؟",
+      "options": [
+       "عمرك",
+       "اسمك",
+       "كتاب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "مرحبًا! اسمي سارة. عمري (1) سنوات. عندي أخ (2). عمره (3).",
+    "trans": {
+     "ko": "안녕하세요! 저는 사라예요. 저는 열 살이에요. 저는 오빠가 한 명 있어요. 오빠는 스무 살이에요.",
+     "en": "Hello! I am Sara. I am ten years old. I have one brother. He is twenty."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "عشر",
+       "عشرة",
+       "عشرين"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "واحد",
+       "اثنان",
+       "ثلاثة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "عشرون",
+       "عشرة",
+       "ثلاث"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "بطاقة طالب\nالاسم: مينسو\nالعمر: عشرون\nالإخوة: اثنان",
+    "trans": {
+     "ko": "학생증\n이름: 민수\n나이: 스무 살\n형제자매: 두 명",
+     "en": "Student card\nName: Minsu\nAge: twenty\nSiblings: two"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم عمر مينسو؟",
+      "options": [
+       "10",
+       "20",
+       "25"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "mc",
+      "q": "كم أخًا عند مينسو؟",
+      "options": [
+       "1",
+       "2",
+       "3"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "سارة عمرها عشر سنوات. عندها أخ واحد. أخوها طالب.",
+    "trans": {
+     "ko": "사라는 열 살이에요. 사라는 오빠가 한 명 있어요. 사라의 오빠는 학생이에요.",
+     "en": "Sara is ten years old. She has one brother. Her brother is a student."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سارة عمرها عشرون سنة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "عند سارة أخ واحد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "عمر أخي سارة عشرون سنة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كم عمرك؟",
+    "read": "kam ʿumruk?",
+    "ko": "몇 살이에요?",
+    "en": "How old are you?",
+    "situation": {
+     "ko": "나이를 물을 때",
+     "en": "Asking someone's age"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "عمري عشرون سنة.",
+    "read": "ʿumrī ʿishrūn sana.",
+    "ko": "저는 스무 살이에요.",
+    "en": "I'm twenty years old.",
+    "situation": {
+     "ko": "자신의 나이를 말할 때",
+     "en": "Telling your age"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هل عندك إخوة؟",
+    "read": "hal ʿindaka ikhwa?",
+    "ko": "형제가 있어요?",
+    "en": "Do you have any brothers or sisters?",
+    "situation": {
+     "ko": "가족에 대해 물을 때",
+     "en": "Asking about family"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "عندي أخوان.",
+    "read": "ʿindī akhawān.",
+    "ko": "저는 형제가 두 명 있어요.",
+    "en": "I have two siblings.",
+    "situation": {
+     "ko": "형제자매 수를 말할 때",
+     "en": "Telling how many siblings you have"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "كم صديقا عندك؟",
+    "read": "kam sadīqan ʿindak?",
+    "ko": "친구가 몇 명 있어요?",
+    "en": "How many friends do you have?",
+    "situation": {
+     "ko": "수를 물을 때",
+     "en": "Asking how many"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "واحد، اثنان، ثلاثة!",
+    "read": "wāhid, ithnān, thalātha!",
+    "ko": "하나, 둘, 셋!",
+    "en": "One, two, three!",
+    "situation": {
+     "ko": "숫자를 셀 때",
+     "en": "Counting"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ما رقم هاتفك؟",
+    "read": "mā raqmu hātifik?",
+    "ko": "전화번호가 뭐예요?",
+    "en": "What's your phone number?",
+    "situation": {
+     "ko": "전화번호를 물을 때",
+     "en": "Asking for a phone number"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "عشرة، من فضلك.",
+    "read": "ʿashara, min fadlik.",
+    "ko": "열 개 주세요.",
+    "en": "Ten, please.",
+    "situation": {
+     "ko": "수량을 말하며 주문할 때",
+     "en": "Ordering a quantity"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "عمري ~ سنة.",
+    "read": "ʿumrī ~ sana.",
+    "ko": "저는 ~살이에요.",
+    "en": "I am ~ years old."
+   },
+   {
+    "id": "w2",
+    "t": "عندي ~ إخوة.",
+    "read": "ʿindī ~ ikhwa.",
+    "ko": "저는 형제가 ~명 있어요.",
+    "en": "I have ~ brothers and sisters."
+   },
+   {
+    "id": "w3",
+    "t": "عمر صديقي ~.",
+    "read": "ʿumru sadīqī ~.",
+    "ko": "제 친구는 ~살이에요.",
+    "en": "My friend is ~ years old."
+   },
+   {
+    "id": "w4",
+    "t": "نحن ~.",
+    "read": "nahnu ~.",
+    "ko": "우리는 ~명이에요.",
+    "en": "There are ~ of us."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "3문장으로 써 보세요: 내 나이, 형제자매 수, 친구의 나이.",
+    "en": "Write 3 sentences: your age, how many siblings you have, and a friend's age."
+   },
+   "must_include": [
+    {
+     "label": "عمري ~ سنة",
+     "match": [
+      "عمري"
+     ]
+    },
+    {
+     "label": "عندي ~",
+     "match": [
+      "عندي"
+     ]
+    },
+    {
+     "label": "عمر صديقي ~",
+     "match": [
+      "صديقي"
+     ]
+    }
+   ],
+   "model": "عمري خمس وعشرون سنة. عندي أخوان. عمر صديقي عشرون سنة.",
+   "model_trans": {
+    "ko": "저는 스물다섯 살이에요. 저는 형제가 두 명 있어요. 제 친구는 스무 살이에요.",
+    "en": "I am twenty-five years old. I have two siblings. My friend is twenty years old."
+   }
+  }
+ }
+}

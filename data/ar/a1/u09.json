@@ -1,0 +1,831 @@
+{
+ "meta": {
+  "id": "ar_a1_u09",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 9,
+  "concept": "A1.U09",
+  "status": "live",
+  "title": {
+   "target": "النفي والأسئلة",
+   "ko": "부정문과 의문문",
+   "en": "Negatives and questions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "نَعَمْ",
+   "pos": "adv",
+   "read": "naʿam",
+   "ko": "네",
+   "en": "yes",
+   "ex": {
+    "t": "نعم، أنا أتكلم.",
+    "read": "naʿam, anā atakallam.",
+    "ko": "네, 해요.",
+    "en": "Yes, I do."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لا",
+   "pos": "adv",
+   "read": "lā",
+   "ko": "아니요",
+   "en": "no",
+   "ex": {
+    "t": "لا، لا أشرب القهوة.",
+    "read": "lā, lā ashrab al-qahwa.",
+    "ko": "아니요, 안 해요.",
+    "en": "No, I don't."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "لَيْسَ",
+   "pos": "adv",
+   "read": "laysa",
+   "ko": "~이 아니다, ~하지 않다",
+   "en": "not",
+   "ex": {
+    "t": "أنا لست طبيبا.",
+    "read": "anā lastu tabīban.",
+    "ko": "저는 선생님이 아니에요.",
+    "en": "I am not a teacher."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مَنْ",
+   "pos": "pron",
+   "read": "man",
+   "ko": "누구",
+   "en": "who",
+   "ex": {
+    "t": "من هي؟",
+    "read": "man hiya?",
+    "ko": "그녀는 누구예요?",
+    "en": "Who is she?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَاذَا",
+   "pos": "pron",
+   "read": "mādhā",
+   "ko": "무엇",
+   "en": "what",
+   "ex": {
+    "t": "ماذا تأكل؟",
+    "read": "mādhā ta'kul?",
+    "ko": "무엇을 먹어요?",
+    "en": "What do you eat?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَيْنَ",
+   "pos": "adv",
+   "read": "ayna",
+   "ko": "어디",
+   "en": "where",
+   "ex": {
+    "t": "أين تعمل؟",
+    "read": "ayna taʿmal?",
+    "ko": "어디에서 일해요?",
+    "en": "Where do you work?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مَتَى",
+   "pos": "adv",
+   "read": "matā",
+   "ko": "언제",
+   "en": "when",
+   "ex": {
+    "t": "متى تدرس؟",
+    "read": "matā tadrus?",
+    "ko": "언제 공부해요?",
+    "en": "When do you study?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "لِمَاذَا",
+   "pos": "adv",
+   "read": "limādhā",
+   "ko": "왜",
+   "en": "why",
+   "ex": {
+    "t": "لماذا تدرس العربية؟",
+    "read": "limādhā tadrus al-ʿarabiyya?",
+    "ko": "왜 영어를 공부해요?",
+    "en": "Why do you study English?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "كَيْفَ",
+   "pos": "adv",
+   "read": "kayfa",
+   "ko": "어떻게",
+   "en": "how",
+   "ex": {
+    "t": "كيف حالك؟",
+    "read": "kayfa hāluk?",
+    "ko": "잘 지내요?",
+    "en": "How are you?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "سُؤَال",
+   "pos": "noun",
+   "read": "su'āl",
+   "ko": "질문",
+   "en": "question",
+   "ex": {
+    "t": "عندي سؤال.",
+    "read": "ʿindī su'āl.",
+    "ko": "질문이 있어요.",
+    "en": "I have a question."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "부정 لا / لَيْسَ / لَمْ · 의문사 مَنْ ؟ مَاذَا ؟ أَيْنَ ؟ مَتَى ؟ لِمَاذَا ؟ كَيْفَ ؟",
+   "en": "Negation لا / ليس · question words مَنْ؟ ماذا؟ أين؟ متى؟ لماذا؟ كيف؟"
+  },
+  "explain": {
+   "ko": "현재형 동사의 부정은 동사 앞에 'لا'를 붙입니다: لا أشرب القهوة(나는 커피를 마시지 않는다). 명사문(be동사가 없는 문장)의 부정은 'ليس'로 하고 인칭에 따라 변합니다: لستُ(나는 아니다), لستَ(너는), ليس(그는), ليست(그녀는). 예·아니오 질문은 문장 앞에 'هل'을 붙이고 대답은 نعم/لا입니다. 의문사는 من(누가), ماذا(무엇을), أين(어디), متى(언제), لماذا(왜), كيف(어떻게)입니다.",
+   "en": "Negate a present verb with لا before it: لا أشرب القهوة. Negate a noun sentence (no 'be') with ليس, which changes by person: لستُ (I am not), لستَ (you), ليس (he), ليست (she). A yes/no question starts with هل and is answered نعم / لا. Question words: من (who), ماذا (what), أين (where), متى (when), لماذا (why), كيف (how)."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "لا + 동사",
+     "~하지 않다 / don't",
+     "لا أشرب القهوة."
+    ],
+    [
+     "لستُ ~",
+     "나는 ~가 아니다 / I am not ~",
+     "لست طبيبًا."
+    ],
+    [
+     "هل ~؟",
+     "~입니까? / yes-no question",
+     "هل تدرس العربية؟"
+    ],
+    [
+     "ماذا / أين / متى",
+     "무엇 / 어디 / 언제",
+     "أين تعمل؟"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ليس' 뒤의 명사는 보통 목적격(-ًا)으로 씁니다: لست طبيبًا.",
+    "en": "The noun after ليس is usually accusative: لست طبيبًا."
+   },
+   {
+    "ko": "'لا'는 '아니요'와 '~하지 않다' 둘 다 됩니다.",
+    "en": "لا means both 'no' and 'don't'."
+   },
+   {
+    "ko": "'لماذا'로 묻는 말에는 'لأنّ'(왜냐하면)로 답합니다.",
+    "en": "Answer لماذا with لأنّ (because)."
+   }
+  ],
+  "examples": [
+   {
+    "t": "لا أشرب القهوة.",
+    "read": "lā ashrabu al-qahwa.",
+    "ko": "저는 커피를 마시지 않아요.",
+    "en": "I don't drink coffee."
+   },
+   {
+    "t": "هو لا يسكن في سيول.",
+    "read": "huwa lā yaskunu fī siyūl.",
+    "ko": "그는 서울에 살지 않아요.",
+    "en": "He doesn't live in Seoul."
+   },
+   {
+    "t": "هل تدرس العربية؟",
+    "read": "hal tadrusu al-ʿarabiyya?",
+    "ko": "당신은 영어를 공부해요?",
+    "en": "Do you study English?"
+   },
+   {
+    "t": "هل تعمل في مدرسة؟",
+    "read": "hal taʿmalu fī madrasa?",
+    "ko": "그녀는 학교에서 일해요?",
+    "en": "Does she work at a school?"
+   },
+   {
+    "t": "أنا لست طبيبا.",
+    "read": "anā lastu tabīban.",
+    "ko": "저는 의사가 아니에요.",
+    "en": "I am not a doctor."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أنا ___ أشرب القهوة.",
+    "options": [
+     "لا",
+     "ليس",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ تدرس العربية؟",
+    "options": [
+     "هل",
+     "لا",
+     "ليس"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أنا ___ طبيبًا.",
+    "options": [
+     "لست",
+     "لا",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ تعمل؟ (where)",
+    "options": [
+     "أين",
+     "من",
+     "لماذا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تتكلم الإنجليزية؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 영어를 말해요?",
+     "en": "(Question) Do you speak English?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، أتكلم.",
+       "اسمي توم.",
+       "هذا قلم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تعمل هي في مدرسة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그녀는 학교에서 일해요?",
+     "en": "(Question) Does she work at a school?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، هي تعمل في مدرسة.",
+       "نعم، أنا طالب.",
+       "لا، هذا كتاب."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تشرب القهوة؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، لا أشرب القهوة. أشرب الشاي."
+      },
+      {
+       "s": "A",
+       "t": "أنا لا أشرب القهوة أيضًا."
+      },
+      {
+       "s": "B",
+       "t": "إذن، هل تريد كوب شاي؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 커피 마셔요?\nB: 아니요, 안 마셔요. 저는 차를 마셔요.\nA: 저도 커피를 안 마셔요.\nB: 그럼 차 한 잔 어때요?",
+     "en": "A: Do you drink coffee?\nB: No, I don't. I drink tea.\nA: I don't drink coffee, either.\nB: Then would you like a cup of tea?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يشرب B؟",
+      "options": [
+       "الشاي",
+       "القهوة",
+       "الماء"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أنا لست طبيبًا. أنا معلم. لا أعمل في مستشفى. أعمل في مدرسة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 의사가 아니에요. 저는 선생님이에요. 저는 병원에서 일하지 않아요. 학교에서 일해요.",
+     "en": "I am not a doctor. I am a teacher. I don't work at a hospital. I work at a school."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين يعمل المتحدث؟",
+      "options": [
+       "في مدرسة",
+       "في مستشفى",
+       "في بنك"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تتكلم الإنجليزية؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم."
+      },
+      {
+       "s": "A",
+       "t": "هل تتكلم الفرنسية؟"
+      },
+      {
+       "s": "B",
+       "t": "لا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 영어를 말해요?\n손님: 네, 말해요.\n직원: 프랑스어도 말해요?\n손님: 아니요, 안 해요.",
+     "en": "Clerk: Do you speak English?\nGuest: Yes, I do.\nClerk: Do you speak French?\nGuest: No, I don't."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الإنجليزية: ______",
+      "answers": [
+       "نعم"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الفرنسية: ______",
+      "answers": [
+       "لا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ أشرب القهوة.\n2) هي ___ تعمل في مستشفى.\n3) ___ تدرس العربية؟",
+    "trans": {
+     "ko": "1) 저는 커피를 마시지 않아요. 2) 그녀는 병원에서 일하지 않아요. 3) 당신은 영어를 공부해요?",
+     "en": "1) I don't drink coffee. 2) She doesn't work at a hospital. 3) Do you study English?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ أشرب القهوة.",
+      "options": [
+       "لا",
+       "ليس",
+       "هل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هي ___ تعمل في مستشفى.",
+      "options": [
+       "لا",
+       "لست",
+       "هل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ تدرس العربية؟",
+      "options": [
+       "هل",
+       "لا",
+       "ليس"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "مرحبًا! أنا (1) طالبًا. أنا معلم. (2) أعمل في مستشفى. (3) تعمل في مدرسة؟",
+    "trans": {
+     "ko": "안녕하세요! 저는 학생이 아니에요. 저는 선생님이에요. 저는 병원에서 일하지 않아요. 당신은 학교에서 일해요?",
+     "en": "Hello! I am not a student. I am a teacher. I don't work at a hospital. Do you work at a school?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "لست",
+       "لا",
+       "هل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "لا",
+       "لست",
+       "هل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "هل",
+       "لا",
+       "لست"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "استبيان\nهل تتكلم الإنجليزية؟ نعم\nهل تتكلم الفرنسية؟ لا\nهل تشرب القهوة؟ نعم",
+    "trans": {
+     "ko": "설문\n영어를 말해요? 네\n프랑스어를 말해요? 아니요\n커피를 마셔요? 네",
+     "en": "SURVEY\nDo you speak English? Yes\nDo you speak French? No\nDo you drink coffee? Yes"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هل يتكلم الفرنسية؟",
+      "options": [
+       "نعم",
+       "لا"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "mc",
+      "q": "هل يشرب القهوة؟",
+      "options": [
+       "نعم",
+       "لا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مينهو ليس طبيبًا. هو معلم. يعمل في مدرسة. لا يشرب القهوة.",
+    "trans": {
+     "ko": "민호는 의사가 아니에요. 그는 선생님이에요. 그는 학교에서 일해요. 그는 커피를 마시지 않아요.",
+     "en": "Minho is not a doctor. He is a teacher. He works at a school. He doesn't drink coffee."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مينهو طبيب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مينهو يعمل في مدرسة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مينهو يشرب الشاي.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "لا أشرب القهوة.",
+    "read": "lā ashrabu al-qahwa.",
+    "ko": "저는 커피를 마시지 않아요.",
+    "en": "I don't drink coffee.",
+    "situation": {
+     "ko": "거절하거나 부정할 때",
+     "en": "Saying no to something"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أنا لست طبيبا.",
+    "read": "anā lastu tabīban.",
+    "ko": "저는 의사가 아니에요.",
+    "en": "I'm not a doctor.",
+    "situation": {
+     "ko": "사실이 아님을 말할 때",
+     "en": "Correcting information"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هل تتكلم الإنجليزية؟",
+    "read": "hal tatakallamu al-injilīziyya?",
+    "ko": "영어를 말해요?",
+    "en": "Do you speak English?",
+    "situation": {
+     "ko": "언어를 물을 때",
+     "en": "Asking about languages"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "نعم. / لا.",
+    "read": "naʿam. / lā.",
+    "ko": "네, 해요. / 아니요, 안 해요.",
+    "en": "Yes, I do. / No, I don't.",
+    "situation": {
+     "ko": "짧게 대답할 때",
+     "en": "Giving short answers"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لا أفهم.",
+    "read": "lā afham.",
+    "ko": "무슨 말인지 모르겠어요.",
+    "en": "I don't understand.",
+    "situation": {
+     "ko": "이해하지 못했을 때",
+     "en": "When you don't understand"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لماذا تدرس العربية؟",
+    "read": "limādhā tadrusu al-ʿarabiyya?",
+    "ko": "왜 영어를 공부해요?",
+    "en": "Why do you study English?",
+    "situation": {
+     "ko": "이유를 물을 때",
+     "en": "Asking why"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "متى تعمل؟",
+    "read": "matā taʿmal?",
+    "ko": "언제 일해요?",
+    "en": "When do you work?",
+    "situation": {
+     "ko": "때를 물을 때",
+     "en": "Asking when"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "عندي سؤال.",
+    "read": "ʿindī su'āl.",
+    "ko": "질문이 있어요.",
+    "en": "I have a question.",
+    "situation": {
+     "ko": "질문을 시작할 때",
+     "en": "Starting a question"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "لا أ~.",
+    "read": "lā a~.",
+    "ko": "저는 ~하지 않아요.",
+    "en": "I don't ~."
+   },
+   {
+    "id": "w2",
+    "t": "هو/هي لا ~.",
+    "read": "huwa/hiya lā ~.",
+    "ko": "그/그녀는 ~하지 않아요.",
+    "en": "He/She doesn't ~."
+   },
+   {
+    "id": "w3",
+    "t": "هل ~؟",
+    "read": "hal ~?",
+    "ko": "당신은 ~해요?",
+    "en": "Do you ~?"
+   },
+   {
+    "id": "w4",
+    "t": "أنا لست ~.",
+    "read": "anā lastu ~.",
+    "ko": "저는 ~가 아니에요.",
+    "en": "I am not a ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "3문장으로 써 보세요: 하지 않는 것 하나, 내가 아닌 것 하나, 질문 하나.",
+    "en": "Write 3 sentences: one thing you don't do, one thing you are not, and one question."
+   },
+   "must_include": [
+    {
+     "label": "لا أ~",
+     "match": [
+      "لا "
+     ]
+    },
+    {
+     "label": "أنا لست ~",
+     "match": [
+      "لست"
+     ]
+    },
+    {
+     "label": "هل ~؟",
+     "match": [
+      "هل"
+     ]
+    }
+   ],
+   "model": "لا أشرب القهوة. أنا لست طبيبًا. هل تدرس العربية؟",
+   "model_trans": {
+    "ko": "저는 커피를 마시지 않아요. 저는 의사가 아니에요. 당신은 영어를 공부해요?",
+    "en": "I don't drink coffee. I am not a doctor. Do you study English?"
+   }
+  }
+ }
+}

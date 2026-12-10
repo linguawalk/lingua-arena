@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ar_a1_u10",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 10,
+  "concept": "A1.U10",
+  "status": "live",
+  "title": {
+   "target": "التسوق والأسعار",
+   "ko": "쇼핑과 가격",
+   "en": "Shopping and prices"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مَحَلّ",
+   "pos": "noun",
+   "read": "mahall",
+   "ko": "가게",
+   "en": "shop",
+   "ex": {
+    "t": "المحل مفتوح.",
+    "read": "al-mahall maftūh.",
+    "ko": "그 가게는 열려 있어요.",
+    "en": "The shop is open."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "سِعْر",
+   "pos": "noun",
+   "read": "siʿr",
+   "ko": "가격",
+   "en": "price",
+   "ex": {
+    "t": "ما السعر؟",
+    "read": "mā as-siʿr?",
+    "ko": "가격이 얼마예요?",
+    "en": "What is the price?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "رَخِيص",
+   "pos": "adj",
+   "read": "rakhīs",
+   "ko": "싼",
+   "en": "cheap",
+   "ex": {
+    "t": "هذه الحقيبة رخيصة.",
+    "read": "hadhihi al-haqība rakhīsa.",
+    "ko": "이 가방은 싸요.",
+    "en": "This bag is cheap."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "غَالٍ",
+   "pos": "adj",
+   "read": "ghālin",
+   "ko": "비싼",
+   "en": "expensive",
+   "ex": {
+    "t": "ذلك الهاتف غال.",
+    "read": "dhalika al-hātif ghālin.",
+    "ko": "저 전화기는 비싸요.",
+    "en": "That phone is expensive."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "يَشْتَرِي",
+   "pos": "verb",
+   "read": "yashtarī",
+   "ko": "사다",
+   "en": "buy",
+   "ex": {
+    "t": "أشتري الخبز هنا.",
+    "read": "ashtarī al-khubz hunā.",
+    "ko": "저는 여기서 빵을 사요.",
+    "en": "I buy bread here."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "يَدْفَع",
+   "pos": "verb",
+   "read": "yadfaʿ",
+   "ko": "지불하다",
+   "en": "pay",
+   "ex": {
+    "t": "أدفع بالبطاقة.",
+    "read": "adfaʿu biālbitāqa.",
+    "ko": "저는 카드로 계산해요.",
+    "en": "I pay by card."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "نَقْد",
+   "pos": "noun",
+   "read": "naqd",
+   "ko": "현금",
+   "en": "cash",
+   "ex": {
+    "t": "أدفع نقدا.",
+    "read": "adfaʿu naqdan.",
+    "ko": "저는 현금으로 계산해요.",
+    "en": "I pay in cash."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "بِطَاقَة",
+   "pos": "noun",
+   "read": "bitāqa",
+   "ko": "카드",
+   "en": "card",
+   "ex": {
+    "t": "هل أدفع بالبطاقة؟",
+    "read": "hal adfaʿu biālbitāqa?",
+    "ko": "카드로 계산할 수 있어요?",
+    "en": "Can I pay by card?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "دُولَار",
+   "pos": "noun",
+   "read": "dūlār",
+   "ko": "달러",
+   "en": "dollar",
+   "ex": {
+    "t": "هذا بخمسة دولارات.",
+    "read": "hadhā bikhamsa dūlārāt.",
+    "ko": "그것은 오 달러예요.",
+    "en": "It is five dollars."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بِكَمْ",
+   "pos": "adv",
+   "read": "bikam",
+   "ko": "얼마",
+   "en": "how much",
+   "ex": {
+    "t": "بكم هذا؟",
+    "read": "bikam hadhā?",
+    "ko": "이것은 얼마예요?",
+    "en": "How much is this?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "هذا / هذه / ذلك / تلك · بِكَمْ ~؟ (얼마) · 값 말하기",
+   "en": "هذا / هذه / ذلك / تلك · بكم ~؟ (how much) · saying prices"
+  },
+  "explain": {
+   "ko": "가까운 것은 هذا(남)·هذه(여)·هؤلاء(복수), 먼 것은 ذلك(남)·تلك(여)·أولئك(복수)입니다. 값은 'بكم هذا؟'(이것은 얼마예요?)로 묻고 'بخمسة دولارات'(5달러에)로 답합니다. 3~10의 수는 복수 명사와 함께 쓰고(ثلاثة دولارات), 11 이상은 단수를 씁니다(أحد عشر دولارًا). 형용사는 명사 뒤에 오며 성·정관사를 맞춥니다: الحقيبة الرخيصة(그 싼 가방), حقيبة رخيصة(싼 가방).",
+   "en": "Near things: هذا (m.), هذه (f.), هؤلاء (pl.); far things: ذلك (m.), تلك (f.), أولئك (pl.). Ask a price with بكم هذا؟ and answer بخمسة دولارات. Numbers 3–10 take a plural noun (ثلاثة دولارات); 11 and up take a singular (أحد عشر دولارًا). Adjectives follow the noun and agree in gender and definiteness: الحقيبة الرخيصة, حقيبة رخيصة."
+  },
+  "table": {
+   "head": [
+    "지시어 / إشارة",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "هذا · هذه",
+     "이것(남·여) / this",
+     "هذه حقيبة."
+    ],
+    [
+     "ذلك · تلك",
+     "저것(남·여) / that",
+     "تلك حقيبة غالية."
+    ],
+    [
+     "بكم هذا؟",
+     "얼마예요? / How much?",
+     "بكم هذا القلم؟"
+    ],
+    [
+     "أدفع بالبطاقة",
+     "카드로 계산해요 / I pay by card",
+     "أدفع نقدًا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "형용사는 명사 뒤: 'حقيبة رخيصة'. '이 가방은 싸다'는 'هذه الحقيبة رخيصة'(ال + 형용사 없음)입니다.",
+    "en": "Adjective after noun: حقيبة رخيصة. 'This bag is cheap' = هذه الحقيبة رخيصة (no ال on the adjective)."
+   },
+   {
+    "ko": "'ب'는 '~로/~에'(수단·값): بالبطاقة, بخمسة دولارات.",
+    "en": "ب means 'by / for': بالبطاقة, بخمسة دولارات."
+   },
+   {
+    "ko": "'غالٍ'는 비싸다, 'رخيص'는 싸다입니다.",
+    "en": "غالٍ = expensive; رخيص = cheap."
+   }
+  ],
+  "examples": [
+   {
+    "t": "بكم هذه الحقيبة؟",
+    "read": "bikam hadhihi al-haqība?",
+    "ko": "이것은 얼마예요?",
+    "en": "How much is this?"
+   },
+   {
+    "t": "هي بخمسة دولارات.",
+    "read": "hiya bikhamsa dūlārāt.",
+    "ko": "그것은 오 달러예요.",
+    "en": "It is five dollars."
+   },
+   {
+    "t": "هذه الحقيبة رخيصة.",
+    "read": "hadhihi al-haqība rakhīsa.",
+    "ko": "이 가방은 싸요.",
+    "en": "This bag is cheap."
+   },
+   {
+    "t": "تلك الكتب غالية.",
+    "read": "tilka al-kutubu ghāliya.",
+    "ko": "저것은 비싸요.",
+    "en": "That is expensive."
+   },
+   {
+    "t": "هل أدفع بالبطاقة؟",
+    "read": "hal adfaʿu biālbitāqa?",
+    "ko": "카드로 계산할 수 있어요?",
+    "en": "Can I pay by card?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الحقيبة رخيصة. (near, f.)",
+    "options": [
+     "هذه",
+     "ذلك",
+     "تلك"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "بكم ___ القلم؟",
+    "options": [
+     "هذا",
+     "هذه",
+     "هي"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أدفع ___ بطاقة.",
+    "options": [
+     "بالبطاقة",
+     "نقدًا",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هي ___ خمسة دولارات.",
+    "options": [
+     "بـ",
+     "من",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "بكم هذا؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이것은 얼마예요?",
+     "en": "(Question) How much is this?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بخمسة دولارات.",
+       "هذا قلم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تريد الدفع بالبطاقة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 카드로 계산하시겠어요?",
+     "en": "(Question) Would you like to pay by card?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، بالبطاقة من فضلك.",
+       "بخمسة دولارات.",
+       "هذه حقيبة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو سمحت، بكم هذه الحقيبة؟"
+      },
+      {
+       "s": "B",
+       "t": "بعشرة دولارات."
+      },
+      {
+       "s": "A",
+       "t": "هذا غالٍ. هل عندك أرخص؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، هذه بخمسة دولارات."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다. 이 가방은 얼마예요?\nB: 십 달러예요.\nA: 너무 비싸요. 더 싼 것 있어요?\nB: 네, 이것은 오 달러예요.",
+     "en": "A: Excuse me. How much is this bag?\nB: It's ten dollars.\nA: That's too expensive. Do you have a cheaper one?\nB: Yes, this one is five dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بكم الحقيبة الأرخص؟",
+      "options": [
+       "5",
+       "10",
+       "3"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أشتري الخبز والماء من هذا المحل. الخبز بثلاثة دولارات. الماء بدولارين."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 이 가게에서 빵과 물을 사요. 빵은 삼 달러예요. 물은 이 달러예요.",
+     "en": "I buy bread and water at this shop. The bread is three dollars. The water is two dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بكم الخبز؟",
+      "options": [
+       "2",
+       "3",
+       "5"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هذا بخمسة دولارات."
+      },
+      {
+       "s": "B",
+       "t": "هل أدفع بالبطاقة؟"
+      },
+      {
+       "s": "A",
+       "t": "نعم."
+      },
+      {
+       "s": "B",
+       "t": "وأريد الإيصال أيضًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "점원: 오 달러예요.\n손님: 카드로 계산할 수 있어요?\n점원: 네, 가능해요.\n손님: 영수증도 주세요.",
+     "en": "Clerk: It's five dollars.\nGuest: Can I pay by card?\nClerk: Yes, you can.\nGuest: Can I have a receipt, too?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "السعر بالدولار: ______",
+      "answers": [
+       "خمسة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الدفع: ______",
+      "answers": [
+       "بطاقة",
+       "بالبطاقة"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) هذه الحقيبة ___.\n2) تلك الكتب ___.\n3) بكم ___ الأقلام؟",
+    "trans": {
+     "ko": "1) 이 가방은 싸요. 2) 저 책들은 비싸요. 3) 이 펜들은 얼마예요?",
+     "en": "1) This bag is cheap. 2) Those books are expensive. 3) How much are these pens?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هذه الحقيبة ___.",
+      "options": [
+       "رخيصة",
+       "رخيص",
+       "رخيصون"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "تلك الكتب ___.",
+      "options": [
+       "غالية",
+       "غالٍ",
+       "غالون"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بكم ___ الأقلام؟",
+      "options": [
+       "هذه",
+       "هذا",
+       "ذلك"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "مرحبًا! (1) حقيبة من المحل. هذه الحقيبة (2). هي (3) خمسة دولارات.",
+    "trans": {
+     "ko": "안녕하세요! 저는 가게에서 가방을 사요. 이 가방은 싸요. 이것은 오 달러예요. 저는 현금으로 계산해요.",
+     "en": "Hello! I buy a bag at the shop. This bag is cheap. It is five dollars. I pay in cash."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أشتري",
+       "تشتري",
+       "يشتري"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "رخيصة",
+       "غالية",
+       "كبيرة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "بـ",
+       "من",
+       "في"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "قائمة الأسعار\nالخبز: 3 دولارات\nالماء: 2 دولار\nالحقيبة: 10 دولارات",
+    "trans": {
+     "ko": "가격표\n빵: 3달러\n물: 2달러\n가방: 10달러",
+     "en": "PRICE LIST\nBread: $3\nWater: $2\nBag: $10"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الأغلى؟",
+      "options": [
+       "الحقيبة",
+       "الخبز",
+       "الماء"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بكم الماء؟",
+      "options": [
+       "2",
+       "3",
+       "10"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "توم في المحل. يشتري حقيبة. الحقيبة بعشرة دولارات. يدفع بالبطاقة.",
+    "trans": {
+     "ko": "톰은 가게에 있어요. 그는 가방을 사요. 가방은 십 달러예요. 그는 카드로 계산해요.",
+     "en": "Tom is at a shop. He buys a bag. The bag is ten dollars. He pays by card."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "الحقيبة بخمسة دولارات.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "توم يدفع بالبطاقة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "المحل كبير.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "بكم هذا؟",
+    "read": "bikam hadhā?",
+    "ko": "이것은 얼마예요?",
+    "en": "How much is this?",
+    "situation": {
+     "ko": "가격을 물을 때",
+     "en": "Asking the price"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "هو بخمسة دولارات.",
+    "read": "huwa bikhamsa dūlārāt.",
+    "ko": "오 달러예요.",
+    "en": "It's five dollars.",
+    "situation": {
+     "ko": "가격을 말할 때",
+     "en": "Saying the price"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هذا غال جدا.",
+    "read": "hadhā ghālin jiddan.",
+    "ko": "너무 비싸요.",
+    "en": "It's too expensive.",
+    "situation": {
+     "ko": "가격이 높다고 말할 때",
+     "en": "Saying it costs too much"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "هل عندك أرخص؟",
+    "read": "hal ʿindaka arkhas?",
+    "ko": "더 싼 것 있어요?",
+    "en": "Do you have a cheaper one?",
+    "situation": {
+     "ko": "저렴한 것을 찾을 때",
+     "en": "Asking for a cheaper one"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "آخذ هذا.",
+    "read": "ākhudhu hadhā.",
+    "ko": "이걸로 할게요.",
+    "en": "I'll take this.",
+    "situation": {
+     "ko": "살 것을 정했을 때",
+     "en": "Deciding to buy"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هل أدفع بالبطاقة؟",
+    "read": "hal adfaʿu biālbitāqa?",
+    "ko": "카드로 계산할 수 있어요?",
+    "en": "Can I pay by card?",
+    "situation": {
+     "ko": "결제 방법을 물을 때",
+     "en": "Asking how to pay"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أدفع نقدا.",
+    "read": "adfaʿu naqdan.",
+    "ko": "현금으로 낼게요.",
+    "en": "I'll pay in cash.",
+    "situation": {
+     "ko": "현금으로 낼 때",
+     "en": "Paying in cash"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هل أستطيع الإيصال؟",
+    "read": "hal astatīʿu al-īsāl?",
+    "ko": "영수증 주세요.",
+    "en": "Can I have a receipt?",
+    "situation": {
+     "ko": "영수증을 부탁할 때",
+     "en": "Asking for a receipt"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "بكم هذا؟",
+    "read": "bikam hadhā?",
+    "ko": "이것은 얼마예요?",
+    "en": "How much is this?"
+   },
+   {
+    "id": "w2",
+    "t": "هو بـ~ دولارات.",
+    "read": "huwa biـ~ dūlārāt.",
+    "ko": "그것은 ~ 달러예요.",
+    "en": "It is ~ dollars."
+   },
+   {
+    "id": "w3",
+    "t": "هذا ~ رخيص / غال.",
+    "read": "hadhā ~ rakhīs / ghālin.",
+    "ko": "이 ~는 싸요/비싸요.",
+    "en": "This ~ is cheap/expensive."
+   },
+   {
+    "id": "w4",
+    "t": "أدفع بالبطاقة.",
+    "read": "adfaʿu biālbitāqa.",
+    "ko": "저는 카드로 계산해요.",
+    "en": "I pay by card."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "쇼핑에 대해 3문장으로 써 보세요: 가격 묻기, 가격 말하기, 결제 방법.",
+    "en": "Write 3 sentences about shopping: ask a price, say a price, and say how you pay."
+   },
+   "must_include": [
+    {
+     "label": "بكم ~؟",
+     "match": [
+      "بكم"
+     ]
+    },
+    {
+     "label": "دولارات",
+     "match": [
+      "دولار"
+     ]
+    },
+    {
+     "label": "أدفع بالبطاقة / نقدا",
+     "match": [
+      "أدفع"
+     ]
+    }
+   ],
+   "model": "بكم هذه الحقيبة؟ هي بخمسة دولارات. أدفع بالبطاقة.",
+   "model_trans": {
+    "ko": "이 가방은 얼마예요? 그것은 오 달러예요. 저는 카드로 계산해요.",
+    "en": "How much is this bag? It is five dollars. I pay by card."
+   }
+  }
+ }
+}

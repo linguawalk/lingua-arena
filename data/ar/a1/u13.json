@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "ar_a1_u13",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 13,
+  "concept": "A1.U13",
+  "status": "live",
+  "title": {
+   "target": "الروتين اليومي",
+   "ko": "하루 일과",
+   "en": "Daily routine"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يَسْتَيْقِظ",
+   "pos": "verb",
+   "read": "yastayqiz",
+   "ko": "일어나다",
+   "en": "get up",
+   "ex": {
+    "t": "أستيقظ في الساعة السابعة.",
+    "read": "astayqizu fī as-sāʿa as-sābiʿa.",
+    "ko": "저는 일곱 시에 일어나요.",
+    "en": "I get up at seven o'clock."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اَلْفُطُور",
+   "pos": "noun",
+   "read": "al-futūr",
+   "ko": "아침 식사",
+   "en": "breakfast",
+   "ex": {
+    "t": "أتناول الفطور في الثامنة.",
+    "read": "atanāwalu al-futūr fī ath-thāmina.",
+    "ko": "저는 여덟 시에 아침을 먹어요.",
+    "en": "I have breakfast at eight o'clock."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اَلْغَدَاء",
+   "pos": "noun",
+   "read": "al-ghadā'",
+   "ko": "점심 식사",
+   "en": "lunch",
+   "ex": {
+    "t": "أتناول الغداء في الثانية عشرة.",
+    "read": "atanāwalu al-ghadā' fī ath-thāniya ʿashra.",
+    "ko": "저는 열두 시에 점심을 먹어요.",
+    "en": "I have lunch at twelve o'clock."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اَلْعَشَاء",
+   "pos": "noun",
+   "read": "al-ʿashā'",
+   "ko": "저녁 식사",
+   "en": "dinner",
+   "ex": {
+    "t": "هي تتناول العشاء مع عائلتها.",
+    "read": "hiya tatanāwalu al-ʿashā' maʿa ʿā'ilatihā.",
+    "ko": "그녀는 가족과 저녁을 먹어요.",
+    "en": "She has dinner with her family."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "يَسْتَحِمّ",
+   "pos": "noun",
+   "read": "yastahimm",
+   "ko": "샤워하다",
+   "en": "shower",
+   "ex": {
+    "t": "أستحم في الصباح.",
+    "read": "astahimmu fī as-sabāh.",
+    "ko": "저는 아침에 샤워를 해요.",
+    "en": "I take a shower in the morning."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "يَذْهَبُ إِلَى اَلْعَمَل",
+   "pos": "verb",
+   "read": "yadhhabu ilā al-ʿamal",
+   "ko": "출근하다",
+   "en": "go to work",
+   "ex": {
+    "t": "هو يذهب إلى العمل في التاسعة.",
+    "read": "huwa yadhhabu ilā al-ʿamali fī at-tāsiʿa.",
+    "ko": "그는 아홉 시에 출근해요.",
+    "en": "He goes to work at nine o'clock."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "يَرْجِعُ إِلَى اَلْبَيْت",
+   "pos": "verb",
+   "read": "yarjiʿu ilā al-bayt",
+   "ko": "집에 가다",
+   "en": "go home",
+   "ex": {
+    "t": "أرجع إلى البيت في السادسة.",
+    "read": "arjiʿu ilā al-bayti fī as-sādisa.",
+    "ko": "저는 여섯 시에 집에 가요.",
+    "en": "I go home at six o'clock."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "يَنَام",
+   "pos": "verb",
+   "read": "yanām",
+   "ko": "자러 가다",
+   "en": "go to bed",
+   "ex": {
+    "t": "أنام في الحادية عشرة.",
+    "read": "anāmu fī al-hādiya ʿashra.",
+    "ko": "저는 열한 시에 자요.",
+    "en": "I go to bed at eleven o'clock."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "دَائِمًا",
+   "pos": "adv",
+   "read": "dā'iman",
+   "ko": "항상",
+   "en": "always",
+   "ex": {
+    "t": "أشرب القهوة دائما.",
+    "read": "ashrabu al-qahwa dā'iman.",
+    "ko": "저는 항상 커피를 마셔요.",
+    "en": "I always drink coffee."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "عَادَةً",
+   "pos": "adv",
+   "read": "ʿāda",
+   "ko": "보통",
+   "en": "usually",
+   "ex": {
+    "t": "هي تدرس عادة في المساء.",
+    "read": "hiya tadrusu ʿāda fī al-masā'.",
+    "ko": "그녀는 보통 저녁에 공부해요.",
+    "en": "She usually studies in the evening."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "일과 동사 · في الساعة + 시각 · 빈도 부사 دَائِمًا / عَادَةً",
+   "en": "Daily-routine verbs · في الساعة + time · frequency adverbs دائمًا / عادةً"
+  },
+  "explain": {
+   "ko": "일과는 '동사 + في الساعة + 서수'로 말합니다: أستيقظ في الساعة السابعة(7시에 일어난다). 아침·점심·저녁은 الفطور, الغداء, العشاء이고 '먹다'는 'أتناول'(또는 آكل)을 씁니다. '출근하다'는 أذهب إلى العمل, '귀가하다'는 أرجع إلى البيت입니다. 빈도 부사 دائمًا(항상), عادةً(보통)은 동사 앞이나 뒤에 놓을 수 있습니다.",
+   "en": "Say a routine as verb + في الساعة + ordinal: أستيقظ في الساعة السابعة. Meals: الفطور, الغداء, العشاء with أتناول (or آكل) for 'have'. Go to work: أذهب إلى العمل; go home: أرجع إلى البيت. Frequency adverbs دائمًا (always) and عادةً (usually) can go before or after the verb."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أستيقظ ~",
+     "일어난다 / I get up",
+     "أستيقظ في السابعة."
+    ],
+    [
+     "أتناول الفطور",
+     "아침을 먹는다 / I have breakfast",
+     "أتناول الفطور في الثامنة."
+    ],
+    [
+     "دائمًا · عادةً",
+     "항상 · 보통 / always · usually",
+     "عادةً أدرس مساءً."
+    ],
+    [
+     "أنام ~",
+     "~시에 잔다 / I go to bed",
+     "أنام في الحادية عشرة."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "11시·12시: الحادية عشرة, الثانية عشرة.",
+    "en": "11 and 12 o'clock: الحادية عشرة, الثانية عشرة."
+   },
+   {
+    "ko": "'ثم'(그 다음에)로 순서를 이을 수 있습니다.",
+    "en": "Link steps with ثم (then)."
+   },
+   {
+    "ko": "그·그녀: يستيقظ / تستيقظ.",
+    "en": "He / she: يستيقظ / تستيقظ."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أستيقظ في السابعة.",
+    "read": "astayqizu fī as-sābiʿa.",
+    "ko": "저는 일곱 시에 일어나요.",
+    "en": "I get up at seven o'clock."
+   },
+   {
+    "t": "أتناول الفطور في الثامنة.",
+    "read": "atanāwalu al-futūra fī ath-thāmina.",
+    "ko": "저는 여덟 시에 아침을 먹어요.",
+    "en": "I have breakfast at eight o'clock."
+   },
+   {
+    "t": "هو يذهب إلى العمل في التاسعة.",
+    "read": "huwa yadhhabu ilā al-ʿamali fī at-tāsiʿa.",
+    "ko": "그는 아홉 시에 출근해요.",
+    "en": "He goes to work at nine o'clock."
+   },
+   {
+    "t": "نتناول العشاء مع عائلتنا.",
+    "read": "natanāwalu al-ʿashā'a maʿa ʿā'ilatinā.",
+    "ko": "우리는 가족과 저녁을 먹어요.",
+    "en": "We have dinner with our family."
+   },
+   {
+    "t": "هي تنام عادة في الحادية عشرة.",
+    "read": "hiya tanāmu ʿāda fī al-hādiya ʿashra.",
+    "ko": "그녀는 보통 열한 시에 자요.",
+    "en": "She usually goes to bed at eleven o'clock."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أستيقظ ___ الساعة السابعة.",
+    "options": [
+     "في",
+     "من",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هو ___ إلى العمل في التاسعة.",
+    "options": [
+     "يذهب",
+     "أذهب",
+     "تذهب"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "هي ___ تتناول الفطور في الثامنة.",
+    "options": [
+     "عادةً",
+     "أنا",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "أنا ___ أشرب القهوة.",
+    "options": [
+     "دائمًا",
+     "عادة",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في أي ساعة تستيقظ؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 몇 시에 일어나요?",
+     "en": "(Question) What time do you get up?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أستيقظ في السابعة.",
+       "أنا طالب.",
+       "هذا قلم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تتناول الفطور؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 아침을 먹어요?",
+     "en": "(Question) Do you have breakfast?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، أتناوله.",
+       "هو في السابعة.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في أي ساعة تستيقظ؟"
+      },
+      {
+       "s": "B",
+       "t": "عادةً أستيقظ في السادسة. "
+      },
+      {
+       "s": "A",
+       "t": "هل تتناول الفطور؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، في السابعة. وأذهب إلى العمل في الثامنة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 몇 시에 일어나요?\nB: 저는 보통 여섯 시에 일어나요.\nA: 아침은 먹어요?\nB: 네, 일곱 시에 먹어요. 그리고 여덟 시에 출근해요.",
+     "en": "A: What time do you get up?\nB: I usually get up at six o'clock.\nA: Do you have breakfast?\nB: Yes, at seven o'clock. And I go to work at eight o'clock."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "في أي ساعة يذهب B إلى العمل؟",
+      "options": [
+       "8",
+       "7",
+       "6"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أستيقظ دائمًا في السابعة. أستحم وأتناول الفطور. أذهب إلى المدرسة في التاسعة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 항상 일곱 시에 일어나요. 샤워를 하고 아침을 먹어요. 아홉 시에 학교에 가요.",
+     "en": "I always get up at seven o'clock. I take a shower and have breakfast. I go to school at nine o'clock."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يفعل المتحدث في التاسعة؟",
+      "options": [
+       "يذهب إلى المدرسة",
+       "يتناول الفطور",
+       "يستحم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في أي ساعة تستيقظ؟"
+      },
+      {
+       "s": "B",
+       "t": "في السادسة."
+      },
+      {
+       "s": "A",
+       "t": "في أي ساعة تنام؟"
+      },
+      {
+       "s": "B",
+       "t": "في العاشرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 몇 시에 일어나세요?\n손님: 여섯 시요.\n직원: 몇 시에 주무세요?\n손님: 열 시요.",
+     "en": "Clerk: What time do you get up?\nGuest: Six o'clock.\nClerk: What time do you go to bed?\nGuest: Ten o'clock."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الاستيقاظ: ______",
+      "answers": [
+       "السادسة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "النوم: ______",
+      "answers": [
+       "العاشرة"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أستيقظ ___ السابعة.\n2) هو ___ إلى العمل.\n3) أنا ___ أشرب القهوة.",
+    "trans": {
+     "ko": "1) 저는 일곱 시에 일어나요. 2) 그는 아홉 시에 출근해요. 3) 저는 항상 커피를 마셔요.",
+     "en": "1) I get up at seven o'clock. 2) He goes to work at nine o'clock. 3) I always drink coffee."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أستيقظ ___ السابعة.",
+      "options": [
+       "في",
+       "من",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هو ___ إلى العمل.",
+      "options": [
+       "يذهب",
+       "أذهب",
+       "تذهب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أنا ___ أشرب القهوة.",
+      "options": [
+       "دائمًا",
+       "هل",
+       "لا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أنا لين. (1) أستيقظ في السادسة. أتناول (2) في السابعة. أنام في (3).",
+    "trans": {
+     "ko": "저는 린이에요. 저는 보통 여섯 시에 일어나요. 저는 일곱 시에 아침을 먹어요. 저는 열 시에 자요.",
+     "en": "I am Lin. I usually get up at six o'clock. I have breakfast at seven o'clock. I go to bed at ten o'clock."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "عادةً",
+       "هل",
+       "لا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "الفطور",
+       "الكتاب",
+       "المحطة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "العاشرة",
+       "المحطة",
+       "كتاب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "يومي\n6:00 أستيقظ\n7:00 الفطور\n9:00 أذهب إلى العمل",
+    "trans": {
+     "ko": "하루 일정\n6:00 일어나기\n7:00 아침 식사\n9:00 출근",
+     "en": "MY DAY\n6:00 get up\n7:00 breakfast\n9:00 go to work"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يفعل في السابعة؟",
+      "options": [
+       "يتناول الفطور",
+       "يستيقظ",
+       "يذهب إلى العمل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى يذهب إلى العمل؟",
+      "options": [
+       "9:00",
+       "6:00",
+       "7:00"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "سورا تستيقظ عادةً في السابعة. لا تتناول الفطور. تذهب إلى العمل في التاسعة.",
+    "trans": {
+     "ko": "소라는 보통 일곱 시에 일어나요. 그녀는 아침을 먹지 않아요. 그녀는 아홉 시에 출근해요.",
+     "en": "Sora usually gets up at seven o'clock. She doesn't have breakfast. She goes to work at nine o'clock."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سورا تتناول الفطور.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سورا تذهب إلى العمل في التاسعة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "سورا تنام في العاشرة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "أستيقظ في السابعة.",
+    "read": "astayqizu fī as-sābiʿa.",
+    "ko": "저는 일곱 시에 일어나요.",
+    "en": "I get up at seven.",
+    "situation": {
+     "ko": "일과를 말할 때",
+     "en": "Telling your routine"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أتناول الفطور.",
+    "read": "atanāwalu al-futūr.",
+    "ko": "저는 아침을 먹어요.",
+    "en": "I have breakfast.",
+    "situation": {
+     "ko": "식사를 말할 때",
+     "en": "Talking about meals"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "في أي ساعة تستيقظ؟",
+    "read": "fī ayyi sāʿa tastayqiz?",
+    "ko": "몇 시에 일어나요?",
+    "en": "What time do you get up?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking about time"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "عادة أذهب إلى العمل في التاسعة.",
+    "read": "ʿāda adhhabu ilā al-ʿamali fī at-tāsiʿa.",
+    "ko": "저는 보통 아홉 시에 출근해요.",
+    "en": "I usually go to work at nine.",
+    "situation": {
+     "ko": "습관을 말할 때",
+     "en": "Talking about habits"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أشرب القهوة دائما.",
+    "read": "ashrabu al-qahwa dā'iman.",
+    "ko": "저는 항상 커피를 마셔요.",
+    "en": "I always drink coffee.",
+    "situation": {
+     "ko": "습관을 말할 때",
+     "en": "Talking about habits"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أرجع إلى البيت في السادسة.",
+    "read": "arjiʿu ilā al-bayti fī as-sādisa.",
+    "ko": "저는 여섯 시에 집에 가요.",
+    "en": "I go home at six.",
+    "situation": {
+     "ko": "퇴근 시간을 말할 때",
+     "en": "Saying when you go home"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أتناول العشاء مع عائلتي.",
+    "read": "atanāwalu al-ʿashā'a maʿa ʿā'ilatī.",
+    "ko": "저녁은 가족과 먹어요.",
+    "en": "I have dinner with my family.",
+    "situation": {
+     "ko": "저녁을 말할 때",
+     "en": "Talking about dinner"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "أنام في الحادية عشرة.",
+    "read": "anāmu fī al-hādiya ʿashra.",
+    "ko": "저는 열한 시에 자요.",
+    "en": "I go to bed at eleven.",
+    "situation": {
+     "ko": "자는 시간을 말할 때",
+     "en": "Saying when you go to bed"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أستيقظ في الساعة ~.",
+    "read": "astayqizu fī as-sāʿa ~.",
+    "ko": "저는 ~시에 일어나요.",
+    "en": "I get up at ~."
+   },
+   {
+    "id": "w2",
+    "t": "أتناول ~ في ~.",
+    "read": "atanāwalu ~ fī ~.",
+    "ko": "저는 ~시에 ~을 먹어요.",
+    "en": "I have ~ at ~."
+   },
+   {
+    "id": "w3",
+    "t": "عادة أ~.",
+    "read": "ʿāda a~.",
+    "ko": "저는 보통 ~해요.",
+    "en": "I usually ~."
+   },
+   {
+    "id": "w4",
+    "t": "أنام في ~.",
+    "read": "anāmu fī ~.",
+    "ko": "저는 ~시에 자요.",
+    "en": "I go to bed at ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "하루 일과를 3문장으로 써 보세요: 일어나는 시간, 식사, 자는 시간.",
+    "en": "Write 3 sentences about your day: when you get up, a meal, and when you go to bed."
+   },
+   "must_include": [
+    {
+     "label": "أستيقظ في ~",
+     "match": [
+      "أستيقظ"
+     ]
+    },
+    {
+     "label": "أتناول ~ في ~",
+     "match": [
+      "أتناول"
+     ]
+    },
+    {
+     "label": "أنام في ~",
+     "match": [
+      "أنام"
+     ]
+    }
+   ],
+   "model": "أستيقظ في السابعة. أتناول الفطور في الثامنة. أنام في الحادية عشرة.",
+   "model_trans": {
+    "ko": "저는 일곱 시에 일어나요. 저는 여덟 시에 아침을 먹어요. 저는 열한 시에 자요.",
+    "en": "I get up at seven o'clock. I have breakfast at eight o'clock. I go to bed at eleven o'clock."
+   }
+  }
+ }
+}

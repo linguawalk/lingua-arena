@@ -1,0 +1,835 @@
+{
+ "meta": {
+  "id": "ar_a1_u34",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 34,
+  "concept": "A1.U34",
+  "status": "live",
+  "title": {
+   "target": "إرشاد الطريق",
+   "ko": "길 안내하기",
+   "en": "Giving directions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِمْشِ مُبَاشَرَةً",
+   "pos": "verb",
+   "read": "imshi mubāshara",
+   "ko": "직진하다",
+   "en": "go straight",
+   "ex": {
+    "t": "امش مباشرة من المحطة.",
+    "read": "imshi mubāshara mina al-mahatta.",
+    "ko": "직진하세요.",
+    "en": "Go straight."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اِنْعَطِفْ يَسَارًا",
+   "pos": "verb",
+   "read": "inʿatif yasāran",
+   "ko": "왼쪽으로 돌다",
+   "en": "turn left",
+   "ex": {
+    "t": "انعطف يسارا عند الشارع التالي.",
+    "read": "inʿatif yasāran ʿinda ash-shāriʿi at-tālī.",
+    "ko": "다음 길에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next street."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اِنْعَطِفْ يَمِينًا",
+   "pos": "verb",
+   "read": "inʿatif yamīnan",
+   "ko": "오른쪽으로 돌다",
+   "en": "turn right",
+   "ex": {
+    "t": "انعطف يمينا عند إشارة المرور.",
+    "read": "inʿatif yamīnan ʿinda ishāra al-murūr.",
+    "ko": "신호등에서 오른쪽으로 도세요.",
+    "en": "Turn right at the traffic lights."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "شَارِع",
+   "pos": "noun",
+   "read": "shāriʿ",
+   "ko": "길",
+   "en": "street",
+   "ex": {
+    "t": "اتبع هذا الشارع.",
+    "read": "itbaʿ hadhā ash-shāriʿ.",
+    "ko": "이 길을 따라가세요.",
+    "en": "Follow this street."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "زَاوِيَة",
+   "pos": "noun",
+   "read": "zāwiya",
+   "ko": "모퉁이",
+   "en": "corner",
+   "ex": {
+    "t": "انعطف يمينا عند الزاوية.",
+    "read": "inʿatif yamīnan ʿinda az-zāwiya.",
+    "ko": "모퉁이에서 오른쪽으로 도세요.",
+    "en": "Turn right at the corner."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "إِشَارَة اَلْمُرُور",
+   "pos": "noun",
+   "read": "ishāra al-murūr",
+   "ko": "신호등",
+   "en": "traffic lights",
+   "ex": {
+    "t": "انعطف يسارا عند إشارة المرور.",
+    "read": "inʿatif yasāran ʿinda ishāra al-murūr.",
+    "ko": "신호등에서 왼쪽으로 도세요.",
+    "en": "Turn left at the traffic lights."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "يَعْبُر",
+   "pos": "verb",
+   "read": "yaʿbur",
+   "ko": "건너다",
+   "en": "cross",
+   "ex": {
+    "t": "اعبر الشارع.",
+    "read": "iʿburi ash-shāriʿ.",
+    "ko": "길을 건너세요.",
+    "en": "Cross the road."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اَلتَّالِي",
+   "pos": "adj",
+   "read": "at-tālī",
+   "ko": "다음",
+   "en": "next",
+   "ex": {
+    "t": "انعطف عند الشارع التالي.",
+    "read": "inʿatif ʿinda ash-shāriʿi at-tālī.",
+    "ko": "다음 길에서 도세요.",
+    "en": "Turn at the next street."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "بَعِيد",
+   "pos": "adv",
+   "read": "baʿīd",
+   "ko": "멀리",
+   "en": "far",
+   "ex": {
+    "t": "هل هو بعيد من هنا؟",
+    "read": "hal huwa baʿīdun min hunā?",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "قَرِيب",
+   "pos": "adj",
+   "read": "qarīb",
+   "ko": "가까운",
+   "en": "near",
+   "ex": {
+    "t": "المحطة قريبة من هنا.",
+    "read": "al-mahatta qarība min hunā.",
+    "ko": "역은 여기서 가까워요.",
+    "en": "The station is near here."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "길 안내 명령형: اِمْشِ مُبَاشَرَةً · اِنْعَطِفْ يَسَارًا · عَلَى اَلْيَمِين / اَلْيَسَار",
+   "en": "Giving directions: اِمْشِ مباشرة · اِنْعَطِفْ يسارًا · على اليمين / اليسار"
+  },
+  "explain": {
+   "ko": "길 안내는 명령형으로 합니다: امش مباشرة(직진하세요), انعطف يمينًا / يسارًا(우/좌회전하세요), اعبر الشارع(길을 건너세요). 장소는 'عند + 장소'(~에서)로 지정합니다: عند إشارة المرور(신호등에서). 위치는 'على اليمين / على اليسار'(오른쪽에 / 왼쪽에)로 말합니다: المدرسة على اليسار. 거리는 'هل هو بعيد؟'(멀어요?) — 'لا، هو قريب'(아니요, 가까워요)로 묻고 답합니다. 걸어서 시간은 'خمس دقائق سيرًا على الأقدام'입니다.",
+   "en": "Give directions with imperatives: امش مباشرة (go straight), انعطف يمينًا / يسارًا (turn right / left), اعبر الشارع (cross the road). Specify the place with عند ~ (at): عند إشارة المرور. Position: على اليمين / على اليسار: المدرسة على اليسار. Ask هل هو بعيد؟ and answer لا، هو قريب. On foot: خمس دقائق سيرًا على الأقدام."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "امش مباشرة",
+     "직진하세요 / go straight",
+     "امش مباشرة."
+    ],
+    [
+     "انعطف يمينًا",
+     "우회전하세요 / turn right",
+     "انعطف يمينًا عند الزاوية."
+    ],
+    [
+     "على اليسار",
+     "왼쪽에 / on the left",
+     "المدرسة على اليسار."
+    ],
+    [
+     "هل هو بعيد؟",
+     "멀어요? / is it far?",
+     "لا، هو قريب."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "남성에게는 انعطف, 여성에게는 انعطفي(글자 -ي)지만 A1에서는 남성형으로 연습합니다.",
+    "en": "To a woman: انعطفي. At A1 practise the masculine form."
+   },
+   {
+    "ko": "'عند'은 '~에서(지점)'입니다.",
+    "en": "عند = at (a point)."
+   },
+   {
+    "ko": "'ثلاث دقائق' = 3분.",
+    "en": "ثلاث دقائق = three minutes."
+   }
+  ],
+  "examples": [
+   {
+    "t": "امش مباشرة.",
+    "read": "imshi mubāshara.",
+    "ko": "직진하세요.",
+    "en": "Go straight."
+   },
+   {
+    "t": "انعطف يسارا عند الشارع التالي.",
+    "read": "inʿatif yasāran ʿinda ash-shāriʿi at-tālī.",
+    "ko": "다음 길에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next street."
+   },
+   {
+    "t": "انعطف يمينا عند إشارة المرور.",
+    "read": "inʿatif yamīnan ʿinda ishāra al-murūr.",
+    "ko": "신호등에서 오른쪽으로 도세요.",
+    "en": "Turn right at the traffic lights."
+   },
+   {
+    "t": "اعبر الشارع.",
+    "read": "iʿburi ash-shāriʿ.",
+    "ko": "길을 건너세요.",
+    "en": "Cross the road."
+   },
+   {
+    "t": "المدرسة على اليسار.",
+    "read": "al-madrasa ʿalā al-yasār.",
+    "ko": "역은 여기서 가까워요.",
+    "en": "The station is near here."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ مباشرة.",
+    "options": [
+     "امش",
+     "تمشي",
+     "أمشي"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "انعطف ___ عند الزاوية. (right)",
+    "options": [
+     "يمينًا",
+     "يسارًا",
+     "مباشرة"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "البنك ___ اليسار.",
+    "options": [
+     "على",
+     "في",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ الشارع.",
+    "options": [
+     "اعبر",
+     "اعبرو",
+     "عبر"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أين مكتب البريد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 우체국이 어디에 있어요?",
+     "en": "(Question) Where is the post office?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "امش مباشرة.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل هو بعيد من هنا؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여기서 멀어요?",
+     "en": "(Question) Is it far from here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، هو قريب.",
+       "امش مباشرة.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو سمحت، أين البنك؟"
+      },
+      {
+       "s": "B",
+       "t": "امش مباشرة. انعطف يسارًا عند إشارة المرور."
+      },
+      {
+       "s": "A",
+       "t": "هل هو بعيد؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، هو قريب. البنك على اليمين."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다. 은행이 어디에 있어요?\nB: 직진하세요. 신호등에서 왼쪽으로 도세요.\nA: 먼가요?\nB: 아니요, 가까워요. 은행은 오른쪽에 있어요.",
+     "en": "A: Excuse me. Where is the bank?\nB: Go straight. Turn left at the traffic lights.\nA: Is it far?\nB: No, it's near. The bank is on the right."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين البنك؟",
+      "options": [
+       "على اليمين",
+       "على اليسار",
+       "أمام المحطة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "امش مباشرة من المحطة. انعطف يمينًا عند الزاوية. المدرسة على اليسار. هي على بعد خمس دقائق سيرًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "역에서 직진하세요. 모퉁이에서 오른쪽으로 도세요. 학교는 왼쪽에 있어요. 걸어서 5분이에요.",
+     "en": "Go straight from the station. Turn right at the corner. The school is on the left. It's five minutes on foot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم دقيقة سيرًا؟",
+      "options": [
+       "5",
+       "3",
+       "10"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو سمحت، أين الفندق؟"
+      },
+      {
+       "s": "B",
+       "t": "المارّ: اعبر الشارع. ثم انعطف يمينًا."
+      },
+      {
+       "s": "A",
+       "t": "هل هو بعيد؟"
+      },
+      {
+       "s": "B",
+       "t": "المارّ: لا، ثلاث دقائق."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "손님: 실례합니다. 호텔이 어디에 있어요?\n행인: 길을 건너세요. 그다음에 오른쪽으로 도세요.\n손님: 먼가요?\n행인: 아니요, 3분이에요.",
+     "en": "Guest: Excuse me. Where is the hotel?\nPasser-by: Cross the road. Then turn right.\nGuest: Is it far?\nPasser-by: No, it's three minutes."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "أولًا، ______ الشارع",
+      "answers": [
+       "اعبر"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الفندق على بعد ______ دقائق",
+      "answers": [
+       "ثلاث",
+       "3"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ مباشرة.\n2) ___ يسارًا عند الشارع التالي.\n3) انعطف ___ عند إشارة المرور.",
+    "trans": {
+     "ko": "1) 직진하세요. 2) 다음 길에서 왼쪽으로 도세요. 3) 신호등에서 오른쪽으로 도세요.",
+     "en": "1) Go straight. 2) Turn left at the next street. 3) Turn right at the traffic lights."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ مباشرة.",
+      "options": [
+       "امش",
+       "تمشي",
+       "أمشي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ يسارًا عند الشارع التالي.",
+      "options": [
+       "انعطف",
+       "تنعطف",
+       "أنعطف"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "انعطف ___ عند إشارة المرور.",
+      "options": [
+       "يمينًا",
+       "يسارًا",
+       "مباشرة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) مباشرة من المحطة. انعطف (2) عند الزاوية. المدرسة (3) اليسار. هي على بعد خمس دقائق سيرًا.",
+    "trans": {
+     "ko": "역에서 직진하세요. 모퉁이에서 오른쪽으로 도세요. 학교는 왼쪽에 있어요. 걸어서 5분이에요.",
+     "en": "Go straight from the station. Turn right at the corner. The school is on the left. It's five minutes on foot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "امش",
+       "تمشي",
+       "أمشي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "يمينًا",
+       "يسارًا",
+       "مباشرة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "على",
+       "في",
+       "من"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "الاتجاهات\nمن المحطة إلى الحديقة: مباشرة\nمن الحديقة إلى المدرسة: يسارًا",
+    "trans": {
+     "ko": "길 안내\n역 → 공원: 직진\n공원 → 학교: 왼쪽",
+     "en": "DIRECTIONS\nStation → park: straight\nPark → school: left"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف تذهب من المحطة إلى الحديقة؟",
+      "options": [
+       "مباشرة",
+       "يسارًا",
+       "يمينًا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كيف تذهب من الحديقة إلى المدرسة؟",
+      "options": [
+       "يسارًا",
+       "مباشرة",
+       "يمينًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "جينا تبحث عن الفندق. تسأل مارًّا عن الطريق. الفندق قريب.",
+    "trans": {
+     "ko": "지나는 호텔을 찾고 있어요. 그녀는 행인에게 길을 물어요. 호텔은 가까워요.",
+     "en": "Gina is looking for the hotel. She asks a passer-by for the way. The hotel is near."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "جينا تبحث عن الفندق.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "الفندق بعيد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "جينا تذهب بالحافلة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "لو سمحت، أين مكتب البريد؟",
+    "read": "law samahta, ayna maktabu al-barīd?",
+    "ko": "실례합니다, 우체국이 어디에 있어요?",
+    "en": "Excuse me, where is the post office?",
+    "situation": {
+     "ko": "길을 물을 때",
+     "en": "Asking the way"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "امش مباشرة.",
+    "read": "imshi mubāshara.",
+    "ko": "직진하세요.",
+    "en": "Go straight.",
+    "situation": {
+     "ko": "직진을 안내할 때",
+     "en": "Telling someone to go straight"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "انعطف يسارا عند الشارع التالي.",
+    "read": "inʿatif yasāran ʿinda ash-shāriʿi at-tālī.",
+    "ko": "다음 길에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next street.",
+    "situation": {
+     "ko": "왼쪽을 안내할 때",
+     "en": "Telling someone to turn left"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "انعطف يمينا عند إشارة المرور.",
+    "read": "inʿatif yamīnan ʿinda ishāra al-murūr.",
+    "ko": "신호등에서 오른쪽으로 도세요.",
+    "en": "Turn right at the traffic lights.",
+    "situation": {
+     "ko": "오른쪽을 안내할 때",
+     "en": "Telling someone to turn right"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "هو على اليسار.",
+    "read": "huwa ʿalā al-yasār.",
+    "ko": "우체국은 왼쪽에 있어요.",
+    "en": "The post office is on the left.",
+    "situation": {
+     "ko": "위치를 말할 때",
+     "en": "Saying where it is"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هل هو بعيد من هنا؟",
+    "read": "hal huwa baʿīdun min hunā?",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?",
+    "situation": {
+     "ko": "거리를 물을 때",
+     "en": "Asking the distance"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا، هو قريب.",
+    "read": "lā, huwa qarīb.",
+    "ko": "아니요, 가까워요.",
+    "en": "No, it's near.",
+    "situation": {
+     "ko": "가깝다고 말할 때",
+     "en": "Saying it's near"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "شكرا لك!",
+    "read": "shukran lak!",
+    "ko": "감사합니다!",
+    "en": "Thank you!",
+    "situation": {
+     "ko": "고마움을 말할 때",
+     "en": "Thanking"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "امش مباشرة.",
+    "read": "imshi mubāshara.",
+    "ko": "직진하세요.",
+    "en": "Go straight."
+   },
+   {
+    "id": "w2",
+    "t": "انعطف يمينا / يسارا عند ~.",
+    "read": "inʿatif yamīnan / yasāran ʿinda ~.",
+    "ko": "~에서 왼쪽으로 도세요.",
+    "en": "Turn left at ~."
+   },
+   {
+    "id": "w3",
+    "t": "الـ~ على اليمين / اليسار.",
+    "read": "al-ـ~ ʿalā al-yamīn / al-yasār.",
+    "ko": "~은 왼쪽/오른쪽에 있어요.",
+    "en": "~ is on the left / right."
+   },
+   {
+    "id": "w4",
+    "t": "هل هو بعيد؟",
+    "read": "hal huwa baʿīd?",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "역에서 학교까지 가는 길을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences telling the way from the station to the school."
+   },
+   "must_include": [
+    {
+     "label": "امش مباشرة",
+     "match": [
+      "امش مباشرة"
+     ]
+    },
+    {
+     "label": "انعطف يمينا/يسارا",
+     "match": [
+      "انعطف"
+     ]
+    },
+    {
+     "label": "على اليمين/اليسار",
+     "match": [
+      "على اليمين",
+      "على اليسار"
+     ]
+    }
+   ],
+   "model": "امش مباشرة. انعطف يمينًا عند إشارة المرور. المدرسة على اليسار.",
+   "model_trans": {
+    "ko": "직진하세요. 신호등에서 오른쪽으로 도세요. 학교는 왼쪽에 있어요.",
+    "en": "Go straight. Turn right at the traffic lights. The school is on the left."
+   }
+  }
+ }
+}

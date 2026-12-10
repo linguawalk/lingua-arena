@@ -1,0 +1,836 @@
+{
+ "meta": {
+  "id": "ar_a1_u38",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 38,
+  "concept": "A1.U38",
+  "status": "live",
+  "title": {
+   "target": "كم مرة؟",
+   "ko": "얼마나 자주?",
+   "en": "How often?"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "غَالِبًا",
+   "pos": "adv",
+   "read": "ghāliban",
+   "ko": "자주",
+   "en": "often",
+   "ex": {
+    "t": "أمشي غالبا.",
+    "read": "amshī ghāliban.",
+    "ko": "저는 자주 걸어서 가요.",
+    "en": "I often walk."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَحْيَانًا",
+   "pos": "adv",
+   "read": "ahyānan",
+   "ko": "가끔",
+   "en": "sometimes",
+   "ex": {
+    "t": "أشاهد الأفلام أحيانا.",
+    "read": "ushāhidu al-aflāma ahyānan.",
+    "ko": "저는 가끔 영화를 봐요.",
+    "en": "I sometimes watch films."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نَادِرًا",
+   "pos": "adv",
+   "read": "nādiran",
+   "ko": "거의 ~않다",
+   "en": "hardly ever",
+   "ex": {
+    "t": "نادرا ما أشاهد التلفاز.",
+    "read": "nādiran mā ushāhidu at-tilfāz.",
+    "ko": "저는 거의 TV를 안 봐요.",
+    "en": "I hardly ever watch TV."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَبَدًا",
+   "pos": "adv",
+   "read": "abadan",
+   "ko": "절대 ~않다",
+   "en": "never",
+   "ex": {
+    "t": "هو لا يتأخر أبدا.",
+    "read": "huwa lā yata'akkharu abadan.",
+    "ko": "그는 절대 늦지 않아요.",
+    "en": "He is never late."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "كُلَّ يَوْم",
+   "pos": "adv",
+   "read": "kulla yawm",
+   "ko": "매일",
+   "en": "every day",
+   "ex": {
+    "t": "أدرس كل يوم.",
+    "read": "adrusu kulla yawm.",
+    "ko": "저는 매일 공부해요.",
+    "en": "I study every day."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مَرَّة فِي اَلْأُسْبُوع",
+   "pos": "adv",
+   "read": "marra fī al-usbūʿ",
+   "ko": "일주일에 한 번",
+   "en": "once a week",
+   "ex": {
+    "t": "أسبح مرة في الأسبوع.",
+    "read": "asbahu marra fī al-usbūʿ.",
+    "ko": "저는 일주일에 한 번 수영해요.",
+    "en": "I swim once a week."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مَرَّتَيْن فِي اَلْأُسْبُوع",
+   "pos": "adv",
+   "read": "marratayn fī al-usbūʿ",
+   "ko": "일주일에 두 번",
+   "en": "twice a week",
+   "ex": {
+    "t": "هي تمارس الرياضة مرتين في الأسبوع.",
+    "read": "hiya tamārisu ar-riyāda marratayni fī al-usbūʿ.",
+    "ko": "그녀는 일주일에 두 번 운동해요.",
+    "en": "She exercises twice a week."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "فِي عُطْلَةِ اَلْأُسْبُوع",
+   "pos": "adv",
+   "read": "fī ʿutla al-usbūʿ",
+   "ko": "주말마다",
+   "en": "at the weekend",
+   "ex": {
+    "t": "أرتاح في عطلة الأسبوع.",
+    "read": "artāhu fī ʿutla al-usbūʿ.",
+    "ko": "저는 주말마다 쉬어요.",
+    "en": "I rest at the weekend."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "كَمْ مَرَّة",
+   "pos": "adv",
+   "read": "kam marra",
+   "ko": "얼마나 자주",
+   "en": "how often",
+   "ex": {
+    "t": "كم مرة تمارس الرياضة؟",
+    "read": "kam marra tamārisu ar-riyāda?",
+    "ko": "얼마나 자주 운동해요?",
+    "en": "How often do you exercise?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "يُمَارِسُ اَلرِّيَاضَة",
+   "pos": "verb",
+   "read": "yumārisu ar-riyāda",
+   "ko": "운동하다",
+   "en": "exercise",
+   "ex": {
+    "t": "أمارس الرياضة كل يوم.",
+    "read": "umārisu ar-riyāda kulla yawm.",
+    "ko": "저는 매일 운동해요.",
+    "en": "I exercise every day."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "빈도: كَمْ مَرَّة ~؟ · كُلَّ يَوْم · مَرَّتَيْن فِي اَلْأُسْبُوع · أَحْيَانًا / نَادِرًا",
+   "en": "Frequency: كم مرة ~؟ · كل يوم · مرتين في الأسبوع · أحيانًا / نادرًا"
+  },
+  "explain": {
+   "ko": "빈도는 'كم مرة + 동사؟'(얼마나 자주 ~해요?)로 묻습니다. 대답은 횟수 표현입니다: كل يوم(매일), مرة في الأسبوع(일주일에 한 번), مرتين في الأسبوع(두 번), ثلاث مرات في الأسبوع(세 번). 부사: غالبًا(자주), أحيانًا(가끔), نادرًا(거의 ~않다). 'أبدًا'는 부정과 함께 '결코 ~않다'가 됩니다: لا يتأخر أبدًا. 주말은 'عطلة الأسبوع'입니다.",
+   "en": "Ask كم مرة + verb؟ (how often?). Answer with counts: كل يوم (every day), مرة في الأسبوع (once a week), مرتين في الأسبوع (twice), ثلاث مرات في الأسبوع (three times). Adverbs: غالبًا (often), أحيانًا (sometimes), نادرًا (rarely). أبدًا with a negative means 'never': لا يتأخر أبدًا. Weekend: عطلة الأسبوع."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "كل يوم",
+     "매일 / every day",
+     "أدرس كل يوم."
+    ],
+    [
+     "مرتين في الأسبوع",
+     "일주일에 두 번 / twice a week",
+     "أسبح مرتين في الأسبوع."
+    ],
+    [
+     "أحيانًا",
+     "가끔 / sometimes",
+     "أشاهد الأفلام أحيانًا."
+    ],
+    [
+     "نادرًا",
+     "거의 ~않는 / rarely",
+     "نادرًا ما أشاهد التلفاز."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'نادرًا ما + 동사'는 '거의 ~하지 않는다'입니다.",
+    "en": "نادرًا ما + verb = hardly ever."
+   },
+   {
+    "ko": "'لا ... أبدًا' = 절대 ~하지 않는다.",
+    "en": "لا ... أبدًا = never."
+   },
+   {
+    "ko": "'مرة / مرتان / ثلاث مرات'는 횟수입니다.",
+    "en": "مرة / مرتان / ثلاث مرات count times."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أدرس كل يوم.",
+    "read": "adrusu kulla yawm.",
+    "ko": "저는 매일 공부해요.",
+    "en": "I study every day."
+   },
+   {
+    "t": "هي تمارس الرياضة مرتين في الأسبوع.",
+    "read": "hiya tumārisu ar-riyāda marratayni fī al-usbūʿ.",
+    "ko": "그녀는 일주일에 두 번 운동해요.",
+    "en": "She exercises twice a week."
+   },
+   {
+    "t": "أشاهد الأفلام أحيانا.",
+    "read": "ushāhidu al-aflāma ahyānan.",
+    "ko": "저는 가끔 영화를 봐요.",
+    "en": "I sometimes watch films."
+   },
+   {
+    "t": "كم مرة تمارس الرياضة؟",
+    "read": "kam marra tumārisu ar-riyāda?",
+    "ko": "얼마나 자주 운동해요?",
+    "en": "How often do you exercise?"
+   },
+   {
+    "t": "هو لا يتأخر أبدا.",
+    "read": "huwa lā yata'akkharu abadan.",
+    "ko": "그는 절대 늦지 않아요.",
+    "en": "He is never late."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أدرس ___ يوم.",
+    "options": [
+     "كل",
+     "كم",
+     "مرة"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هي تسبح ___ في الأسبوع. (twice)",
+    "options": [
+     "مرتين",
+     "مرة",
+     "ثلاث"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أشاهد الأفلام ___.",
+    "options": [
+     "أحيانًا",
+     "كم",
+     "أين"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ مرة تمارس الرياضة؟",
+    "options": [
+     "كم",
+     "ماذا",
+     "متى"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم مرة تمارس الرياضة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 얼마나 자주 운동해요?",
+     "en": "(Question) How often do you exercise?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "مرتين في الأسبوع.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تشاهد الأفلام كثيرًا؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 영화를 자주 봐요?",
+     "en": "(Question) Do you often watch films?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، أحيانًا.",
+       "مرتين.",
+       "هذا فيلم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم مرة تسبح؟"
+      },
+      {
+       "s": "B",
+       "t": "مرتين في الأسبوع. وأنت؟"
+      },
+      {
+       "s": "A",
+       "t": "أسبح أحيانًا."
+      },
+      {
+       "s": "B",
+       "t": "أنا أمشي كل يوم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 얼마나 자주 수영해요?\nB: 일주일에 두 번이요. 당신은요?\nA: 저는 가끔 수영해요.\nB: 저는 매일 걸어요.",
+     "en": "A: How often do you swim?\nB: Twice a week. And you?\nA: I sometimes swim.\nB: I walk every day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم مرة يسبح B؟",
+      "options": [
+       "مرتين في الأسبوع",
+       "كل يوم",
+       "أحيانًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أدرس الإنجليزية كل يوم. أمارس الرياضة مرتين في الأسبوع. أشاهد الأفلام أحيانًا. ونادرًا ما أشاهد التلفاز."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 매일 영어를 공부해요. 저는 일주일에 두 번 운동해요. 저는 가끔 영화를 봐요. 저는 거의 TV를 안 봐요.",
+     "en": "I study English every day. I exercise twice a week. I sometimes watch films. I hardly ever watch TV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا لا يفعل المتحدث كثيرًا؟",
+      "options": [
+       "يشاهد التلفاز",
+       "يدرس",
+       "يمارس الرياضة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم مرة تمارس الرياضة؟"
+      },
+      {
+       "s": "B",
+       "t": "ثلاث مرات في الأسبوع."
+      },
+      {
+       "s": "A",
+       "t": "أي رياضة؟"
+      },
+      {
+       "s": "B",
+       "t": "الجري."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 얼마나 자주 운동해요?\n손님: 일주일에 세 번이요.\n직원: 무슨 운동이에요?\n손님: 달리기요.",
+     "en": "Clerk: How often do you exercise?\nGuest: Three times a week.\nClerk: What exercise?\nGuest: Running."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الرياضة: ______ مرات في الأسبوع",
+      "answers": [
+       "ثلاث",
+       "3"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "النوع: ______",
+      "answers": [
+       "الجري"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أدرس ___ يوم.\n2) هي تسبح ___ في الأسبوع.\n3) هو لا يتأخر ___.",
+    "trans": {
+     "ko": "1) 저는 매일 공부해요. 2) 그녀는 일주일에 두 번 운동해요. 3) 그는 절대 늦지 않아요.",
+     "en": "1) I study every day. 2) She exercises twice a week. 3) He is never late."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أدرس ___ يوم.",
+      "options": [
+       "كل",
+       "كم",
+       "مرة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هي تسبح ___ في الأسبوع.",
+      "options": [
+       "مرتين",
+       "مرة",
+       "ثلاث"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هو لا يتأخر ___.",
+      "options": [
+       "أبدًا",
+       "دائمًا",
+       "غالبًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أدرس الإنجليزية (1) يوم. أمارس الرياضة (2) في الأسبوع. أشاهد الأفلام (3).",
+    "trans": {
+     "ko": "저는 매일 영어를 공부해요. 저는 일주일에 두 번 운동해요. 저는 가끔 영화를 봐요. 저는 거의 TV를 안 봐요.",
+     "en": "I study English every day. I exercise twice a week. I sometimes watch films. I hardly ever watch TV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "كل",
+       "كم",
+       "مرة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "مرتين",
+       "مرة",
+       "كل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أحيانًا",
+       "كل",
+       "مرتين"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "خطة الرياضة\nالإثنين: السباحة\nالأربعاء: السباحة\nالجمعة: الجري",
+    "trans": {
+     "ko": "운동 시간표\n월: 수영\n수: 수영\n금: 달리기",
+     "en": "EXERCISE PLAN\nMon: swimming\nWed: swimming\nFri: running"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم يومًا للسباحة؟",
+      "options": [
+       "يومان",
+       "ثلاثة أيام",
+       "يوم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يوم الجمعة؟",
+      "options": [
+       "الجري",
+       "السباحة",
+       "اليوغا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "توم يمارس الرياضة ثلاث مرات في الأسبوع. يشاهد الأفلام أحيانًا. لا يستيقظ باكرًا أبدًا.",
+    "trans": {
+     "ko": "톰은 일주일에 세 번 운동해요. 그는 가끔 영화를 봐요. 그는 절대 일찍 일어나지 않아요.",
+     "en": "Tom exercises three times a week. He sometimes watches films. He never gets up early."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "توم يمارس الرياضة ثلاث مرات في الأسبوع.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "توم يستيقظ باكرًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "عند توم كلب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كم مرة تمارس الرياضة؟",
+    "read": "kam marra tumārisu ar-riyāda?",
+    "ko": "얼마나 자주 운동해요?",
+    "en": "How often do you exercise?",
+    "situation": {
+     "ko": "빈도를 물을 때",
+     "en": "Asking how often"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أمارسها كل يوم.",
+    "read": "umārisuhā kulla yawm.",
+    "ko": "저는 매일 운동해요.",
+    "en": "I exercise every day.",
+    "situation": {
+     "ko": "매일을 말할 때",
+     "en": "Saying every day"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "أسبح مرتين في الأسبوع.",
+    "read": "asbahu marratayni fī al-usbūʿ.",
+    "ko": "저는 일주일에 두 번 수영해요.",
+    "en": "I swim twice a week.",
+    "situation": {
+     "ko": "횟수를 말할 때",
+     "en": "Saying how many times"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أمشي غالبا.",
+    "read": "amshī ghāliban.",
+    "ko": "저는 자주 걸어서 가요.",
+    "en": "I often walk.",
+    "situation": {
+     "ko": "자주를 말할 때",
+     "en": "Saying often"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أشاهد الأفلام أحيانا.",
+    "read": "ushāhidu al-aflāma ahyānan.",
+    "ko": "저는 가끔 영화를 봐요.",
+    "en": "I sometimes watch films.",
+    "situation": {
+     "ko": "가끔을 말할 때",
+     "en": "Saying sometimes"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "نادرا ما أشاهد التلفاز.",
+    "read": "nādiran mā ushāhidu at-tilfāz.",
+    "ko": "저는 거의 TV를 안 봐요.",
+    "en": "I hardly ever watch TV.",
+    "situation": {
+     "ko": "거의 안 할 때",
+     "en": "Saying hardly ever"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هو لا يتأخر أبدا.",
+    "read": "huwa lā yata'akkharu abadan.",
+    "ko": "그는 절대 늦지 않아요.",
+    "en": "He is never late.",
+    "situation": {
+     "ko": "절대 안 할 때",
+     "en": "Saying never"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "نرتاح في عطلة الأسبوع.",
+    "read": "nartāhu fī ʿutla al-usbūʿ.",
+    "ko": "우리는 주말마다 쉬어요.",
+    "en": "We rest at the weekend.",
+    "situation": {
+     "ko": "주말을 말할 때",
+     "en": "Talking about weekends"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أ~ كل يوم.",
+    "read": "a~ kulla yawm.",
+    "ko": "저는 매일 ~해요.",
+    "en": "I ~ every day."
+   },
+   {
+    "id": "w2",
+    "t": "أ~ مرتين في الأسبوع.",
+    "read": "a~ marratayni fī al-usbūʿ.",
+    "ko": "저는 일주일에 ~번 ~해요.",
+    "en": "I ~ ... times a week."
+   },
+   {
+    "id": "w3",
+    "t": "أ~ أحيانا.",
+    "read": "a~ ahyānan.",
+    "ko": "얼마나 자주 ~해요?",
+    "en": "How often do you ~?"
+   },
+   {
+    "id": "w4",
+    "t": "كم مرة ~؟",
+    "read": "kam marra ~?",
+    "ko": "저는 가끔 ~해요.",
+    "en": "I sometimes ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "자주 하는 일과 가끔 하는 일을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about what you do often and sometimes."
+   },
+   "must_include": [
+    {
+     "label": "كل يوم",
+     "match": [
+      "كل يوم"
+     ]
+    },
+    {
+     "label": "مرتين/مرة في الأسبوع",
+     "match": [
+      "مرتين",
+      "مرة",
+      "مرات"
+     ]
+    },
+    {
+     "label": "أحيانًا",
+     "match": [
+      "أحيان"
+     ]
+    }
+   ],
+   "model": "أدرس كل يوم. أمارس الرياضة مرتين في الأسبوع. أشاهد الأفلام أحيانًا.",
+   "model_trans": {
+    "ko": "저는 매일 공부해요. 저는 일주일에 두 번 운동해요. 저는 가끔 영화를 봐요.",
+    "en": "I study every day. I exercise twice a week. I sometimes watch films."
+   }
+  }
+ }
+}

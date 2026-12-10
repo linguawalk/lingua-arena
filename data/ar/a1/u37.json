@@ -1,0 +1,835 @@
+{
+ "meta": {
+  "id": "ar_a1_u37",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 37,
+  "concept": "A1.U37",
+  "status": "live",
+  "title": {
+   "target": "التواريخ والأشهر وأعياد الميلاد",
+   "ko": "날짜, 달과 생일",
+   "en": "Dates, months and birthdays"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "عِيدُ مِيلَاد",
+   "pos": "noun",
+   "read": "ʿīdu mīlād",
+   "ko": "생일",
+   "en": "birthday",
+   "ex": {
+    "t": "عيد ميلادي في مايو.",
+    "read": "ʿīdu mīlādī fī māyū.",
+    "ko": "제 생일은 5월이에요.",
+    "en": "My birthday is in May."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "شَهْر",
+   "pos": "noun",
+   "read": "shahr",
+   "ko": "달",
+   "en": "month",
+   "ex": {
+    "t": "الشهر ثلاثون يوما.",
+    "read": "ash-shahru thalāthūna yawman.",
+    "ko": "한 달은 30일이에요.",
+    "en": "A month has thirty days."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "يَنَايِر",
+   "pos": "noun",
+   "read": "yanāyir",
+   "ko": "1월",
+   "en": "January",
+   "ex": {
+    "t": "يناير بارد.",
+    "read": "yanāyiru bārid.",
+    "ko": "1월은 추워요.",
+    "en": "January is cold."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مَايُو",
+   "pos": "noun",
+   "read": "māyū",
+   "ko": "5월",
+   "en": "May",
+   "ex": {
+    "t": "مايو دافئ.",
+    "read": "māyū dāfi'.",
+    "ko": "5월은 따뜻해요.",
+    "en": "May is warm."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "دِيسَمْبَر",
+   "pos": "noun",
+   "read": "dīsambar",
+   "ko": "12월",
+   "en": "December",
+   "ex": {
+    "t": "تمطر في ديسمبر.",
+    "read": "tumtiru fī dīsambar.",
+    "ko": "12월에는 눈이 와요.",
+    "en": "It snows in December."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اَلْأَوَّل",
+   "pos": "adj",
+   "read": "al-awwal",
+   "ko": "첫 번째",
+   "en": "first",
+   "ex": {
+    "t": "الأول من مايو هو يوم العامل.",
+    "read": "al-awwalu min māyū huwa yawmu al-ʿāmil.",
+    "ko": "5월 1일은 첫 번째 날이에요.",
+    "en": "May the first is the first day."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اَلثَّانِي",
+   "pos": "adj",
+   "read": "ath-thānī",
+   "ko": "두 번째",
+   "en": "second",
+   "ex": {
+    "t": "هو يوم الإثنين الثاني.",
+    "read": "huwa yawmu al-ithnayni ath-thānī.",
+    "ko": "두 번째 월요일이에요.",
+    "en": "It's the second Monday."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اَلثَّالِث",
+   "pos": "adj",
+   "read": "ath-thālith",
+   "ko": "세 번째",
+   "en": "third",
+   "ex": {
+    "t": "هو الثالث من مايو.",
+    "read": "huwa ath-thālithu min māyū.",
+    "ko": "세 번째 문으로 가세요.",
+    "en": "Go to the third door."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَارِيخ",
+   "pos": "noun",
+   "read": "tārīkh",
+   "ko": "날짜",
+   "en": "date",
+   "ex": {
+    "t": "ما تاريخ اليوم؟",
+    "read": "mā tārīkhu al-yawm?",
+    "ko": "오늘 날짜가 뭐예요?",
+    "en": "What's the date today?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اَلْيَوْم",
+   "pos": "adv",
+   "read": "al-yawm",
+   "ko": "오늘",
+   "en": "today",
+   "ex": {
+    "t": "اليوم يوم الإثنين.",
+    "read": "al-yawmu yawmu al-ithnayn.",
+    "ko": "오늘은 월요일이에요.",
+    "en": "Today is Monday."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "날짜: اَلْيَوْم + 서수 + مِنْ + 달 · عِيدُ مِيلَادِي فِي ~ · مَتَى ~؟",
+   "en": "Dates: ordinal + مِنْ + month · عيد ميلادي في ~ · متى ~؟"
+  },
+  "explain": {
+   "ko": "날짜는 'الثالث من مايو'(5월 3일)처럼 '서수(정관사) + من + 달 이름'으로 말합니다. 1일은 الأول, 2일은 الثاني, 3일은 الثالث, 10일은 العاشر입니다. 오늘 날짜는 'ما تاريخ اليوم؟'로 묻고 'اليوم هو العاشر من يونيو'(오늘은 6월 10일)로 답합니다. 생일은 'متى عيد ميلادك؟'이고 'عيد ميلادي في الثالث من مايو'로 답합니다. 달은 في + 달 이름: في مايو. 월 이름은 يناير, فبراير, مارس, أبريل, مايو, يونيو, يوليو, أغسطس, سبتمبر, أكتوبر, نوفمبر, ديسمبر입니다.",
+   "en": "Say a date as ordinal (with ال) + من + month: الثالث من مايو (3 May). 1st is الأول, 2nd الثاني, 3rd الثالث, 10th العاشر. Ask ما تاريخ اليوم؟ and answer اليوم هو العاشر من يونيو. Birthday: متى عيد ميلادك؟ — عيد ميلادي في الثالث من مايو. 'In May' is في مايو. Months: يناير, فبراير, مارس, أبريل, مايو, يونيو, يوليو, أغسطس, سبتمبر, أكتوبر, نوفمبر, ديسمبر."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "الثالث من مايو",
+     "5월 3일 / 3 May",
+     "عيد ميلادي في الثالث من مايو."
+    ],
+    [
+     "ما تاريخ اليوم؟",
+     "오늘 날짜는? / what's the date?",
+     "اليوم العاشر من يونيو."
+    ],
+    [
+     "متى عيد ميلادك؟",
+     "생일이 언제예요? / when's your birthday?",
+     "في مايو."
+    ],
+    [
+     "في + 달",
+     "~월에 / in + month",
+     "في ديسمبر"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'عيد ميلاد سعيد!' = 생일 축하해요!",
+    "en": "عيد ميلاد سعيد! = Happy birthday!"
+   },
+   {
+    "ko": "월 이름은 대문자 구분이 없습니다.",
+    "en": "Arabic has no capitals."
+   },
+   {
+    "ko": "20 이상의 일: الحادي والعشرون(21일)처럼 읽습니다.",
+    "en": "From 21: الحادي والعشرون, الخامس والعشرون…"
+   }
+  ],
+  "examples": [
+   {
+    "t": "عيد ميلادي في الثالث من مايو.",
+    "read": "ʿīdu mīlādī fī ath-thālithi min māyū.",
+    "ko": "제 생일은 5월 3일이에요.",
+    "en": "My birthday is on May third."
+   },
+   {
+    "t": "ما تاريخ اليوم؟",
+    "read": "mā tārīkhu al-yawm?",
+    "ko": "오늘 날짜가 뭐예요?",
+    "en": "What's the date today?"
+   },
+   {
+    "t": "اليوم هو العاشر من يونيو.",
+    "read": "al-yawmu huwa al-ʿāshiru min yūnyū.",
+    "ko": "오늘은 6월 10일이에요.",
+    "en": "Today is the tenth of June."
+   },
+   {
+    "t": "متى عيد ميلادك؟",
+    "read": "matā ʿīdu mīlādik?",
+    "ko": "생일이 언제예요?",
+    "en": "When is your birthday?"
+   },
+   {
+    "t": "يناير بارد.",
+    "read": "yanāyiru bārid.",
+    "ko": "1월은 추워요.",
+    "en": "January is cold."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "عيد ميلادي ___ مايو.",
+    "options": [
+     "في",
+     "من",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "الثالث ___ مايو.",
+    "options": [
+     "من",
+     "في",
+     "إلى"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ما ___ اليوم؟",
+    "options": [
+     "تاريخ",
+     "شهر",
+     "عيد"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ عيد ميلادك؟",
+    "options": [
+     "متى",
+     "أين",
+     "كم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى عيد ميلادك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 생일이 언제예요?",
+     "en": "(Question) When is your birthday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "في الثالث من مايو.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما تاريخ اليوم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 오늘 날짜가 뭐예요?",
+     "en": "(Question) What's the date today?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "اليوم العاشر من يونيو.",
+       "في مايو.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى عيد ميلادك؟"
+      },
+      {
+       "s": "B",
+       "t": "في الثالث من مايو. وأنت؟"
+      },
+      {
+       "s": "A",
+       "t": "عيد ميلادي في الخامس والعشرين من ديسمبر."
+      },
+      {
+       "s": "B",
+       "t": "رائع، هو عيد الميلاد!"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 생일이 언제예요?\nB: 5월 3일이에요. 당신은요?\nA: 제 생일은 12월 25일이에요.\nB: 와, 크리스마스네요!",
+     "en": "A: When is your birthday?\nB: It's on May third. And yours?\nA: My birthday is on December twenty-fifth.\nB: Wow, it's Christmas!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى عيد ميلاد A؟",
+      "options": [
+       "25 ديسمبر",
+       "3 مايو",
+       "10 يونيو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اليوم هو العاشر من يونيو. عيد ميلاد صديقي في الثاني عشر من يونيو. عندنا حفلة يوم السبت."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘은 6월 10일이에요. 제 친구의 생일은 6월 12일이에요. 우리는 토요일에 파티를 해요.",
+     "en": "Today is June tenth. My friend's birthday is on June twelfth. We have a party on Saturday."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى عيد ميلاد الصديق؟",
+      "options": [
+       "12 يونيو",
+       "10 يونيو",
+       "3 مايو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى عيد ميلادك؟"
+      },
+      {
+       "s": "B",
+       "t": "في الحادي والعشرين من مارس."
+      },
+      {
+       "s": "A",
+       "t": "ما اسمك؟"
+      },
+      {
+       "s": "B",
+       "t": "هنا لي."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 생일이 언제예요?\n손님: 3월 21일이에요.\n직원: 이름이 뭐예요?\n손님: 해나 리예요.",
+     "en": "Clerk: When is your birthday?\nGuest: March twenty-first.\nClerk: What's your name?\nGuest: Hana Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "عيد الميلاد: ______ مارس",
+      "answers": [
+       "الحادي والعشرين",
+       "21"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الاسم: هنا ______",
+      "answers": [
+       "لي"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) عيد ميلادي ___ الثالث من مايو.\n2) اليوم هو ___ من يونيو.\n3) ___ بارد.",
+    "trans": {
+     "ko": "1) 제 생일은 5월 3일이에요. 2) 오늘은 6월 10일이에요. 3) 1월은 추워요.",
+     "en": "1) My birthday is on May third. 2) Today is June tenth. 3) January is cold."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "عيد ميلادي ___ الثالث من مايو.",
+      "options": [
+       "في",
+       "من",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "اليوم هو ___ من يونيو.",
+      "options": [
+       "العاشر",
+       "عشرة",
+       "عشر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ بارد.",
+      "options": [
+       "يناير",
+       "مايو",
+       "يونيو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "اليوم هو العاشر (1) يونيو. عيد ميلاد صديقي (2) الثاني عشر من يونيو. عندنا حفلة (3) السبت.",
+    "trans": {
+     "ko": "오늘은 6월 10일이에요. 제 친구의 생일은 6월 12일이에요. 우리는 토요일에 파티를 해요. 저는 케이크를 사요.",
+     "en": "Today is June tenth. My friend's birthday is on June twelfth. We have a party on Saturday. I buy a cake."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "من",
+       "في",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "في",
+       "من",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "يوم",
+       "في",
+       "من"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "تقويم أعياد الميلاد\nآنا: 5 مارس\nتوم: 20 يوليو",
+    "trans": {
+     "ko": "생일 달력\n안나: 3월 5일\n톰: 7월 20일",
+     "en": "BIRTHDAY CALENDAR\nAnna: March 5\nTom: July 20"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى عيد ميلاد آنا؟",
+      "options": [
+       "5 مارس",
+       "20 يوليو",
+       "10 يونيو"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى عيد ميلاد توم؟",
+      "options": [
+       "20 يوليو",
+       "5 مارس",
+       "3 مايو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "عيد ميلاد هنا في الحادي والعشرين من مارس. وُلدت في الربيع. لا تحب الصيف.",
+    "trans": {
+     "ko": "해나의 생일은 3월 21일이에요. 그녀는 봄에 태어났어요. 그녀는 여름을 좋아하지 않아요.",
+     "en": "Hana's birthday is on March twenty-first. She was born in spring. She doesn't like summer."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "هنا وُلدت في الربيع.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "هنا تحب الصيف.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "عند هنا أخت.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "متى عيد ميلادك؟",
+    "read": "matā ʿīdu mīlādik?",
+    "ko": "생일이 언제예요?",
+    "en": "When is your birthday?",
+    "situation": {
+     "ko": "생일을 물을 때",
+     "en": "Asking about a birthday"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "عيد ميلادي في الثالث من مايو.",
+    "read": "ʿīdu mīlādī fī ath-thālithi min māyū.",
+    "ko": "제 생일은 5월 3일이에요.",
+    "en": "My birthday is on May third.",
+    "situation": {
+     "ko": "생일을 말할 때",
+     "en": "Saying your birthday"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ما تاريخ اليوم؟",
+    "read": "mā tārīkhu al-yawm?",
+    "ko": "오늘 날짜가 뭐예요?",
+    "en": "What's the date today?",
+    "situation": {
+     "ko": "날짜를 물을 때",
+     "en": "Asking the date"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "اليوم هو العاشر من يونيو.",
+    "read": "al-yawmu huwa al-ʿāshiru min yūnyū.",
+    "ko": "오늘은 6월 10일이에요.",
+    "en": "It's June tenth.",
+    "situation": {
+     "ko": "날짜를 말할 때",
+     "en": "Saying the date"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "الحفلة في العاشر من مايو.",
+    "read": "al-hafla fī al-ʿāshiri min māyū.",
+    "ko": "파티는 5월 10일에 있어요.",
+    "en": "The party is on May tenth.",
+    "situation": {
+     "ko": "행사 날짜",
+     "en": "Date of an event"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "يناير بارد.",
+    "read": "yanāyiru bārid.",
+    "ko": "1월은 추워요.",
+    "en": "January is cold.",
+    "situation": {
+     "ko": "월을 말할 때",
+     "en": "Talking about a month"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "عيد ميلادي في ديسمبر.",
+    "read": "ʿīdu mīlādī fī dīsambar.",
+    "ko": "제 생일은 12월에 있어요.",
+    "en": "My birthday is in December.",
+    "situation": {
+     "ko": "월을 말할 때",
+     "en": "Saying the month"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "عيد ميلاد سعيد!",
+    "read": "ʿīdu mīlādin saʿīd!",
+    "ko": "생일 축하해요!",
+    "en": "Happy birthday!",
+    "situation": {
+     "ko": "축하할 때",
+     "en": "Congratulating"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "عيد ميلادي في ~.",
+    "read": "ʿīdu mīlādī fī ~.",
+    "ko": "제 생일은 ~월 ~일이에요.",
+    "en": "My birthday is on ~."
+   },
+   {
+    "id": "w2",
+    "t": "اليوم هو ~ من ~.",
+    "read": "al-yawmu huwa ~ min ~.",
+    "ko": "~월에 있어요.",
+    "en": "It is in ~ (month)."
+   },
+   {
+    "id": "w3",
+    "t": "متى ~؟",
+    "read": "matā ~?",
+    "ko": "오늘은 ~월 ~일이에요.",
+    "en": "Today is ~."
+   },
+   {
+    "id": "w4",
+    "t": "~ في ~.",
+    "read": "~ fī ~.",
+    "ko": "~은 ~일에 있어요.",
+    "en": "~ is on ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "자신의 생일과 오늘 날짜를 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about your birthday and today's date."
+   },
+   "must_include": [
+    {
+     "label": "عيد ميلادي ~",
+     "match": [
+      "عيد ميلادي"
+     ]
+    },
+    {
+     "label": "اليوم ~",
+     "match": [
+      "اليوم"
+     ]
+    },
+    {
+     "label": "في + شهر / من",
+     "match": [
+      " في ",
+      " من "
+     ]
+    }
+   ],
+   "model": "عيد ميلادي في الثالث من مايو. اليوم هو العاشر من يونيو. مايو دافئ.",
+   "model_trans": {
+    "ko": "제 생일은 5월 3일이에요. 오늘은 6월 10일이에요. 5월은 따뜻해요.",
+    "en": "My birthday is on May third. Today is June tenth. May is warm."
+   }
+  }
+ }
+}

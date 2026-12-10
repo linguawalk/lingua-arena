@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ar_a1_u47",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 47,
+  "concept": "A1.U47",
+  "status": "live",
+  "title": {
+   "target": "العطلة وتجهيز الحقيبة",
+   "ko": "휴가와 짐 싸기",
+   "en": "Holidays and packing"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "عُطْلَة",
+   "pos": "noun",
+   "read": "ʿutla",
+   "ko": "휴가",
+   "en": "holiday",
+   "ex": {
+    "t": "عندي عطلة في يوليو.",
+    "read": "ʿindī ʿutla fī yūlyū.",
+    "ko": "저는 7월에 휴가가 있어요.",
+    "en": "I have a holiday in July."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "حَقِيبَة سَفَر",
+   "pos": "noun",
+   "read": "haqība safar",
+   "ko": "여행 가방",
+   "en": "suitcase",
+   "ex": {
+    "t": "حقيبة سفري ثقيلة.",
+    "read": "haqība safarī thaqīla.",
+    "ko": "제 여행 가방은 무거워요.",
+    "en": "My suitcase is heavy."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "جَوَاز سَفَر",
+   "pos": "noun",
+   "read": "jawāz safar",
+   "ko": "여권",
+   "en": "passport",
+   "ex": {
+    "t": "أحتاج إلى جواز سفر.",
+    "read": "ahtāju ilā jawāzi safar.",
+    "ko": "저는 여권이 필요해요.",
+    "en": "I need a passport."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "خَرِيطَة",
+   "pos": "noun",
+   "read": "kharīta",
+   "ko": "지도",
+   "en": "map",
+   "ex": {
+    "t": "آخذ خريطة معي.",
+    "read": "ākhudhu kharīta maʿī.",
+    "ko": "저는 지도를 가져가요.",
+    "en": "I bring a map."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "كَامِيرَا",
+   "pos": "noun",
+   "read": "kāmīrā",
+   "ko": "카메라",
+   "en": "camera",
+   "ex": {
+    "t": "آخذ كاميرا.",
+    "read": "ākhudhu kāmīrā.",
+    "ko": "저는 카메라를 가져가요.",
+    "en": "I take a camera."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مَلَابِس سِبَاحَة",
+   "pos": "noun",
+   "read": "malābis sibāha",
+   "ko": "수영복",
+   "en": "swimsuit",
+   "ex": {
+    "t": "أحتاج إلى ملابس سباحة.",
+    "read": "ahtāju ilā malābisi sibāha.",
+    "ko": "저는 수영복이 필요해요.",
+    "en": "I need a swimsuit."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "نَظَّارَة شَمْسِيَّة",
+   "pos": "noun",
+   "read": "nazzāra shamsiyya",
+   "ko": "선글라스",
+   "en": "sunglasses",
+   "ex": {
+    "t": "ألبس نظارة شمسية.",
+    "read": "albasu nazzāra shamsiyya.",
+    "ko": "저는 선글라스를 써요.",
+    "en": "I wear sunglasses."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "يَحْمِل",
+   "pos": "verb",
+   "read": "yahmil",
+   "ko": "가져가다",
+   "en": "bring",
+   "ex": {
+    "t": "احمل مظلة معك.",
+    "read": "ihmil mizalla maʿak.",
+    "ko": "우산을 가져가세요.",
+    "en": "Bring an umbrella."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "يَحْتَاجُ إِلَى",
+   "pos": "verb",
+   "read": "yahtāju ilā",
+   "ko": "필요하다",
+   "en": "need",
+   "ex": {
+    "t": "أحتاج إلى مظلة.",
+    "read": "ahtāju ilā mizalla.",
+    "ko": "저는 우산이 필요해요.",
+    "en": "I need an umbrella."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "شَاطِئ",
+   "pos": "noun",
+   "read": "shāti'",
+   "ko": "바닷가",
+   "en": "beach",
+   "ex": {
+    "t": "نذهب إلى الشاطئ.",
+    "read": "nadhhabu ilā ash-shāti'.",
+    "ko": "우리는 바닷가에 가요.",
+    "en": "We go to the beach."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "여행 준비: أَحْتَاجُ إِلَى ~ · آخُذُ ~ مَعِي · أَذْهَبُ إِلَى اَلشَّاطِئ",
+   "en": "Preparing for a trip: أحتاج إلى ~ · آخذ ~ معي · أذهب إلى الشاطئ"
+  },
+  "explain": {
+   "ko": "필요한 것은 'أحتاج إلى + 명사'(~가 필요하다)로 말합니다: أحتاج إلى جواز سفر. 가져가는 것은 'آخذ ~ معي'(나는 ~를 가져간다)입니다. 충고는 명령형 'احمل ~ معك'(~를 가져가세요)입니다. 목적지는 'نذهب إلى + 장소'입니다. 짐이 무겁다는 'حقيبتي ثقيلة'입니다. 여행에 대한 기대는 'أنا متحمس للرحلة'(여행이 기대돼요)로 말합니다.",
+   "en": "Say what you need with أحتاج إلى + noun; what you bring with آخذ ~ معي; advice with the imperative احمل ~ معك. Destinations: نذهب إلى + place. A heavy bag: حقيبتي ثقيلة. Look forward: أنا متحمس للرحلة."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أحتاج إلى ~",
+     "~가 필요하다 / I need ~",
+     "أحتاج إلى جواز سفر."
+    ],
+    [
+     "آخذ ~ معي",
+     "~를 가져간다 / I bring ~",
+     "آخذ كاميرا معي."
+    ],
+    [
+     "احمل ~ معك",
+     "~를 가져가세요 / bring ~",
+     "احمل مظلة معك."
+    ],
+    [
+     "نذهب إلى ~",
+     "~에 간다 / we go to ~",
+     "نذهب إلى الشاطئ."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'إلى'는 필요 표현에서도 쓰입니다: أحتاج إلى ~.",
+    "en": "إلى is part of the verb: أحتاج إلى ~."
+   },
+   {
+    "ko": "'معي / معك'는 '나와 함께 / 너와 함께'입니다.",
+    "en": "معي / معك = with me / with you."
+   },
+   {
+    "ko": "'أنا متحمس' = 신나요.",
+    "en": "أنا متحمس = I'm excited."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أحتاج إلى جواز سفر.",
+    "read": "ahtāju ilā jawāzi safar.",
+    "ko": "저는 여권이 필요해요.",
+    "en": "I need a passport."
+   },
+   {
+    "t": "آخذ كاميرا معي.",
+    "read": "ākhudhu kāmīrā maʿī.",
+    "ko": "우산을 가져가세요.",
+    "en": "Bring an umbrella."
+   },
+   {
+    "t": "احمل مظلة معك.",
+    "read": "ihmil mizalla maʿak.",
+    "ko": "저는 카메라를 가져가요.",
+    "en": "I take a camera."
+   },
+   {
+    "t": "نذهب إلى الشاطئ.",
+    "read": "nadhhabu ilā ash-shāti'.",
+    "ko": "우리는 바닷가에 가요.",
+    "en": "We go to the beach."
+   },
+   {
+    "t": "حقيبة سفري ثقيلة.",
+    "read": "haqība safarī thaqīla.",
+    "ko": "제 여행 가방은 무거워요.",
+    "en": "My suitcase is heavy."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أنا ___ إلى جواز سفر.",
+    "options": [
+     "أحتاج",
+     "تحتاج",
+     "يحتاج"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "آخذ كاميرا ___.",
+    "options": [
+     "معي",
+     "فيّ",
+     "عني"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ مظلة معك. (bring)",
+    "options": [
+     "احمل",
+     "أحمل",
+     "تحمل"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "نذهب ___ الشاطئ.",
+    "options": [
+     "إلى",
+     "من",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تحتاج؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무엇이 필요해요?",
+     "en": "(Question) What do you need?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أحتاج إلى جواز سفر.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا في حقيبة سفرك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여행 가방에는 무엇이 있어요?",
+     "en": "(Question) What is in your suitcase?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ملابس سباحة وكاميرا.",
+       "في سيول.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "سنذهب إلى الشاطئ. ماذا تحتاج؟"
+      },
+      {
+       "s": "B",
+       "t": "أحتاج إلى ملابس سباحة ونظارة شمسية."
+      },
+      {
+       "s": "A",
+       "t": "وكاميرا؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، آخذ كاميرا أيضًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 바닷가에 가요. 무엇이 필요해요?\nB: 수영복과 선글라스가 필요해요.\nA: 카메라는요?\nB: 네, 카메라도 가져가요.",
+     "en": "A: We go to the beach. What do you need?\nB: I need a swimsuit and sunglasses.\nA: And a camera?\nB: Yes, I bring a camera too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يحتاج B؟",
+      "options": [
+       "ملابس سباحة ونظارة شمسية",
+       "كاميرا فقط",
+       "مظلة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "عندي عطلة في يوليو. أحتاج إلى جواز سفر وكاميرا. وآخذ ملابس سباحة. حقيبة سفري ثقيلة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 7월에 휴가를 가요. 저는 여권과 카메라가 필요해요. 저는 수영복도 가져가요. 여행 가방이 무거워요.",
+     "en": "I go on holiday in July. I need a passport and a camera. I also bring a swimsuit. My suitcase is heavy."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى العطلة؟",
+      "options": [
+       "في يوليو",
+       "في يونيو",
+       "في مايو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندك جواز سفر؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم."
+      },
+      {
+       "s": "A",
+       "t": "هل هي حقيبة واحدة؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، واحدة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 여권이 있어요?\n손님: 네, 있어요.\n직원: 여행 가방은 하나예요?\n손님: 네, 하나예요.",
+     "en": "Clerk: Do you have a passport?\nGuest: Yes, I do.\nClerk: Is it one suitcase?\nGuest: Yes, one."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الضيف عنده ______",
+      "answers": [
+       "جواز سفر",
+       "جواز"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الحقائب: ______",
+      "answers": [
+       "واحدة"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أنا ___ إلى جواز سفر.\n2) ___ مظلة معك.\n3) نذهب ___ الشاطئ.",
+    "trans": {
+     "ko": "1) 저는 여권이 필요해요. 2) 우산을 가져가세요. 3) 우리는 바닷가에 가요.",
+     "en": "1) I need a passport. 2) Bring an umbrella. 3) We go to the beach."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أنا ___ إلى جواز سفر.",
+      "options": [
+       "أحتاج",
+       "تحتاج",
+       "يحتاج"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ مظلة معك.",
+      "options": [
+       "احمل",
+       "أحمل",
+       "تحمل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "نذهب ___ الشاطئ.",
+      "options": [
+       "إلى",
+       "من",
+       "في"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "عندي عطلة في يوليو. (1) إلى جواز سفر وكاميرا. وآخذ أيضًا (2). حقيبة سفري (3).",
+    "trans": {
+     "ko": "저는 7월에 휴가를 가요. 저는 여권과 카메라가 필요해요. 저는 수영복도 가져가요. 여행 가방이 무거워요.",
+     "en": "I go on holiday in July. I need a passport and a camera. I also bring a swimsuit. My suitcase is heavy."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أحتاج",
+       "تحتاج",
+       "يحتاج"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ملابس سباحة",
+       "جواز",
+       "خريطة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ثقيلة",
+       "ثقيل",
+       "كبير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "قائمة التجهيز\nجواز سفر\nكاميرا\nملابس سباحة",
+    "trans": {
+     "ko": "짐 목록\n여권\n카메라\n수영복",
+     "en": "PACKING LIST\npassport\ncamera\nswimsuit"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما أول شيء في القائمة؟",
+      "options": [
+       "جواز سفر",
+       "كاميرا",
+       "ملابس سباحة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما آخر شيء؟",
+      "options": [
+       "ملابس سباحة",
+       "جواز سفر",
+       "كاميرا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "جينا تذهب إلى الشاطئ. تأخذ ملابس سباحة. لا تأخذ مظلة.",
+    "trans": {
+     "ko": "지나는 바닷가에 가요. 그녀는 수영복을 가져가요. 그녀는 우산을 가져가지 않아요.",
+     "en": "Gina goes to the beach. She brings a swimsuit. She doesn't bring an umbrella."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "جينا تذهب إلى الشاطئ.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "جينا تأخذ مظلة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "جينا تذهب مع صديقة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ماذا تحتاج؟",
+    "read": "mādhā tahtāj?",
+    "ko": "무엇이 필요해요?",
+    "en": "What do you need?",
+    "situation": {
+     "ko": "필요한 것을 물을 때",
+     "en": "Asking what is needed"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أحتاج إلى جواز سفر.",
+    "read": "ahtāju ilā jawāzi safar.",
+    "ko": "저는 여권이 필요해요.",
+    "en": "I need a passport.",
+    "situation": {
+     "ko": "필요하다고 말할 때",
+     "en": "Saying you need something"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "آخذ ملابس سباحة.",
+    "read": "ākhudhu malābisa sibāha.",
+    "ko": "저는 수영복을 가져가요.",
+    "en": "I bring a swimsuit.",
+    "situation": {
+     "ko": "가져간다고 말할 때",
+     "en": "Saying what you bring"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "احمل كاميرا معك.",
+    "read": "ihmil kāmīrā maʿak.",
+    "ko": "카메라를 가져가세요.",
+    "en": "Bring a camera.",
+    "situation": {
+     "ko": "권할 때",
+     "en": "Advising"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "نذهب إلى الشاطئ.",
+    "read": "nadhhabu ilā ash-shāti'.",
+    "ko": "우리는 바닷가에 가요.",
+    "en": "We go to the beach.",
+    "situation": {
+     "ko": "여행지를 말할 때",
+     "en": "Saying the destination"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "حقيبة سفري ثقيلة.",
+    "read": "haqība safarī thaqīla.",
+    "ko": "제 여행 가방은 무거워요.",
+    "en": "My suitcase is heavy.",
+    "situation": {
+     "ko": "가방을 말할 때",
+     "en": "Describing your bag"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "عندي عطلة في يوليو.",
+    "read": "ʿindī ʿutla fī yūlyū.",
+    "ko": "저는 7월에 휴가가 있어요.",
+    "en": "I have a holiday in July.",
+    "situation": {
+     "ko": "휴가를 말할 때",
+     "en": "Talking about a holiday"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "أنا متحمس للرحلة.",
+    "read": "anā mutahammisun lilrrihla.",
+    "ko": "여행이 기대돼요.",
+    "en": "I'm looking forward to the trip.",
+    "situation": {
+     "ko": "기대감을 말할 때",
+     "en": "Looking forward to it"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أحتاج إلى ~.",
+    "read": "ahtāju ilā ~.",
+    "ko": "저는 ~가 필요해요.",
+    "en": "I need ~."
+   },
+   {
+    "id": "w2",
+    "t": "آخذ ~ معي.",
+    "read": "ākhudhu ~ maʿī.",
+    "ko": "저는 ~를 가져가요.",
+    "en": "I bring ~."
+   },
+   {
+    "id": "w3",
+    "t": "احمل ~ معك.",
+    "read": "ihmil ~ maʿak.",
+    "ko": "~를 가져가세요.",
+    "en": "Bring ~."
+   },
+   {
+    "id": "w4",
+    "t": "نذهب إلى ~.",
+    "read": "nadhhabu ilā ~.",
+    "ko": "우리는 ~에 가요.",
+    "en": "We go to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "여행에 가져갈 것을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about what you bring on a trip."
+   },
+   "must_include": [
+    {
+     "label": "أحتاج إلى ~",
+     "match": [
+      "أحتاج"
+     ]
+    },
+    {
+     "label": "آخذ ~ معي",
+     "match": [
+      "آخذ"
+     ]
+    },
+    {
+     "label": "أيضًا",
+     "match": [
+      "أيض"
+     ]
+    }
+   ],
+   "model": "أحتاج إلى جواز سفر. آخذ كاميرا معي. وآخذ أيضًا ملابس سباحة.",
+   "model_trans": {
+    "ko": "저는 여권이 필요해요. 저는 카메라를 가져가요. 저는 수영복도 가져가요.",
+    "en": "I need a passport. I bring a camera. I also bring a swimsuit."
+   }
+  }
+ }
+}

@@ -1,0 +1,837 @@
+{
+ "meta": {
+  "id": "ar_a1_u44",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 44,
+  "concept": "A1.U44",
+  "status": "live",
+  "title": {
+   "target": "المدرسة والمواد",
+   "ko": "학교와 과목",
+   "en": "School and subjects"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مَدْرَسَة",
+   "pos": "noun",
+   "read": "madrasa",
+   "ko": "학교",
+   "en": "school",
+   "ex": {
+    "t": "أذهب إلى المدرسة.",
+    "read": "adhhabu ilā al-madrasa.",
+    "ko": "저는 학교에 가요.",
+    "en": "I go to school."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مَادَّة",
+   "pos": "noun",
+   "read": "mādda",
+   "ko": "과목",
+   "en": "subject",
+   "ex": {
+    "t": "مادتي المفضلة الإنجليزية.",
+    "read": "māddatī al-mufaddala al-injilīziyya.",
+    "ko": "제가 좋아하는 과목은 영어예요.",
+    "en": "My favourite subject is English."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اَلرِّيَاضِيَّات",
+   "pos": "noun",
+   "read": "ar-riyādiyyāt",
+   "ko": "수학",
+   "en": "maths",
+   "ex": {
+    "t": "الرياضيات صعبة علي.",
+    "read": "ar-riyādiyyātu saʿba ʿalayya.",
+    "ko": "저는 수학이 어려워요.",
+    "en": "I find maths difficult."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اَلتَّارِيخ",
+   "pos": "noun",
+   "read": "at-tārīkh",
+   "ko": "역사",
+   "en": "history",
+   "ex": {
+    "t": "هو يحب التاريخ.",
+    "read": "huwa yuhibbu at-tārīkh.",
+    "ko": "그는 역사를 좋아해요.",
+    "en": "He likes history."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "اَلْعُلُوم",
+   "pos": "noun",
+   "read": "al-ʿulūm",
+   "ko": "과학",
+   "en": "science",
+   "ex": {
+    "t": "عندنا العلوم يوم الجمعة.",
+    "read": "ʿindanā al-ʿulūmu yawma al-jumʿa.",
+    "ko": "우리는 금요일에 과학 수업이 있어요.",
+    "en": "We have science on Friday."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "حِصَّة",
+   "pos": "noun",
+   "read": "hissa",
+   "ko": "수업",
+   "en": "lesson",
+   "ex": {
+    "t": "تبدأ الحصة في التاسعة.",
+    "read": "tabda'u al-hissa fī at-tāsiʿa.",
+    "ko": "수업은 아홉 시에 시작해요.",
+    "en": "The lesson starts at nine."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "وَاجِب",
+   "pos": "noun",
+   "read": "wājib",
+   "ko": "숙제",
+   "en": "homework",
+   "ex": {
+    "t": "أحل الواجب كل يوم.",
+    "read": "ahullu al-wājiba kulla yawm.",
+    "ko": "저는 매일 숙제를 해요.",
+    "en": "I do homework every day."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اِمْتِحَان",
+   "pos": "noun",
+   "read": "imtihān",
+   "ko": "시험",
+   "en": "test",
+   "ex": {
+    "t": "هناك امتحان غدا.",
+    "read": "hunāka imtihānun ghadan.",
+    "ko": "내일 시험이 있어요.",
+    "en": "There is a test tomorrow."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "فَصْل",
+   "pos": "noun",
+   "read": "fasl",
+   "ko": "교실",
+   "en": "classroom",
+   "ex": {
+    "t": "في الفصل عشرون طالبا.",
+    "read": "fī al-fasli ʿishrūna tāliban.",
+    "ko": "교실에는 학생이 스무 명 있어요.",
+    "en": "There are twenty students in the classroom."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مُعَلِّم",
+   "pos": "noun",
+   "read": "muʿallim",
+   "ko": "선생님",
+   "en": "teacher",
+   "ex": {
+    "t": "معلمي لطيف.",
+    "read": "muʿallimī latīf.",
+    "ko": "제 선생님은 친절해요.",
+    "en": "My teacher is kind."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "학교 생활: مَادَّتِي اَلْمُفَضَّلَة هِيَ ~ · عِنْدَنَا ~ يَوْمَ ~ · أَحُلُّ اَلْوَاجِب",
+   "en": "School life: مادتي المفضلة هي ~ · عندنا ~ يوم ~ · أحل الواجب"
+  },
+  "explain": {
+   "ko": "좋아하는 과목은 'مادتي المفضلة هي + 과목'으로 말합니다. 수업은 'عندنا + 과목 + يوم + 요일'(우리는 ~요일에 ~수업이 있다)로 말합니다: عندنا الرياضيات يوم الإثنين. 수업 시작은 'تبدأ الحصة في الساعة ~'. 숙제는 'أحل الواجب'(숙제를 푼다), 시험은 'اختبار / امتحان'이며 'هناك امتحان غدًا'로 말합니다. 'صعب'(어렵다), 'سهل'(쉽다)로 과목을 평가합니다.",
+   "en": "Say your favourite subject with مادتي المفضلة هي + subject. Lessons: عندنا + subject + يوم + day. A lesson starts: تبدأ الحصة في الساعة ~. Homework: أحل الواجب; a test: هناك امتحان غدًا. Judge subjects with صعب (hard) / سهل (easy)."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "مادتي المفضلة ~",
+     "좋아하는 과목은 ~ / my favourite subject is ~",
+     "مادتي المفضلة الإنجليزية."
+    ],
+    [
+     "عندنا ~ يوم ~",
+     "우리는 ~요일에 ~가 있다 / we have ~ on ~",
+     "عندنا العلوم يوم الجمعة."
+    ],
+    [
+     "أحل الواجب",
+     "숙제를 한다 / I do homework",
+     "أحل الواجب كل يوم."
+    ],
+    [
+     "هناك امتحان",
+     "시험이 있다 / there is a test",
+     "هناك امتحان غدًا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'الرياضيات'(수학)은 복수형 모양이지만 여성 단수로 받습니다.",
+    "en": "الرياضيات looks plural but takes feminine singular agreement."
+   },
+   {
+    "ko": "'ماذا عندكم يوم الإثنين؟' = 월요일에 무슨 수업이 있어요?",
+    "en": "ماذا عندكم يوم الإثنين؟ = What lessons do you have on Monday?"
+   },
+   {
+    "ko": "'معلم لطيف' = 친절한 선생님.",
+    "en": "معلم لطيف = a kind teacher."
+   }
+  ],
+  "examples": [
+   {
+    "t": "مادتي المفضلة هي الإنجليزية.",
+    "read": "māddatī al-mufaddala hiya al-injilīziyya.",
+    "ko": "제가 좋아하는 과목은 영어예요.",
+    "en": "My favourite subject is English."
+   },
+   {
+    "t": "عندنا العلوم يوم الجمعة.",
+    "read": "ʿindanā al-ʿulūmu yawma al-jumʿa.",
+    "ko": "우리는 금요일에 과학 수업이 있어요.",
+    "en": "We have science on Friday."
+   },
+   {
+    "t": "أحل الواجب كل يوم.",
+    "read": "ahullu al-wājiba kulla yawm.",
+    "ko": "저는 매일 숙제를 해요.",
+    "en": "I do homework every day."
+   },
+   {
+    "t": "هناك امتحان غدا.",
+    "read": "hunāka imtihānun ghadan.",
+    "ko": "내일 시험이 있어요.",
+    "en": "There is a test tomorrow."
+   },
+   {
+    "t": "تبدأ الحصة في التاسعة.",
+    "read": "tabda'u al-hissa fī at-tāsiʿa.",
+    "ko": "수업은 아홉 시에 시작해요.",
+    "en": "The lesson starts at nine."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "مادتي المفضلة ___ الإنجليزية.",
+    "options": [
+     "هي",
+     "هو",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "عندنا العلوم ___ الجمعة.",
+    "options": [
+     "يوم",
+     "في",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أحل ___ كل يوم.",
+    "options": [
+     "الواجب",
+     "الحصة",
+     "المدرسة"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هناك ___ غدًا.",
+    "options": [
+     "امتحان",
+     "مادة",
+     "فصل"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما مادتك المفضلة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 제일 좋아하는 과목이 뭐예요?",
+     "en": "(Question) What's your favourite subject?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "الإنجليزية.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا عندكم يوم الإثنين؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 월요일에는 어떤 수업이 있어요?",
+     "en": "(Question) What lessons do you have on Monday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "الرياضيات والإنجليزية.",
+       "في التاسعة.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما مادتك المفضلة؟"
+      },
+      {
+       "s": "B",
+       "t": "الإنجليزية. وأنت؟"
+      },
+      {
+       "s": "A",
+       "t": "أحب التاريخ."
+      },
+      {
+       "s": "B",
+       "t": "هل هناك امتحان تاريخ غدًا؟"
+      },
+      {
+       "s": "A",
+       "t": "نعم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 제일 좋아하는 과목이 뭐예요?\nB: 영어예요. 당신은요?\nA: 저는 역사를 좋아해요.\nB: 내일 역사 시험이 있어요?\nA: 네, 있어요.",
+     "en": "A: What's your favourite subject?\nB: English. And you?\nA: I like history.\nB: Is there a history test tomorrow?\nA: Yes, there is."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يحب A؟",
+      "options": [
+       "التاريخ",
+       "الإنجليزية",
+       "العلوم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يوم الإثنين عندنا الرياضيات والإنجليزية. تبدأ الحصص في التاسعة. أحل الواجب كل يوم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "월요일에 우리는 수학과 영어 수업이 있어요. 수업은 아홉 시에 시작해요. 저는 매일 숙제를 해요.",
+     "en": "On Monday we have maths and English. The lessons start at nine. I do homework every day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى تبدأ الحصص؟",
+      "options": [
+       "في التاسعة",
+       "في العاشرة",
+       "في الثامنة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا عندكم يوم الإثنين؟"
+      },
+      {
+       "s": "B",
+       "t": "الرياضيات والعلوم."
+      },
+      {
+       "s": "A",
+       "t": "في أي ساعة تبدأ الحصص؟"
+      },
+      {
+       "s": "B",
+       "t": "في التاسعة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 월요일에는 어떤 수업이 있어요?\n학생: 수학과 과학이요.\n직원: 수업은 몇 시에 시작해요?\n학생: 아홉 시요.",
+     "en": "Clerk: What lessons do you have on Monday?\nStudent: Maths and science.\nClerk: What time do the lessons start?\nStudent: Nine o'clock."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الحصص: الرياضيات و______",
+      "answers": [
+       "العلوم"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "تبدأ في ______",
+      "answers": [
+       "التاسعة"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) مادتي المفضلة ___ الإنجليزية.\n2) عندنا العلوم ___ الجمعة.\n3) أحل ___ كل يوم.",
+    "trans": {
+     "ko": "1) 제가 좋아하는 과목은 영어예요. 2) 우리는 금요일에 과학 수업이 있어요. 3) 저는 매일 숙제를 해요.",
+     "en": "1) My favourite subject is English. 2) We have science on Friday. 3) I do homework every day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مادتي المفضلة ___ الإنجليزية.",
+      "options": [
+       "هي",
+       "هو",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "عندنا العلوم ___ الجمعة.",
+      "options": [
+       "يوم",
+       "في",
+       "من"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أحل ___ كل يوم.",
+      "options": [
+       "الواجب",
+       "الحصة",
+       "المدرسة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "يوم الإثنين (1) الرياضيات والإنجليزية. تبدأ الحصص (2) التاسعة. أحل الواجب كل يوم. (3) امتحان غدًا.",
+    "trans": {
+     "ko": "월요일에 우리는 수학과 영어 수업이 있어요. 수업은 아홉 시에 시작해요. 저는 매일 숙제를 해요. 내일 시험이 있어요.",
+     "en": "On Monday we have maths and English. The lessons start at nine. I do homework every day. There is a test tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "عندنا",
+       "عندي",
+       "عنده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "في",
+       "من",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "هناك",
+       "هذا",
+       "أين"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "الجدول\nالإثنين: الرياضيات، الإنجليزية\nالثلاثاء: التاريخ، العلوم",
+    "trans": {
+     "ko": "시간표\n월: 수학, 영어\n화: 역사, 과학",
+     "en": "TIMETABLE\nMon: maths, English\nTue: history, science"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يوم الإثنين؟",
+      "options": [
+       "الرياضيات والإنجليزية",
+       "التاريخ والعلوم",
+       "الفنون"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى العلوم؟",
+      "options": [
+       "الثلاثاء",
+       "الإثنين",
+       "الجمعة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "جينا تذهب إلى المدرسة. تحب الإنجليزية. الرياضيات صعبة عليها.",
+    "trans": {
+     "ko": "지나는 학교에 가요. 그녀는 영어를 좋아해요. 그녀는 수학이 어려워요.",
+     "en": "Gina goes to school. She likes English. She finds maths difficult."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "جينا تذهب إلى المدرسة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "جينا ترى الإنجليزية صعبة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "عند جينا امتحان.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ما مادتك المفضلة؟",
+    "read": "mā māddatuka al-mufaddala?",
+    "ko": "제일 좋아하는 과목이 뭐예요?",
+    "en": "What's your favourite subject?",
+    "situation": {
+     "ko": "좋아하는 과목을 물을 때",
+     "en": "Asking your favourite subject"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "مادتي المفضلة هي الإنجليزية.",
+    "read": "māddatī al-mufaddala hiya al-injilīziyya.",
+    "ko": "제 좋아하는 과목은 영어예요.",
+    "en": "My favourite subject is English.",
+    "situation": {
+     "ko": "과목을 말할 때",
+     "en": "Saying your favourite subject"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ماذا عندكم يوم الإثنين؟",
+    "read": "mādhā ʿindakum yawma al-ithnayn?",
+    "ko": "월요일에는 어떤 수업이 있어요?",
+    "en": "What lessons do you have on Monday?",
+    "situation": {
+     "ko": "시간표를 물을 때",
+     "en": "Asking about your timetable"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "عندنا الرياضيات.",
+    "read": "ʿindanā ar-riyādiyyāt.",
+    "ko": "우리는 월요일에 수학 수업이 있어요.",
+    "en": "We have maths on Monday.",
+    "situation": {
+     "ko": "수업을 말할 때",
+     "en": "Saying your lessons"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "تبدأ الحصة في التاسعة.",
+    "read": "tabda'u al-hissa fī at-tāsiʿa.",
+    "ko": "수업은 아홉 시에 시작해요.",
+    "en": "The lesson starts at nine.",
+    "situation": {
+     "ko": "시간을 말할 때",
+     "en": "Saying the time"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أحل الواجب كل يوم.",
+    "read": "ahullu al-wājiba kulla yawm.",
+    "ko": "저는 매일 숙제를 해요.",
+    "en": "I do homework every day.",
+    "situation": {
+     "ko": "숙제를 말할 때",
+     "en": "Talking about homework"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هناك امتحان غدا.",
+    "read": "hunāka imtihānun ghadan.",
+    "ko": "내일 시험이 있어요.",
+    "en": "There is a test tomorrow.",
+    "situation": {
+     "ko": "시험을 말할 때",
+     "en": "Talking about a test"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "معلمي لطيف.",
+    "read": "muʿallimī latīf.",
+    "ko": "제 선생님은 친절해요.",
+    "en": "My teacher is kind.",
+    "situation": {
+     "ko": "선생님을 말할 때",
+     "en": "Describing a teacher"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "مادتي المفضلة هي ~.",
+    "read": "māddatī al-mufaddala hiya ~.",
+    "ko": "제 좋아하는 과목은 ~예요.",
+    "en": "My favourite subject is ~."
+   },
+   {
+    "id": "w2",
+    "t": "عندنا ~ يوم ~.",
+    "read": "ʿindanā ~ yawma ~.",
+    "ko": "우리는 ~요일에 ~ 수업이 있어요.",
+    "en": "We have ~ on ~."
+   },
+   {
+    "id": "w3",
+    "t": "أحل الواجب ~.",
+    "read": "ahullu al-wājiba ~.",
+    "ko": "저는 매일 ~해요.",
+    "en": "I ~ every day."
+   },
+   {
+    "id": "w4",
+    "t": "هناك ~.",
+    "read": "hunāka ~.",
+    "ko": "~가 있어요.",
+    "en": "There is a ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "학교 수업과 좋아하는 과목을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about your school lessons and your favourite subject."
+   },
+   "must_include": [
+    {
+     "label": "مادتي المفضلة هي ~",
+     "match": [
+      "مادتي المفضلة"
+     ]
+    },
+    {
+     "label": "عندنا ~ يوم ~",
+     "match": [
+      "عندنا"
+     ]
+    },
+    {
+     "label": "أحل الواجب",
+     "match": [
+      "الواجب"
+     ]
+    }
+   ],
+   "model": "مادتي المفضلة هي الإنجليزية. عندنا الرياضيات يوم الإثنين. أحل الواجب كل يوم.",
+   "model_trans": {
+    "ko": "제가 좋아하는 과목은 영어예요. 우리는 월요일에 수학 수업이 있어요. 저는 매일 숙제를 해요.",
+    "en": "My favourite subject is English. We have maths on Monday. I do homework every day."
+   }
+  }
+ }
+}

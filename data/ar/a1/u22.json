@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ar_a1_u22",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 22,
+  "concept": "A1.U22",
+  "status": "live",
+  "title": {
+   "target": "اللغات",
+   "ko": "언어",
+   "en": "Languages"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يَتَكَلَّم",
+   "pos": "verb",
+   "read": "yatakallam",
+   "ko": "말하다",
+   "en": "speak",
+   "ex": {
+    "t": "أتكلم الإنجليزية.",
+    "read": "atakallamu al-injilīziyya.",
+    "ko": "저는 영어를 말해요.",
+    "en": "I speak English."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "يَفْهَم",
+   "pos": "verb",
+   "read": "yafham",
+   "ko": "이해하다",
+   "en": "understand",
+   "ex": {
+    "t": "أفهم الفرنسية.",
+    "read": "afhamu al-faransiyya.",
+    "ko": "저는 프랑스어를 이해해요.",
+    "en": "I understand French."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اَلْإِنْجِلِيزِيَّة",
+   "pos": "noun",
+   "read": "al-injilīziyya",
+   "ko": "영어",
+   "en": "English",
+   "ex": {
+    "t": "الإنجليزية ليست صعبة.",
+    "read": "al-injilīziyya laysat saʿba.",
+    "ko": "영어는 어렵지 않아요.",
+    "en": "English is not difficult."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اَلْكُورِيَّة",
+   "pos": "noun",
+   "read": "al-kūriyya",
+   "ko": "한국어",
+   "en": "Korean",
+   "ex": {
+    "t": "أتكلم الكورية.",
+    "read": "atakallamu al-kūriyya.",
+    "ko": "저는 한국어를 말해요.",
+    "en": "I speak Korean."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "اَلْإِسْبَانِيَّة",
+   "pos": "noun",
+   "read": "al-isbāniyya",
+   "ko": "스페인어",
+   "en": "Spanish",
+   "ex": {
+    "t": "هي تتعلم الإسبانية.",
+    "read": "hiya tataʿallamu al-isbāniyya.",
+    "ko": "그녀는 스페인어를 배워요.",
+    "en": "She learns Spanish."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "قَلِيلًا",
+   "pos": "adv",
+   "read": "qalīlan",
+   "ko": "조금",
+   "en": "a little",
+   "ex": {
+    "t": "أتكلم اليابانية قليلا.",
+    "read": "atakallamu al-yābāniyya qalīlan.",
+    "ko": "저는 일본어를 조금 말해요.",
+    "en": "I speak a little Japanese."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "جَيِّدًا",
+   "pos": "adv",
+   "read": "jayyidan",
+   "ko": "잘",
+   "en": "well",
+   "ex": {
+    "t": "هو يتكلم الإنجليزية جيدا.",
+    "read": "huwa yatakallamu al-injilīziyya jayyidan.",
+    "ko": "그는 영어를 잘 말해요.",
+    "en": "He speaks English well."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "يَتَعَلَّم",
+   "pos": "verb",
+   "read": "yataʿallam",
+   "ko": "배우다",
+   "en": "learn",
+   "ex": {
+    "t": "نتعلم الصينية.",
+    "read": "nataʿallamu as-sīniyya.",
+    "ko": "우리는 중국어를 배워요.",
+    "en": "We learn Chinese."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "كَلِمَة",
+   "pos": "noun",
+   "read": "kalima",
+   "ko": "단어",
+   "en": "word",
+   "ex": {
+    "t": "ما معنى هذه الكلمة؟",
+    "read": "mā maʿnā hadhihi al-kalima?",
+    "ko": "이 단어가 무슨 뜻이에요?",
+    "en": "What does this word mean?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بِبُطْء",
+   "pos": "adv",
+   "read": "bibut'",
+   "ko": "천천히",
+   "en": "slowly",
+   "ex": {
+    "t": "تكلم ببطء من فضلك.",
+    "read": "takallam bibut' min fadlik.",
+    "ko": "천천히 말해 주세요.",
+    "en": "Please speak slowly."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "لغة 말하기: أَتَكَلَّمُ + 언어 · أَفْهَم · قَلِيلًا · جَيِّدًا",
+   "en": "Talking about languages: أتكلم + language · أفهم · قليلًا · جيدًا"
+  },
+  "explain": {
+   "ko": "언어는 'أتكلم + 언어 이름'(나는 ~를 말한다)으로 말하며 언어 이름은 보통 ـية로 끝납니다: العربية, الإنجليزية, الكورية, الفرنسية. 정도는 동사 뒤의 부사로 나타냅니다: قليلًا(조금), جيدًا(잘). 못 알아들으면 'لا أفهم'(이해하지 못해요), '천천히 말해 주세요'는 'تكلم ببطء من فضلك', '다시 말해 주세요'는 'هل يمكنك أن تعيد؟'입니다. 단어 뜻은 'ما معنى هذه الكلمة؟'로 묻습니다.",
+   "en": "Say a language with أتكلم + language; language names end in ـية (العربية, الإنجليزية, الكورية, الفرنسية). Degree adverbs follow the verb: قليلًا (a little), جيدًا (well). If you don't follow: لا أفهم; slow down: تكلم ببطء من فضلك; repeat: هل يمكنك أن تعيد؟. Ask a word's meaning with ما معنى هذه الكلمة؟."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أتكلم ~",
+     "~를 말한다 / I speak ~",
+     "أتكلم الكورية."
+    ],
+    [
+     "قليلًا",
+     "조금 / a little",
+     "أتكلم الإنجليزية قليلًا."
+    ],
+    [
+     "جيدًا",
+     "잘 / well",
+     "هو يتكلم جيدًا."
+    ],
+    [
+     "لا أفهم",
+     "이해 못 해요 / I don't understand",
+     "لا أفهم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ببطء'는 '천천히'입니다.",
+    "en": "ببطء = slowly."
+   },
+   {
+    "ko": "'هل تتكلم العربية؟'는 남녀 모두 같은 글자입니다.",
+    "en": "هل تتكلم العربية؟ is spelled the same for both genders."
+   },
+   {
+    "ko": "'أتعلم'은 '배우고 있다'입니다.",
+    "en": "أتعلم = I am learning."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أتكلم الكورية.",
+    "read": "atakallamu al-kūriyya.",
+    "ko": "저는 영어를 말해요.",
+    "en": "I speak English."
+   },
+   {
+    "t": "هي تتكلم العربية جيدا.",
+    "read": "hiya tatakallamu al-ʿarabiyya jayyidan.",
+    "ko": "그녀는 한국어를 잘 말해요.",
+    "en": "She speaks Korean well."
+   },
+   {
+    "t": "أتكلم اليابانية قليلا.",
+    "read": "atakallamu al-yābāniyya qalīlan.",
+    "ko": "저는 일본어를 조금 말해요.",
+    "en": "I speak a little Japanese."
+   },
+   {
+    "t": "هل تتكلم الفرنسية؟",
+    "read": "hal tatakallamu al-faransiyya?",
+    "ko": "당신은 프랑스어를 말해요?",
+    "en": "Do you speak French?"
+   },
+   {
+    "t": "تكلم ببطء من فضلك.",
+    "read": "takallam bibut' min fadlik.",
+    "ko": "천천히 말해 주세요.",
+    "en": "Please speak slowly."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أنا ___ الإنجليزية.",
+    "options": [
+     "أتكلم",
+     "يتكلم",
+     "تتكلم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هي تتكلم الكورية ___.",
+    "options": [
+     "جيدًا",
+     "كلمة",
+     "بطيء"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أتكلم اليابانية ___.",
+    "options": [
+     "قليلًا",
+     "الجيد",
+     "أين"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لا ___.",
+    "options": [
+     "أفهم",
+     "أتكلم",
+     "أدرس"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تتكلم الإنجليزية؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 영어를 말해요?",
+     "en": "(Question) Do you speak English?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، قليلًا.",
+       "اسمي توم.",
+       "هذا قلم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما معنى هذه الكلمة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 단어는 무슨 뜻이에요?",
+     "en": "(Question) What does this word mean?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "معناها «كتاب».",
+       "أنا طالب.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تتكلم الفرنسية؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، قليلًا. تكلم ببطء من فضلك."
+      },
+      {
+       "s": "A",
+       "t": "حسنًا. هل تتكلم الإنجليزية أيضًا؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، أتكلم الإنجليزية جيدًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 프랑스어를 말해요?\nB: 네, 조금 말해요. 천천히 말해 주세요.\nA: 알겠어요. 영어도 말해요?\nB: 네, 영어는 잘 말해요.",
+     "en": "A: Do you speak French?\nB: Yes, a little. Please speak slowly.\nA: OK. Do you speak English too?\nB: Yes, I speak English well."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف يتكلم B الإنجليزية؟",
+      "options": [
+       "جيدًا",
+       "قليلًا",
+       "ببطء"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أتكلم الكورية. أتكلم الإنجليزية قليلًا. الآن أتعلم الإسبانية."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 한국어를 말해요. 저는 영어를 조금 말해요. 지금은 스페인어를 배워요.",
+     "en": "I speak Korean. I speak a little English. Now I learn Spanish."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يتعلم المتحدث الآن؟",
+      "options": [
+       "الإسبانية",
+       "الكورية",
+       "الإنجليزية"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تتكلم الإنجليزية؟"
+      },
+      {
+       "s": "B",
+       "t": "قليلًا."
+      },
+      {
+       "s": "A",
+       "t": "ماذا تتعلم؟"
+      },
+      {
+       "s": "B",
+       "t": "اليابانية."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 영어를 말해요?\n손님: 조금 말해요.\n직원: 어떤 언어를 배워요?\n손님: 일본어요.",
+     "en": "Clerk: Do you speak English?\nGuest: A little.\nClerk: What language do you learn?\nGuest: Japanese."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "اللغة: ______",
+      "answers": [
+       "اليابانية"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الإنجليزية: ______",
+      "answers": [
+       "قليلا",
+       "قليلًا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أنا ___ الإنجليزية.\n2) هي تتكلم الكورية ___.\n3) تكلم ___ من فضلك.",
+    "trans": {
+     "ko": "1) 저는 영어를 말해요. 2) 그녀는 한국어를 잘 말해요. 3) 천천히 말해 주세요.",
+     "en": "1) I speak English. 2) She speaks Korean well. 3) Please speak slowly."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أنا ___ الإنجليزية.",
+      "options": [
+       "أتكلم",
+       "يتكلم",
+       "تتكلم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هي تتكلم الكورية ___.",
+      "options": [
+       "جيدًا",
+       "كلمة",
+       "أين"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "تكلم ___ من فضلك.",
+      "options": [
+       "ببطء",
+       "جيدًا",
+       "قليلًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "اسمي صوفي. (1) الفرنسية والإنجليزية. أتكلم الكورية (2). الآن (3) الكورية.",
+    "trans": {
+     "ko": "제 이름은 소피예요. 저는 프랑스어와 영어를 말해요. 저는 한국어를 조금 말해요. 지금 저는 한국어를 배워요.",
+     "en": "My name is Sophie. I speak French and English. I speak a little Korean. Now I learn Korean."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أتكلم",
+       "يتكلم",
+       "تتكلم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "قليلًا",
+       "كلمة",
+       "أين"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أتعلم",
+       "يتعلم",
+       "تتعلم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "درس اللغات\nالإثنين: الإنجليزية\nالأربعاء: الإسبانية",
+    "trans": {
+     "ko": "언어 수업\n월요일: 영어\n수요일: 스페인어",
+     "en": "LANGUAGE CLASS\nMonday: English\nWednesday: Spanish"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما درس يوم الإثنين؟",
+      "options": [
+       "الإنجليزية",
+       "الإسبانية",
+       "الفرنسية"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى الإسبانية؟",
+      "options": [
+       "الأربعاء",
+       "الإثنين",
+       "السبت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "توم يتكلم اليابانية جيدًا. يتكلم الصينية قليلًا. لا يتكلم الألمانية.",
+    "trans": {
+     "ko": "톰은 일본어를 잘 말해요. 그는 중국어를 조금 말해요. 그는 독일어를 말하지 않아요.",
+     "en": "Tom speaks Japanese well. He speaks a little Chinese. He doesn't speak German."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "توم يتكلم اليابانية جيدًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "توم يتكلم الألمانية.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "توم يسكن في طوكيو.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل تتكلم العربية؟",
+    "read": "hal tatakallamu al-ʿarabiyya?",
+    "ko": "영어 말해요?",
+    "en": "Do you speak English?",
+    "situation": {
+     "ko": "언어를 물을 때",
+     "en": "Asking about a language"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "نعم، قليلا.",
+    "read": "naʿam, qalīlan.",
+    "ko": "네, 조금 말해요.",
+    "en": "Yes, a little.",
+    "situation": {
+     "ko": "조금 한다고 말할 때",
+     "en": "Saying you speak a little"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "أتكلم الكورية.",
+    "read": "atakallamu al-kūriyya.",
+    "ko": "저는 한국어를 말해요.",
+    "en": "I speak Korean.",
+    "situation": {
+     "ko": "언어를 말할 때",
+     "en": "Saying what you speak"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لا أفهم.",
+    "read": "lā afham.",
+    "ko": "이해하지 못해요.",
+    "en": "I don't understand.",
+    "situation": {
+     "ko": "이해하지 못했을 때",
+     "en": "When you don't understand"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "تكلم ببطء من فضلك.",
+    "read": "takallam bibut' min fadlik.",
+    "ko": "천천히 말해 주세요.",
+    "en": "Please speak slowly.",
+    "situation": {
+     "ko": "부탁할 때",
+     "en": "Asking someone to slow down"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هل يمكنك أن تعيد؟",
+    "read": "hal yumkinuka an tuʿīd?",
+    "ko": "다시 말해 주세요.",
+    "en": "Please say it again.",
+    "situation": {
+     "ko": "반복을 부탁할 때",
+     "en": "Asking someone to repeat"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ما معنى هذه الكلمة؟",
+    "read": "mā maʿnā hadhihi al-kalima?",
+    "ko": "이 단어는 무슨 뜻이에요?",
+    "en": "What does this word mean?",
+    "situation": {
+     "ko": "뜻을 물을 때",
+     "en": "Asking for a meaning"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "أتعلم الإسبانية.",
+    "read": "ataʿallamu al-isbāniyya.",
+    "ko": "저는 스페인어를 배워요.",
+    "en": "I'm learning Spanish.",
+    "situation": {
+     "ko": "배우는 중이라고 말할 때",
+     "en": "Saying what you learn"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أتكلم ~.",
+    "read": "atakallamu ~.",
+    "ko": "저는 ~를 말해요.",
+    "en": "I speak ~."
+   },
+   {
+    "id": "w2",
+    "t": "أتكلم ~ قليلا.",
+    "read": "atakallamu ~ qalīlan.",
+    "ko": "저는 ~를 조금 말해요.",
+    "en": "I speak a little ~."
+   },
+   {
+    "id": "w3",
+    "t": "لا أفهم.",
+    "read": "lā afham.",
+    "ko": "저는 이해하지 못해요.",
+    "en": "I don't understand."
+   },
+   {
+    "id": "w4",
+    "t": "تكلم ببطء.",
+    "read": "takallam bibut'.",
+    "ko": "천천히 말해 주세요.",
+    "en": "Please speak slowly."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "어떤 언어를 말하는지 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about the languages you speak."
+   },
+   "must_include": [
+    {
+     "label": "أتكلم ~",
+     "match": [
+      "أتكلم"
+     ]
+    },
+    {
+     "label": "قليلا",
+     "match": [
+      "قليل"
+     ]
+    },
+    {
+     "label": "أتعلم ~",
+     "match": [
+      "أتعلم"
+     ]
+    }
+   ],
+   "model": "أتكلم الكورية. أتكلم الإنجليزية قليلًا. أتعلم الإسبانية.",
+   "model_trans": {
+    "ko": "저는 한국어를 말해요. 저는 영어를 조금 말해요. 저는 스페인어를 배워요.",
+    "en": "I speak Korean. I speak a little English. I learn Spanish."
+   }
+  }
+ }
+}

@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ar_a1_u35",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 35,
+  "concept": "A1.U35",
+  "status": "live",
+  "title": {
+   "target": "التذاكر والمحطات",
+   "ko": "표와 역",
+   "en": "Tickets and stations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "تَذْكِرَة",
+   "pos": "noun",
+   "read": "tadhkira",
+   "ko": "표",
+   "en": "ticket",
+   "ex": {
+    "t": "أريد أن أشتري تذكرة.",
+    "read": "urīdu an ashtariya tadhkira.",
+    "ko": "표를 한 장 사고 싶어요.",
+    "en": "I want to buy a ticket."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "ذَهَاب فَقَط",
+   "pos": "noun",
+   "read": "dhahāb faqat",
+   "ko": "편도",
+   "en": "single",
+   "ex": {
+    "t": "تذكرة ذهاب فقط من فضلك.",
+    "read": "tadhkira dhahābin faqat min fadlik.",
+    "ko": "편도 한 장 주세요.",
+    "en": "A single ticket, please."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "ذَهَاب وَإِيَاب",
+   "pos": "noun",
+   "read": "dhahāb wa'iyāb",
+   "ko": "왕복",
+   "en": "return",
+   "ex": {
+    "t": "تذكرة ذهاب وإياب من فضلك.",
+    "read": "tadhkira dhahābin wa'iyāb min fadlik.",
+    "ko": "왕복표 한 장 주세요.",
+    "en": "A return ticket, please."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "قِطَار",
+   "pos": "noun",
+   "read": "qitār",
+   "ko": "기차",
+   "en": "train",
+   "ex": {
+    "t": "يغادر القطار في العاشرة.",
+    "read": "yughādiru al-qitāru fī al-ʿāshira.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten o'clock."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "رَصِيف",
+   "pos": "noun",
+   "read": "rasīf",
+   "ko": "승강장",
+   "en": "platform",
+   "ex": {
+    "t": "يغادر من الرصيف الثالث.",
+    "read": "yughādiru mina ar-rasīfi ath-thālith.",
+    "ko": "기차는 3번 승강장에서 출발해요.",
+    "en": "The train leaves from platform three."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "يُغَادِر",
+   "pos": "verb",
+   "read": "yughādir",
+   "ko": "출발하다",
+   "en": "leave",
+   "ex": {
+    "t": "متى يغادر القطار؟",
+    "read": "matā yughādiru al-qitār?",
+    "ko": "기차는 언제 출발해요?",
+    "en": "When does the train leave?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "يَصِل",
+   "pos": "verb",
+   "read": "yasil",
+   "ko": "도착하다",
+   "en": "arrive",
+   "ex": {
+    "t": "يصل القطار في الثانية عشرة.",
+    "read": "yasilu al-qitāru fī ath-thāniya ʿashra.",
+    "ko": "기차는 열두 시에 도착해요.",
+    "en": "The train arrives at twelve."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "بِكَمْ",
+   "pos": "adv",
+   "read": "bikam",
+   "ko": "얼마",
+   "en": "how much",
+   "ex": {
+    "t": "بكم التذكرة؟",
+    "read": "bikami at-tadhkira?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is a ticket?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مَحَطَّة",
+   "pos": "noun",
+   "read": "mahatta",
+   "ko": "역",
+   "en": "station",
+   "ex": {
+    "t": "المحطة في المدينة.",
+    "read": "al-mahatta fī al-madīna.",
+    "ko": "역은 시내에 있어요.",
+    "en": "The station is in the city."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "جَدْوَل",
+   "pos": "noun",
+   "read": "jadwal",
+   "ko": "시간표",
+   "en": "timetable",
+   "ex": {
+    "t": "انظر إلى الجدول.",
+    "read": "unzur ilā al-jadwal.",
+    "ko": "시간표를 보세요.",
+    "en": "Look at the timetable."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "표 사기: تَذْكِرَة إِلَى ~ · ذَهَاب فَقَط / ذَهَاب وَإِيَاب · مَتَى يُغَادِر؟",
+   "en": "Buying tickets: تذكرة إلى ~ · ذهاب فقط / ذهاب وإياب · متى يغادر؟"
+  },
+  "explain": {
+   "ko": "표는 'تذكرة إلى + 도시 من فضلك'(~행 표 한 장 주세요)로 삽니다. 편도는 'ذهاب فقط', 왕복은 'ذهاب وإياب'입니다. 가격은 'بكم التذكرة؟', 출발 시각은 'متى يغادر القطار؟', 도착은 'متى يصل؟'로 묻습니다. 시각 대답은 'في الساعة العاشرة'(10시에)이고 승강장은 'الرصيف الثالث'(3번 승강장)처럼 서수를 씁니다. 시간표는 'الجدول'입니다.",
+   "en": "Ask for a ticket with تذكرة إلى + city من فضلك. One-way is ذهاب فقط; return is ذهاب وإياب. Ask the price بكم التذكرة؟, departure متى يغادر القطار؟, arrival متى يصل؟. Answer with في الساعة العاشرة; platforms use ordinals: الرصيف الثالث. The timetable is الجدول."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "تذكرة إلى ~",
+     "~행 표 / a ticket to ~",
+     "تذكرة إلى سيول."
+    ],
+    [
+     "ذهاب فقط",
+     "편도 / single",
+     "ذهاب فقط من فضلك."
+    ],
+    [
+     "ذهاب وإياب",
+     "왕복 / return",
+     "ذهاب وإياب من فضلك."
+    ],
+    [
+     "متى يغادر ~؟",
+     "언제 출발해요? / when does it leave?",
+     "متى يغادر القطار؟"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'الرصيف الثالث'처럼 서수는 명사 뒤에서 성·정관사를 맞춥니다.",
+    "en": "Ordinals follow the noun and agree: الرصيف الثالث."
+   },
+   {
+    "ko": "'يغادر / يصل'는 열차(남성 명사)이므로 3인칭 남성 현재형입니다.",
+    "en": "يغادر / يصل are he-forms because القطار is masculine."
+   },
+   {
+    "ko": "'هل هو ذهاب فقط؟' = 편도예요?",
+    "en": "هل هو ذهاب فقط؟ = Is it one way?"
+   }
+  ],
+  "examples": [
+   {
+    "t": "تذكرة إلى سيول من فضلك.",
+    "read": "tadhkira ilā siyūl min fadlik.",
+    "ko": "편도 한 장 주세요.",
+    "en": "A single ticket, please."
+   },
+   {
+    "t": "ذهاب وإياب من فضلك.",
+    "read": "dhahābun wa'iyāb min fadlik.",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?"
+   },
+   {
+    "t": "بكم التذكرة؟",
+    "read": "bikami at-tadhkira?",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten o'clock."
+   },
+   {
+    "t": "متى يغادر القطار؟",
+    "read": "matā yughādiru al-qitār?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is a ticket?"
+   },
+   {
+    "t": "يغادر من الرصيف الثالث.",
+    "read": "yughādiru mina ar-rasīfi ath-thālith.",
+    "ko": "기차는 3번 승강장에서 출발해요.",
+    "en": "The train leaves from platform three."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "تذكرة ___ سيول، من فضلك.",
+    "options": [
+     "إلى",
+     "من",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "متى ___ القطار؟",
+    "options": [
+     "يغادر",
+     "أغادر",
+     "تغادر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ وإياب من فضلك.",
+    "options": [
+     "ذهاب",
+     "رصيف",
+     "جدول"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "يغادر من الرصيف ___.",
+    "options": [
+     "الثالث",
+     "ثلاثة",
+     "ثالث"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ذهاب فقط أم ذهاب وإياب؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 편도예요, 왕복이에요?",
+     "en": "(Question) Single or return?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ذهاب وإياب من فضلك.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى يغادر القطار؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 기차는 몇 시에 출발해요?",
+     "en": "(Question) What time does the train leave?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "في العاشرة.",
+       "ذهاب فقط.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تذكرة إلى سيول من فضلك."
+      },
+      {
+       "s": "B",
+       "t": "ذهاب فقط أم ذهاب وإياب؟"
+      },
+      {
+       "s": "A",
+       "t": "ذهاب وإياب من فضلك. بكم هي؟"
+      },
+      {
+       "s": "B",
+       "t": "بعشرين دولارًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 서울행 표 한 장 주세요.\nB: 편도예요, 왕복이에요?\nA: 왕복이요. 얼마예요?\nB: 20달러예요.",
+     "en": "A: One ticket to Seoul, please.\nB: Single or return?\nA: Return, please. How much is it?\nB: It's twenty dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بكم التذكرة؟",
+      "options": [
+       "20",
+       "15",
+       "10"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "القطار إلى سيول يغادر في العاشرة. يغادر من الرصيف الثالث. ويصل في الثانية عشرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "서울행 기차는 열 시에 출발해요. 기차는 3번 승강장에서 출발해요. 기차는 열두 시에 도착해요.",
+     "en": "The train to Seoul leaves at ten o'clock. It leaves from platform three. It arrives at twelve."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى يصل القطار؟",
+      "options": [
+       "في الثانية عشرة",
+       "في العاشرة",
+       "في الثالثة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تذكرة إلى بوسان من فضلك."
+      },
+      {
+       "s": "B",
+       "t": "ذهاب فقط أم ذهاب وإياب؟"
+      },
+      {
+       "s": "A",
+       "t": "ذهاب فقط."
+      },
+      {
+       "s": "B",
+       "t": "بخمسة عشر دولارًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "손님: 부산행 표 한 장 주세요.\n직원: 편도예요, 왕복이에요?\n손님: 편도요.\n직원: 15달러예요.",
+     "en": "Guest: One ticket to Busan, please.\nClerk: Single or return?\nGuest: Single.\nClerk: It's fifteen dollars."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "تذكرة إلى ______",
+      "answers": [
+       "بوسان"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "السعر: ______ دولارًا",
+      "answers": [
+       "خمسة عشر",
+       "15"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) تذكرة ___ سيول من فضلك.\n2) متى ___ القطار؟\n3) ___ وإياب من فضلك.",
+    "trans": {
+     "ko": "1) 편도 한 장 주세요. 2) 기차는 몇 시에 출발해요? 3) 표는 얼마예요?",
+     "en": "1) A single ticket, please. 2) What time does the train leave? 3) How much is a ticket?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "تذكرة ___ سيول من فضلك.",
+      "options": [
+       "إلى",
+       "من",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى ___ القطار؟",
+      "options": [
+       "يغادر",
+       "أغادر",
+       "تغادر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ وإياب من فضلك.",
+      "options": [
+       "ذهاب",
+       "رصيف",
+       "جدول"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "القطار إلى سيول (1) في العاشرة. يغادر من (2) الثالث. يصل في الثانية عشرة. التذكرة بعشرين (3).",
+    "trans": {
+     "ko": "서울행 기차는 열 시에 출발해요. 기차는 3번 승강장에서 출발해요. 기차는 열두 시에 도착해요. 표는 20달러예요.",
+     "en": "The train to Seoul leaves at ten o'clock. It leaves from platform three. It arrives at twelve. The ticket is twenty dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "يغادر",
+       "أغادر",
+       "تغادر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "الرصيف",
+       "المحطة",
+       "الجدول"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "دولارًا",
+       "دولار",
+       "دولارات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "الجدول\nسيول 10:00 الرصيف 3\nبوسان 11:30 الرصيف 5",
+    "trans": {
+     "ko": "시간표\n서울행 10:00 3번 승강장\n부산행 11:30 5번 승강장",
+     "en": "TIMETABLE\nSeoul 10:00 platform 3\nBusan 11:30 platform 5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى القطار إلى سيول؟",
+      "options": [
+       "10:00",
+       "11:30",
+       "12:00"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أي رصيف لبوسان؟",
+      "options": [
+       "5",
+       "3",
+       "10"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "جينا تذهب إلى سيول. تشتري تذكرة ذهاب وإياب. تنتظر القطار.",
+    "trans": {
+     "ko": "지나는 서울에 가요. 그녀는 왕복표를 사요. 그녀는 기차를 기다려요.",
+     "en": "Gina goes to Seoul. She buys a return ticket. She waits for the train."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "جينا تذهب إلى سيول.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "جينا تشتري تذكرة ذهاب فقط.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "جينا تذهب بالحافلة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "تذكرة إلى سيول من فضلك.",
+    "read": "tadhkira ilā siyūl min fadlik.",
+    "ko": "서울행 표 한 장 주세요.",
+    "en": "One ticket to Seoul, please.",
+    "situation": {
+     "ko": "표를 살 때",
+     "en": "Buying a ticket"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ذهاب فقط أم ذهاب وإياب؟",
+    "read": "dhahābun faqat am dhahābun wa'iyāb?",
+    "ko": "편도예요, 왕복이에요?",
+    "en": "Single or return?",
+    "situation": {
+     "ko": "종류를 물을 때",
+     "en": "Asking the type"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ذهاب وإياب من فضلك.",
+    "read": "dhahābun wa'iyābun min fadlik.",
+    "ko": "왕복이요.",
+    "en": "Return, please.",
+    "situation": {
+     "ko": "왕복이라고 답할 때",
+     "en": "Answering return"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "بكم التذكرة؟",
+    "read": "bikami at-tadhkira?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is the ticket?",
+    "situation": {
+     "ko": "가격을 물을 때",
+     "en": "Asking the price"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "متى يغادر القطار؟",
+    "read": "matā yughādiru al-qitār?",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?",
+    "situation": {
+     "ko": "출발 시간을 물을 때",
+     "en": "Asking the time"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "يغادر في العاشرة.",
+    "read": "yughādiru fī al-ʿāshira.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten.",
+    "situation": {
+     "ko": "출발 시간을 말할 때",
+     "en": "Giving the time"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أي رصيف هو؟",
+    "read": "ayyu rasīf huwa?",
+    "ko": "몇 번 승강장이에요?",
+    "en": "Which platform is it?",
+    "situation": {
+     "ko": "승강장을 물을 때",
+     "en": "Asking the platform"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هو الرصيف الثالث.",
+    "read": "huwa ar-rasīfu ath-thālith.",
+    "ko": "3번 승강장이에요.",
+    "en": "It's platform three.",
+    "situation": {
+     "ko": "승강장을 말할 때",
+     "en": "Giving the platform"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "تذكرة إلى ~ من فضلك.",
+    "read": "tadhkira ilā ~ min fadlik.",
+    "ko": "~행 표 한 장 주세요.",
+    "en": "One ticket to ~, please."
+   },
+   {
+    "id": "w2",
+    "t": "ذهاب فقط / ذهاب وإياب.",
+    "read": "dhahābun faqat / dhahābun wa'iyāb.",
+    "ko": "편도 / 왕복이요.",
+    "en": "Single / Return, please."
+   },
+   {
+    "id": "w3",
+    "t": "متى يغادر ~؟",
+    "read": "matā yughādiru ~?",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?"
+   },
+   {
+    "id": "w4",
+    "t": "هو الرصيف ~.",
+    "read": "huwa ar-rasīfu ~.",
+    "ko": "~번 승강장이에요.",
+    "en": "It's platform ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "표를 사는 대화를 3문장으로 써 보세요.",
+    "en": "Write 3 sentences for buying a train ticket."
+   },
+   "must_include": [
+    {
+     "label": "تذكرة إلى ~",
+     "match": [
+      "تذكرة إلى"
+     ]
+    },
+    {
+     "label": "ذهاب فقط / ذهاب وإياب",
+     "match": [
+      "ذهاب"
+     ]
+    },
+    {
+     "label": "متى ~؟",
+     "match": [
+      "متى"
+     ]
+    }
+   ],
+   "model": "تذكرة إلى سيول من فضلك. ذهاب وإياب من فضلك. متى يغادر القطار؟",
+   "model_trans": {
+    "ko": "서울행 표 한 장 주세요. 왕복이요. 기차는 몇 시에 출발해요?",
+    "en": "One ticket to Seoul, please. Return, please. What time does the train leave?"
+   }
+  }
+ }
+}

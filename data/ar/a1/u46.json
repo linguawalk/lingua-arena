@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ar_a1_u46",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 46,
+  "concept": "A1.U46",
+  "status": "live",
+  "title": {
+   "target": "البنك والبريد والصيدلية",
+   "ko": "은행, 우체국, 약국",
+   "en": "Bank, post office and pharmacy"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بَنْك",
+   "pos": "noun",
+   "read": "bank",
+   "ko": "은행",
+   "en": "bank",
+   "ex": {
+    "t": "يفتح البنك في التاسعة.",
+    "read": "yaftahu al-banku fī at-tāsiʿa.",
+    "ko": "은행은 아홉 시에 열어요.",
+    "en": "The bank opens at nine."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مَكْتَبُ اَلْبَرِيد",
+   "pos": "noun",
+   "read": "maktabu al-barīd",
+   "ko": "우체국",
+   "en": "post office",
+   "ex": {
+    "t": "مكتب البريد أمام الشارع.",
+    "read": "maktabu al-barīdi amāma ash-shāriʿ.",
+    "ko": "우체국은 길 건너에 있어요.",
+    "en": "The post office is across the street."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "صَيْدَلِيَّة",
+   "pos": "noun",
+   "read": "saydaliyya",
+   "ko": "약국",
+   "en": "pharmacy",
+   "ex": {
+    "t": "أشتري الدواء من الصيدلية.",
+    "read": "ashtarī ad-dawā'a mina as-saydaliyya.",
+    "ko": "약국에서 약을 사요.",
+    "en": "I buy medicine at the pharmacy."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "رِسَالَة",
+   "pos": "noun",
+   "read": "risāla",
+   "ko": "편지",
+   "en": "letter",
+   "ex": {
+    "t": "أريد أن أرسل رسالة.",
+    "read": "urīdu an ursila risāla.",
+    "ko": "저는 편지를 보내고 싶어요.",
+    "en": "I'd like to send a letter."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "طَرْد",
+   "pos": "noun",
+   "read": "tard",
+   "ko": "소포",
+   "en": "parcel",
+   "ex": {
+    "t": "أريد أن أرسل هذا الطرد.",
+    "read": "urīdu an ursila hadhā at-tard.",
+    "ko": "이 소포를 보내고 싶어요.",
+    "en": "I'd like to send this parcel."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "طَابِع",
+   "pos": "noun",
+   "read": "tābiʿ",
+   "ko": "우표",
+   "en": "stamp",
+   "ex": {
+    "t": "طابعان من فضلك.",
+    "read": "tābiʿān min fadlik.",
+    "ko": "우표 두 장 주세요.",
+    "en": "Two stamps, please."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "نُقُود",
+   "pos": "noun",
+   "read": "nuqūd",
+   "ko": "돈",
+   "en": "money",
+   "ex": {
+    "t": "أريد أن أسحب بعض النقود.",
+    "read": "urīdu an ashaba baʿda an-nuqūd.",
+    "ko": "저는 돈을 찾고 싶어요.",
+    "en": "I'd like to take out some money."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "حِسَاب",
+   "pos": "noun",
+   "read": "hisāb",
+   "ko": "계좌",
+   "en": "account",
+   "ex": {
+    "t": "أريد أن أفتح حسابا.",
+    "read": "urīdu an aftaha hisāban.",
+    "ko": "저는 계좌를 만들고 싶어요.",
+    "en": "I'd like to open an account."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "دَوَاء",
+   "pos": "noun",
+   "read": "dawā'",
+   "ko": "약",
+   "en": "medicine",
+   "ex": {
+    "t": "خذ هذا الدواء مرتين في اليوم.",
+    "read": "khudh hadhā ad-dawā'a marratayni fī al-yawm.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "صُدَاع",
+   "pos": "noun",
+   "read": "sudāʿ",
+   "ko": "두통",
+   "en": "headache",
+   "ex": {
+    "t": "عندي صداع.",
+    "read": "ʿindī sudāʿ.",
+    "ko": "저는 두통이 있어요.",
+    "en": "I have a headache."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "서비스 요청: أُرِيدُ أَنْ ~ · ~ مِنْ فَضْلِك · عِنْدِي صُدَاع · مَرَّتَيْنِ فِي اَلْيَوْم",
+   "en": "Using services: أريد أن ~ · ~ من فضلك · عندي صداع · مرتين في اليوم"
+  },
+  "explain": {
+   "ko": "서비스를 이용할 때는 'أريد أن + 동사'(저는 ~하고 싶습니다)를 씁니다: أريد أن أرسل هذا الطرد(이 소포를 보내고 싶어요), أريد أن أفتح حسابًا(계좌를 열고 싶어요). 물건은 '명사 + من فضلك'으로 요청합니다: طابعان من فضلك(우표 두 장 주세요). 약국에서는 'عندي صداع'(두통이 있어요)라고 말하고 약사는 'خذ هذا الدواء مرتين في اليوم'(하루 두 번 드세요)이라고 답합니다. 가격은 'كم السعر؟' 또는 'بكم هذا؟'로 묻습니다.",
+   "en": "To use a service say أريد أن + verb: أريد أن أرسل هذا الطرد, أريد أن أفتح حسابًا. Ask for items with noun + من فضلك: طابعان من فضلك. At the pharmacy: عندي صداع; the pharmacist: خذ هذا الدواء مرتين في اليوم. Ask the price with كم السعر؟ or بكم هذا؟."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أريد أن ~",
+     "~하고 싶습니다 / I'd like to ~",
+     "أريد أن أرسل رسالة."
+    ],
+    [
+     "~ من فضلك",
+     "~ 주세요 / ~, please",
+     "طابعان من فضلك."
+    ],
+    [
+     "عندي صداع",
+     "두통이 있어요 / I have a headache",
+     "عندي صداع."
+    ],
+    [
+     "مرتين في اليوم",
+     "하루 두 번 / twice a day",
+     "خذه مرتين في اليوم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'كيف أساعدك؟' = 무엇을 도와드릴까요?",
+    "en": "كيف أساعدك؟ = How can I help you?"
+   },
+   {
+    "ko": "'أسحب نقودًا' = 돈을 인출한다.",
+    "en": "أسحب نقودًا = I withdraw money."
+   },
+   {
+    "ko": "'ظرف' = 봉투, 'عنوان' = 주소.",
+    "en": "ظرف = envelope; عنوان = address."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أريد أن أرسل هذا الطرد.",
+    "read": "urīdu an ursila hadhā at-tard.",
+    "ko": "우표 두 장 주세요.",
+    "en": "Two stamps, please."
+   },
+   {
+    "t": "طابعان من فضلك.",
+    "read": "tābiʿāni min fadlik.",
+    "ko": "이 소포를 보내고 싶어요.",
+    "en": "I'd like to send this parcel."
+   },
+   {
+    "t": "أريد أن أفتح حسابا.",
+    "read": "urīdu an aftaha hisāban.",
+    "ko": "저는 계좌를 만들고 싶어요.",
+    "en": "I'd like to open an account."
+   },
+   {
+    "t": "عندي صداع.",
+    "read": "ʿindī sudāʿ.",
+    "ko": "저는 두통이 있어요.",
+    "en": "I have a headache."
+   },
+   {
+    "t": "خذ هذا الدواء مرتين في اليوم.",
+    "read": "khudh hadhā ad-dawā'a marratayni fī al-yawm.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أريد ___ أرسل رسالة.",
+    "options": [
+     "أن",
+     "في",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "طابعان ___.",
+    "options": [
+     "من فضلك",
+     "أنا",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "عندي ___.",
+    "options": [
+     "صداع",
+     "طرد",
+     "حساب"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "خذ الدواء ___ في اليوم.",
+    "options": [
+     "مرتين",
+     "مرة",
+     "كم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف أساعدك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무엇을 도와드릴까요?",
+     "en": "(Question) How can I help you?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أريد أن أرسل رسالة.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف آخذ هذا الدواء؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 약은 어떻게 먹어요?",
+     "en": "(Question) How do I take this medicine?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "مرتين في اليوم.",
+       "بخمسة دولارات.",
+       "هذا قلم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أريد أن أرسل هذا الطرد."
+      },
+      {
+       "s": "B",
+       "t": "إلى أين؟"
+      },
+      {
+       "s": "A",
+       "t": "إلى سيول."
+      },
+      {
+       "s": "B",
+       "t": "بخمسة دولارات."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 소포를 보내고 싶어요.\nB: 어디로 보내요?\nA: 서울로요.\nB: 5달러예요.",
+     "en": "A: I'd like to send this parcel.\nB: Where to?\nA: To Seoul.\nB: It's five dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بكم الطرد؟",
+      "options": [
+       "5",
+       "10",
+       "2"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أذهب إلى البنك اليوم. أريد أن أسحب بعض النقود. ثم أذهب إلى مكتب البريد وأرسل رسالة. وأشتري طابعين."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 오늘 은행에 가요. 저는 돈을 찾고 싶어요. 그다음에 우체국에 가서 편지를 보내요. 우표는 두 장 사요.",
+     "en": "I go to the bank today. I'd like to take out some money. Then I go to the post office and send a letter. I buy two stamps."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يشتري المتحدث؟",
+      "options": [
+       "طابعين",
+       "طردًا",
+       "دواءً"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف أساعدك؟"
+      },
+      {
+       "s": "B",
+       "t": "عندي صداع."
+      },
+      {
+       "s": "A",
+       "t": "خذ هذا الدواء مرتين في اليوم."
+      },
+      {
+       "s": "B",
+       "t": "شكرًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "약사: 무엇을 도와드릴까요?\n손님: 저는 두통이 있어요.\n약사: 이 약을 하루에 두 번 드세요.\n손님: 감사합니다.",
+     "en": "Pharmacist: How can I help you?\nGuest: I have a headache.\nPharmacist: Take this medicine twice a day.\nGuest: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الضيف عنده ______",
+      "answers": [
+       "صداع"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "خذه ______ في اليوم",
+      "answers": [
+       "مرتين"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ من فضلك. (two stamps)\n2) أريد ___ أرسل هذا الطرد.\n3) أريد أن أفتح ___.",
+    "trans": {
+     "ko": "1) 우표 두 장 주세요. 2) 이 소포를 보내고 싶어요. 3) 저는 계좌를 만들고 싶어요.",
+     "en": "1) Two stamps, please. 2) I'd like to send this parcel. 3) I'd like to open an account."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ من فضلك. (two stamps)",
+      "options": [
+       "طابعان",
+       "طابع",
+       "طرد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أريد ___ أرسل هذا الطرد.",
+      "options": [
+       "أن",
+       "في",
+       "من"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أريد أن أفتح ___.",
+      "options": [
+       "حسابًا",
+       "طابعًا",
+       "دواءً"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أذهب إلى البنك اليوم. أريد أن (1) بعض النقود. ثم أذهب إلى مكتب (2) وأرسل رسالة. أشتري (3).",
+    "trans": {
+     "ko": "저는 오늘 은행에 가요. 저는 돈을 찾고 싶어요. 그다음에 우체국에 가서 편지를 보내요. 우표는 두 장 사요.",
+     "en": "I go to the bank today. I'd like to take out some money. Then I go to the post office and send a letter. I buy two stamps."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أسحب",
+       "تسحب",
+       "يسحب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "البريد",
+       "الكتاب",
+       "البنك"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "طابعين",
+       "طابعان",
+       "طابع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "لافتة مكتب البريد\nالطابع: دولار واحد\nالطرد: 5 دولارات",
+    "trans": {
+     "ko": "우체국 안내\n우표: 1달러\n소포: 5달러",
+     "en": "POST OFFICE SIGN\nStamps: $1\nParcels: $5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بكم الطابع؟",
+      "options": [
+       "1",
+       "5",
+       "2"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بكم الطرد؟",
+      "options": [
+       "5",
+       "1",
+       "2"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مارك عنده صداع. يذهب إلى الصيدلية. الصيدلي يقول خذ الدواء مرتين في اليوم.",
+    "trans": {
+     "ko": "마크는 두통이 있어요. 그는 약국에 가요. 약사는 약을 하루에 두 번 먹으라고 해요.",
+     "en": "Mark has a headache. He goes to the pharmacy. The pharmacist says to take the medicine twice a day."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مارك عنده صداع.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مارك يذهب إلى البنك.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الدواء مجاني.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كيف أساعدك؟",
+    "read": "kayfa usāʿiduk?",
+    "ko": "이 소포를 보내고 싶어요.",
+    "en": "I'd like to send this parcel.",
+    "situation": {
+     "ko": "우체국에서",
+     "en": "At the post office"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أريد أن أرسل هذا الطرد.",
+    "read": "urīdu an ursila hadhā at-tard.",
+    "ko": "우표 두 장 주세요.",
+    "en": "Two stamps, please.",
+    "situation": {
+     "ko": "우표를 살 때",
+     "en": "Buying stamps"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "طابعان من فضلك.",
+    "read": "tābiʿāni min fadlik.",
+    "ko": "돈을 찾고 싶어요.",
+    "en": "I'd like to take out some money.",
+    "situation": {
+     "ko": "은행에서",
+     "en": "At the bank"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أريد أن أسحب بعض النقود.",
+    "read": "urīdu an ashaba baʿda an-nuqūd.",
+    "ko": "계좌를 만들고 싶어요.",
+    "en": "I'd like to open an account.",
+    "situation": {
+     "ko": "은행에서",
+     "en": "At the bank"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أريد أن أفتح حسابا.",
+    "read": "urīdu an aftaha hisāban.",
+    "ko": "저는 두통이 있어요.",
+    "en": "I have a headache.",
+    "situation": {
+     "ko": "약국에서",
+     "en": "At the pharmacy"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "عندي صداع.",
+    "read": "ʿindī sudāʿ.",
+    "ko": "이 약은 어떻게 먹어요?",
+    "en": "How do I take this medicine?",
+    "situation": {
+     "ko": "복용법을 물을 때",
+     "en": "Asking how to take it"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "كيف آخذ هذا الدواء؟",
+    "read": "kayfa ākhudhu hadhā ad-dawā'?",
+    "ko": "하루에 두 번 드세요.",
+    "en": "Take it twice a day.",
+    "situation": {
+     "ko": "복용법을 말할 때",
+     "en": "Giving instructions"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "كم السعر؟",
+    "read": "kami as-siʿr?",
+    "ko": "얼마예요?",
+    "en": "How much is it?",
+    "situation": {
+     "ko": "가격을 물을 때",
+     "en": "Asking the price"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أريد أن ~.",
+    "read": "urīdu an ~.",
+    "ko": "~을 하고 싶어요.",
+    "en": "I'd like to ~."
+   },
+   {
+    "id": "w2",
+    "t": "~ من فضلك.",
+    "read": "~ min fadlik.",
+    "ko": "~ 한 장 주세요.",
+    "en": "A ~, please."
+   },
+   {
+    "id": "w3",
+    "t": "عندي ~.",
+    "read": "ʿindī ~.",
+    "ko": "저는 ~가 있어요.",
+    "en": "I have a ~ (headache)."
+   },
+   {
+    "id": "w4",
+    "t": "كم السعر؟",
+    "read": "kami as-siʿr?",
+    "ko": "하루에 ~번 드세요.",
+    "en": "Take it ~ a day."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "우체국이나 은행에서 하고 싶은 일을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about what you'd like to do at the post office or bank."
+   },
+   "must_include": [
+    {
+     "label": "أريد أن ~",
+     "match": [
+      "أريد أن"
+     ]
+    },
+    {
+     "label": "من فضلك",
+     "match": [
+      "من فضلك"
+     ]
+    },
+    {
+     "label": "كم السعر / بكم",
+     "match": [
+      "كم",
+      "بكم"
+     ]
+    }
+   ],
+   "model": "أريد أن أرسل رسالة. طابعان من فضلك. كم السعر؟",
+   "model_trans": {
+    "ko": "저는 편지를 보내고 싶어요. 우표 두 장 주세요. 얼마예요?",
+    "en": "I'd like to send a letter. Two stamps, please. How much is it?"
+   }
+  }
+ }
+}

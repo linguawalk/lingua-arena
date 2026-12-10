@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "id": "ar_a1_u16",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 16,
+  "concept": "A1.U16",
+  "status": "live",
+  "title": {
+   "target": "البيت والغرف",
+   "ko": "집과 방",
+   "en": "Home and rooms"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بَيْت",
+   "pos": "noun",
+   "read": "bayt",
+   "ko": "집",
+   "en": "house",
+   "ex": {
+    "t": "أسكن في بيت كبير.",
+    "read": "askunu fī bayt kabīr.",
+    "ko": "저는 큰 집에 살아요.",
+    "en": "I live in a big house."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "غُرْفَة",
+   "pos": "noun",
+   "read": "ghurfa",
+   "ko": "방",
+   "en": "room",
+   "ex": {
+    "t": "غرفتي صغيرة.",
+    "read": "ghurfatī saghīra.",
+    "ko": "제 방은 작아요.",
+    "en": "My room is small."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مَطْبَخ",
+   "pos": "noun",
+   "read": "matbakh",
+   "ko": "부엌",
+   "en": "kitchen",
+   "ex": {
+    "t": "المطبخ بجانب غرفة المعيشة.",
+    "read": "al-matbakhu bijānibi ghurfa al-maʿīsha.",
+    "ko": "부엌은 거실 옆에 있어요.",
+    "en": "The kitchen is next to the living room."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "غُرْفَة اَلنَّوْم",
+   "pos": "noun",
+   "read": "ghurfa an-nawm",
+   "ko": "침실",
+   "en": "bedroom",
+   "ex": {
+    "t": "هناك سرير في غرفة النوم.",
+    "read": "hunāka sarīr fī ghurfa an-nawm.",
+    "ko": "침실에 침대가 있어요.",
+    "en": "There is a bed in the bedroom."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "حَمَّام",
+   "pos": "noun",
+   "read": "hammām",
+   "ko": "화장실, 욕실",
+   "en": "bathroom",
+   "ex": {
+    "t": "الحمام على اليسار.",
+    "read": "al-hammāmu ʿalā al-yasār.",
+    "ko": "화장실은 왼쪽에 있어요.",
+    "en": "The bathroom is on the left."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "غُرْفَة اَلْمَعِيشَة",
+   "pos": "noun",
+   "read": "ghurfa al-maʿīsha",
+   "ko": "거실",
+   "en": "living room",
+   "ex": {
+    "t": "نشاهد التلفاز في غرفة المعيشة.",
+    "read": "nushāhidu at-tilfāz fī ghurfa al-maʿīsha.",
+    "ko": "우리는 거실에서 텔레비전을 봐요.",
+    "en": "We watch TV in the living room."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "سَرِير",
+   "pos": "noun",
+   "read": "sarīr",
+   "ko": "침대",
+   "en": "bed",
+   "ex": {
+    "t": "السرير في غرفتي.",
+    "read": "as-sarīru fī ghurfatī.",
+    "ko": "침대는 제 방에 있어요.",
+    "en": "The bed is in my room."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "أَرِيكَة",
+   "pos": "noun",
+   "read": "arīka",
+   "ko": "소파",
+   "en": "sofa",
+   "ex": {
+    "t": "هناك أريكة في غرفة المعيشة.",
+    "read": "hunāka arīka fī ghurfa al-maʿīsha.",
+    "ko": "거실에 소파가 있어요.",
+    "en": "There is a sofa in the living room."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "نَافِذَة",
+   "pos": "noun",
+   "read": "nāfidha",
+   "ko": "창문",
+   "en": "window",
+   "ex": {
+    "t": "النافذة كبيرة.",
+    "read": "an-nāfidha kabīra.",
+    "ko": "창문이 커요.",
+    "en": "The window is big."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بَاب",
+   "pos": "noun",
+   "read": "bāb",
+   "ko": "문",
+   "en": "door",
+   "ex": {
+    "t": "الباب بجانب النافذة.",
+    "read": "al-bābu bijānibi an-nāfidha.",
+    "ko": "문은 창문 옆에 있어요.",
+    "en": "The door is next to the window."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "هُنَاكَ ~ فِي ~ · 방 이름과 가구 · بِجَانِب",
+   "en": "هناك ~ في ~ · rooms and furniture · بجانب"
+  },
+  "explain": {
+   "ko": "방 안에 무엇이 있는지는 'هناك + 명사 + في + 방'으로 말합니다: هناك سرير في غرفة النوم. 복수는 'هناك نافذتان / هناك ثلاث غرف'처럼 수사를 넣습니다. 방의 위치는 'المطبخ بجانب غرفة المعيشة'(부엌은 거실 옆). 'كم غرفة في بيتك؟'(방이 몇 개예요?) 'هل هناك ~؟'(~가 있어요?)로 묻고, 쌍수 -ان은 '두 개'를 나타냅니다.",
+   "en": "Say what is in a room with هناك + noun + في + room: هناك سرير في غرفة النوم. Plurals use the number: هناك نافذتان / ثلاث غرف. Locate a room with بجانب: المطبخ بجانب غرفة المعيشة. Ask كم غرفة في بيتك؟ or هل هناك ~؟. The dual ending -ان means 'two'."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "هناك ~ في ~",
+     "~에 ~가 있다 / there is ~ in ~",
+     "هناك أريكة في غرفة المعيشة."
+    ],
+    [
+     "كم غرفة؟",
+     "방이 몇 개? / how many rooms?",
+     "كم غرفة في بيتك؟"
+    ],
+    [
+     "بجانب ~",
+     "~ 옆에 / next to ~",
+     "المطبخ بجانب الباب."
+    ],
+    [
+     "هل هناك ~؟",
+     "~가 있어요? / is there ~?",
+     "هل هناك مطبخ؟"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "쌍수: نافذة → نافذتان(창문 두 개).",
+    "en": "Dual: نافذة → نافذتان (two windows)."
+   },
+   {
+    "ko": "'غرفة المعيشة'는 '거실'입니다.",
+    "en": "غرفة المعيشة = living room."
+   },
+   {
+    "ko": "'حمّام'은 화장실·욕실입니다.",
+    "en": "حمّام = bathroom / toilet."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أسكن في بيت كبير.",
+    "read": "askunu fī baytin kabīr.",
+    "ko": "저는 큰 집에 살아요.",
+    "en": "I live in a big house."
+   },
+   {
+    "t": "هناك سرير في غرفة النوم.",
+    "read": "hunāka sarīrun fī ghurfa an-nawm.",
+    "ko": "침실에 침대가 있어요.",
+    "en": "There is a bed in the bedroom."
+   },
+   {
+    "t": "المطبخ بجانب غرفة المعيشة.",
+    "read": "al-matbakhu bijānibi ghurfa al-maʿīsha.",
+    "ko": "부엌은 거실 옆에 있어요.",
+    "en": "The kitchen is next to the living room."
+   },
+   {
+    "t": "هناك نافذتان.",
+    "read": "hunāka nāfidhatān.",
+    "ko": "거실에 소파가 있어요.",
+    "en": "There is a sofa in the living room."
+   },
+   {
+    "t": "أين الحمام؟",
+    "read": "ayna al-hammām?",
+    "ko": "화장실은 어디에 있어요?",
+    "en": "Where is the bathroom?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "هناك أريكة ___ غرفة المعيشة.",
+    "options": [
+     "في",
+     "من",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هناك ___ في غرفة النوم. (a bed)",
+    "options": [
+     "سرير",
+     "نافذتان",
+     "ثلاث"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "المطبخ ___ الباب. (next to)",
+    "options": [
+     "بجانب",
+     "في",
+     "أين"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هل ___ مطبخ؟",
+    "options": [
+     "هناك",
+     "هذا",
+     "أين"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أين الحمام؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 화장실이 어디예요?",
+     "en": "(Question) Where is the bathroom?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "على اليسار.",
+       "اسمي توم.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم غرفة في بيتك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 방이 몇 개예요?",
+     "en": "(Question) How many rooms are there?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ثلاث غرف.",
+       "هذا قلم.",
+       "عمري عشرون."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف بيتك الجديد؟"
+      },
+      {
+       "s": "B",
+       "t": "كبير. فيه ثلاث غرف."
+      },
+      {
+       "s": "A",
+       "t": "أين المطبخ؟"
+      },
+      {
+       "s": "B",
+       "t": "بجانب غرفة المعيشة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 새 집은 어때요?\nB: 커요. 방이 세 개 있어요.\nA: 부엌은 어디에 있어요?\nB: 거실 옆에 있어요.",
+     "en": "A: How is your new house?\nB: It's big. There are three rooms.\nA: Where is the kitchen?\nB: It's next to the living room."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم غرفة في البيت؟",
+      "options": [
+       "3",
+       "2",
+       "4"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "غرفة نومي صغيرة. هناك سرير وكرسي في غرفة النوم. النافذة كبيرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 침실은 작아요. 침실에 침대와 의자가 있어요. 창문은 커요.",
+     "en": "My bedroom is small. There is a bed and a chair in the bedroom. The window is big."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا في غرفة النوم؟",
+      "options": [
+       "سرير وكرسي",
+       "أريكة وطاولة",
+       "تلفاز"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم غرفة في بيتك؟"
+      },
+      {
+       "s": "B",
+       "t": "أربع."
+      },
+      {
+       "s": "A",
+       "t": "وكم حمامًا؟"
+      },
+      {
+       "s": "B",
+       "t": "اثنان."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 집에 방이 몇 개예요?\n손님: 네 개요.\n직원: 화장실은요?\n손님: 두 개요.",
+     "en": "Clerk: How many rooms are there in your house?\nGuest: Four.\nClerk: And bathrooms?\nGuest: Two."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الغرف: ______",
+      "answers": [
+       "أربع"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الحمامات: ______",
+      "answers": [
+       "اثنان"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) هناك ___ في غرفة المعيشة.\n2) هناك ___ نوافذ. (two)\n3) السرير ___ غرفة النوم.",
+    "trans": {
+     "ko": "1) 거실에 소파가 있어요. 2) 창문이 두 개 있어요. 3) 침대는 침실에 있어요.",
+     "en": "1) There is a sofa in the living room. 2) There are two windows. 3) The bed is in the bedroom."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هناك ___ في غرفة المعيشة.",
+      "options": [
+       "أريكة",
+       "نافذتان",
+       "ثلاث"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هناك ___ نوافذ. (two)",
+      "options": [
+       "نافذتان",
+       "نافذة",
+       "ثلاث نوافذ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "السرير ___ غرفة النوم.",
+      "options": [
+       "في",
+       "من",
+       "على"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "مرحبًا! أسكن في بيت صغير. هناك (1) غرفتان. هناك (2) في غرفة المعيشة. المطبخ (3) غرفة المعيشة.",
+    "trans": {
+     "ko": "안녕하세요! 저는 작은 집에 살아요. 방이 두 개 있어요. 거실에 소파가 있어요. 부엌은 거실 옆에 있어요.",
+     "en": "Hello! I live in a small house. There are two rooms. There is a sofa in the living room. The kitchen is next to the living room."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "غرفتان",
+       "غرف",
+       "غرفة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "أريكة",
+       "أريكتان",
+       "غرفة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "بجانب",
+       "في",
+       "هناك"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مخطط البيت\nغرفة النوم: سرير، كرسي\nغرفة المعيشة: أريكة\nالمطبخ: طاولة",
+    "trans": {
+     "ko": "집 안내\n침실: 침대, 의자\n거실: 소파\n부엌: 탁자",
+     "en": "HOUSE PLAN\nBedroom: bed, chair\nLiving room: sofa\nKitchen: table"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما في غرفة المعيشة؟",
+      "options": [
+       "أريكة",
+       "سرير",
+       "طاولة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أين الطاولة؟",
+      "options": [
+       "في المطبخ",
+       "في غرفة النوم",
+       "في الحمام"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "بيت مينهو كبير. فيه ثلاث غرف نوم. المطبخ بجانب غرفة المعيشة.",
+    "trans": {
+     "ko": "민호의 집은 커요. 침실이 세 개 있어요. 부엌은 거실 옆에 있어요.",
+     "en": "Minho's house is big. There are three bedrooms. The kitchen is next to the living room."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "بيت مينهو صغير.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "فيه ثلاث غرف نوم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "هناك حديقة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هذا بيتي.",
+    "read": "hadhā baytī.",
+    "ko": "우리 집을 소개할게요.",
+    "en": "Let me show you my house.",
+    "situation": {
+     "ko": "집을 소개할 때",
+     "en": "Showing your home"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "كم غرفة في بيتك؟",
+    "read": "kam ghurfa fī baytik?",
+    "ko": "방이 몇 개예요?",
+    "en": "How many rooms are there?",
+    "situation": {
+     "ko": "방 개수를 물을 때",
+     "en": "Asking about rooms"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هناك ثلاث غرف.",
+    "read": "hunāka thalāthu ghuraf.",
+    "ko": "방이 세 개 있어요.",
+    "en": "There are three rooms.",
+    "situation": {
+     "ko": "방 개수를 말할 때",
+     "en": "Saying how many rooms"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "المطبخ بجانب غرفة المعيشة.",
+    "read": "al-matbakhu bijānibi ghurfa al-maʿīsha.",
+    "ko": "부엌은 거실 옆에 있어요.",
+    "en": "The kitchen is next to the living room.",
+    "situation": {
+     "ko": "위치를 설명할 때",
+     "en": "Describing locations"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أين الحمام؟",
+    "read": "ayna al-hammām?",
+    "ko": "화장실이 어디예요?",
+    "en": "Where is the bathroom?",
+    "situation": {
+     "ko": "화장실을 찾을 때",
+     "en": "Asking for the bathroom"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هناك سرير في غرفة النوم.",
+    "read": "hunāka sarīrun fī ghurfa an-nawm.",
+    "ko": "침실에 침대가 있어요.",
+    "en": "There is a bed in the bedroom.",
+    "situation": {
+     "ko": "방 안을 설명할 때",
+     "en": "Describing a room"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "غرفتي صغيرة.",
+    "read": "ghurfatī saghīra.",
+    "ko": "제 방은 작아요.",
+    "en": "My room is small.",
+    "situation": {
+     "ko": "방을 설명할 때",
+     "en": "Describing your room"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "النافذة كبيرة.",
+    "read": "an-nāfidha kabīra.",
+    "ko": "창문이 커요.",
+    "en": "The window is big.",
+    "situation": {
+     "ko": "방을 설명할 때",
+     "en": "Describing a room"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "هناك ~ في بيتي.",
+    "read": "hunāka ~ fī baytī.",
+    "ko": "우리 집에는 ~가 있어요.",
+    "en": "There is a ~ in my house."
+   },
+   {
+    "id": "w2",
+    "t": "الـ~ بجانب الـ~.",
+    "read": "al-ـ~ bijānibi al-ـ~.",
+    "ko": "~는 ~ 옆에 있어요.",
+    "en": "The ~ is next to the ~."
+   },
+   {
+    "id": "w3",
+    "t": "هناك ~ في الـ~.",
+    "read": "hunāka ~ fī al-ـ~.",
+    "ko": "~에 ~가 있어요.",
+    "en": "There is a ~ in the ~."
+   },
+   {
+    "id": "w4",
+    "t": "غرفتي ~.",
+    "read": "ghurfatī ~.",
+    "ko": "제 방은 ~해요.",
+    "en": "My room is ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "집을 3문장으로 소개해 보세요: 방 개수, 한 방의 가구, 방의 위치.",
+    "en": "Describe your home in 3 sentences: how many rooms, furniture in one room, and where a room is."
+   },
+   "must_include": [
+    {
+     "label": "هناك ~ غرف",
+     "match": [
+      "غرف",
+      "غرفتان"
+     ]
+    },
+    {
+     "label": "هناك ~ في ال~",
+     "match": [
+      "هناك"
+     ]
+    },
+    {
+     "label": "بجانب",
+     "match": [
+      "بجانب"
+     ]
+    }
+   ],
+   "model": "هناك ثلاث غرف في بيتي. هناك أريكة في غرفة المعيشة. المطبخ بجانب غرفة المعيشة.",
+   "model_trans": {
+    "ko": "우리 집에는 방이 세 개 있어요. 거실에 소파가 있어요. 부엌은 거실 옆에 있어요.",
+    "en": "There are three rooms in my house. There is a sofa in the living room. The kitchen is next to the living room."
+   }
+  }
+ }
+}
