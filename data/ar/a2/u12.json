@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ar_a2_u12",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 12,
+  "concept": "A2.U12",
+  "status": "live",
+  "title": {
+   "target": "القدرة والقواعد",
+   "ko": "능력과 규칙",
+   "en": "Ability and rules"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يُمْكِنُنِي",
+   "pos": "modal",
+   "read": "yumkinunī",
+   "ko": "~할 수 있다",
+   "en": "can",
+   "ex": {
+    "t": "يمكنني أن أسبح.",
+    "read": "yumkinunī an asbah.",
+    "ko": "저는 수영을 할 수 있어요.",
+    "en": "I can swim."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَسْتَطِيع",
+   "pos": "modal",
+   "read": "astatīʿ",
+   "ko": "~할 수 없다",
+   "en": "can't",
+   "ex": {
+    "t": "لا أستطيع أن أقود.",
+    "read": "lā astatīʿu an aqūd.",
+    "ko": "그는 운전을 못 해요.",
+    "en": "He can't drive."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "يَجِب",
+   "pos": "modal",
+   "read": "yajib",
+   "ko": "~할 수 있었다",
+   "en": "could",
+   "ex": {
+    "t": "يجب أن تلبس الخوذة.",
+    "read": "yajibu an talbasa al-khūdha.",
+    "ko": "저는 어릴 때 수영을 할 수 있었어요.",
+    "en": "I could swim when I was young."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لَا يَجُوز",
+   "pos": "modal",
+   "read": "lā yajūz",
+   "ko": "~해야 한다",
+   "en": "must",
+   "ex": {
+    "t": "لا يجوز التدخين.",
+    "read": "lā yajūzu at-tadkhīn.",
+    "ko": "우리는 조용히 해야 해요.",
+    "en": "We must be quiet."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "لَيْسَ عَلَيَّ أَنْ",
+   "pos": "modal",
+   "read": "laysa ʿalayya an",
+   "ko": "~해서는 안 된다",
+   "en": "mustn't",
+   "ex": {
+    "t": "ليس علي أن أعمل.",
+    "read": "laysa ʿalayya an aʿmal.",
+    "ko": "여기서 담배를 피우면 안 돼요.",
+    "en": "You mustn't smoke here."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "قَاعِدَة",
+   "pos": "phrase",
+   "read": "qāʿida",
+   "ko": "~해야 한다 (규칙·필요)",
+   "en": "have to",
+   "ex": {
+    "t": "هذه قاعدة مهمة.",
+    "read": "hadhihi qāʿida muhimma.",
+    "ko": "저는 내일 일찍 일어나야 해요.",
+    "en": "I have to get up early tomorrow."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مَسْمُوح",
+   "pos": "phrase",
+   "read": "masmūh",
+   "ko": "~할 필요가 없다",
+   "en": "don't have to",
+   "ex": {
+    "t": "الكلب مسموح هنا.",
+    "read": "al-kalbu masmūhun hunā.",
+    "ko": "일요일에는 일할 필요가 없어요.",
+    "en": "I don't have to work on Sundays."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَمْنُوع",
+   "pos": "noun",
+   "read": "mamnūʿ",
+   "ko": "규칙",
+   "en": "rule",
+   "ex": {
+    "t": "التصوير ممنوع.",
+    "read": "at-taswīru mamnūʿ.",
+    "ko": "이것은 학교 규칙이에요.",
+    "en": "This is a school rule."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "قُدْرَة",
+   "pos": "adj",
+   "read": "qudra",
+   "ko": "허락된",
+   "en": "allowed",
+   "ex": {
+    "t": "عندها قدرة كبيرة.",
+    "read": "ʿindahā qudra kabīra.",
+    "ko": "여기서 사진을 찍어도 돼요.",
+    "en": "You are allowed to take photos here."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "كَانَ يَسْتَطِيع",
+   "pos": "noun",
+   "read": "kāna yastatīʿ",
+   "ko": "능력",
+   "en": "ability",
+   "ex": {
+    "t": "كان يستطيع أن يسبح.",
+    "read": "kāna yastatīʿu an yasbaha.",
+    "ko": "그에게는 노래하는 능력이 있어요.",
+    "en": "He has the ability to sing."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "능력과 규칙: يُمْكِنُنِي · أَسْتَطِيع · يَجِب · لَا يَجُوز · لَيْسَ عَلَيَّ أَنْ",
+   "en": "Ability and rules: يمكنني · أستطيع · يجب · لا يجوز · ليس عليّ أن"
+  },
+  "explain": {
+   "ko": "능력은 'يمكنني أن + 현재형'이나 'أستطيع أن + 현재형'(~할 수 있다)입니다. 과거 능력은 'كان يستطيع أن'(~할 수 있었다), 부정은 'لا أستطيع'(~할 수 없다)입니다. 의무는 'يجب أن'(~해야 한다), 금지는 'لا يجوز'나 'ممنوع'(~해서는 안 된다)입니다. 의무가 없을 때는 'ليس عليّ أن + 현재형'(~할 필요가 없다)이고, 허락은 'مسموح'(허용된)입니다. 'أن' 뒤 동사는 주어에 맞춰 바꿉니다: يجب أن تلبس.",
+   "en": "Ability: يمكنني أن / أستطيع أن + present (I can). Past ability: كان يستطيع أن; negative: لا أستطيع. Obligation: يجب أن; prohibition: لا يجوز or ممنوع. No obligation: ليس عليّ أن + present (I don't have to). Permission: مسموح. The verb after أن agrees: يجب أن تلبس."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أستطيع أن ~",
+     "~할 수 있다",
+     "أستطيع أن أسبح."
+    ],
+    [
+     "يجب أن ~",
+     "~해야 한다",
+     "يجب أن تلبس الخوذة."
+    ],
+    [
+     "لا يجوز ~",
+     "~해서는 안 된다",
+     "لا يجوز التدخين."
+    ],
+    [
+     "ليس عليّ أن ~",
+     "~할 필요 없다",
+     "ليس عليّ أن أعمل."
+    ],
+    [
+     "مسموح / ممنوع",
+     "허용 / 금지",
+     "التصوير ممنوع."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ليس عليّ'의 맨 뒤 접미 -ي는 주어에 따라 바뀝니다: عليك, عليه.",
+    "en": "The suffix of ليس عليّ changes: عليك, عليه."
+   },
+   {
+    "ko": "'يجب'은 'ممنوع'과 반대 방향입니다.",
+    "en": "يجب is the opposite of ممنوع."
+   },
+   {
+    "ko": "'هل يمكنني ~؟'로 허락을 구합니다.",
+    "en": "Ask permission with هل يمكنني ~؟"
+   }
+  ],
+  "examples": [
+   {
+    "t": "يمكنني أن أسبح.",
+    "read": "yumkinunī an asbah.",
+    "ko": "저는 수영을 할 수 있어요.",
+    "en": "I can swim."
+   },
+   {
+    "t": "لا أستطيع أن أقود.",
+    "read": "lā astatīʿu an aqūd.",
+    "ko": "그는 운전을 못 해요.",
+    "en": "He can't drive."
+   },
+   {
+    "t": "يجب أن تلبس الخوذة.",
+    "read": "yajibu an talbasa al-khūdha.",
+    "ko": "우리는 조용히 해야 해요.",
+    "en": "We must be quiet."
+   },
+   {
+    "t": "لا يجوز التدخين هنا.",
+    "read": "lā yajūzu at-tadkhīnu hunā.",
+    "ko": "여기서 담배를 피우면 안 돼요.",
+    "en": "You mustn't smoke here."
+   },
+   {
+    "t": "ليس علي أن أعمل غدا.",
+    "read": "laysa ʿalayya an aʿmala ghadan.",
+    "ko": "저는 내일 일찍 일어나야 해요.",
+    "en": "I have to get up early tomorrow."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ أن أسبح. (I can)",
+    "options": [
+     "يمكنني",
+     "يجب",
+     "ممنوع"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ أن تلبس الخوذة. (must)",
+    "options": [
+     "يجب",
+     "لا يجوز",
+     "ممنوع"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ التدخين هنا.",
+    "options": [
+     "لا يجوز",
+     "يجب",
+     "يمكنني"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "ليس ___ أن أعمل غدًا.",
+    "options": [
+     "عليّ",
+     "عندي",
+     "لي"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تستطيع أن تسبح؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 수영할 수 있어요?",
+     "en": "(Question) Can you swim?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، أستطيع.",
+       "نعم، سأسبح أمس.",
+       "لا أدري."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يجب أن أذهب غدًا؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여기서 사진을 찍어도 돼요?",
+     "en": "(Question) Can I take photos here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، ليس عليك.",
+       "ممنوع.",
+       "كنت هناك."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يمكنني أن أصور هنا؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، التصوير ممنوع."
+      },
+      {
+       "s": "A",
+       "t": "وهل يمكنني أن أدخل مع الكلب؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، الكلاب مسموحة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 수영장 규칙이 뭐예요?\nB: 샤워를 해야 해요. 그리고 뛰면 안 돼요.\nA: 수영모를 써야 해요?\nB: 아니요, 쓸 필요는 없어요.",
+     "en": "A: What are the rules at this pool?\nB: You have to take a shower. And you mustn't run.\nA: Do I have to wear a swimming cap?\nB: No, you don't have to."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما المسموح؟",
+      "options": [
+       "الكلاب",
+       "التصوير",
+       "التدخين"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أستطيع أن أسبح لكن لا أستطيع أن أقود. يجب أن أعمل غدًا لكن ليس عليّ أن أعمل بعد غد. لا يجوز التدخين في المكتب."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 박물관에서는 사진을 찍어도 돼요. 하지만 음식을 먹으면 안 돼요. 가방은 입구에서 맡겨야 해요. 학생은 표를 살 필요가 없어요.",
+     "en": "In this museum you can take photos. But you mustn't eat food. You have to leave your bag at the entrance. Students don't have to buy a ticket."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا لا يستطيع المتحدث؟",
+      "options": [
+       "أن يقود",
+       "أن يسبح",
+       "أن يعمل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يجب أن تلبس الخوذة."
+      },
+      {
+       "s": "B",
+       "t": "هل هذا إجباري؟"
+      },
+      {
+       "s": "A",
+       "t": "نعم، دائمًا."
+      },
+      {
+       "s": "B",
+       "t": "حسنًا، شكرًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 수영을 할 수 있으세요?\n손님: 네, 할 수 있어요.\n직원: 그럼 깊은 수영장에서 수영하셔도 돼요.\n손님: 감사합니다.",
+     "en": "Clerk: Can you swim?\nCustomer: Yes, I can.\nClerk: Then you can swim in the deep pool.\nCustomer: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يجب أن يلبس ______",
+      "answers": [
+       "الخوذة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "هذا ______",
+      "answers": [
+       "إجباري"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ أن أسبح.\n2) ___ أن تلبس الخوذة.\n3) ___ التدخين هنا.",
+    "trans": {
+     "ko": "1) 저는 수영을 할 수 있어요. 2) 우리는 조용히 해야 해요. 3) 저는 내일 일찍 일어나야 해요.",
+     "en": "1) I can swim. 2) We must be quiet. 3) I have to get up early tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ أن أسبح.",
+      "options": [
+       "يمكنني",
+       "يجب",
+       "ممنوع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ أن تلبس الخوذة.",
+      "options": [
+       "يجب",
+       "لا يجوز",
+       "ممنوع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ التدخين هنا.",
+      "options": [
+       "لا يجوز",
+       "يجب",
+       "يمكنني"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) أن أسبح لكن لا أستطيع أن أقود. (2) أن أعمل غدًا. (3) التدخين في المكتب.",
+    "trans": {
+     "ko": "안녕, 톰! 이 도서관은 정말 좋아. 책을 빌릴 수 있어. 하지만 큰 소리로 이야기하면 안 돼. 반납은 2주 안에 해야 해.",
+     "en": "Hi Tom! This library is great. You can borrow books. But you mustn't talk loudly. You have to return them within two weeks."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أستطيع",
+       "يجب",
+       "ممنوع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "يجب",
+       "ممنوع",
+       "لا يجوز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "لا يجوز",
+       "يجب",
+       "أستطيع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "لافتات\nمسموح: الكلاب\nممنوع: التصوير\nيجب: الخوذة",
+    "trans": {
+     "ko": "수영장 규칙\n샤워를 해야 합니다.\n뛰면 안 됩니다.\n수영모는 쓰지 않아도 됩니다.",
+     "en": "POOL RULES\nYou must take a shower.\nYou mustn't run.\nYou don't have to wear a cap."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الممنوع؟",
+      "options": [
+       "التصوير",
+       "الكلاب",
+       "الخوذة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يجب؟",
+      "options": [
+       "الخوذة",
+       "الكلب",
+       "التصوير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "يستطيع علي أن يسبح. لا يستطيع أن يقود. يجب أن يعمل غدًا.",
+    "trans": {
+     "ko": "그 박물관에서는 사진을 찍어도 돼요. 음식은 먹으면 안 돼요. 어린이는 표를 살 필요가 없어요.",
+     "en": "In the museum you can take photos. You mustn't eat food. Children don't have to buy a ticket."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "يستطيع علي أن يسبح.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "يستطيع علي أن يقود.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علي يحب العمل.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل تستطيع أن تسبح؟",
+    "read": "hal tastatīʿu an tasbah?",
+    "ko": "수영할 수 있어요?",
+    "en": "Can you swim?",
+    "situation": {
+     "ko": "능력을 물을 때",
+     "en": "Asking about ability"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "يمكنني أن أسبح.",
+    "read": "yumkinunī an asbah.",
+    "ko": "저는 피아노를 칠 수 있어요.",
+    "en": "I can play the piano.",
+    "situation": {
+     "ko": "할 수 있는 것을 말할 때",
+     "en": "Saying what you can do"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لا أستطيع أن أقود.",
+    "read": "lā astatīʿu an aqūd.",
+    "ko": "여기서 사진을 찍어도 돼요?",
+    "en": "Can I take photos here?",
+    "situation": {
+     "ko": "허락을 구할 때",
+     "en": "Asking for permission"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "يجب أن أعمل غدا.",
+    "read": "yajibu an aʿmala ghadan.",
+    "ko": "여기서 뛰면 안 돼요.",
+    "en": "You mustn't run here.",
+    "situation": {
+     "ko": "금지할 때",
+     "en": "Saying something is forbidden"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لا يجوز التدخين.",
+    "read": "lā yajūzu at-tadkhīn.",
+    "ko": "신발을 벗어야 해요.",
+    "en": "You have to take off your shoes.",
+    "situation": {
+     "ko": "규칙을 알려 줄 때",
+     "en": "Explaining a rule"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ليس علي أن أعمل.",
+    "read": "laysa ʿalayya an aʿmal.",
+    "ko": "내일은 일할 필요가 없어요.",
+    "en": "I don't have to work tomorrow.",
+    "situation": {
+     "ko": "필요 없다고 말할 때",
+     "en": "Saying it isn't necessary"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هل يمكنني أن أصور؟",
+    "read": "hal yumkinunī an usawwir?",
+    "ko": "저는 어릴 때 수영을 할 수 있었어요.",
+    "en": "I could swim when I was young.",
+    "situation": {
+     "ko": "과거의 능력을 말할 때",
+     "en": "Talking about past ability"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "التصوير ممنوع.",
+    "read": "at-taswīru mamnūʿ.",
+    "ko": "규칙이 뭐예요?",
+    "en": "What are the rules?",
+    "situation": {
+     "ko": "규칙을 물을 때",
+     "en": "Asking about rules"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أستطيع أن ~.",
+    "read": "astatīʿu an ~.",
+    "ko": "저는 ~할 수 있어요.",
+    "en": "I can ~."
+   },
+   {
+    "id": "w2",
+    "t": "يجب أن ~.",
+    "read": "yajibu an ~.",
+    "ko": "~하면 안 돼요.",
+    "en": "You mustn't ~."
+   },
+   {
+    "id": "w3",
+    "t": "ليس علي أن ~.",
+    "read": "laysa ʿalayya an ~.",
+    "ko": "저는 ~해야 해요.",
+    "en": "I have to ~."
+   },
+   {
+    "id": "w4",
+    "t": "لا يجوز ~.",
+    "read": "lā yajūzu ~.",
+    "ko": "~할 필요가 없어요.",
+    "en": "I don't have to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "내가 할 수 있는 것 한 가지, 해야 하는 일 한 가지, 하지 않아도 되는 일 한 가지를 쓰세요.",
+    "en": "Write one thing you can do, one thing you have to do and one thing you don't have to do."
+   },
+   "must_include": [
+    {
+     "label": "أستطيع أن ~",
+     "match": [
+      "أستطيع أن",
+      "يمكنني أن"
+     ]
+    },
+    {
+     "label": "يجب أن ~",
+     "match": [
+      "يجب أن"
+     ]
+    },
+    {
+     "label": "ليس عليّ أن ~",
+     "match": [
+      "ليس علي",
+      "ليس عليّ",
+      "عل"
+     ]
+    }
+   ],
+   "model": "أستطيع أن أسبح. يجب أن أعمل غدًا. ليس عليّ أن أعمل بعد غد.",
+   "model_trans": {
+    "ko": "저는 피아노를 칠 수 있어요. 저는 내일 일찍 일어나야 해요. 일요일에는 일할 필요가 없어요.",
+    "en": "I can play the piano. I have to get up early tomorrow. I don't have to work on Sundays."
+   }
+  }
+ }
+}

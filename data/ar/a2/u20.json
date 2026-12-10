@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "ar_a2_u20",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 20,
+  "concept": "A2.U20",
+  "status": "live",
+  "title": {
+   "target": "مراجعة A2 وكتابة بريد إلكتروني",
+   "ko": "A2 종합과 이메일 쓰기",
+   "en": "A2 review and writing an email"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "عَزِيزِي",
+   "pos": "adj",
+   "read": "ʿazīzī",
+   "ko": "~님께 (편지 첫머리)",
+   "en": "dear",
+   "ex": {
+    "t": "عزيزي سامي،",
+    "read": "ʿazīzī sāmī,",
+    "ko": "친애하는 톰에게,",
+    "en": "Dear Tom,"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَتَمَنَّى",
+   "pos": "noun",
+   "read": "atamannā",
+   "ko": "안부를 전하며 (편지 끝)",
+   "en": "regards",
+   "ex": {
+    "t": "أتمنى أن تكون بخير.",
+    "read": "atamannā an takūna bikhayr.",
+    "ko": "안부를 전하며, 에바",
+    "en": "Best regards, Eva"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "شُكْرًا عَلَى",
+   "pos": "verb",
+   "read": "shukran ʿalā",
+   "ko": "쓰다",
+   "en": "write",
+   "ex": {
+    "t": "شكرا على رسالتك.",
+    "read": "shukran ʿalā risālatik.",
+    "ko": "곧 편지 쓸게요.",
+    "en": "I'll write soon."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَكْتُب لَكَ",
+   "pos": "prep",
+   "read": "aktub laka",
+   "ko": "~에 대해",
+   "en": "about",
+   "ex": {
+    "t": "أكتب لك عن رحلتي.",
+    "read": "aktubu laka ʿan rihlatī.",
+    "ko": "제 휴가에 대해 쓰고 있어요.",
+    "en": "I'm writing about my holiday."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بَرِيد إِلِكْتْرُونِيّ",
+   "pos": "verb",
+   "read": "barīd iliktrūniyy",
+   "ko": "~하기를 바라다",
+   "en": "hope",
+   "ex": {
+    "t": "وصلني بريدك.",
+    "read": "wasalanī barīduka.",
+    "ko": "잘 지내길 바라요.",
+    "en": "I hope you are well."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "رَدّ",
+   "pos": "phrase",
+   "read": "radd",
+   "ko": "~에 감사드립니다",
+   "en": "thank you for",
+   "ex": {
+    "t": "أنتظر ردك.",
+    "read": "antaziru raddak.",
+    "ko": "이메일 감사합니다.",
+    "en": "Thank you for your email."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "أَتَطَلَّعُ إِلَى",
+   "pos": "phrase",
+   "read": "atatallaʿu ilā",
+   "ko": "~를 기대하다",
+   "en": "looking forward to",
+   "ex": {
+    "t": "أتطلع إلى لقائك.",
+    "read": "atatallaʿu ilā liqā'ik.",
+    "ko": "당신을 만나기를 고대하고 있어요.",
+    "en": "I'm looking forward to seeing you."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَعَ تَحِيَّاتِي",
+   "pos": "noun",
+   "read": "maʿa tahiyyātī",
+   "ko": "이메일",
+   "en": "email",
+   "ex": {
+    "t": "مع تحياتي،",
+    "read": "maʿa tahiyyātī,",
+    "ko": "이메일을 한 통 썼어요.",
+    "en": "I wrote an email."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "أُرْسِل",
+   "pos": "verb",
+   "read": "ursil",
+   "ko": "답장하다",
+   "en": "reply",
+   "ex": {
+    "t": "سأرسل لك صورا.",
+    "read": "sa'ursilu laka suwaran.",
+    "ko": "곧 답장해 주세요.",
+    "en": "Please reply soon."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "وَصَلَ",
+   "pos": "phrase",
+   "read": "wasala",
+   "ko": "행운을 빌며 (편지 끝)",
+   "en": "best wishes",
+   "ex": {
+    "t": "وصلت أمس.",
+    "read": "wasaltu ams.",
+    "ko": "행운을 빌며, 민",
+    "en": "Best wishes, Min"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "복습·이메일: عَزِيزِي ~ ، أَتَمَنَّى أَنْ تَكُونَ بِخَيْر ، مَعَ تَحِيَّاتِي",
+   "en": "Review and email: عزيزي ~ ، أتمنى أن تكون بخير ، مع تحياتي"
+  },
+  "explain": {
+   "ko": "이메일은 정해진 틀로 씁니다. 첫인사 'عزيزي سامي،'(친애하는 사미에게; 여성은 عزيزتي), 안부 'أتمنى أن تكون بخير'(잘 지내길 바랍니다), 감사 'شكرًا على رسالتك'(편지 고마워요), 본문(과거·미래·조건), 기대 'أتطلع إلى لقائك'(만나길 기대해요), 맺음 'مع تحياتي'(안부를 전하며) 또는 'مع أطيب التمنيات'입니다. 본문에서는 이번 과에서 배운 틀을 모두 씁니다: 과거(كنت / ذهبت), 미래(سـ), 조건(إذا), 비교(أكبر من), 충고(ينبغي أن).",
+   "en": "Emails follow a fixed frame: greeting عزيزي سامي، (عزيزتي for a woman), wish أتمنى أن تكون بخير, thanks شكرًا على رسالتك, body (past, future, conditions), look-forward أتطلع إلى لقائك, closing مع تحياتي or مع أطيب التمنيات. The body uses the A2 patterns: past (كنت / ذهبت), future (سـ), conditions (إذا), comparison (أكبر من), advice (ينبغي أن)."
+  },
+  "table": {
+   "head": [
+    "부분 / جزء",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "인사 / greeting",
+     "عزيزي ~،",
+     "عزيزي سامي،"
+    ],
+    [
+     "안부 / wish",
+     "أتمنى أن تكون بخير",
+     "أتمنى أن تكون بخير."
+    ],
+    [
+     "본문 / body",
+     "과거·미래·조건",
+     "سافرت أمس. سأعود غدًا."
+    ],
+    [
+     "기대 / look forward",
+     "أتطلع إلى ~",
+     "أتطلع إلى لقائك."
+    ],
+    [
+     "맺음 / closing",
+     "مع تحياتي",
+     "مع تحياتي، ليلى"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "여성에게는 'عزيزتي'를 씁니다.",
+    "en": "Use عزيزتي for a woman."
+   },
+   {
+    "ko": "문장 끝에 마침표를 찍고 쉼표 뒤 서명을 씁니다.",
+    "en": "Close with the closing, comma, then your name."
+   },
+   {
+    "ko": "'رسالتك'은 '너의 편지'입니다.",
+    "en": "رسالتك = your message."
+   }
+  ],
+  "examples": [
+   {
+    "t": "عزيزي سامي،",
+    "read": "ʿazīzī sāmī,",
+    "ko": "이메일 감사합니다.",
+    "en": "Thank you for your email."
+   },
+   {
+    "t": "أتمنى أن تكون بخير.",
+    "read": "atamannā an takūna bikhayr.",
+    "ko": "잘 지내길 바랍니다.",
+    "en": "I hope you are well."
+   },
+   {
+    "t": "شكرا على رسالتك.",
+    "read": "shukran ʿalā risālatik.",
+    "ko": "지난 주말에 우리는 해변에 갔어요.",
+    "en": "Last weekend we went to the beach."
+   },
+   {
+    "t": "سافرت أمس وسأعود غدا.",
+    "read": "sāfartu amsi wasa'aʿūdu ghadan.",
+    "ko": "다음 달에 당신을 만나기를 고대하고 있어요.",
+    "en": "I'm looking forward to seeing you next month."
+   },
+   {
+    "t": "مع تحياتي، ليلى.",
+    "read": "maʿa tahiyyātī, laylā.",
+    "ko": "가능하면 곧 답장해 주세요.",
+    "en": "Please reply as soon as you can."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ سامي، (dear)",
+    "options": [
+     "عزيزي",
+     "عزيزتي",
+     "عزيزهم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "أتمنى أن ___ بخير.",
+    "options": [
+     "تكون",
+     "كنت",
+     "يكون"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "شكرًا ___ رسالتك.",
+    "options": [
+     "على",
+     "من",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ تحياتي، ليلى.",
+    "options": [
+     "مع",
+     "في",
+     "عن"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تبدأ رسالة لصديق؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 지난 주말에 뭐 했어요?",
+     "en": "(Question) What did you do last weekend?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "عزيزي سامي،",
+       "مع تحياتي،",
+       "شكرًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تنهي الرسالة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 다음 주에 뭐 할 거예요?",
+     "en": "(Question) What are you going to do next week?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "مع تحياتي.",
+       "عزيزي.",
+       "هل أنت بخير؟"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل كتبت الرسالة لسامي؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، كتبت: عزيزي سامي، أتمنى أن تكون بخير."
+      },
+      {
+       "s": "A",
+       "t": "وماذا كتبت في الآخر؟"
+      },
+      {
+       "s": "B",
+       "t": "مع تحياتي، ليلى."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이메일 읽었어? 잘 지내길 바란다고 썼어.\nB: 응, 답장 보낼 거야. 지난 주말에 해변에 갔다고 쓸게.\nA: 다음 주 계획도 써. 파리에 갈 거잖아.\nB: 맞아, 그리고 시간 되는지도 물어볼게.",
+     "en": "A: Did you read the email? She wrote that she hopes you are well.\nB: Yes, I'm going to reply. I'll write that we went to the beach last weekend.\nA: Write about next week too. You're going to visit Paris.\nB: Right, and I'll ask if she is free."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف أنهت ليلى الرسالة؟",
+      "options": [
+       "مع تحياتي",
+       "شكرًا",
+       "وداعًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "عزيزي سامي، أتمنى أن تكون بخير. سافرت أمس إلى القاهرة وسأعود غدًا. إذا كان الجو جميلًا سأزور الأهرامات. أتطلع إلى لقائك. مع تحياتي، ليلى."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요, 에바예요. 이메일 감사합니다. 지난 주말에 저는 가족과 해변에 갔어요. 정말 즐거운 시간을 보냈어요. 다음 주에 파리에 갈 거예요. 곧 만나기를 고대하고 있어요.",
+     "en": "Hello, this is Eva. Thank you for your email. Last weekend I went to the beach with my family. We had a really good time. Next week I'm going to visit Paris. I'm looking forward to seeing you soon."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى ستعود ليلى؟",
+      "options": [
+       "غدًا",
+       "أمس",
+       "الأسبوع القادم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل وصلك البريد؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، وصل أمس."
+      },
+      {
+       "s": "A",
+       "t": "وهل أرسلت رد؟"
+      },
+      {
+       "s": "B",
+       "t": "سأرسله غدًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 이메일 주소를 알려 주세요.\n손님: eva 앳 mail 닷 com이에요.\n직원: 감사합니다. 곧 답장 드릴게요.\n손님: 감사합니다.",
+     "en": "Clerk: Please give me your email address.\nCustomer: It's eva at mail dot com.\nClerk: Thank you. I'll reply soon.\nCustomer: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "وصل البريد ______",
+      "answers": [
+       "أمس"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "سيرسل الرد ______",
+      "answers": [
+       "غدًا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ سامي،\n2) أتمنى أن ___ بخير.\n3) ___ تحياتي، ليلى.",
+    "trans": {
+     "ko": "1) 이메일 감사합니다. 2) 잘 지내길 바랍니다. 3) 다음 달에 당신을 만나기를 고대하고 있어요.",
+     "en": "1) Thank you for your email. 2) I hope you are well. 3) I'm looking forward to seeing you next month."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ سامي،",
+      "options": [
+       "عزيزي",
+       "عزيزتي",
+       "عزيزهم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أتمنى أن ___ بخير.",
+      "options": [
+       "تكون",
+       "كنت",
+       "يكون"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ تحياتي، ليلى.",
+      "options": [
+       "مع",
+       "في",
+       "عن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "عزيزي سامي، أتمنى أن (1) بخير. (2) أمس إلى القاهرة. (3) إلى لقائك.",
+    "trans": {
+     "ko": "친애하는 톰에게, 이메일 감사해요. 지난 주말에 우리는 해변에 갔어요. 다음 주에 저는 파리에 갈 거예요. 곧 답장해 주세요. 행운을 빌며, 에바",
+     "en": "Dear Tom, Thank you for your email. Last weekend we went to the beach. Next week I'm going to visit Paris. Please reply soon. Best wishes, Eva"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "تكون",
+       "كنت",
+       "يكون"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "سافرت",
+       "أسافر",
+       "سأسافر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أتطلع",
+       "تطلعت",
+       "لن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "بريد إلكتروني\nمن: ليلى\nإلى: سامي\nالموضوع: رحلتي\nعزيزي سامي، سافرت أمس إلى القاهرة.",
+    "trans": {
+     "ko": "받은 편지함\n보낸 사람: 에바\n제목: 파리 여행\n본문: 다음 주에 파리에 갈 거예요. 토요일에 시간 돼요?",
+     "en": "INBOX\nFrom: Eva\nSubject: Trip to Paris\nMessage: I'm going to visit Paris next week. Are you free on Saturday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من أرسل البريد؟",
+      "options": [
+       "ليلى",
+       "سامي",
+       "المعلم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الموضوع؟",
+      "options": [
+       "رحلتي",
+       "العمل",
+       "الدراسة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "كتبت ليلى بريدًا لسامي. أخبرته عن رحلتها. تنتظر ردّه.",
+    "trans": {
+     "ko": "에바는 톰에게 이메일을 썼어요. 그녀는 지난 주말에 가족과 해변에 갔어요. 그녀는 다음 주에 파리에 갈 거예요.",
+     "en": "Eva wrote an email to Tom. Last weekend she went to the beach with her family. Next week she is going to visit Paris."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "كتبت ليلى بريدًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "رد سامي فورًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سامي في القاهرة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "عزيزي سامي،",
+    "read": "ʿazīzī sāmī,",
+    "ko": "이메일 감사합니다.",
+    "en": "Thank you for your email.",
+    "situation": {
+     "ko": "답장을 시작할 때",
+     "en": "Starting a reply"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أتمنى أن تكون بخير.",
+    "read": "atamannā an takūna bikhayr.",
+    "ko": "잘 지내길 바라요.",
+    "en": "I hope you are well.",
+    "situation": {
+     "ko": "안부를 물을 때",
+     "en": "Asking after someone"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "شكرا على رسالتك.",
+    "read": "shukran ʿalā risālatik.",
+    "ko": "지난 주말에 우리는 해변에 갔어요.",
+    "en": "Last weekend we went to the beach.",
+    "situation": {
+     "ko": "지난 일을 전할 때",
+     "en": "Telling about the past"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "سافرت أمس إلى القاهرة.",
+    "read": "sāfartu amsi ilā al-qāhira.",
+    "ko": "다음 주에 파리에 갈 거예요.",
+    "en": "I'm going to visit Paris next week.",
+    "situation": {
+     "ko": "계획을 전할 때",
+     "en": "Telling about plans"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "سأعود غدا.",
+    "read": "sa'aʿūdu ghadan.",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?",
+    "situation": {
+     "ko": "약속을 제안할 때",
+     "en": "Suggesting a meeting"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "إذا كان الجو جميلا سأزور الأهرام.",
+    "read": "idhā kāna al-jawwu jamīlan sa'azūru al-ahrām.",
+    "ko": "당신을 만나기를 고대하고 있어요.",
+    "en": "I'm looking forward to seeing you.",
+    "situation": {
+     "ko": "기대를 표현할 때",
+     "en": "Saying you look forward to it"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أتطلع إلى لقائك.",
+    "read": "atatallaʿu ilā liqā'ik.",
+    "ko": "가능하면 곧 답장해 주세요.",
+    "en": "Please reply as soon as you can.",
+    "situation": {
+     "ko": "답장을 부탁할 때",
+     "en": "Asking for a reply"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "مع تحياتي.",
+    "read": "maʿa tahiyyātī.",
+    "ko": "행운을 빌며, 민",
+    "en": "Best wishes, Min",
+    "situation": {
+     "ko": "편지를 마무리할 때",
+     "en": "Closing an email"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "عزيزي ~،",
+    "read": "ʿazīzī ~,",
+    "ko": "~에게,",
+    "en": "Dear ~,"
+   },
+   {
+    "id": "w2",
+    "t": "أتمنى أن تكون بخير.",
+    "read": "atamannā an takūna bikhayr.",
+    "ko": "~ 감사합니다.",
+    "en": "Thank you for ~."
+   },
+   {
+    "id": "w3",
+    "t": "سافرت ~ وس~.",
+    "read": "sāfartu ~ wasa~.",
+    "ko": "~를 고대하고 있어요.",
+    "en": "I'm looking forward to ~."
+   },
+   {
+    "id": "w4",
+    "t": "مع تحياتي، ~.",
+    "read": "maʿa tahiyyātī, ~.",
+    "ko": "행운을 빌며, ~",
+    "en": "Best wishes, ~"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 보내는 짧은 이메일을 쓰세요: 안부, 지난 주말에 한 일, 다음 주 계획.",
+    "en": "Write a short email to a friend: ask how they are, tell them what you did last weekend and what you are going to do next week."
+   },
+   "must_include": [
+    {
+     "label": "عزيزي / عزيزتي",
+     "match": [
+      "عزيز"
+     ]
+    },
+    {
+     "label": "أتمنى أن تكون بخير",
+     "match": [
+      "أتمنى"
+     ]
+    },
+    {
+     "label": "مع تحياتي",
+     "match": [
+      "مع تحياتي"
+     ]
+    }
+   ],
+   "model": "عزيزي سامي، أتمنى أن تكون بخير. سافرت أمس إلى القاهرة وسأعود غدًا. مع تحياتي، ليلى.",
+   "model_trans": {
+    "ko": "톰에게, 이메일 고마워. 잘 지내길 바라. 지난 주말에 우리는 해변에 갔어. 다음 주에 나는 파리에 갈 거야. 행운을 빌며, 에바",
+    "en": "Dear Tom, Thank you for your email. I hope you are well. Last weekend we went to the beach. Next week I'm going to visit Paris. Best wishes, Eva"
+   }
+  }
+ }
+}

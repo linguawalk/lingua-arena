@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "ar_a2_u41",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 41,
+  "concept": "A2.U41",
+  "status": "live",
+  "title": {
+   "target": "لو كان عندي ...",
+   "ko": "가정해 보기: 제2 조건문 (If I had...)",
+   "en": "If I had...: imaginary situations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لَوْ",
+   "pos": "noun",
+   "read": "law",
+   "ko": "복권",
+   "en": "lottery",
+   "ex": {
+    "t": "لو كان عندي مال لسافرت.",
+    "read": "law kāna ʿindī mālun lasāfart.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لَوْ كُنْتُ مَكَانَك",
+   "pos": "adj",
+   "read": "law kuntu makānak",
+   "ko": "부자인",
+   "en": "rich",
+   "ex": {
+    "t": "لو كنت مكانك لقبلت.",
+    "read": "law kuntu makānaka laqabiltu.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "يَانَصِيب",
+   "pos": "phrase",
+   "read": "yānasīb",
+   "ko": "시간이 더 있다면",
+   "en": "more time",
+   "ex": {
+    "t": "لو ربحت اليانصيب لاشتريت بيتا.",
+    "read": "law rabihtu al-yānasība lāshtaraytu baytan.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "غَنِيّ",
+   "pos": "verb",
+   "read": "ghaniyy",
+   "ko": "살다",
+   "en": "buy",
+   "ex": {
+    "t": "لو كنت غنيا لساعدت الناس.",
+    "read": "law kuntu ghaniyyan lasāʿadtu an-nās.",
+    "ko": "차를 살 거예요.",
+    "en": "I would buy a car."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "وَقْتٌ أَكْثَر",
+   "pos": "verb",
+   "read": "waqtun akthar",
+   "ko": "여행하다",
+   "en": "travel",
+   "ex": {
+    "t": "لو كان عندي وقت أكثر لدرست.",
+    "read": "law kāna ʿindī waqtun aktharu ladarast.",
+    "ko": "세계를 여행할 거예요.",
+    "en": "I would travel around the world."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "يَحْلُم",
+   "pos": "verb",
+   "read": "yahlum",
+   "ko": "도와주다",
+   "en": "help",
+   "ex": {
+    "t": "أحلم بالسفر.",
+    "read": "ahlumu biālssafar.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "يَسْتَقِيل",
+   "pos": "phrase",
+   "read": "yastaqīl",
+   "ko": "만약 내가 너라면",
+   "en": "if I were you",
+   "ex": {
+    "t": "لو كنت مكانك لاستقلت.",
+    "read": "law kuntu makānaka lāstaqaltu.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "رُبَّمَا",
+   "pos": "noun",
+   "read": "rubbamā",
+   "ko": "꿈",
+   "en": "dream",
+   "ex": {
+    "t": "ربما كنت سعيدا.",
+    "read": "rubbamā kuntu saʿīdan.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "يُسَاعِد",
+   "pos": "verb",
+   "read": "yusāʿid",
+   "ko": "그만두다",
+   "en": "quit",
+   "ex": {
+    "t": "لساعدت فقراء.",
+    "read": "lasāʿadtu fuqarā'.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَمَنَّى",
+   "pos": "adv",
+   "read": "tamannā",
+   "ko": "아마",
+   "en": "maybe",
+   "ex": {
+    "t": "تمنيت لو كنت هناك.",
+    "read": "tamannaytu law kuntu hunāk.",
+    "ko": "아마 파리에 갈 거예요.",
+    "en": "Maybe I would go to Paris."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "가정: لَوْ كَانَ عِنْدِي ~ لَـ + 과거형 · لَوْ كُنْتُ مَكَانَكَ ~",
+   "en": "Imagining: لو كان عندي ~ لـ + past · لو كنت مكانك ~"
+  },
+  "explain": {
+   "ko": "현실과 다른 가정은 'لو + 과거형(كان / 동사) ، ل + 과거형'으로 말합니다: لو كان عندي مال لسافرت(돈이 있다면 여행할 텐데). 결과절 앞의 'ل'(لسافرتُ)은 결과절임을 표시합니다. '내가 너라면'은 'لو كنت مكانك'(직역: 내가 네 자리에 있다면)입니다. 'لو' 뒤에는 보통 'كان'을 먼저 씁니다: لو كنت غنيًا. 소망은 'ليتني ~'나 'أتمنى لو ~'로 말합니다. 'إذا'와 달리 'لو'는 가능성이 낮은 가정입니다.",
+   "en": "Unreal conditions use لو + past (كان / verb) ، ل + past: لو كان عندي مال لسافرت (if I had money I would travel). The ل before the result verb marks the result clause. 'If I were you' is لو كنت مكانك (literally 'if I were in your place'). لو often takes كان first: لو كنت غنيًا. Wishes: ليتني ~ or أتمنى لو ~. Unlike إذا, لو signals an unlikely or unreal condition."
+  },
+  "table": {
+   "head": [
+    "구조 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "لو + 과거 ، ل + 과거",
+     "~라면 ~할 텐데",
+     "لو كان عندي مال لسافرت."
+    ],
+    [
+     "لو كنت مكانك ~",
+     "내가 너라면 ~",
+     "لو كنت مكانك لقبلت."
+    ],
+    [
+     "لو كنت + 형용사",
+     "내가 ~라면",
+     "لو كنت غنيًا لساعدت."
+    ],
+    [
+     "أتمنى لو ~",
+     "~라면 좋겠다",
+     "أتمنى لو كنت هناك."
+    ],
+    [
+     "ربما",
+     "아마",
+     "ربما كنت سعيدًا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "결과절에는 'ل'를 붙입니다: لسافرت.",
+    "en": "Prefix the result with ل: لسافرت."
+   },
+   {
+    "ko": "'لو'는 비현실적 가정입니다.",
+    "en": "لو = unreal condition."
+   },
+   {
+    "ko": "'ليتني'는 이루기 힘든 소망입니다.",
+    "en": "ليتني = a hard-to-reach wish."
+   }
+  ],
+  "examples": [
+   {
+    "t": "لو كان عندي مال لسافرت.",
+    "read": "law kāna ʿindī mālun lasāfart.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   },
+   {
+    "t": "لو كنت مكانك لقبلت.",
+    "read": "law kuntu makānaka laqabilt.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   },
+   {
+    "t": "لو ربحت اليانصيب لاشتريت بيتا.",
+    "read": "law rabihtu al-yānasība lāshtaraytu baytan.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   },
+   {
+    "t": "لو كنت غنيا لساعدت الناس.",
+    "read": "law kuntu ghaniyyan lasāʿadtu an-nās.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   },
+   {
+    "t": "أتمنى لو كنت هناك.",
+    "read": "atamannā law kuntu hunāk.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ كان عندي مال لسافرت.",
+    "options": [
+     "لو",
+     "إذا",
+     "لم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "لو كان عندي مال ___ (I would travel)",
+    "options": [
+     "لسافرت",
+     "سافرت",
+     "أسافر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "لو كنت ___ لقبلت. (in your place)",
+    "options": [
+     "مكانك",
+     "أمامك",
+     "معك"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لو كنت غنيًا ___ الناس.",
+    "options": [
+     "لساعدت",
+     "ساعدت",
+     "أساعد"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تفعل لو ربحت اليانصيب؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 복권에 당첨되면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you won the lottery?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لاشتريت بيتًا.",
+       "اشتريت بيتًا.",
+       "أشتري بيتًا الآن."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تفعل لو كنت مكاني؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 시간이 더 있다면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you had more time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لو كنت مكانك لقبلت.",
+       "قبلت أمس.",
+       "أقبل غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو كان عندك مال ماذا تفعل؟"
+      },
+      {
+       "s": "B",
+       "t": "لو كان عندي مال لسافرت حول العالم."
+      },
+      {
+       "s": "A",
+       "t": "وأنا لو كان عندي وقت لتعلمت العربية."
+      },
+      {
+       "s": "B",
+       "t": "ولماذا لا تبدأ الآن؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 복권에 당첨되면 뭘 할래?\nB: 세계를 여행할 거야. 너는?\nA: 나는 큰 집을 사고 가난한 사람들을 도울 거야.\nB: 정말 좋은 생각이야.",
+     "en": "A: What would you do if you won the lottery?\nB: I would travel around the world. What about you?\nA: I would buy a big house and help poor people.\nB: That's a really good idea."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا لو كان عند A وقت؟",
+      "options": [
+       "لتعلم العربية",
+       "لسافر",
+       "لنام"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو ربحت اليانصيب لاشتريت بيتًا كبيرًا. ولو كنت غنيًا لساعدت الفقراء. ولو كان عندي وقت أكثر لدرست كل يوم. أتمنى لو كنت أسافر أكثر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요. 하지만 지금은 학교에 가야 해요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris. But now I have to go to school."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يتمنى المتحدث؟",
+      "options": [
+       "أن يسافر أكثر",
+       "أن يدرس أقل",
+       "أن ينام"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لو كنت مكاني ماذا تفعل؟"
+      },
+      {
+       "s": "B",
+       "t": "لو كنت مكانك لقبلت الوظيفة."
+      },
+      {
+       "s": "A",
+       "t": "ولماذا؟"
+      },
+      {
+       "s": "B",
+       "t": "لأن الراتب جيد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 복권에 당첨되면 뭘 하실 거예요?\n손님: 큰 집을 살 거예요.\n직원: 일은 그만두실 거예요?\n손님: 아니요, 그만두지 않을 거예요.",
+     "en": "Interviewer: What would you do if you won the lottery?\nGuest: I would buy a big house.\nInterviewer: Would you quit your job?\nGuest: No, I wouldn't quit."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "لو كان مكانه لقبل ______",
+      "answers": [
+       "الوظيفة"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لأن ______ جيد",
+      "answers": [
+       "الراتب"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ كان عندي مال لسافرت.\n2) لو كان عندي مال ___.\n3) لو كنت غنيًا ___ الناس.",
+    "trans": {
+     "ko": "1) 복권에 당첨되면 여행할 거예요. 2) 내가 부자라면 큰 집을 살 거예요. 3) 내가 너라면 의사에게 갈 거예요.",
+     "en": "1) If I won the lottery, I would travel. 2) If I were rich, I would buy a big house. 3) If I were you, I would see a doctor."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ كان عندي مال لسافرت.",
+      "options": [
+       "لو",
+       "إذا",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لو كان عندي مال ___.",
+      "options": [
+       "لسافرت",
+       "سافرت",
+       "أسافر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لو كنت غنيًا ___ الناس.",
+      "options": [
+       "لساعدت",
+       "ساعدت",
+       "أساعد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "لو (1) اليانصيب لاشتريت بيتًا. ولو كنت غنيًا (2) الفقراء. وأتمنى لو (3) أكثر.",
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "ربحت",
+       "أربح",
+       "سأربح"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "لساعدت",
+       "ساعدت",
+       "أساعد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "كنت أسافر",
+       "سافرت",
+       "سأسافر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "استبيان\nماذا تفعل لو ربحت مليونًا؟\nأ) أسافر ب) أشتري بيتًا ج) أتبرع",
+    "trans": {
+     "ko": "퀴즈\n복권에 당첨되면 뭘 할래요?\nA 여행하기\nB 집 사기\nC 저금하기",
+     "en": "QUIZ\nWhat would you do if you won the lottery?\nA travel\nB buy a house\nC save the money"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم خيارًا؟",
+      "options": [
+       "٣",
+       "٢",
+       "٤"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الخيار الأخير؟",
+      "options": [
+       "أتبرع",
+       "أسافر",
+       "أشتري بيتًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "تحلم ليلى بالسفر. لو كان عندها مال لسافرت إلى اليابان. لكنها تدخر الآن.",
+    "trans": {
+     "ko": "에바의 꿈은 작가가 되는 거예요. 시간이 더 있다면 그녀는 매일 글을 쓸 거예요. 그녀는 파리에서 살고 싶어요.",
+     "en": "Eva's dream is to be a writer. If she had more time, she would write every day. She would like to live in Paris."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "تحلم ليلى بالسفر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "سافرت ليلى إلى اليابان.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "تحب ليلى الأكل.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ماذا تفعل لو ربحت اليانصيب؟",
+    "read": "mādhā tafʿalu law rabihta al-yānasīb?",
+    "ko": "복권에 당첨되면 뭘 할 거예요?",
+    "en": "What would you do if you won the lottery?",
+    "situation": {
+     "ko": "가정 질문을 할 때",
+     "en": "Asking an imaginary question"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لو كان عندي مال لسافرت.",
+    "read": "law kāna ʿindī mālun lasāfart.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel.",
+    "situation": {
+     "ko": "상상을 말할 때",
+     "en": "Describing an imaginary situation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لو كنت مكانك لقبلت.",
+    "read": "law kuntu makānaka laqabilt.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house.",
+    "situation": {
+     "ko": "부자라고 가정할 때",
+     "en": "Imagining being rich"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لو كنت غنيا لساعدت الناس.",
+    "read": "law kuntu ghaniyyan lasāʿadtu an-nās.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise.",
+    "situation": {
+     "ko": "소망을 말할 때",
+     "en": "Saying what you wish"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لو كان عندي وقت لدرست.",
+    "read": "law kāna ʿindī waqtun ladarast.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أتمنى لو كنت هناك.",
+    "read": "atamannā law kuntu hunāk.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job.",
+    "situation": {
+     "ko": "부정 가정을 말할 때",
+     "en": "Saying what you wouldn't do"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أحلم بالسفر.",
+    "read": "ahlumu biālssafar.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people.",
+    "situation": {
+     "ko": "좋은 계획을 말할 때",
+     "en": "Saying a kind plan"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "لماذا لا تبدأ الآن؟",
+    "read": "limādhā lā tabda'u al-ān?",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer.",
+    "situation": {
+     "ko": "꿈을 말할 때",
+     "en": "Talking about a dream"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "لو كان عندي ~ لـ~.",
+    "read": "law kāna ʿindī ~ laـ~.",
+    "ko": "만약 ~라면 …할 거예요.",
+    "en": "If I ~ (past), I would ~."
+   },
+   {
+    "id": "w2",
+    "t": "لو كنت مكانك لـ~.",
+    "read": "law kuntu makānaka laـ~.",
+    "ko": "내가 너라면 ~할 거예요.",
+    "en": "If I were you, I would ~."
+   },
+   {
+    "id": "w3",
+    "t": "لو كنت ~ لـ~.",
+    "read": "law kuntu ~ laـ~.",
+    "ko": "~하지 않을 거예요.",
+    "en": "I wouldn't ~."
+   },
+   {
+    "id": "w4",
+    "t": "أتمنى لو ~.",
+    "read": "atamannā law ~.",
+    "ko": "너라면 뭘 할래요?",
+    "en": "What would you do if ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "제2 조건문으로 상상하는 문장 3개를 써 보세요 (복권, 시간, 조언).",
+    "en": "Write 3 second-conditional sentences (lottery, time, advice)."
+   },
+   "must_include": [
+    {
+     "label": "لو ~ ل~",
+     "match": [
+      "لو"
+     ]
+    },
+    {
+     "label": "لو كنت مكانك",
+     "match": [
+      "مكانك"
+     ]
+    },
+    {
+     "label": "أتمنى لو",
+     "match": [
+      "أتمنى"
+     ]
+    }
+   ],
+   "model": "لو كان عندي مال لسافرت. لو كنت مكانك لقبلت. أتمنى لو كنت غنيًا.",
+   "model_trans": {
+    "ko": "복권에 당첨되면 세계를 여행할 거예요. 시간이 더 있다면 운동할 거예요. 내가 너라면 의사에게 갈 거예요.",
+    "en": "If I won the lottery, I would travel around the world. If I had more time, I would exercise. If I were you, I would see a doctor."
+   }
+  }
+ }
+}

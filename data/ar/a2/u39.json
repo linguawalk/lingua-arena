@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_a2_u39",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 39,
+  "concept": "A2.U39",
+  "status": "live",
+  "title": {
+   "target": "في المطعم",
+   "ko": "식당에서",
+   "en": "At a restaurant"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "قَائِمَةُ اَلطَّعَام",
+   "pos": "noun",
+   "read": "qā'ima at-taʿām",
+   "ko": "메뉴",
+   "en": "menu",
+   "ex": {
+    "t": "هل يمكنني أن أرى القائمة؟",
+    "read": "hal yumkinunī an arā al-qā'ima?",
+    "ko": "메뉴 좀 볼 수 있어요?",
+    "en": "Could I see the menu, please?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مُقَبِّلَات",
+   "pos": "verb",
+   "read": "muqabbilāt",
+   "ko": "주문하다",
+   "en": "order",
+   "ex": {
+    "t": "أريد مقبلات أولا.",
+    "read": "urīdu muqabbilātin awwalan.",
+    "ko": "주문하시겠어요?",
+    "en": "Are you ready to order?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "طَبَقٌ رَئِيسِيّ",
+   "pos": "noun",
+   "read": "tabaqun ra'īsiyy",
+   "ko": "애피타이저",
+   "en": "starter",
+   "ex": {
+    "t": "سآخذ طبقا رئيسيا.",
+    "read": "saākhudhu tabaqan ra'īsiyyan.",
+    "ko": "애피타이저로 수프를 주세요.",
+    "en": "I'll have the soup as a starter."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "حَلْوَى",
+   "pos": "noun",
+   "read": "halwā",
+   "ko": "주요리",
+   "en": "main course",
+   "ex": {
+    "t": "هل عندكم حلوى؟",
+    "read": "hal ʿindakum halwā?",
+    "ko": "주요리는 생선으로 할게요.",
+    "en": "I'll have the fish for the main course."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَشْرُوب",
+   "pos": "noun",
+   "read": "mashrūb",
+   "ko": "디저트",
+   "en": "dessert",
+   "ex": {
+    "t": "ما المشروب؟",
+    "read": "mā al-mashrūb?",
+    "ko": "디저트는 아이스크림이요.",
+    "en": "I'd like ice cream for dessert."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اَلْحِسَاب",
+   "pos": "noun",
+   "read": "al-hisāb",
+   "ko": "음료",
+   "en": "drink",
+   "ex": {
+    "t": "الحساب من فضلك.",
+    "read": "al-hisāba min fadlik.",
+    "ko": "음료는 뭐로 하시겠어요?",
+    "en": "What would you like to drink?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "بَقْشِيش",
+   "pos": "noun",
+   "read": "baqshīsh",
+   "ko": "계산서",
+   "en": "bill",
+   "ex": {
+    "t": "تركت بقشيشا.",
+    "read": "taraktu baqshīshan.",
+    "ko": "계산서 부탁합니다.",
+    "en": "Could we have the bill, please?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "حَجَزَ",
+   "pos": "noun",
+   "read": "hajaza",
+   "ko": "팁",
+   "en": "tip",
+   "ex": {
+    "t": "حجزت طاولة.",
+    "read": "hajaztu tāwila.",
+    "ko": "팁을 조금 남겼어요.",
+    "en": "I left a small tip."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "لَذِيذ",
+   "pos": "verb",
+   "read": "ladhīdh",
+   "ko": "예약하다",
+   "en": "book",
+   "ex": {
+    "t": "الطعام لذيذ.",
+    "read": "at-taʿāmu ladhīdh.",
+    "ko": "두 사람 자리를 예약했어요.",
+    "en": "I booked a table for two."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "هَلْ يُمْكِنُنِي أَنْ أَحْصُلَ عَلَى",
+   "pos": "adj",
+   "read": "hal yumkinunī an ahsula ʿalā",
+   "ko": "맛있는",
+   "en": "delicious",
+   "ex": {
+    "t": "هل يمكنني أن أحصل على ماء؟",
+    "read": "hal yumkinunī an ahsula ʿalā mā'?",
+    "ko": "음식이 정말 맛있었어요.",
+    "en": "The food was delicious."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "주문하기: أُرِيدُ ~ · سَآخُذُ ~ · هَلْ يُمْكِنُنِي أَنْ أَحْصُلَ عَلَى ~؟ · اَلْحِسَاب",
+   "en": "Ordering: أريد ~ · سآخذ ~ · هل يمكنني أن أحصل على ~؟ · الحساب"
+  },
+  "explain": {
+   "ko": "주문은 'أريد + 음식'(~를 원해요), 'سآخذ + 음식'(~로 할게요), 'هل يمكنني أن أحصل على + 음식؟'(~를 주시겠어요?)으로 합니다. 순서는 'مقبلات'(전채) → 'طبق رئيسي'(메인) → 'حلوى'(디저트) → 'مشروب'(음료)입니다. 계산은 'الحساب من فضلك'(계산서 주세요)이고 팁은 'بقشيش'입니다. 예약은 'حجزت طاولة'(테이블을 예약했다)입니다. 맛을 칭찬할 때는 'الطعام لذيذ'(음식이 맛있다)를 씁니다. 종업원은 'ماذا تريدون؟'(무엇을 드릴까요?)이라고 묻습니다.",
+   "en": "Order with أريد + food, سآخذ + food (I'll have) or هل يمكنني أن أحصل على + food؟ The order of a meal: مقبلات (starter) → طبق رئيسي (main) → حلوى (dessert) → مشروب (drink). Pay: الحساب من فضلك; tip: بقشيش. Booking: حجزت طاولة. Compliment: الطعام لذيذ. The waiter asks ماذا تريدون؟"
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أريد ~",
+     "~를 원해요",
+     "أريد مقبلات."
+    ],
+    [
+     "سآخذ ~",
+     "~로 할게요",
+     "سآخذ السمك."
+    ],
+    [
+     "هل يمكنني أن أحصل على ~؟",
+     "~를 주시겠어요?",
+     "هل يمكنني أن أحصل على ماء؟"
+    ],
+    [
+     "الحساب من فضلك",
+     "계산서 주세요",
+     "الحساب من فضلك."
+    ],
+    [
+     "حجزت طاولة",
+     "테이블을 예약했다",
+     "حجزت طاولة لأربعة."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'سآخذ'는 결정을 말합니다.",
+    "en": "سآخذ announces your choice."
+   },
+   {
+    "ko": "'من فضلك'는 요청 끝에 붙입니다.",
+    "en": "من فضلك closes a request."
+   },
+   {
+    "ko": "'لأربعة'는 '4명을 위해'입니다.",
+    "en": "لأربعة = for four."
+   }
+  ],
+  "examples": [
+   {
+    "t": "هل يمكنني أن أرى القائمة؟",
+    "read": "hal yumkinunī an arā al-qā'ima?",
+    "ko": "메뉴 좀 볼 수 있어요?",
+    "en": "Could I see the menu, please?"
+   },
+   {
+    "t": "أريد مقبلات أولا.",
+    "read": "urīdu muqabbilātin awwalan.",
+    "ko": "주문하시겠어요?",
+    "en": "Are you ready to order?"
+   },
+   {
+    "t": "سآخذ طبقا رئيسيا وماء.",
+    "read": "saākhudhu tabaqan ra'īsiyyan wamā'.",
+    "ko": "주요리는 생선으로 할게요.",
+    "en": "I'll have the fish for the main course."
+   },
+   {
+    "t": "هل عندكم حلوى؟",
+    "read": "hal ʿindakum halwā?",
+    "ko": "계산서 부탁합니다.",
+    "en": "Could we have the bill, please?"
+   },
+   {
+    "t": "الحساب من فضلك.",
+    "read": "al-hisāba min fadlik.",
+    "ko": "음식이 정말 맛있었어요.",
+    "en": "The food was delicious."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ مقبلات أولًا. (I'd like)",
+    "options": [
+     "أريد",
+     "أريدون",
+     "يريد"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ السمك. (I'll have)",
+    "options": [
+     "سآخذ",
+     "أخذت",
+     "خذ"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "الحساب ___ فضلك.",
+    "options": [
+     "من",
+     "في",
+     "عن"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "الطعام ___. (delicious)",
+    "options": [
+     "لذيذ",
+     "مقبلات",
+     "حساب"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تريد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 주문하시겠어요?",
+     "en": "(Question) Are you ready to order?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "سآخذ السمك.",
+       "كنت هناك.",
+       "غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندكم حلوى؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 음료는 뭐로 하시겠어요?",
+     "en": "(Question) What would you like to drink?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، عندنا كنافة.",
+       "لا أدري.",
+       "أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تريدون أن تأكلوا؟"
+      },
+      {
+       "s": "B",
+       "t": "سآخذ السمك وهي ستأخذ الدجاج."
+      },
+      {
+       "s": "A",
+       "t": "وللمشروب؟"
+      },
+      {
+       "s": "B",
+       "t": "ماء وعصير برتقال."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 주문하시겠어요?\nB: 네. 애피타이저로 수프를 주세요.\nA: 주요리는요?\nB: 생선으로 할게요. 그리고 물을 부탁해요.",
+     "en": "A: Are you ready to order?\nB: Yes. I'll have the soup as a starter.\nA: And for the main course?\nB: I'll have the fish. And could I have water, please?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا ستأخذ هي؟",
+      "options": [
+       "الدجاج",
+       "السمك",
+       "اللحم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "حجزت طاولة لأربعة في المطعم. أخذنا مقبلات ثم طبقًا رئيسيًا. كان الطعام لذيذًا. وفي الآخر أخذنا حلوى وطلبنا الحساب."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "어제 저는 친구와 식당에 갔어요. 우리는 두 사람 자리를 예약했어요. 저는 수프와 생선을 주문했고 친구는 샐러드와 파스타를 주문했어요. 음식이 정말 맛있었어요. 팁을 조금 남겼어요.",
+     "en": "Yesterday I went to a restaurant with a friend. We booked a table for two. I ordered soup and fish and my friend ordered salad and pasta. The food was delicious. We left a small tip."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لكم حجز المتحدث؟",
+      "options": [
+       "لأربعة",
+       "لاثنين",
+       "لستة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تريدون الحساب؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، من فضلك."
+      },
+      {
+       "s": "A",
+       "t": "تفضلوا. الحساب مئة دينار."
+      },
+      {
+       "s": "B",
+       "t": "وهذا بقشيش."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 디저트는 뭐로 하시겠어요?\n손님: 아이스크림을 주세요.\n직원: 계산은 어떻게 하시겠어요?\n손님: 카드로 할게요. 계산서 부탁해요.",
+     "en": "Waiter: What would you like for dessert?\nGuest: I'd like ice cream, please.\nWaiter: How would you like to pay?\nGuest: By card. Could we have the bill, please?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الحساب ______ دينار",
+      "answers": [
+       "مئة",
+       "100"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "ترك ______",
+      "answers": [
+       "بقشيشًا",
+       "بقشيش"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ مقبلات أولًا.\n2) ___ السمك.\n3) الحساب ___ فضلك.",
+    "trans": {
+     "ko": "1) 메뉴 좀 볼 수 있어요? 2) 주요리는 생선으로 할게요. 3) 계산서 부탁합니다.",
+     "en": "1) Could I see the menu, please? 2) I'll have the fish for the main course. 3) Could we have the bill, please?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ مقبلات أولًا.",
+      "options": [
+       "أريد",
+       "أريدون",
+       "يريد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ السمك.",
+      "options": [
+       "سآخذ",
+       "أخذت",
+       "خذ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الحساب ___ فضلك.",
+      "options": [
+       "من",
+       "في",
+       "عن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "حجزت (1) لأربعة. أخذنا مقبلات ثم (2) رئيسيًا. وفي الآخر (3) الحساب.",
+    "trans": {
+     "ko": "어제 저는 친구와 식당에 갔어요. 우리는 두 사람 자리를 예약했어요. 저는 수프와 생선을 주문했어요. 음식이 정말 맛있었어요.",
+     "en": "Yesterday I went to a restaurant with a friend. We booked a table for two. I ordered soup and fish. The food was delicious."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "طاولة",
+       "طاولات",
+       "طبق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "طبقًا",
+       "طبق",
+       "أطباق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "طلبنا",
+       "طلبت",
+       "طلبوا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "قائمة\nمقبلات: حمص ٥\nطبق رئيسي: سمك ٢٠\nحلوى: كنافة ٨",
+    "trans": {
+     "ko": "메뉴\n애피타이저: 수프 5달러\n주요리: 생선 12달러\n디저트: 아이스크림 4달러",
+     "en": "MENU\nStarter: soup $5\nMain course: fish $12\nDessert: ice cream $4"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم سعر السمك؟",
+      "options": [
+       "٢٠",
+       "٥",
+       "٨"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الحلوى؟",
+      "options": [
+       "كنافة",
+       "حمص",
+       "سمك"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "طلب سامي السمك. طلبت ليلى الدجاج. دفع سامي الحساب.",
+    "trans": {
+     "ko": "톰은 친구와 식당에 갔어요. 그는 생선을 주문했어요. 음식이 맛있었고 그들은 팁을 남겼어요.",
+     "en": "Tom went to a restaurant with a friend. He ordered fish. The food was delicious and they left a tip."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "طلب سامي السمك.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "طلبت ليلى السمك.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "المطعم قريب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل يمكنني أن أرى القائمة؟",
+    "read": "hal yumkinunī an arā al-qā'ima?",
+    "ko": "두 사람 자리를 예약했어요.",
+    "en": "I booked a table for two.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Saying you booked"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أريد مقبلات.",
+    "read": "urīdu muqabbilāt.",
+    "ko": "메뉴 좀 볼 수 있어요?",
+    "en": "Could I see the menu, please?",
+    "situation": {
+     "ko": "메뉴를 청할 때",
+     "en": "Asking for the menu"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "سآخذ السمك.",
+    "read": "saākhudhu as-samak.",
+    "ko": "주문하시겠어요?",
+    "en": "Are you ready to order?",
+    "situation": {
+     "ko": "직원이 물을 때",
+     "en": "The waiter asks"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "هل عندكم حلوى؟",
+    "read": "hal ʿindakum halwā?",
+    "ko": "주요리는 생선으로 할게요.",
+    "en": "I'll have the fish for the main course.",
+    "situation": {
+     "ko": "주문할 때",
+     "en": "Ordering"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "هل يمكنني أن أحصل على ماء؟",
+    "read": "hal yumkinunī an ahsula ʿalā mā'?",
+    "ko": "음료는 물로 할게요.",
+    "en": "I'd like water to drink.",
+    "situation": {
+     "ko": "음료를 고를 때",
+     "en": "Choosing a drink"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "الطعام لذيذ.",
+    "read": "at-taʿāmu ladhīdh.",
+    "ko": "디저트는 아이스크림이요.",
+    "en": "I'd like ice cream for dessert.",
+    "situation": {
+     "ko": "디저트를 고를 때",
+     "en": "Choosing dessert"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "الحساب من فضلك.",
+    "read": "al-hisāba min fadlik.",
+    "ko": "계산서 부탁합니다.",
+    "en": "Could we have the bill, please?",
+    "situation": {
+     "ko": "계산할 때",
+     "en": "Asking for the bill"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "حجزت طاولة لأربعة.",
+    "read": "hajaztu tāwila li'arbaʿa.",
+    "ko": "음식이 정말 맛있었어요.",
+    "en": "The food was delicious.",
+    "situation": {
+     "ko": "칭찬할 때",
+     "en": "Giving a compliment"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أريد ~.",
+    "read": "urīdu ~.",
+    "ko": "~으로 할게요.",
+    "en": "I'll have ~."
+   },
+   {
+    "id": "w2",
+    "t": "سآخذ ~.",
+    "read": "saākhudhu ~.",
+    "ko": "~ 부탁해요.",
+    "en": "Could I have ~, please?"
+   },
+   {
+    "id": "w3",
+    "t": "هل يمكنني أن أحصل على ~؟",
+    "read": "hal yumkinunī an ahsula ʿalā ~?",
+    "ko": "~을(를) 원해요.",
+    "en": "I'd like ~."
+   },
+   {
+    "id": "w4",
+    "t": "الحساب من فضلك.",
+    "read": "al-hisāba min fadlik.",
+    "ko": "~이(가) 맛있었어요.",
+    "en": "The ~ was delicious."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "식당에서 주문하는 대화를 3줄로 써 보세요 (애피타이저, 주요리, 음료).",
+    "en": "Write a 3-line restaurant order (starter, main course, drink)."
+   },
+   "must_include": [
+    {
+     "label": "أريد ~",
+     "match": [
+      "أريد"
+     ]
+    },
+    {
+     "label": "سآخذ ~",
+     "match": [
+      "سآخذ"
+     ]
+    },
+    {
+     "label": "الحساب",
+     "match": [
+      "الحساب"
+     ]
+    }
+   ],
+   "model": "أريد مقبلات. سآخذ السمك. هل يمكنني أن أحصل على ماء؟ الحساب من فضلك.",
+   "model_trans": {
+    "ko": "애피타이저로 수프를 주세요. 주요리는 생선으로 할게요. 음료는 물을 주세요.",
+    "en": "I'll have the soup as a starter. I'll have the fish for the main course. Could I have water to drink?"
+   }
+  }
+ }
+}

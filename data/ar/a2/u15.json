@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_a2_u15",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 15,
+  "concept": "A2.U15",
+  "status": "live",
+  "title": {
+   "target": "التنقل في المدينة",
+   "ko": "도시에서 길 찾기",
+   "en": "Getting around town"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِمْشِ مُبَاشَرَة",
+   "pos": "phrase",
+   "read": "imshi mubāshara",
+   "ko": "직진하다",
+   "en": "go straight",
+   "ex": {
+    "t": "امش مباشرة حتى الإشارة.",
+    "read": "imshi mubāshara hattā al-ishāra.",
+    "ko": "쭉 직진하세요.",
+    "en": "Go straight on."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اِنْعَطِفْ يَسَارًا",
+   "pos": "phrase",
+   "read": "inʿatif yasāran",
+   "ko": "왼쪽으로 돌다",
+   "en": "turn left",
+   "ex": {
+    "t": "انعطف يسارا عند الزاوية.",
+    "read": "inʿatif yasāran ʿinda az-zāwiya.",
+    "ko": "다음 신호등에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next traffic lights."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اِنْعَطِفْ يَمِينًا",
+   "pos": "phrase",
+   "read": "inʿatif yamīnan",
+   "ko": "오른쪽으로 돌다",
+   "en": "turn right",
+   "ex": {
+    "t": "انعطف يمينا بعد البنك.",
+    "read": "inʿatif yamīnan baʿda al-bank.",
+    "ko": "두 번째 길에서 오른쪽으로 도세요.",
+    "en": "Turn right at the second street."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِعْبُر",
+   "pos": "verb",
+   "read": "iʿbur",
+   "ko": "건너다",
+   "en": "cross",
+   "ex": {
+    "t": "اعبر الشارع.",
+    "read": "iʿburi ash-shāriʿ.",
+    "ko": "다리를 건너세요.",
+    "en": "Cross the bridge."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بِجَانِب",
+   "pos": "prep",
+   "read": "bijānib",
+   "ko": "~을 따라",
+   "en": "along",
+   "ex": {
+    "t": "المحطة بجانب المسجد.",
+    "read": "al-mahatta bijānibi al-masjid.",
+    "ko": "이 길을 따라 걸으세요.",
+    "en": "Walk along this road."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَمَام",
+   "pos": "prep",
+   "read": "amām",
+   "ko": "~을 지나서",
+   "en": "past",
+   "ex": {
+    "t": "المدرسة أمام الحديقة.",
+    "read": "al-madrasa amāma al-hadīqa.",
+    "ko": "은행을 지나가세요.",
+    "en": "Go past the bank."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "خَلْف",
+   "pos": "prep",
+   "read": "khalf",
+   "ko": "~ 건너편에",
+   "en": "across",
+   "ex": {
+    "t": "البنك خلف السوق.",
+    "read": "al-banku khalfa as-sūq.",
+    "ko": "공원은 길 건너편에 있어요.",
+    "en": "The park is across the road."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "عَبْرَ",
+   "pos": "prep",
+   "read": "ʿabra",
+   "ko": "~을 통과하여",
+   "en": "through",
+   "ex": {
+    "t": "امش عبر الحديقة.",
+    "read": "imshi ʿabra al-hadīqa.",
+    "ko": "공원을 지나가세요.",
+    "en": "Go through the park."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "زَاوِيَة",
+   "pos": "noun",
+   "read": "zāwiya",
+   "ko": "모퉁이",
+   "en": "corner",
+   "ex": {
+    "t": "عند الزاوية.",
+    "read": "ʿinda az-zāwiya.",
+    "ko": "은행은 모퉁이에 있어요.",
+    "en": "The bank is on the corner."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "إِشَارَةُ اَلْمُرُور",
+   "pos": "noun",
+   "read": "ishāra al-murūr",
+   "ko": "신호등",
+   "en": "traffic lights",
+   "ex": {
+    "t": "انعطف عند إشارة المرور.",
+    "read": "inʿatif ʿinda ishāra al-murūr.",
+    "ko": "신호등에서 왼쪽으로 도세요.",
+    "en": "Turn left at the traffic lights."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "길 안내: اِمْشِ مُبَاشَرَة · اِنْعَطِفْ يَمِينًا · اِعْبُرِ · بِجَانِبِ",
+   "en": "Directions: امشِ مباشرة · انعطف يمينًا · اعبر · بجانب"
+  },
+  "explain": {
+   "ko": "길 안내는 명령형으로 합니다. 남성에게는 امشِ(걸으세요), انعطفْ(돌아요), اعبرْ(건너요); 여성에게는 امشي, انعطفي, اعبري; 여럿에게는 امشوا입니다. 방향은 يمينًا(오른쪽), يسارًا(왼쪽), مباشرة(곧장)이고 위치는 بجانب(옆), أمام(앞), خلف(뒤), بين(사이), مقابل(맞은편)입니다. 순서는 'ثم'(그다음), 'بعد ذلك'(그 뒤)로 잇습니다. 길을 물을 때는 'أين ...؟' 또는 'كيف أصل إلى ...؟'(~에 어떻게 가나요?)를 씁니다.",
+   "en": "Directions use the imperative. To a man: امشِ, انعطفْ, اعبرْ; to a woman: امشي, انعطفي, اعبري; to a group: امشوا. Directions: يمينًا (right), يسارًا (left), مباشرة (straight). Positions: بجانب (next to), أمام (in front of), خلف (behind), بين (between), مقابل (opposite). Link steps with ثم and بعد ذلك. Ask أين ...؟ or كيف أصل إلى ...؟ (how do I get to ...?)."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "امشِ مباشرة",
+     "곧장 가세요",
+     "امشِ مباشرة حتى الإشارة."
+    ],
+    [
+     "انعطفْ يمينًا / يسارًا",
+     "오른쪽 / 왼쪽",
+     "انعطف يسارًا."
+    ],
+    [
+     "اعبرِ الشارع",
+     "길을 건너세요",
+     "اعبر الشارع."
+    ],
+    [
+     "بجانب / أمام / خلف",
+     "옆 / 앞 / 뒤",
+     "بجانب المسجد."
+    ],
+    [
+     "كيف أصل إلى ~؟",
+     "~에 어떻게 가요?",
+     "كيف أصل إلى المحطة؟"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "여성에게는 어미 -ي를 붙입니다.",
+    "en": "Add -ي for a woman."
+   },
+   {
+    "ko": "'حتى' = ~까지.",
+    "en": "حتى = until."
+   },
+   {
+    "ko": "'ثم'은 순서를 이어 줍니다.",
+    "en": "ثم links the steps."
+   }
+  ],
+  "examples": [
+   {
+    "t": "امش مباشرة حتى الإشارة.",
+    "read": "imshi mubāshara hattā al-ishāra.",
+    "ko": "쭉 직진하세요.",
+    "en": "Go straight on."
+   },
+   {
+    "t": "ثم انعطف يسارا.",
+    "read": "thumma inʿatif yasāran.",
+    "ko": "다음 신호등에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next traffic lights."
+   },
+   {
+    "t": "اعبر الشارع بجانب المسجد.",
+    "read": "iʿburi ash-shāriʿa bijānibi al-masjid.",
+    "ko": "은행을 지나가세요.",
+    "en": "Go past the bank."
+   },
+   {
+    "t": "المحطة أمام الحديقة.",
+    "read": "al-mahatta amāma al-hadīqa.",
+    "ko": "공원은 길 건너편에 있어요.",
+    "en": "The park is across the road."
+   },
+   {
+    "t": "كيف أصل إلى المحطة؟",
+    "read": "kayfa asilu ilā al-mahatta?",
+    "ko": "공원을 지나가면 돼요.",
+    "en": "Go through the park."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ مباشرة حتى الإشارة. (walk)",
+    "options": [
+     "امش",
+     "أمشي",
+     "مشيت"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ يسارًا عند الزاوية. (turn)",
+    "options": [
+     "انعطف",
+     "أنعطف",
+     "انعطفت"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "المحطة ___ المسجد. (next to)",
+    "options": [
+     "بجانب",
+     "حتى",
+     "ثم"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ أصل إلى المحطة؟",
+    "options": [
+     "كيف",
+     "هل",
+     "لماذا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف أصل إلى المحطة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 실례합니다, 역이 어디예요?",
+     "en": "(Question) Excuse me, where is the station?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "امش مباشرة ثم انعطف يمينًا.",
+       "أنا في المحطة.",
+       "نعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل المحطة بعيدة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여기서 멀어요?",
+     "en": "(Question) Is it far from here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، هي قريبة.",
+       "أمس.",
+       "بالقطار."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "عفوًا، كيف أصل إلى البنك؟"
+      },
+      {
+       "s": "B",
+       "t": "امش مباشرة حتى الإشارة ثم انعطف يمينًا."
+      },
+      {
+       "s": "A",
+       "t": "وبعد ذلك؟"
+      },
+      {
+       "s": "B",
+       "t": "ستجد البنك بجانب المسجد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다, 우체국에 어떻게 가요?\nB: 쭉 직진하다가 두 번째 신호등에서 오른쪽으로 도세요.\nA: 멀어요?\nB: 아니요, 걸어서 오 분이에요. 은행 건너편에 있어요.",
+     "en": "A: Excuse me, how do I get to the post office?\nB: Go straight on and turn right at the second traffic lights.\nA: Is it far?\nB: No, it's five minutes on foot. It's across from the bank."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين البنك؟",
+      "options": [
+       "بجانب المسجد",
+       "أمام المحطة",
+       "خلف السوق"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من البيت إلى المحطة قريب. اخرج من البيت وامش مباشرة. عند الزاوية انعطف يسارًا. المحطة أمام الحديقة وخلف السوق."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "공원에서 호텔까지 가는 길을 알려 드릴게요. 공원을 지나서 다리를 건너세요. 모퉁이에서 왼쪽으로 돌면 호텔이 보여요.",
+     "en": "Here are directions from the park to the hotel. Go through the park and cross the bridge. Turn left at the corner and you will see the hotel."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين المحطة؟",
+      "options": [
+       "أمام الحديقة",
+       "بجانب البنك",
+       "خلف المدرسة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أين المتحف؟"
+      },
+      {
+       "s": "B",
+       "t": "اعبر الشارع ثم انعطف يمينًا."
+      },
+      {
+       "s": "A",
+       "t": "هل هو بعيد؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، دقيقتان فقط."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 어디에 가세요?\n손님: 박물관에 가요.\n직원: 이 길을 따라가서 은행에서 왼쪽으로 도세요.\n손님: 감사합니다.",
+     "en": "Clerk: Where are you going?\nCustomer: To the museum.\nClerk: Walk along this road and turn left at the bank.\nCustomer: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "اعبر ______ ثم انعطف",
+      "answers": [
+       "الشارع"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "المتحف ______ دقيقتان",
+      "answers": [
+       "على بعد",
+       "بعيد"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ مباشرة حتى الإشارة.\n2) ___ يسارًا عند الزاوية.\n3) المحطة ___ المسجد.",
+    "trans": {
+     "ko": "1) 쭉 직진하세요. 2) 다음 신호등에서 왼쪽으로 도세요. 3) 공원은 길 건너편에 있어요.",
+     "en": "1) Go straight on. 2) Turn left at the next traffic lights. 3) The park is across the road."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ مباشرة حتى الإشارة.",
+      "options": [
+       "امش",
+       "أمشي",
+       "مشيت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ يسارًا عند الزاوية.",
+      "options": [
+       "انعطف",
+       "أنعطف",
+       "انعطفت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "المحطة ___ المسجد.",
+      "options": [
+       "بجانب",
+       "حتى",
+       "ثم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "من البيت امش (1) حتى الإشارة. (2) انعطف يسارًا. البنك (3) المسجد.",
+    "trans": {
+     "ko": "안녕, 샘! 내 집에 오는 방법을 알려 줄게. 역에서 쭉 걸어. 공원을 지나서 다리를 건너. 모퉁이에서 오른쪽으로 돌면 우리 집이야!",
+     "en": "Hi Sam! Here is how to get to my house. Walk straight on from the station. Go through the park and cross the bridge. Turn right at the corner and you'll see my house!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "مباشرة",
+       "يمينًا",
+       "خلف"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ثم",
+       "حتى",
+       "عند"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "بجانب",
+       "حتى",
+       "ثم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "لافتة الطريق\nالمحطة ← ٢٠٠ متر\nالسوق → ٥٠٠ متر\nالمتحف ↑ كيلومتر",
+    "trans": {
+     "ko": "안내 표지판\n역: 직진 200m\n우체국: 왼쪽\n공원: 오른쪽, 길 건너편",
+     "en": "SIGNS\nStation: straight on, 200 m\nPost office: left\nPark: right, across the road"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين المحطة؟",
+      "options": [
+       "إلى اليسار ٢٠٠ متر",
+       "إلى اليمين",
+       "مباشرة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أين المتحف؟",
+      "options": [
+       "مباشرة كيلومتر",
+       "إلى اليسار",
+       "إلى اليمين"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ماريا تريد البنك. اعبر الشارع، قال لها الرجل. البنك أمام المسجد.",
+    "trans": {
+     "ko": "도서관은 은행 옆에 있어요. 역에서 도서관까지는 걸어서 십 분이에요. 도서관은 월요일에 문을 닫아요.",
+     "en": "The library is next to the bank. It's ten minutes on foot from the station to the library. The library is closed on Mondays."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "البنك أمام المسجد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "البنك بعيد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ماريا سائحة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كيف أصل إلى البنك؟",
+    "read": "kayfa asilu ilā al-bank?",
+    "ko": "실례합니다, 역이 어디예요?",
+    "en": "Excuse me, where is the station?",
+    "situation": {
+     "ko": "길을 물을 때",
+     "en": "Asking the way"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "امش مباشرة.",
+    "read": "imshi mubāshara.",
+    "ko": "역에 어떻게 가요?",
+    "en": "How do I get to the station?",
+    "situation": {
+     "ko": "가는 방법을 물을 때",
+     "en": "Asking how to get there"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ثم انعطف يمينا.",
+    "read": "thumma inʿatif yamīnan.",
+    "ko": "쭉 직진하세요.",
+    "en": "Go straight on.",
+    "situation": {
+     "ko": "길을 알려 줄 때",
+     "en": "Giving directions"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "اعبر الشارع.",
+    "read": "iʿburi ash-shāriʿ.",
+    "ko": "신호등에서 왼쪽으로 도세요.",
+    "en": "Turn left at the traffic lights.",
+    "situation": {
+     "ko": "회전 지점을 알려 줄 때",
+     "en": "Telling someone where to turn"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "البنك بجانب المسجد.",
+    "read": "al-banku bijānibi al-masjid.",
+    "ko": "은행을 지나가세요.",
+    "en": "Go past the bank.",
+    "situation": {
+     "ko": "지나칠 곳을 알려 줄 때",
+     "en": "Telling someone what to pass"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هو أمام المحطة.",
+    "read": "huwa amāma al-mahatta.",
+    "ko": "길 건너편에 있어요.",
+    "en": "It's across the road.",
+    "situation": {
+     "ko": "위치를 말할 때",
+     "en": "Saying where something is"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "عند إشارة المرور.",
+    "read": "ʿinda ishāra al-murūr.",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?",
+    "situation": {
+     "ko": "거리를 물을 때",
+     "en": "Asking about distance"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هل هو بعيد؟",
+    "read": "hal huwa baʿīd?",
+    "ko": "걸어서 오 분이에요.",
+    "en": "It's five minutes on foot.",
+    "situation": {
+     "ko": "시간을 알려 줄 때",
+     "en": "Saying how long it takes"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "امش مباشرة حتى ~.",
+    "read": "imshi mubāshara hattā ~.",
+    "ko": "~에 어떻게 가요?",
+    "en": "How do I get to ~?"
+   },
+   {
+    "id": "w2",
+    "t": "انعطف يمينا / يسارا.",
+    "read": "inʿatif yamīnan / yasāran.",
+    "ko": "~에서 왼쪽/오른쪽으로 도세요.",
+    "en": "Turn left / right at ~."
+   },
+   {
+    "id": "w3",
+    "t": "~ بجانب ~.",
+    "read": "~ bijānibi ~.",
+    "ko": "~을 지나가세요.",
+    "en": "Go past ~."
+   },
+   {
+    "id": "w4",
+    "t": "كيف أصل إلى ~؟",
+    "read": "kayfa asilu ilā ~?",
+    "ko": "~는 걸어서 ~분이에요.",
+    "en": "It's ~ minutes on foot."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "학교(또는 집)에서 가장 가까운 역까지 가는 길을 3문장으로 안내해 보세요.",
+    "en": "Give directions from your school or home to the nearest station in 3 sentences."
+   },
+   "must_include": [
+    {
+     "label": "امش مباشرة",
+     "match": [
+      "امش"
+     ]
+    },
+    {
+     "label": "انعطف",
+     "match": [
+      "انعطف"
+     ]
+    },
+    {
+     "label": "بجانب / أمام",
+     "match": [
+      "بجانب",
+      "أمام"
+     ]
+    }
+   ],
+   "model": "امش مباشرة حتى الإشارة. ثم انعطف يسارًا. المحطة بجانب المسجد.",
+   "model_trans": {
+    "ko": "쭉 직진하세요. 신호등에서 왼쪽으로 도세요. 은행을 지나가면 역이 있어요.",
+    "en": "Go straight on. Turn left at the traffic lights. Go past the bank and you'll see the station."
+   }
+  }
+ }
+}

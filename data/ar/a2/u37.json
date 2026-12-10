@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_a2_u37",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 37,
+  "concept": "A2.U37",
+  "status": "live",
+  "title": {
+   "target": "الدعوات والأعذار",
+   "ko": "초대와 거절",
+   "en": "Invitations and excuses"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يَدْعُو",
+   "pos": "verb",
+   "read": "yadʿū",
+   "ko": "초대하다",
+   "en": "invite",
+   "ex": {
+    "t": "أدعوكم إلى حفلتي.",
+    "read": "adʿūkum ilā haflatī.",
+    "ko": "친구를 파티에 초대했어요.",
+    "en": "I invited my friend to the party."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "حَفْلَة",
+   "pos": "noun",
+   "read": "hafla",
+   "ko": "파티",
+   "en": "party",
+   "ex": {
+    "t": "الحفلة يوم السبت.",
+    "read": "al-hafla yawma as-sabt.",
+    "ko": "토요일에 파티가 있어요.",
+    "en": "There is a party on Saturday."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "يَسُرُّنِي",
+   "pos": "phrase",
+   "read": "yasurrunī",
+   "ko": "~하고 싶다 (정중)",
+   "en": "would like",
+   "ex": {
+    "t": "يسرني أن آتي.",
+    "read": "yasurrunī an ātiya.",
+    "ko": "저녁 같이 먹을래요?",
+    "en": "Would you like to have dinner with me?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لِلْأَسَف",
+   "pos": "phrase",
+   "read": "lil'asaf",
+   "ko": "기꺼이",
+   "en": "I'd love to",
+   "ex": {
+    "t": "للأسف لا أستطيع الحضور.",
+    "read": "lil'asafi lā astatīʿu al-hudūr.",
+    "ko": "기꺼이 갈게요.",
+    "en": "I'd love to come."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَشْغُول",
+   "pos": "phrase",
+   "read": "mashghūl",
+   "ko": "죄송해요",
+   "en": "I'm sorry",
+   "ex": {
+    "t": "أنا مشغول يوم السبت.",
+    "read": "anā mashghūlun yawma as-sabt.",
+    "ko": "미안해요, 갈 수 없어요.",
+    "en": "I'm sorry, I can't come."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بَدَلًا مِنْ ذَلِك",
+   "pos": "adj",
+   "read": "badalan min dhalik",
+   "ko": "바쁜",
+   "en": "busy",
+   "ex": {
+    "t": "بدلا من ذلك، نلتقي يوم الأحد.",
+    "read": "badalan min dhalika, naltaqī yawma al-ahad.",
+    "ko": "토요일에는 바빠요.",
+    "en": "I'm busy on Saturday."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِقْتِرَاح",
+   "pos": "adv",
+   "read": "iqtirāh",
+   "ko": "대신",
+   "en": "instead",
+   "ex": {
+    "t": "هذا اقتراح جيد.",
+    "read": "hadhā iqtirāhun jayyid.",
+    "ko": "일요일은 어때요?",
+    "en": "How about Sunday instead?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَاذَا عَنْ",
+   "pos": "noun",
+   "read": "mādhā ʿan",
+   "ko": "제안",
+   "en": "suggestion",
+   "ex": {
+    "t": "ماذا عن يوم الجمعة؟",
+    "read": "mādhā ʿan yawmi al-jumuʿa?",
+    "ko": "좋은 제안이에요.",
+    "en": "That's a good suggestion."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مُتَفَرِّغ",
+   "pos": "adj",
+   "read": "mutafarrigh",
+   "ko": "가능한",
+   "en": "free",
+   "ex": {
+    "t": "هل أنت متفرغ؟",
+    "read": "hal anta mutafarrighun?",
+    "ko": "금요일에 시간 돼요?",
+    "en": "Are you free on Friday?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "شُكْرًا عَلَى اَلدَّعْوَة",
+   "pos": "phrase",
+   "read": "shukran ʿalā ad-daʿwa",
+   "ko": "~ 어때요?",
+   "en": "how about",
+   "ex": {
+    "t": "شكرا على الدعوة.",
+    "read": "shukran ʿalā ad-daʿwa.",
+    "ko": "영화 보는 건 어때요?",
+    "en": "How about going to the cinema?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "초대와 사양: هَلْ تُحِبُّ أَنْ ~؟ · يَسُرُّنِي · لِلْأَسَفِ ~ · مَاذَا عَنْ ~؟",
+   "en": "Invitations and excuses: هل تحب أن ~؟ · يسرني · للأسف ~ · ماذا عن ~؟"
+  },
+  "explain": {
+   "ko": "초대는 'هل تحب أن + 접속법؟'(~하고 싶어요?)이나 'أدعوك إلى + 명사'(~에 초대할게요)입니다. 수락은 'يسرني أن آتي'(기꺼이 갈게요)나 'بكل سرور'입니다. 사양할 때는 먼저 감사하고 ('شكرًا على الدعوة') 이유를 말합니다: 'للأسف أنا مشغول يوم السبت'. 대안은 'ماذا عن + 시간؟'(~는 어때요?)이나 'بدلًا من ذلك'(그 대신)입니다. 제안에 동의할 때는 'فكرة جيدة'(좋은 생각이에요)라고 합니다.",
+   "en": "Invite with هل تحب أن + subjunctive؟ or أدعوك إلى + noun. Accept: يسرني أن آتي / بكل سرور. To decline, thank first (شكرًا على الدعوة), then give a reason: للأسف أنا مشغول يوم السبت. Offer an alternative with ماذا عن + time؟ or بدلًا من ذلك (instead). Agree: فكرة جيدة."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "هل تحب أن ~؟",
+     "~하고 싶어요?",
+     "هل تحب أن تأتي؟"
+    ],
+    [
+     "يسرني أن ~",
+     "기꺼이 ~할게요",
+     "يسرني أن آتي."
+    ],
+    [
+     "للأسف ~",
+     "아쉽지만 ~",
+     "للأسف لا أستطيع."
+    ],
+    [
+     "ماذا عن ~؟",
+     "~는 어때요?",
+     "ماذا عن الجمعة؟"
+    ],
+    [
+     "بدلًا من ذلك",
+     "그 대신",
+     "بدلًا من ذلك نلتقي الأحد."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "사양할 때는 감사 → 이유 → 대안 순서입니다.",
+    "en": "Decline: thanks → reason → alternative."
+   },
+   {
+    "ko": "'يسرني'는 '나를 기쁘게 한다'는 뜻입니다.",
+    "en": "يسرني = it pleases me."
+   },
+   {
+    "ko": "'ماذا عن'은 대안 제시에 씁니다.",
+    "en": "ماذا عن offers an alternative."
+   }
+  ],
+  "examples": [
+   {
+    "t": "هل تحب أن تأتي إلى حفلتي؟",
+    "read": "hal tuhibbu an ta'tiya ilā haflatī?",
+    "ko": "토요일에 파티가 있어요.",
+    "en": "There is a party on Saturday."
+   },
+   {
+    "t": "يسرني أن آتي.",
+    "read": "yasurrunī an ātī.",
+    "ko": "저녁 같이 먹을래요?",
+    "en": "Would you like to have dinner with me?"
+   },
+   {
+    "t": "شكرا على الدعوة، للأسف أنا مشغول.",
+    "read": "shukran ʿalā ad-daʿwa, lil'asafi anā mashghūl.",
+    "ko": "기꺼이 갈게요.",
+    "en": "I'd love to come."
+   },
+   {
+    "t": "ماذا عن يوم الجمعة؟",
+    "read": "mādhā ʿan yawmi al-jumuʿa?",
+    "ko": "미안해요, 토요일에는 바빠요.",
+    "en": "I'm sorry, I'm busy on Saturday."
+   },
+   {
+    "t": "بدلا من ذلك نلتقي يوم الأحد.",
+    "read": "badalan min dhalika naltaqī yawma al-ahad.",
+    "ko": "일요일은 어때요?",
+    "en": "How about Sunday instead?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "هل ___ أن تأتي إلى حفلتي؟",
+    "options": [
+     "تحب",
+     "أحب",
+     "يحب"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ أن آتي. (it pleases me)",
+    "options": [
+     "يسرني",
+     "يؤسفني",
+     "يكفي"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ لا أستطيع الحضور. (unfortunately)",
+    "options": [
+     "للأسف",
+     "بكل سرور",
+     "هيا"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "ماذا ___ يوم الجمعة؟",
+    "options": [
+     "عن",
+     "من",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تحب أن تأتي إلى حفلتي؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 토요일에 시간 돼요?",
+     "en": "(Question) Are you free on Saturday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "يسرني ذلك.",
+       "كنت هناك.",
+       "في السابعة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا عن يوم الجمعة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 저녁 같이 먹을래요?",
+     "en": "(Question) Would you like to have dinner with me?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "فكرة جيدة.",
+       "أمس.",
+       "نعم، كنت."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تحبين أن تأتي إلى الحفلة يوم السبت؟"
+      },
+      {
+       "s": "B",
+       "t": "شكرًا على الدعوة، لكن للأسف أنا مشغولة."
+      },
+      {
+       "s": "A",
+       "t": "ماذا عن يوم الأحد؟"
+      },
+      {
+       "s": "B",
+       "t": "فكرة جيدة، يسرني ذلك."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 토요일에 영화 볼래?\nB: 미안해, 토요일에는 바빠. 일요일은 어때?\nA: 좋아, 일요일은 시간 돼.\nB: 기꺼이 갈게. 초대해 줘서 고마워.",
+     "en": "A: Would you like to see a film on Saturday?\nB: I'm sorry, I'm busy on Saturday. How about Sunday?\nA: Sunday is fine. I'm free.\nB: I'd love to come. Thank you for inviting me."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى ستقابل B صديقتها؟",
+      "options": [
+       "يوم الأحد",
+       "يوم السبت",
+       "يوم الجمعة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أدعوكم إلى حفلة عيد ميلادي يوم السبت في السابعة. إذا كنتم مشغولين فنلتقي يوم الأحد بدلًا من ذلك. يسرني أن آراكم جميعًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요, 에바예요. 토요일에 제 생일 파티가 있어요. 저녁 7시에 우리 집에서 해요. 올 수 있어요? 올 수 있으면 알려 주세요. 기다릴게요.",
+     "en": "Hello, it's Eva. I'm having a birthday party on Saturday. It's at seven in the evening at my house. Can you come? Please let me know. I look forward to seeing you."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى الحفلة؟",
+      "options": [
+       "يوم السبت",
+       "يوم الأحد",
+       "يوم الجمعة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تحبون أن تأتوا إلى الحفلة؟"
+      },
+      {
+       "s": "B",
+       "t": "يسرنا ذلك."
+      },
+      {
+       "s": "A",
+       "t": "متى تناسبكم؟"
+      },
+      {
+       "s": "B",
+       "t": "السبت مساءً."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 토요일 파티에 오실 수 있어요?\n손님: 죄송하지만 토요일에는 일해야 해요.\n직원: 그럼 일요일에 다시 해요.\n손님: 좋은 생각이에요.",
+     "en": "Assistant: Can you come to the party on Saturday?\nGuest: I'm afraid I have to work on Saturday.\nAssistant: Then let's do it on Sunday instead.\nGuest: That's a good idea."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يسرهم ______",
+      "answers": [
+       "ذلك"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "متى؟ السبت ______",
+      "answers": [
+       "مساءً",
+       "مساء"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) هل ___ أن تأتي إلى حفلتي؟\n2) ___ أن آتي.\n3) ___ لا أستطيع الحضور.",
+    "trans": {
+     "ko": "1) 토요일에 파티가 있어요. 2) 저녁 같이 먹을래요? 3) 기꺼이 갈게요.",
+     "en": "1) There is a party on Saturday. 2) Would you like to have dinner with me? 3) I'd love to come."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هل ___ أن تأتي إلى حفلتي؟",
+      "options": [
+       "تحب",
+       "أحب",
+       "يحب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ أن آتي.",
+      "options": [
+       "يسرني",
+       "يؤسفني",
+       "يكفي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ لا أستطيع الحضور.",
+      "options": [
+       "للأسف",
+       "بكل سرور",
+       "هيا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "شكرًا (1) الدعوة، لكن للأسف أنا مشغول يوم السبت. (2) عن يوم الأحد؟ (3) أن آتي.",
+    "trans": {
+     "ko": "안녕하세요, 에바예요. 토요일에 제 생일 파티가 있어요. 저녁 7시에 우리 집에서 해요. 올 수 있으면 알려 주세요.",
+     "en": "Hello, it's Eva. I'm having a birthday party on Saturday. It's at seven in the evening at my house. Please let me know if you can come."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "على",
+       "من",
+       "في"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ماذا",
+       "لماذا",
+       "هل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "يسرني",
+       "يؤسفني",
+       "يكفي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "دعوة\nحفلة عيد ميلاد\nالسبت ٧ مساءً\nفي حديقة البيت\nالرد قبل الخميس",
+    "trans": {
+     "ko": "초대장\n에바의 생일 파티\n토요일 저녁 7시\n에바의 집",
+     "en": "INVITATION\nEva's birthday party\nSaturday, 7 p.m.\nEva's house"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى الحفلة؟",
+      "options": [
+       "السبت ٧ مساءً",
+       "الأحد ٧",
+       "الجمعة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أين؟",
+      "options": [
+       "في حديقة البيت",
+       "في المطعم",
+       "في المدرسة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "دعت ليلى سامي إلى الحفلة. هو مشغول يوم السبت. اقترح يوم الأحد.",
+    "trans": {
+     "ko": "에바는 토요일에 생일 파티를 해요. 그녀는 톰을 초대했어요. 톰은 토요일에 바빠요.",
+     "en": "Eva is having a birthday party on Saturday. She invited Tom. Tom is busy on Saturday."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "اقترح سامي يوم الأحد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "سامي متفرغ يوم السبت.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الحفلة في المطعم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل تحب أن تأتي إلى حفلتي؟",
+    "read": "hal tuhibbu an ta'tiya ilā haflatī?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking if someone is free"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "يسرني ذلك.",
+    "read": "yasurrunī dhalik.",
+    "ko": "저녁 같이 먹을래요?",
+    "en": "Would you like to have dinner with me?",
+    "situation": {
+     "ko": "초대할 때",
+     "en": "Inviting someone"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "شكرا على الدعوة.",
+    "read": "shukran ʿalā ad-daʿwa.",
+    "ko": "기꺼이 갈게요.",
+    "en": "I'd love to come.",
+    "situation": {
+     "ko": "수락할 때",
+     "en": "Accepting"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "للأسف أنا مشغول.",
+    "read": "lil'asafi anā mashghūl.",
+    "ko": "미안해요, 토요일에는 바빠요.",
+    "en": "I'm sorry, I'm busy on Saturday.",
+    "situation": {
+     "ko": "거절할 때",
+     "en": "Refusing politely"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "ماذا عن يوم الأحد؟",
+    "read": "mādhā ʿan yawmi al-ahad?",
+    "ko": "일요일은 어때요?",
+    "en": "How about Sunday instead?",
+    "situation": {
+     "ko": "다른 날을 제안할 때",
+     "en": "Suggesting another day"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "بدلا من ذلك نلتقي غدا.",
+    "read": "badalan min dhalika naltaqī ghadan.",
+    "ko": "영화 보는 건 어때요?",
+    "en": "How about going to the cinema?",
+    "situation": {
+     "ko": "활동을 제안할 때",
+     "en": "Suggesting an activity"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هذا اقتراح جيد.",
+    "read": "hadhā iqtirāhun jayyid.",
+    "ko": "좋은 생각이에요.",
+    "en": "That's a good idea.",
+    "situation": {
+     "ko": "동의할 때",
+     "en": "Agreeing"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هل أنت متفرغ؟",
+    "read": "hal anta mutafarrigh?",
+    "ko": "초대해 줘서 고마워요.",
+    "en": "Thank you for inviting me.",
+    "situation": {
+     "ko": "고마움을 말할 때",
+     "en": "Thanking for an invitation"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "هل تحب أن ~؟",
+    "read": "hal tuhibbu an ~?",
+    "ko": "~할래요?",
+    "en": "Would you like to ~?"
+   },
+   {
+    "id": "w2",
+    "t": "يسرني ~.",
+    "read": "yasurrunī ~.",
+    "ko": "기꺼이 ~할게요.",
+    "en": "I'd love to ~."
+   },
+   {
+    "id": "w3",
+    "t": "للأسف ~.",
+    "read": "lil'asafi ~.",
+    "ko": "미안해요, ~",
+    "en": "I'm sorry, I can't ~."
+   },
+   {
+    "id": "w4",
+    "t": "ماذا عن ~؟",
+    "read": "mādhā ʿan ~?",
+    "ko": "~는 어때요?",
+    "en": "How about ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구를 초대하는 짧은 대화를 3줄로 써 보세요 (초대, 거절 또는 수락, 대안).",
+    "en": "Write a 3-line dialogue inviting a friend (invitation, refusal or acceptance, alternative)."
+   },
+   "must_include": [
+    {
+     "label": "هل تحب أن ~",
+     "match": [
+      "هل تحب"
+     ]
+    },
+    {
+     "label": "يسرني ~",
+     "match": [
+      "يسرني"
+     ]
+    },
+    {
+     "label": "للأسف ~ / ماذا عن ~",
+     "match": [
+      "للأسف",
+      "ماذا عن"
+     ]
+    }
+   ],
+   "model": "هل تحب أن تأتي إلى حفلتي؟ يسرني أن آتي. للأسف أنا مشغول يوم السبت. ماذا عن يوم الأحد؟",
+   "model_trans": {
+    "ko": "토요일에 영화 볼래요? 미안해요, 토요일에는 바빠요. 일요일은 어때요?",
+    "en": "Would you like to see a film on Saturday? I'm sorry, I'm busy on Saturday. How about Sunday?"
+   }
+  }
+ }
+}

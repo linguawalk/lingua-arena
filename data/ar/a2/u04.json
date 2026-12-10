@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ar_a2_u04",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 4,
+  "concept": "A2.U04",
+  "status": "live",
+  "title": {
+   "target": "السؤال عن الماضي",
+   "ko": "과거에 대해 묻기",
+   "en": "Asking about the past"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "هَلْ",
+   "pos": "aux",
+   "read": "hal",
+   "ko": "~했다 (과거 조동사)",
+   "en": "did",
+   "ex": {
+    "t": "هل ذهبت إلى المدرسة؟",
+    "read": "hal dhahabta ilā al-madrasa?",
+    "ko": "어제 뭐 했어요?",
+    "en": "What did you do yesterday?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لَمْ",
+   "pos": "aux",
+   "read": "lam",
+   "ko": "~하지 않았다",
+   "en": "didn't",
+   "ex": {
+    "t": "لم أذهب إلى العمل.",
+    "read": "lam adhhab ilā al-ʿamal.",
+    "ko": "저는 어제 일하지 않았어요.",
+    "en": "I didn't work yesterday."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "أَيْنَ",
+   "pos": "adv",
+   "read": "ayna",
+   "ko": "어디에",
+   "en": "where",
+   "ex": {
+    "t": "أين ذهبت أمس؟",
+    "read": "ayna dhahabta ams?",
+    "ko": "어디에 갔어요?",
+    "en": "Where did you go?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مَتَى",
+   "pos": "adv",
+   "read": "matā",
+   "ko": "언제",
+   "en": "when",
+   "ex": {
+    "t": "متى وصلت؟",
+    "read": "matā wasalta?",
+    "ko": "언제 도착했어요?",
+    "en": "When did you arrive?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "لِمَاذَا",
+   "pos": "adv",
+   "read": "limādhā",
+   "ko": "왜",
+   "en": "why",
+   "ex": {
+    "t": "لماذا تأخرت؟",
+    "read": "limādhā ta'akkharta?",
+    "ko": "왜 늦었어요?",
+    "en": "Why were you late?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مَنْ",
+   "pos": "pron",
+   "read": "man",
+   "ko": "누구와 · 누가",
+   "en": "who",
+   "ex": {
+    "t": "من زاركم؟",
+    "read": "man zārakum?",
+    "ko": "누구와 갔어요?",
+    "en": "Who did you go with?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "كَمْ مِنَ اَلْوَقْت",
+   "pos": "pron",
+   "read": "kam mina al-waqt",
+   "ko": "무엇을",
+   "en": "what",
+   "ex": {
+    "t": "كم من الوقت بقيت هناك؟",
+    "read": "kam mina al-waqti baqīta hunāk?",
+    "ko": "뭘 샀어요?",
+    "en": "What did you buy?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "سَأَلَ",
+   "pos": "adv",
+   "read": "sa'ala",
+   "ko": "얼마 동안",
+   "en": "how long",
+   "ex": {
+    "t": "سألت المعلم.",
+    "read": "sa'altu al-muʿallima.",
+    "ko": "얼마나 머물렀어요?",
+    "en": "How long did you stay?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "أَجَابَ",
+   "pos": "verb",
+   "read": "ajāba",
+   "ko": "묻다",
+   "en": "ask",
+   "ex": {
+    "t": "أجاب الولد بسرعة.",
+    "read": "ajāba al-waladu bisurʿa.",
+    "ko": "저는 길을 물었어요.",
+    "en": "I asked for directions."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مَا ... ؟",
+   "pos": "verb",
+   "read": "mā ... ?",
+   "ko": "대답하다",
+   "en": "answer",
+   "ex": {
+    "t": "ما اسم الفندق؟",
+    "read": "mā ismu al-funduq?",
+    "ko": "그녀는 질문에 대답했어요.",
+    "en": "She answered the question."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "과거 질문: هَلْ ~؟ · مَاذَا / أَيْنَ / مَتَى + 과거 · لَمْ + 현재형",
+   "en": "Past questions: هل ~؟ · ماذا / أين / متى + past · لم + present"
+  },
+  "explain": {
+   "ko": "과거에 대한 예/아니오 질문은 문장 앞에 'هل'을 붙이면 됩니다: هل ذهبتَ إلى المدرسة؟ 대답은 نعم, ذهبتُ. / لا, لم أذهب. 의문사는 문장 앞에 둡니다: أين ذهبتَ؟ متى وصلتَ؟ لماذا تأخرتَ؟ من زاركم؟ 과거 부정은 'لم + 현재형(단축법)'이라서 동사가 현재형으로 바뀝니다: ذهبتُ → لم أذهبْ. 'ما + 명사'(ما اسم الفندق؟)는 '~는 무엇이에요?'입니다.",
+   "en": "A yes/no question about the past starts with هل: هل ذهبتَ إلى المدرسة؟ Answers: نعم, ذهبتُ. / لا, لم أذهب. Question words go first: أين ذهبتَ؟ متى وصلتَ؟ لماذا تأخرتَ؟ من زاركم؟ The past negative is لم + present (jussive), so the verb changes to its present form: ذهبتُ → لم أذهبْ. ما + noun = 'what is ...'."
+  },
+  "table": {
+   "head": [
+    "질문 / سؤال",
+    "뜻 / Meaning",
+    "대답 / جواب"
+   ],
+   "rows": [
+    [
+     "هل ذهبتَ؟",
+     "갔어요?",
+     "نعم, ذهبتُ."
+    ],
+    [
+     "أين ذهبتَ؟",
+     "어디에 갔어요?",
+     "ذهبتُ إلى السوق."
+    ],
+    [
+     "متى وصلتَ؟",
+     "언제 도착했어요?",
+     "وصلتُ أمس."
+    ],
+    [
+     "لماذا تأخرتَ؟",
+     "왜 늦었어요?",
+     "كنتُ مريضًا."
+    ],
+    [
+     "لم أذهب",
+     "가지 않았다",
+     "لم أذهب."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "لم 뒤에는 현재형(어미 -ْ)을 씁니다: لم أذهبْ.",
+    "en": "After لم use the present (jussive): لم أذهبْ."
+   },
+   {
+    "ko": "هل 질문에는 짧은 대답 نعم / لا를 씁니다.",
+    "en": "Answer هل questions with نعم / لا."
+   },
+   {
+    "ko": "'كم من الوقت' = 얼마 동안.",
+    "en": "كم من الوقت = how long."
+   }
+  ],
+  "examples": [
+   {
+    "t": "هل ذهبت إلى المدرسة؟",
+    "read": "hal dhahabta ilā al-madrasa?",
+    "ko": "어제 일했어요?",
+    "en": "Did you work yesterday?"
+   },
+   {
+    "t": "لم أذهب إلى العمل.",
+    "read": "lam adhhab ilā al-ʿamal.",
+    "ko": "저는 어제 일하지 않았어요.",
+    "en": "I didn't work yesterday."
+   },
+   {
+    "t": "أين ذهبت أمس؟",
+    "read": "ayna dhahabta ams?",
+    "ko": "파리에는 언제 갔어요?",
+    "en": "When did you go to Paris?"
+   },
+   {
+    "t": "متى وصلت؟",
+    "read": "matā wasalta?",
+    "ko": "그녀는 왜 집에 있었어요?",
+    "en": "Why did she stay at home?"
+   },
+   {
+    "t": "لماذا تأخرت؟",
+    "read": "limādhā ta'akkharta?",
+    "ko": "그들은 박물관을 보지 않았어요.",
+    "en": "They didn't see the museum."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ ذهبت إلى المدرسة؟",
+    "options": [
+     "هل",
+     "لم",
+     "ما"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "لم ___ إلى العمل. (I didn't go)",
+    "options": [
+     "أذهب",
+     "ذهبت",
+     "ذهب"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ ذهبت أمس؟ (where)",
+    "options": [
+     "أين",
+     "هل",
+     "لم"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ تأخرت؟ (why)",
+    "options": [
+     "لماذا",
+     "هل",
+     "ماذا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ذهبت إلى العمل أمس؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어제 파티에 갔어요?",
+     "en": "(Question) Did you go to the party yesterday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، ذهبت.",
+       "اسمي توم.",
+       "في البيت."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا تأخرت؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 파리에는 언제 갔어요?",
+     "en": "(Question) When did you go to Paris?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لأنني كنت مريضًا.",
+       "نعم.",
+       "غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أين ذهبت أمس؟"
+      },
+      {
+       "s": "B",
+       "t": "لم أذهب إلى أي مكان."
+      },
+      {
+       "s": "A",
+       "t": "لماذا؟"
+      },
+      {
+       "s": "B",
+       "t": "لأنني كنت متعبًا. نمت طوال اليوم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 파티에 왔어?\nB: 아니, 안 갔어. 일했거든.\nA: 왜 말 안 했어?\nB: 미안, 깜빡했어.",
+     "en": "A: Did you come to the party yesterday?\nB: No, I didn't. I worked.\nA: Why didn't you tell me?\nB: Sorry, I forgot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لماذا لم يذهب B إلى أي مكان؟",
+      "options": [
+       "كان متعبًا",
+       "كان مشغولًا",
+       "كان سعيدًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أمس لم أذهب إلى المدرسة. سألت المعلم عن الواجب ثم أجاب بسرعة. وصلت إلى البيت متأخرًا وبقيت هناك ساعتين."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "어제 저는 박물관에 갔어요. 거기서 두 시간 머물렀어요. 그림은 많이 봤지만 기념품은 사지 않았어요.",
+     "en": "Yesterday I went to the museum. I stayed there for two hours. I saw a lot of paintings but I didn't buy any souvenirs."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا سأل المتحدث المعلم؟",
+      "options": [
+       "عن الواجب",
+       "عن الدرس",
+       "عن الامتحان"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى وصلتم؟"
+      },
+      {
+       "s": "B",
+       "t": "وصلنا مساء أمس."
+      },
+      {
+       "s": "A",
+       "t": "وكم من الوقت بقيتم في الطريق؟"
+      },
+      {
+       "s": "B",
+       "t": "ثلاث ساعات."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 언제 도착하셨어요?\n손님: 월요일에 도착했어요.\n직원: 얼마나 머무르셨어요?\n손님: 3일 머물렀어요.",
+     "en": "Clerk: When did you arrive?\nCustomer: I arrived on Monday.\nClerk: How long did you stay?\nCustomer: I stayed for three days."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "وصلوا ______ أمس",
+      "answers": [
+       "مساء"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "بقوا في الطريق ______ ساعات",
+      "answers": [
+       "ثلاث",
+       "3"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ ذهبت إلى المدرسة؟\n2) لم ___ إلى العمل.\n3) ___ تأخرت؟",
+    "trans": {
+     "ko": "1) 어제 일했어요? 2) 저는 어제 일하지 않았어요. 3) 파리에는 언제 갔어요?",
+     "en": "1) Did you work yesterday? 2) I didn't work yesterday. 3) When did you go to Paris?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ ذهبت إلى المدرسة؟",
+      "options": [
+       "هل",
+       "لم",
+       "ما"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لم ___ إلى العمل.",
+      "options": [
+       "أذهب",
+       "ذهبت",
+       "ذهب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ تأخرت؟",
+      "options": [
+       "لماذا",
+       "هل",
+       "ماذا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) ذهبت أمس؟ لم (2) إلى أي مكان. (3) كنت مريضًا.",
+    "trans": {
+     "ko": "안녕, 잭! 어제 파티에 왔어? 우리는 정말 즐거운 시간을 보냈어. 왜 안 왔어? 일했어?",
+     "en": "Hi Jack! Did you come to the party yesterday? We had a really good time. Why didn't you come? Did you work?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أين",
+       "هل",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "أذهب",
+       "ذهبت",
+       "ذهب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "لأنني",
+       "لماذا",
+       "ماذا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "رسالة قصيرة\nمرحبًا علي، هل وصلت أمس؟ متى؟ وأين بقيت؟\nجواب: وصلت مساءً وبقيت عند أخي.",
+    "trans": {
+     "ko": "설문\n질문: 어제 영화를 봤나요?\n마리: 아니요\n조: 네\n수: 네",
+     "en": "SURVEY\nQuestion: Did you watch a film yesterday?\nMary: No\nJoe: Yes\nSue: Yes"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى وصل علي؟",
+      "options": [
+       "مساءً",
+       "صباحًا",
+       "ظهرًا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أين بقي؟",
+      "options": [
+       "عند أخيه",
+       "في فندق",
+       "في المطار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "سأل سامي المعلم عن الدرس. لم يجب المعلم بسرعة. بقي سامي في الصف ساعة.",
+    "trans": {
+     "ko": "톰은 어제 박물관에 갔어요. 거기서 두 시간 머물렀어요. 그는 기념품을 사지 않았어요.",
+     "en": "Tom went to the museum yesterday. He stayed there for two hours. He didn't buy any souvenirs."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سأل سامي المعلم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "أجاب المعلم بسرعة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "كان الدرس صعبًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل ذهبت إلى العمل أمس؟",
+    "read": "hal dhahabta ilā al-ʿamali ams?",
+    "ko": "주말에 뭐 했어요?",
+    "en": "What did you do at the weekend?",
+    "situation": {
+     "ko": "주말에 한 일을 물을 때",
+     "en": "Asking about the weekend"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "نعم، ذهبت.",
+    "read": "naʿam, dhahabtu.",
+    "ko": "파티에 갔어요?",
+    "en": "Did you go to the party?",
+    "situation": {
+     "ko": "예/아니요 질문을 할 때",
+     "en": "Asking a yes/no question"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "لا، لم أذهب.",
+    "read": "lā, lam adhhab.",
+    "ko": "네, 갔어요. / 아니요, 안 갔어요.",
+    "en": "Yes, I did. / No, I didn't.",
+    "situation": {
+     "ko": "짧게 대답할 때",
+     "en": "Giving a short answer"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أين ذهبت؟",
+    "read": "ayna dhahabta?",
+    "ko": "어디서 샀어요?",
+    "en": "Where did you buy it?",
+    "situation": {
+     "ko": "장소를 물을 때",
+     "en": "Asking where"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "متى وصلت؟",
+    "read": "matā wasalta?",
+    "ko": "언제 도착했어요?",
+    "en": "When did you arrive?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking when"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لماذا تأخرت؟",
+    "read": "limādhā ta'akkharta?",
+    "ko": "왜 안 왔어요?",
+    "en": "Why didn't you come?",
+    "situation": {
+     "ko": "이유를 물을 때",
+     "en": "Asking why"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "كم من الوقت بقيت هناك؟",
+    "read": "kam mina al-waqti baqīta hunāk?",
+    "ko": "얼마나 머물렀어요?",
+    "en": "How long did you stay?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "من زاركم؟",
+    "read": "man zārakum?",
+    "ko": "저는 영화를 보지 않았어요.",
+    "en": "I didn't watch the film.",
+    "situation": {
+     "ko": "하지 않았다고 말할 때",
+     "en": "Saying you didn't do something"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "هل ~؟",
+    "read": "hal ~?",
+    "ko": "~했어요?",
+    "en": "Did you ~?"
+   },
+   {
+    "id": "w2",
+    "t": "أين / متى / لماذا ~؟",
+    "read": "ayna / matā / limādhā ~?",
+    "ko": "저는 ~하지 않았어요.",
+    "en": "I didn't ~."
+   },
+   {
+    "id": "w3",
+    "t": "لم أ~.",
+    "read": "lam a~.",
+    "ko": "언제 ~했어요?",
+    "en": "When did you ~?"
+   },
+   {
+    "id": "w4",
+    "t": "لأنني ~.",
+    "read": "la'annanī ~.",
+    "ko": "왜 ~했어요?",
+    "en": "Why did you ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 어제에 대해 묻는 질문 두 개와, 하지 않은 일 한 가지를 쓰세요.",
+    "en": "Write two questions to ask a friend about yesterday and one thing you didn't do."
+   },
+   "must_include": [
+    {
+     "label": "هل ~؟",
+     "match": [
+      "هل"
+     ]
+    },
+    {
+     "label": "أين / متى ~؟",
+     "match": [
+      "أين",
+      "متى",
+      "لماذا"
+     ]
+    },
+    {
+     "label": "لم أ~",
+     "match": [
+      "لم "
+     ]
+    }
+   ],
+   "model": "هل ذهبت إلى المدرسة أمس؟ متى وصلت؟ لم أذهب إلى العمل.",
+   "model_trans": {
+    "ko": "어제 뭐 했어요? 언제 집에 도착했어요? 저는 어제 일하지 않았어요.",
+    "en": "What did you do yesterday? When did you get home? I didn't work yesterday."
+   }
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_a2_u17",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 17,
+  "concept": "A2.U17",
+  "status": "live",
+  "title": {
+   "target": "الترتيب للقاءات",
+   "ko": "약속 정하기",
+   "en": "Making arrangements"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يَدْعُو",
+   "pos": "verb",
+   "read": "yadʿū",
+   "ko": "초대하다",
+   "en": "invite",
+   "ex": {
+    "t": "أدعوك إلى العشاء.",
+    "read": "adʿūka ilā al-ʿashā'.",
+    "ko": "저는 친구들을 파티에 초대했어요.",
+    "en": "I invited my friends to the party."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "يُرَتِّب",
+   "pos": "verb",
+   "read": "yurattib",
+   "ko": "약속을 정하다",
+   "en": "arrange",
+   "ex": {
+    "t": "نرتب لقاء يوم السبت.",
+    "read": "nurattibu liqā'an yawma as-sabt.",
+    "ko": "우리는 금요일에 만나기로 했어요.",
+    "en": "We arranged to meet on Friday."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "هَلْ تُرِيدُ أَنْ",
+   "pos": "phrase",
+   "read": "hal turīdu an",
+   "ko": "~하고 싶으세요?",
+   "en": "would you like to",
+   "ex": {
+    "t": "هل تريد أن تأتي معي؟",
+    "read": "hal turīdu an ta'tiya maʿī?",
+    "ko": "영화 보러 갈래요?",
+    "en": "Would you like to see a film?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "هَيَّا بِنَا",
+   "pos": "phrase",
+   "read": "hayyā binā",
+   "ko": "~하자",
+   "en": "let's",
+   "ex": {
+    "t": "هيا بنا نذهب إلى السينما.",
+    "read": "hayyā binā nadhhabu ilā as-sīnamā.",
+    "ko": "커피 마시러 가요.",
+    "en": "Let's go for a coffee."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مُتَفَرِّغ",
+   "pos": "adj",
+   "read": "mutafarrigh",
+   "ko": "시간이 되는 · 한가한",
+   "en": "free",
+   "ex": {
+    "t": "هل أنت متفرغ غدا؟",
+    "read": "hal anta mutafarrighun ghadan?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "سِينَمَا",
+   "pos": "noun",
+   "read": "sīnamā",
+   "ko": "영화관",
+   "en": "cinema",
+   "ex": {
+    "t": "نلتقي أمام السينما.",
+    "read": "naltaqī amāma as-sīnamā.",
+    "ko": "우리는 영화관에서 만나요.",
+    "en": "We're meeting at the cinema."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "لِمَ لَا",
+   "pos": "phrase",
+   "read": "lima lā",
+   "ko": "그럼요 · 좋아요",
+   "en": "why not",
+   "ex": {
+    "t": "لم لا؟ فكرة جيدة.",
+    "read": "lima lā? fikra jayyida.",
+    "ko": "좋아요, 가요!",
+    "en": "Why not? Let's go!"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "لِلْأَسَف",
+   "pos": "phrase",
+   "read": "lil'asaf",
+   "ko": "유감이지만",
+   "en": "I'm afraid",
+   "ex": {
+    "t": "للأسف أنا مشغول.",
+    "read": "lil'asafi anā mashghūl.",
+    "ko": "유감이지만 토요일에는 못 가요.",
+    "en": "I'm afraid I can't come on Saturday."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "آخُذُكَ",
+   "pos": "phrase",
+   "read": "ākhudhuka",
+   "ko": "데리러 가다",
+   "en": "pick you up",
+   "ex": {
+    "t": "سآخذك من البيت.",
+    "read": "saākhudhuka mina al-bayt.",
+    "ko": "제가 7시에 데리러 갈게요.",
+    "en": "I'll pick you up at seven."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "أَرَاكَ",
+   "pos": "phrase",
+   "read": "arāka",
+   "ko": "또 봐요",
+   "en": "see you",
+   "ex": {
+    "t": "أراك غدا.",
+    "read": "arāka ghadan.",
+    "ko": "내일 봐요!",
+    "en": "See you tomorrow!"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "약속 잡기: هَلْ تُرِيدُ أَنْ ~؟ · هَيَّا بِنَا · هَلْ أَنْتَ مُتَفَرِّغ؟",
+   "en": "Arrangements: هل تريد أن ~؟ · هيا بنا · هل أنت متفرغ؟"
+  },
+  "explain": {
+   "ko": "초대는 'هل تريد أن + 현재형؟'(~하고 싶어요?)이나 'هيا بنا + 현재형'(우리 ~하자)입니다. 시간을 맞출 때는 'هل أنت متفرغ؟'(시간 있어요?)와 'متى؟ أين؟'을 씁니다. 이미 정해진 약속은 현재형으로도 말합니다: أقابلك غدًا في الخامسة. 수락은 'بكل سرور'(기꺼이), 'لم لا؟'(좋아요), 거절은 'للأسف'(아쉽지만) + 이유입니다. 헤어질 때는 'أراك غدًا'(내일 봐요)입니다.",
+   "en": "Invite with هل تريد أن + present؟ (would you like to ...) or هيا بنا + present (let's ...). To fix a time: هل أنت متفرغ؟ then متى؟ أين؟ Fixed plans can use the present: أقابلك غدًا في الخامسة. Accept: بكل سرور / لم لا؟ Decline: للأسف + reason. Say goodbye: أراك غدًا."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "هل تريد أن ~؟",
+     "~하고 싶어요?",
+     "هل تريد أن تأتي؟"
+    ],
+    [
+     "هيا بنا ~",
+     "우리 ~하자",
+     "هيا بنا نذهب."
+    ],
+    [
+     "هل أنت متفرغ؟",
+     "시간 있어요?",
+     "هل أنت متفرغ غدًا؟"
+    ],
+    [
+     "لم لا؟ / بكل سرور",
+     "좋아요",
+     "لم لا؟"
+    ],
+    [
+     "للأسف ~",
+     "아쉽지만 ~",
+     "للأسف أنا مشغول."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'هيا بنا' 뒤의 동사는 접속법입니다.",
+    "en": "After هيا بنا the verb is subjunctive."
+   },
+   {
+    "ko": "'نلتقي' = 우리 만나자.",
+    "en": "نلتقي = we meet."
+   },
+   {
+    "ko": "약속 장소는 'أمام ~'로 말합니다.",
+    "en": "Meeting spots: أمام ~."
+   }
+  ],
+  "examples": [
+   {
+    "t": "هل تريد أن تأتي معي؟",
+    "read": "hal turīdu an ta'tiya maʿī?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?"
+   },
+   {
+    "t": "هيا بنا نذهب إلى السينما.",
+    "read": "hayyā binā nadhhabu ilā as-sīnamā.",
+    "ko": "영화 보러 갈래요?",
+    "en": "Would you like to see a film?"
+   },
+   {
+    "t": "هل أنت متفرغ غدا؟",
+    "read": "hal anta mutafarrighun ghadan?",
+    "ko": "커피 마시러 가요.",
+    "en": "Let's go for a coffee."
+   },
+   {
+    "t": "للأسف أنا مشغول.",
+    "read": "lil'asafi anā mashghūlun.",
+    "ko": "저는 내일 친구를 만나요.",
+    "en": "I'm meeting a friend tomorrow."
+   },
+   {
+    "t": "نلتقي أمام السينما في السادسة.",
+    "read": "naltaqī amāma as-sīnamā fī as-sādisa.",
+    "ko": "유감이지만 토요일에는 못 가요.",
+    "en": "I'm afraid I can't come on Saturday."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ تريد أن تأتي معي؟",
+    "options": [
+     "هل",
+     "لم",
+     "لن"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ بنا نذهب إلى السينما.",
+    "options": [
+     "هيا",
+     "هل",
+     "ما"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "هل أنت ___ غدًا؟ (free)",
+    "options": [
+     "متفرغ",
+     "مشغول",
+     "متعب"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ أنا مشغول. (unfortunately)",
+    "options": [
+     "للأسف",
+     "بكل سرور",
+     "هيا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل أنت متفرغ يوم السبت؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 토요일에 시간 돼요?",
+     "en": "(Question) Are you free on Saturday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، أنا متفرغ.",
+       "كنت في البيت.",
+       "أحب السينما."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تريد أن تأتي إلى السينما؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 영화 보러 갈래요?",
+     "en": "(Question) Would you like to see a film?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بكل سرور!",
+       "كنت هناك.",
+       "أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تريد أن تذهب إلى السينما غدًا؟"
+      },
+      {
+       "s": "B",
+       "t": "لم لا؟ متى؟"
+      },
+      {
+       "s": "A",
+       "t": "في السادسة أمام السينما."
+      },
+      {
+       "s": "B",
+       "t": "حسنًا، أراك غدًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 토요일에 시간 돼?\nB: 응, 왜?\nA: 같이 영화 보러 갈래?\nB: 좋아! 몇 시에 만날까?\nA: 일곱 시에 영화관 앞에서 보자.",
+     "en": "A: Are you free on Saturday?\nB: Yes. Why?\nA: Would you like to see a film with me?\nB: Why not? What time shall we meet?\nA: Let's meet at seven in front of the cinema."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أين يلتقيان؟",
+      "options": [
+       "أمام السينما",
+       "في البيت",
+       "في المطعم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أدعوك إلى العشاء يوم السبت. نلتقي أمام المطعم في السابعة. هل أنت متفرغ؟ أرجو أن تأتي."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요, 톰이에요. 토요일에 제 집에서 파티를 해요. 저녁 여덟 시에 시작해요. 올 수 있으면 알려 주세요.",
+     "en": "Hello, it's Tom. I'm having a party at my house on Saturday. It starts at eight in the evening. Please tell me if you can come."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى العشاء؟",
+      "options": [
+       "يوم السبت",
+       "يوم الأحد",
+       "يوم الجمعة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تريد أن تأتي إلى الحفلة؟"
+      },
+      {
+       "s": "B",
+       "t": "للأسف أنا مشغول."
+      },
+      {
+       "s": "A",
+       "t": "ما رأيك يوم الأحد؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، هذا أفضل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 영화는 언제 보실래요?\n손님: 토요일 저녁이요.\n직원: 일곱 시와 아홉 시가 있어요.\n손님: 일곱 시로 할게요.",
+     "en": "Clerk: When would you like to see the film?\nCustomer: Saturday evening.\nClerk: There are shows at seven and nine.\nCustomer: Seven, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "للأسف هو ______",
+      "answers": [
+       "مشغول"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الأفضل يوم ______",
+      "answers": [
+       "الأحد"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ تريد أن تأتي معي؟\n2) ___ بنا نذهب إلى السينما.\n3) ___ أنا مشغول.",
+    "trans": {
+     "ko": "1) 토요일에 시간 돼요? 2) 영화 보러 갈래요? 3) 저는 내일 친구를 만나요.",
+     "en": "1) Are you free on Saturday? 2) Would you like to see a film? 3) I'm meeting a friend tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ تريد أن تأتي معي؟",
+      "options": [
+       "هل",
+       "لم",
+       "لن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ بنا نذهب إلى السينما.",
+      "options": [
+       "هيا",
+       "هل",
+       "ما"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ أنا مشغول.",
+      "options": [
+       "للأسف",
+       "بكل سرور",
+       "هيا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أدعوك إلى العشاء يوم السبت. (1) أمام المطعم في السابعة. هل أنت (2)؟ (3) غدًا.",
+    "trans": {
+     "ko": "안녕, 케이트! 토요일에 시간 돼? 같이 점심 먹을래? 열두 시에 카페에서 만나자. 그럼 토요일에 봐!",
+     "en": "Hi Kate! Are you free on Saturday? Would you like to have lunch with me? Let's meet at the cafe at twelve. See you on Saturday!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "نلتقي",
+       "التقينا",
+       "لن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "متفرغ",
+       "مشغول",
+       "متعب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أراك",
+       "رأيت",
+       "لن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "دعوة\nحفلة عيد ميلاد سارة\nالسبت، السابعة مساءً\nفي حديقة البيت",
+    "trans": {
+     "ko": "메시지\n지나: 일요일에 시간 돼?\n톰: 미안, 일요일엔 할머니를 만나.\n지나: 그럼 토요일은?",
+     "en": "MESSAGES\nGina: Are you free on Sunday?\nTom: Sorry, I'm seeing my grandmother on Sunday.\nGina: What about Saturday?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى الحفلة؟",
+      "options": [
+       "السبت مساءً",
+       "الأحد صباحًا",
+       "الجمعة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أين؟",
+      "options": [
+       "في حديقة البيت",
+       "في المطعم",
+       "في المدرسة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "دعا سامي ليلى إلى السينما. ليلى مشغولة يوم السبت. اتفقا على يوم الأحد.",
+    "trans": {
+     "ko": "수는 금요일에 친구를 만나요. 그들은 일곱 시에 영화관에서 만나요. 영화가 끝나면 저녁을 먹을 거예요.",
+     "en": "Sue is meeting a friend on Friday. They are meeting at seven at the cinema. They are going to have dinner after the film."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "اتفقا على يوم الأحد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ليلى متفرغة يوم السبت.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الفيلم جديد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل أنت متفرغ غدا؟",
+    "read": "hal anta mutafarrighun ghadan?",
+    "ko": "토요일에 시간 돼요?",
+    "en": "Are you free on Saturday?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking if someone is free"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "هل تريد أن تأتي معي؟",
+    "read": "hal turīdu an ta'tiya maʿī?",
+    "ko": "영화 보러 갈래요?",
+    "en": "Would you like to see a film?",
+    "situation": {
+     "ko": "초대할 때",
+     "en": "Inviting someone"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هيا بنا نذهب إلى السينما.",
+    "read": "hayyā binā nadhhabu ilā as-sīnamā.",
+    "ko": "좋아요, 그럼 가요!",
+    "en": "Why not? Let's go!",
+    "situation": {
+     "ko": "수락할 때",
+     "en": "Accepting"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "نلتقي أمام السينما.",
+    "read": "naltaqī amāma as-sīnamā.",
+    "ko": "유감이지만 못 가요.",
+    "en": "I'm afraid I can't come.",
+    "situation": {
+     "ko": "정중하게 거절할 때",
+     "en": "Politely refusing"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لم لا؟ فكرة جيدة.",
+    "read": "lima lā? fikra jayyida.",
+    "ko": "몇 시에 만날까요?",
+    "en": "What time shall we meet?",
+    "situation": {
+     "ko": "시간을 정할 때",
+     "en": "Fixing a time"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "للأسف أنا مشغول.",
+    "read": "lil'asafi anā mashghūl.",
+    "ko": "영화관 앞에서 만나요.",
+    "en": "Let's meet in front of the cinema.",
+    "situation": {
+     "ko": "장소를 정할 때",
+     "en": "Fixing a place"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ما رأيك يوم الأحد؟",
+    "read": "mā ra'yuka yawma al-ahad?",
+    "ko": "제가 7시에 데리러 갈게요.",
+    "en": "I'll pick you up at seven.",
+    "situation": {
+     "ko": "데리러 간다고 할 때",
+     "en": "Offering to pick someone up"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "أراك غدا.",
+    "read": "arāka ghadan.",
+    "ko": "내일 봐요!",
+    "en": "See you tomorrow!",
+    "situation": {
+     "ko": "헤어질 때",
+     "en": "Saying goodbye for now"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "هل أنت متفرغ؟",
+    "read": "hal anta mutafarrighun?",
+    "ko": "~할래요?",
+    "en": "Would you like to ~?"
+   },
+   {
+    "id": "w2",
+    "t": "هل تريد أن ~؟",
+    "read": "hal turīdu an ~?",
+    "ko": "~하러 가요.",
+    "en": "Let's ~."
+   },
+   {
+    "id": "w3",
+    "t": "نلتقي ~ في ~.",
+    "read": "naltaqī ~ fī ~.",
+    "ko": "저는 ~에 ~를 만나요.",
+    "en": "I'm meeting ~ on ~."
+   },
+   {
+    "id": "w4",
+    "t": "للأسف ~.",
+    "read": "lil'asafi ~.",
+    "ko": "유감이지만 ~할 수 없어요.",
+    "en": "I'm afraid I can't ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 주말에 함께 하자고 초대하는 문자를 3문장으로 쓰세요: 시간 확인, 초대, 만날 시간.",
+    "en": "Write a 3-sentence text inviting a friend for the weekend: ask if they're free, invite them, fix a time."
+   },
+   "must_include": [
+    {
+     "label": "هل أنت متفرغ",
+     "match": [
+      "متفرغ"
+     ]
+    },
+    {
+     "label": "هل تريد أن ~",
+     "match": [
+      "هل تريد"
+     ]
+    },
+    {
+     "label": "نلتقي ~",
+     "match": [
+      "نلتقي",
+      "أراك"
+     ]
+    }
+   ],
+   "model": "هل أنت متفرغ يوم السبت؟ هل تريد أن تأتي إلى السينما؟ نلتقي في السادسة. أراك غدًا.",
+   "model_trans": {
+    "ko": "토요일에 시간 돼요? 같이 영화 보러 갈래요? 영화관 앞에서 일곱 시에 만나요.",
+    "en": "Are you free on Saturday? Would you like to see a film with me? Let's meet in front of the cinema at seven."
+   }
+  }
+ }
+}

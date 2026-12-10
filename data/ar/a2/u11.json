@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "id": "ar_a2_u11",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 11,
+  "concept": "A2.U11",
+  "status": "live",
+  "title": {
+   "target": "الطعام والكميات",
+   "ko": "음식과 양",
+   "en": "Food and quantities"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بَعْض",
+   "pos": "det",
+   "read": "baʿd",
+   "ko": "약간 · 조금 (긍정문)",
+   "en": "some",
+   "ex": {
+    "t": "عندي بعض الفواكه.",
+    "read": "ʿindī baʿdu al-fawākih.",
+    "ko": "저는 우유를 조금 샀어요.",
+    "en": "I bought some milk."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "كَثِير مِنْ",
+   "pos": "det",
+   "read": "kathīr min",
+   "ko": "하나도 · 조금도 (부정·의문)",
+   "en": "any",
+   "ex": {
+    "t": "هناك كثير من الحليب.",
+    "read": "hunāka kathīrun mina al-halīb.",
+    "ko": "우유가 하나도 없어요.",
+    "en": "We haven't got any milk."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "قَلِيل مِنْ",
+   "pos": "det",
+   "read": "qalīl min",
+   "ko": "많은 (셀 수 없는)",
+   "en": "much",
+   "ex": {
+    "t": "عندي قليل من السكر.",
+    "read": "ʿindī qalīlun mina as-sukkar.",
+    "ko": "우리는 시간이 많지 않아요.",
+    "en": "We don't have much time."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَيّ",
+   "pos": "det",
+   "read": "ayy",
+   "ko": "많은 (셀 수 있는)",
+   "en": "many",
+   "ex": {
+    "t": "ليس عندي أي بيض.",
+    "read": "laysa ʿindī ayyu bayd.",
+    "ko": "사과가 많이 있어요?",
+    "en": "Are there many apples?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "زُجَاجَة",
+   "pos": "det",
+   "read": "zujāja",
+   "ko": "많은",
+   "en": "a lot of",
+   "ex": {
+    "t": "زجاجة ماء واحدة.",
+    "read": "zujāja mā'in wāhida.",
+    "ko": "그는 물을 많이 마셔요.",
+    "en": "He drinks a lot of water."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "كِيس",
+   "pos": "det",
+   "read": "kīs",
+   "ko": "몇 개 (셀 수 있는)",
+   "en": "a few",
+   "ex": {
+    "t": "كيس من الأرز.",
+    "read": "kīsun mina al-urz.",
+    "ko": "달걀이 몇 개 있어요.",
+    "en": "There are a few eggs."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "عُلْبَة",
+   "pos": "det",
+   "read": "ʿulba",
+   "ko": "조금 (셀 수 없는)",
+   "en": "a little",
+   "ex": {
+    "t": "علبة شاي.",
+    "read": "ʿulba shāy.",
+    "ko": "설탕을 조금 주세요.",
+    "en": "I'd like a little sugar."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "يَكْفِي",
+   "pos": "noun",
+   "read": "yakfī",
+   "ko": "병",
+   "en": "bottle",
+   "ex": {
+    "t": "هذا يكفي.",
+    "read": "hadhā yakfī.",
+    "ko": "물 한 병 주세요.",
+    "en": "A bottle of water, please."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ثَلَّاجَة",
+   "pos": "noun",
+   "read": "thallāja",
+   "ko": "봉지",
+   "en": "bag",
+   "ex": {
+    "t": "هناك حليب في الثلاجة.",
+    "read": "hunāka halībun fī ath-thallāja.",
+    "ko": "쌀 한 봉지를 샀어요.",
+    "en": "I bought a bag of rice."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "لَا شَيْء",
+   "pos": "det",
+   "read": "lā shay'",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "ليس في الثلاجة شيء.",
+    "read": "laysa fī ath-thallāja shay'.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "양: بَعْض · كَثِير مِنْ · قَلِيل مِنْ · لَيْسَ عِنْدِي أَيّ",
+   "en": "Quantity: بعض · كثير من · قليل من · ليس عندي أي"
+  },
+  "explain": {
+   "ko": "아랍어에서 양은 'بعض'(약간), 'كثير من'(많은), 'قليل من'(적은) 뒤에 '(من) + 명사'를 둡니다: بعض الفواكه, كثير من الحليب. '약간의 사과들'처럼 셀 수 있으면 복수, 셀 수 없는 것은 단수를 씁니다. 부정문에는 'ليس عندي أي ~'(~가 하나도 없다)를 씁니다: ليس عندي أي بيض. '~가 있다'는 'هناك' 또는 'في الثلاجة ~'로 말합니다. 포장 단위는 'زجاجة ماء'(물 한 병), 'كيس أرز'(쌀 한 포대)처럼 단위 + 명사입니다. 충분함은 'يكفي'(충분하다)입니다.",
+   "en": "Quantities: بعض (some), كثير من (a lot of), قليل من (a little / few) + noun. Countable things take the plural, uncountable the singular: بعض الفواكه, كثير من الحليب. Negatives use ليس عندي أي ~ (I don't have any ~). 'There is' is هناك or في الثلاجة ~. Containers: زجاجة ماء (a bottle of water), كيس أرز (a bag of rice). Enough: يكفي."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "بعض + 복수",
+     "약간의 ~",
+     "بعض الفواكه"
+    ],
+    [
+     "كثير من + 명사",
+     "많은 ~",
+     "كثير من الحليب"
+    ],
+    [
+     "قليل من + 명사",
+     "적은 ~",
+     "قليل من السكر"
+    ],
+    [
+     "ليس عندي أي ~",
+     "~가 하나도 없다",
+     "ليس عندي أي بيض"
+    ],
+    [
+     "هل يكفي؟",
+     "충분해요?",
+     "نعم، يكفي."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'من' 뒤 명사는 한정·비한정 모두 가능합니다.",
+    "en": "من + noun, definite or not."
+   },
+   {
+    "ko": "'أي'는 부정문·의문문에서 씁니다.",
+    "en": "أي is used in negatives and questions."
+   },
+   {
+    "ko": "'كم'으로 양을 묻습니다: كم زجاجة؟",
+    "en": "Ask quantity with كم: كم زجاجة؟"
+   }
+  ],
+  "examples": [
+   {
+    "t": "عندي بعض الفواكه.",
+    "read": "ʿindī baʿdu al-fawākih.",
+    "ko": "저는 우유를 조금 샀어요.",
+    "en": "I bought some milk."
+   },
+   {
+    "t": "هناك كثير من الحليب في الثلاجة.",
+    "read": "hunāka kathīrun mina al-halībi fī ath-thallāja.",
+    "ko": "우리는 우유가 하나도 없어요.",
+    "en": "We haven't got any milk."
+   },
+   {
+    "t": "عندي قليل من السكر.",
+    "read": "ʿindī qalīlun mina as-sukkar.",
+    "ko": "사과가 많이 있어요?",
+    "en": "Are there many apples?"
+   },
+   {
+    "t": "ليس عندي أي بيض.",
+    "read": "laysa ʿindī ayyu bayd.",
+    "ko": "저는 물을 조금 마셨어요.",
+    "en": "I drank a little water."
+   },
+   {
+    "t": "هل هذا يكفي؟",
+    "read": "hal hadhā yakfī?",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "عندي ___ الفواكه. (some)",
+    "options": [
+     "بعض",
+     "أي",
+     "كم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هناك ___ من الحليب. (a lot)",
+    "options": [
+     "كثير",
+     "قليل",
+     "لا"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ليس عندي ___ بيض.",
+    "options": [
+     "أي",
+     "بعض",
+     "كثير"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هذا ___. (enough)",
+    "options": [
+     "يكفي",
+     "كثير",
+     "أي"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا يوجد في الثلاجة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 우유가 좀 있어요?",
+     "en": "(Question) Is there any milk?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بعض الفواكه والحليب.",
+       "في المطبخ.",
+       "كنت في البيت."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندك بيض؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 달걀이 몇 개 필요해요?",
+     "en": "(Question) How many eggs do you need?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، ليس عندي أي بيض.",
+       "نعم، أنا بخير.",
+       "غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندنا حليب؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، هناك زجاجة كبيرة."
+      },
+      {
+       "s": "A",
+       "t": "وهل عندنا بيض؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، ليس عندنا أي بيض."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 빵이 좀 있어?\nB: 응, 조금 있어. 그런데 우유는 하나도 없어.\nA: 그럼 우유 두 병이랑 달걀 몇 개 사 올게.\nB: 고마워!",
+     "en": "A: Is there any bread?\nB: Yes, there is a little. But there isn't any milk.\nA: Then I'll buy two bottles of milk and a few eggs.\nB: Thanks!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا ليس عندهم؟",
+      "options": [
+       "حليب",
+       "بيض",
+       "خبز"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في ثلاجتنا كثير من الفواكه وقليل من الحليب. عندنا بعض الخبز وكيس أرز. لكن ليس عندنا أي لحم. سأشتري بعض الأشياء اليوم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘 저녁에는 친구 여섯 명이 와요. 쌀이 충분하지 않아서 한 봉지 사야 해요. 달걀은 많이 있지만 우유는 하나도 없어요.",
+     "en": "Six friends are coming this evening. We haven't got enough rice, so I need to buy a bag. We have a lot of eggs but we haven't got any milk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا ليس عندهم؟",
+      "options": [
+       "لحم",
+       "خبز",
+       "فواكه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم زجاجة ماء تريد؟"
+      },
+      {
+       "s": "B",
+       "t": "زجاجتين."
+      },
+      {
+       "s": "A",
+       "t": "هل تريد كيس أرز؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، كيسًا واحدًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 무엇을 드릴까요?\n손님: 물 두 병과 사과 몇 개 주세요.\n직원: 사과는 몇 개요?\n손님: 다섯 개요.",
+     "en": "Clerk: What would you like?\nCustomer: Two bottles of water and a few apples, please.\nClerk: How many apples?\nCustomer: Five."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يريد ______ زجاجتي ماء",
+      "answers": [
+       "اثنتين",
+       "زجاجتين",
+       "2"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "يريد ______ أرز",
+      "answers": [
+       "كيس",
+       "كيسا",
+       "كيسًا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) عندي ___ الفواكه.\n2) هناك ___ من الحليب.\n3) ليس عندي ___ بيض.",
+    "trans": {
+     "ko": "1) 저는 우유를 조금 샀어요. 2) 우리는 우유가 하나도 없어요. 3) 사과가 많이 있어요?",
+     "en": "1) I bought some milk. 2) We haven't got any milk. 3) Are there many apples?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "عندي ___ الفواكه.",
+      "options": [
+       "بعض",
+       "أي",
+       "كم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هناك ___ من الحليب.",
+      "options": [
+       "كثير",
+       "قليل",
+       "لا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ليس عندي ___ بيض.",
+      "options": [
+       "أي",
+       "بعض",
+       "كثير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "في ثلاجتنا (1) من الفواكه وقليل من الحليب. (2) الخبز. لكن ليس عندنا (3) لحم.",
+    "trans": {
+     "ko": "안녕, 엄마! 오늘 쇼핑하러 갈게요. 우유는 하나도 없어요. 달걀이랑 쌀 한 봉지가 필요해요. 시간은 많지 않아요!",
+     "en": "Hi Mum! I'm going shopping today. We haven't got any milk. We need some eggs and a bag of rice. I haven't got much time!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "كثير",
+       "قليل",
+       "لا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "بعض",
+       "أي",
+       "كم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أي",
+       "بعض",
+       "كثير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "قائمة التسوق\n٢ زجاجة ماء\nكيس أرز\nعلبة شاي\nبيض",
+    "trans": {
+     "ko": "쇼핑 목록\n우유: 2병\n달걀: 6개\n쌀: 1봉지\n사과: 5개",
+     "en": "SHOPPING LIST\nMilk: 2 bottles\nEggs: 6\nRice: 1 bag\nApples: 5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم زجاجة ماء؟",
+      "options": [
+       "٢",
+       "١",
+       "٥"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الذي يأتي بعد الأرز؟",
+      "options": [
+       "علبة شاي",
+       "بيض",
+       "ماء"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "عند ليلى كثير من الفواكه. عندها قليل من الحليب. ليس عندها أي لحم.",
+    "trans": {
+     "ko": "집에는 사과가 많이 있어요. 오렌지는 몇 개뿐이에요. 우유는 하나도 없어요.",
+     "en": "There are a lot of apples at home. There are only a few oranges. There isn't any milk."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "عند ليلى فواكه كثيرة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "عند ليلى لحم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ليلى نباتية.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ماذا يوجد في الثلاجة؟",
+    "read": "mādhā yūjadu fī ath-thallāja?",
+    "ko": "우유가 좀 있어요?",
+    "en": "Is there any milk?",
+    "situation": {
+     "ko": "있는지 물을 때",
+     "en": "Asking if something is available"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "عندي بعض الفواكه.",
+    "read": "ʿindī baʿdu al-fawākih.",
+    "ko": "달걀이 몇 개 있어요.",
+    "en": "There are a few eggs.",
+    "situation": {
+     "ko": "수가 적다고 말할 때",
+     "en": "Saying there are a few"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هناك كثير من الحليب.",
+    "read": "hunāka kathīrun mina al-halīb.",
+    "ko": "설탕을 조금 주세요.",
+    "en": "I'd like a little sugar.",
+    "situation": {
+     "ko": "조금 요청할 때",
+     "en": "Asking for a small amount"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "ليس عندي أي بيض.",
+    "read": "laysa ʿindī ayyu bayd.",
+    "ko": "사과는 몇 개 있어요?",
+    "en": "How many apples are there?",
+    "situation": {
+     "ko": "수를 물을 때",
+     "en": "Asking how many"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "هل يكفي؟",
+    "read": "hal yakfī?",
+    "ko": "우유는 얼마나 필요해요?",
+    "en": "How much milk do you need?",
+    "situation": {
+     "ko": "양을 물을 때",
+     "en": "Asking how much"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "زجاجة ماء واحدة، من فضلك.",
+    "read": "zujāja mā'in wāhida, min fadlik.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread.",
+    "situation": {
+     "ko": "충분하다고 말할 때",
+     "en": "Saying it is enough"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "كم كيسا تريد؟",
+    "read": "kam kīsan turīd?",
+    "ko": "물 한 병 주세요.",
+    "en": "A bottle of water, please.",
+    "situation": {
+     "ko": "병 단위로 주문할 때",
+     "en": "Ordering by the bottle"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "عندي قليل من السكر.",
+    "read": "ʿindī qalīlun mina as-sukkar.",
+    "ko": "저는 시간이 많지 않아요.",
+    "en": "I don't have much time.",
+    "situation": {
+     "ko": "부족하다고 말할 때",
+     "en": "Saying there is not much"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "عندي بعض ~.",
+    "read": "ʿindī baʿdu ~.",
+    "ko": "~가 좀 있어요.",
+    "en": "I have some ~."
+   },
+   {
+    "id": "w2",
+    "t": "هناك كثير من ~.",
+    "read": "hunāka kathīrun mina ~.",
+    "ko": "~가 하나도 없어요.",
+    "en": "There isn't any ~."
+   },
+   {
+    "id": "w3",
+    "t": "ليس عندي أي ~.",
+    "read": "laysa ʿindī ayyu ~.",
+    "ko": "~는 얼마나 있어요?",
+    "en": "How much ~ is there?"
+   },
+   {
+    "id": "w4",
+    "t": "قليل من ~.",
+    "read": "qalīlun mina ~.",
+    "ko": "~는 몇 개 있어요?",
+    "en": "How many ~ are there?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "냉장고에 있는 것과 없는 것을 3문장으로 쓰세요. some, any, a lot of를 쓰세요.",
+    "en": "Write 3 sentences about what is and isn't in your fridge. Use some, any and a lot of."
+   },
+   "must_include": [
+    {
+     "label": "بعض ~",
+     "match": [
+      "بعض"
+     ]
+    },
+    {
+     "label": "كثير من ~",
+     "match": [
+      "كثير من"
+     ]
+    },
+    {
+     "label": "ليس عندي أي ~",
+     "match": [
+      "ليس عندي أي"
+     ]
+    }
+   ],
+   "model": "عندي بعض الفواكه. هناك كثير من الحليب. ليس عندي أي بيض.",
+   "model_trans": {
+    "ko": "냉장고에 우유가 조금 있어요. 달걀은 하나도 없어요. 사과는 많이 있어요.",
+    "en": "There is some milk in the fridge. There aren't any eggs. There are a lot of apples."
+   }
+  }
+ }
+}

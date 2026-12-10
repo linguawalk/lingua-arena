@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_a2_u45",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 45,
+  "concept": "A2.U45",
+  "status": "live",
+  "title": {
+   "target": "أحب وأريد: الفعل بعد الفعل",
+   "ko": "좋아하는 것과 하고 싶은 것: 동사 + -ing / to",
+   "en": "Liking and wanting: verb + -ing or to"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "أُحِبّ",
+   "pos": "verb",
+   "read": "uhibb",
+   "ko": "즐기다",
+   "en": "enjoy",
+   "ex": {
+    "t": "أحب أن أقرأ.",
+    "read": "uhibbu an aqra'.",
+    "ko": "나는 요리하는 것을 즐겨요.",
+    "en": "I enjoy cooking."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَكْرَه",
+   "pos": "verb",
+   "read": "akrah",
+   "ko": "좋아하다",
+   "en": "like",
+   "ex": {
+    "t": "أكره أن أنتظر.",
+    "read": "akrahu an antazir.",
+    "ko": "나는 수영하는 것을 좋아해요.",
+    "en": "I like swimming."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "أَسْتَمْتِعُ بِـ",
+   "pos": "verb",
+   "read": "astamtiʿu biـ",
+   "ko": "싫어하다",
+   "en": "hate",
+   "ex": {
+    "t": "أستمتع بالمشي.",
+    "read": "astamtiʿu biālmashyi.",
+    "ko": "나는 일찍 일어나는 것을 싫어해요.",
+    "en": "I hate getting up early."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أُفَضِّل",
+   "pos": "verb",
+   "read": "ufaddil",
+   "ko": "원하다",
+   "en": "want",
+   "ex": {
+    "t": "أفضل القراءة على التلفاز.",
+    "read": "ufaddilu al-qirā'a ʿalā at-tilfāz.",
+    "ko": "나는 여행하고 싶어요.",
+    "en": "I want to travel."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "أَنْوِي",
+   "pos": "verb",
+   "read": "anwī",
+   "ko": "희망하다",
+   "en": "hope",
+   "ex": {
+    "t": "أنوي أن أسافر.",
+    "read": "anwī an asāfir.",
+    "ko": "나는 의사가 되기를 바라요.",
+    "en": "I hope to be a doctor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَتَمَنَّى",
+   "pos": "verb",
+   "read": "atamannā",
+   "ko": "계획하다",
+   "en": "plan",
+   "ex": {
+    "t": "أتمنى أن أنجح.",
+    "read": "atamannā an anjah.",
+    "ko": "나는 내년에 이사할 계획이에요.",
+    "en": "I plan to move next year."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "أُفَكِّرُ فِي",
+   "pos": "verb",
+   "read": "ufakkiru fī",
+   "ko": "끝내다",
+   "en": "finish",
+   "ex": {
+    "t": "أفكر في السفر.",
+    "read": "ufakkiru fī as-safar.",
+    "ko": "나는 숙제를 끝냈어요.",
+    "en": "I finished doing my homework."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "أَتَوَقَّفُ عَنْ",
+   "pos": "verb",
+   "read": "atawaqqafu ʿan",
+   "ko": "그만두다",
+   "en": "stop",
+   "ex": {
+    "t": "توقفت عن التدخين.",
+    "read": "tawaqqaftu ʿani at-tadkhīn.",
+    "ko": "담배를 그만 피웠어요.",
+    "en": "He stopped smoking."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "أَبْدَأ",
+   "pos": "verb",
+   "read": "abda'",
+   "ko": "시작하다",
+   "en": "start",
+   "ex": {
+    "t": "أبدأ أن أدرس.",
+    "read": "abda'u an adrus.",
+    "ko": "비가 오기 시작했어요.",
+    "en": "It started to rain."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "قَرَّرَ",
+   "pos": "verb",
+   "read": "qarrara",
+   "ko": "결정하다",
+   "en": "decide",
+   "ex": {
+    "t": "قررت أن أدرس.",
+    "read": "qarrartu an adrus.",
+    "ko": "나는 가기로 결정했어요.",
+    "en": "I decided to go."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "동사 뒤 동사: أُحِبُّ أَنْ ~ · أَسْتَمْتِعُ بِـ + 명사 · أَنْوِي أَنْ ~ · أُفَضِّلُ ~",
+   "en": "Verb patterns: أحب أن ~ · أستمتع بـ + noun · أنوي أن ~ · أفضّل ~"
+  },
+  "explain": {
+   "ko": "한 동사 뒤에 다른 동사를 이을 때는 두 가지 방식이 있습니다. ① 'أن + 접속법': أحب أن أقرأ, أنوي أن أسافر, أتمنى أن أنجح, قررت أن أدرس. ② 전치사 + 동명사: أستمتع بالمشي, أفكر في السفر, توقفت عن التدخين. '더 좋아하다'는 'أفضل A على B'(B보다 A를 좋아하다)입니다. '싫어하다'는 'أكره أن'입니다. 동명사(مصدر)는 명사처럼 'ال'과 함께 씁니다: القراءة, المشي, السفر.",
+   "en": "Two ways to follow a verb with another verb: ① أن + subjunctive: أحب أن أقرأ, أنوي أن أسافر, أتمنى أن أنجح, قررت أن أدرس; ② preposition + verbal noun: أستمتع بالمشي, أفكر في السفر, توقفت عن التدخين. 'Prefer A to B' is أفضل A على B. 'Hate' is أكره أن. The verbal noun (مصدر) works like a noun with ال: القراءة, المشي, السفر."
+  },
+  "table": {
+   "head": [
+    "동사 / فعل",
+    "뒤 구조 / ما بعده",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أحب / أكره / أنوي / أتمنى",
+     "أن + 접속법",
+     "أحب أن أقرأ."
+    ],
+    [
+     "أستمتع",
+     "بـ + مصدر",
+     "أستمتع بالمشي."
+    ],
+    [
+     "أفكر",
+     "في + مصدر",
+     "أفكر في السفر."
+    ],
+    [
+     "توقف",
+     "عن + مصدر",
+     "توقفت عن التدخين."
+    ],
+    [
+     "أفضل A على B",
+     "A를 B보다",
+     "أفضل القراءة على التلفاز."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'أن' 뒤 동사는 접속법(어미 -َ)입니다.",
+    "en": "After أن the verb is subjunctive."
+   },
+   {
+    "ko": "مصدر는 'ال' + 동명사입니다.",
+    "en": "المصدر takes ال."
+   },
+   {
+    "ko": "전치사는 동사마다 외웁니다.",
+    "en": "Memorise each verb's preposition."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أحب أن أقرأ كل مساء.",
+    "read": "uhibbu an aqra'a kulla masā'.",
+    "ko": "나는 요리하는 것을 즐겨요.",
+    "en": "I enjoy cooking."
+   },
+   {
+    "t": "أستمتع بالمشي في الحديقة.",
+    "read": "astamtiʿu biālmashyi fī al-hadīqa.",
+    "ko": "나는 수영하는 것을 좋아해요.",
+    "en": "I like swimming."
+   },
+   {
+    "t": "أنوي أن أسافر في الصيف.",
+    "read": "anwī an usāfira fī as-sayf.",
+    "ko": "나는 여행하고 싶어요.",
+    "en": "I want to travel."
+   },
+   {
+    "t": "أفضل القراءة على التلفاز.",
+    "read": "ufaddilu al-qirā'a ʿalā at-tilfāz.",
+    "ko": "나는 내년에 이사할 계획이에요.",
+    "en": "I plan to move next year."
+   },
+   {
+    "t": "قررت أن أدرس كل يوم.",
+    "read": "qarrartu an adrusa kulla yawm.",
+    "ko": "그는 담배를 끊었어요.",
+    "en": "He stopped smoking."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أحب ___ أقرأ كل مساء.",
+    "options": [
+     "أن",
+     "في",
+     "إلى"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "أستمتع ___ المشي.",
+    "options": [
+     "بـ",
+     "في",
+     "إلى"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أنوي أن ___ في الصيف. (travel)",
+    "options": [
+     "أسافر",
+     "سافرت",
+     "سافر"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "أفضل القراءة ___ التلفاز.",
+    "options": [
+     "على",
+     "من",
+     "في"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تحب أن تفعل؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 뭘 하는 것을 즐겨요?",
+     "en": "(Question) What do you enjoy doing?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أحب أن أقرأ.",
+       "قرأت أمس.",
+       "سأقرأ."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تنوي أن تسافر؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 내년에 뭘 하고 싶어요?",
+     "en": "(Question) What do you want to do next year?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، أنوي أن أسافر.",
+       "سافرت أمس.",
+       "أنا مسافر."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تستمتع بالمشي؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، أحب أن أمشي في الحديقة."
+      },
+      {
+       "s": "A",
+       "t": "وماذا تفضل: القراءة أو التلفاز؟"
+      },
+      {
+       "s": "B",
+       "t": "أفضل القراءة على التلفاز."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 취미가 뭐야?\nB: 나는 요리하는 것을 즐겨. 너는?\nA: 나는 수영하는 것을 좋아해. 내년에는 프랑스에 가고 싶어.\nB: 좋겠다. 나도 가기로 결정했어.",
+     "en": "A: What do you enjoy doing?\nB: I enjoy cooking. What about you?\nA: I like swimming. Next year I want to go to France.\nB: That sounds great. I've decided to go too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يفضل B؟",
+      "options": [
+       "القراءة",
+       "التلفاز",
+       "المشي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أحب أن أقرأ كل مساء وأستمتع بالمشي في الحديقة. أكره أن أنتظر. أنوي أن أسافر في الصيف وأفكر في زيارة المغرب. قررت أن أدرس كل يوم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요, 에바예요. 저는 요리하는 것을 즐겨요. 하지만 설거지하는 것은 싫어해요. 내년에 저는 파리로 이사할 계획이에요. 거기서 요리 학교에 다니고 싶어요.",
+     "en": "Hello, I'm Eva. I enjoy cooking. But I hate washing up. Next year I plan to move to Paris. I want to go to a cooking school there."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا قرر المتحدث؟",
+      "options": [
+       "أن يدرس كل يوم",
+       "أن يسافر غدًا",
+       "أن يعمل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تنوون أن تفعلوا؟"
+      },
+      {
+       "s": "B",
+       "t": "نفكر في زيارة المتحف."
+      },
+      {
+       "s": "A",
+       "t": "وهل تحبون المشي؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، نستمتع به."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 취미가 뭐예요?\n손님: 수영하는 것을 좋아해요.\n직원: 내년에 뭘 하고 싶으세요?\n손님: 여행하고 싶어요.",
+     "en": "Interviewer: What do you enjoy doing?\nGuest: I like swimming.\nInterviewer: What do you want to do next year?\nGuest: I want to travel."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "يفكرون في زيارة ______",
+      "answers": [
+       "المتحف"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "يستمتعون ______",
+      "answers": [
+       "بالمشي",
+       "به"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أحب ___ أقرأ كل مساء.\n2) أستمتع ___ المشي.\n3) أفضل القراءة ___ التلفاز.",
+    "trans": {
+     "ko": "1) 나는 요리하는 것을 즐겨요. 2) 나는 여행하고 싶어요. 3) 나는 내년에 이사할 계획이에요.",
+     "en": "1) I enjoy cooking. 2) I want to travel. 3) I plan to move next year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أحب ___ أقرأ كل مساء.",
+      "options": [
+       "أن",
+       "في",
+       "إلى"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أستمتع ___ المشي.",
+      "options": [
+       "بـ",
+       "في",
+       "إلى"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أفضل القراءة ___ التلفاز.",
+      "options": [
+       "على",
+       "من",
+       "في"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أنوي (1) أسافر في الصيف. (2) في زيارة المغرب. قررت (3) أدرس كل يوم.",
+    "trans": {
+     "ko": "안녕하세요, 에바예요. 저는 요리하는 것을 즐겨요. 하지만 설거지하는 것은 싫어해요. 내년에 저는 파리로 이사할 계획이에요.",
+     "en": "Hello, I'm Eva. I enjoy cooking. But I hate washing up. Next year I plan to move to Paris."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "أن",
+       "في",
+       "إلى"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "أفكر",
+       "فكرت",
+       "سأفكر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أن",
+       "في",
+       "إلى"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "استبيان الهوايات\nأحب: القراءة ☑ المشي ☑\nأكره: الانتظار ☑\nأفضل: القراءة على التلفاز",
+    "trans": {
+     "ko": "동아리 안내\n수영 동아리\n수영을 좋아하는 사람 환영\n매주 토요일",
+     "en": "CLUB NOTICE\nSwimming club\nAnyone who likes swimming is welcome\nEvery Saturday"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يكره؟",
+      "options": [
+       "الانتظار",
+       "القراءة",
+       "المشي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يفضل؟",
+      "options": [
+       "القراءة",
+       "التلفاز",
+       "المشي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "تحب سلمى أن تمشي. تستمتع بالحديقة. تنوي أن تشتري كلبًا.",
+    "trans": {
+     "ko": "에바는 요리하는 것을 즐겨요. 그녀는 설거지를 싫어해요. 그녀는 내년에 파리로 이사할 계획이에요.",
+     "en": "Eva enjoys cooking. She hates washing up. She plans to move to Paris next year."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "تحب سلمى المشي.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "اشترت سلمى كلبًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سلمى تسكن في الجبل.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ماذا تحب أن تفعل؟",
+    "read": "mādhā tuhibbu an tafʿal?",
+    "ko": "취미가 뭐예요?",
+    "en": "What do you enjoy doing?",
+    "situation": {
+     "ko": "취미를 물을 때",
+     "en": "Asking about hobbies"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أحب أن أقرأ.",
+    "read": "uhibbu an aqra'.",
+    "ko": "나는 요리하는 것을 즐겨요.",
+    "en": "I enjoy cooking.",
+    "situation": {
+     "ko": "즐기는 일을 말할 때",
+     "en": "Saying what you enjoy"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "أستمتع بالمشي.",
+    "read": "astamtiʿu biālmashy.",
+    "ko": "나는 수영하는 것을 좋아해요.",
+    "en": "I like swimming.",
+    "situation": {
+     "ko": "좋아하는 일을 말할 때",
+     "en": "Saying what you like"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أفضل القراءة على التلفاز.",
+    "read": "ufaddilu al-qirā'a ʿalā at-tilfāz.",
+    "ko": "나는 일찍 일어나는 것을 싫어해요.",
+    "en": "I hate getting up early.",
+    "situation": {
+     "ko": "싫어하는 일을 말할 때",
+     "en": "Saying what you hate"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أنوي أن أسافر.",
+    "read": "anwī an usāfir.",
+    "ko": "나는 여행하고 싶어요.",
+    "en": "I want to travel.",
+    "situation": {
+     "ko": "소망을 말할 때",
+     "en": "Saying what you want"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أفكر في زيارة المغرب.",
+    "read": "ufakkiru fī ziyāra al-maghrib.",
+    "ko": "나는 내년에 이사할 계획이에요.",
+    "en": "I plan to move next year.",
+    "situation": {
+     "ko": "계획을 말할 때",
+     "en": "Talking about plans"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أكره أن أنتظر.",
+    "read": "akrahu an antazir.",
+    "ko": "나는 가기로 결정했어요.",
+    "en": "I decided to go.",
+    "situation": {
+     "ko": "결정을 말할 때",
+     "en": "Talking about a decision"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "قررت أن أدرس.",
+    "read": "qarrartu an adrus.",
+    "ko": "그는 담배를 끊었어요.",
+    "en": "He stopped smoking.",
+    "situation": {
+     "ko": "습관을 말할 때",
+     "en": "Talking about a habit"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أحب أن ~.",
+    "read": "uhibbu an ~.",
+    "ko": "~하는 것을 즐겨요.",
+    "en": "I enjoy + -ing."
+   },
+   {
+    "id": "w2",
+    "t": "أستمتع بـ~.",
+    "read": "astamtiʿu biـ~.",
+    "ko": "~하고 싶어요.",
+    "en": "I want to + verb."
+   },
+   {
+    "id": "w3",
+    "t": "أنوي أن ~.",
+    "read": "anwī an ~.",
+    "ko": "~할 계획이에요.",
+    "en": "I plan to + verb."
+   },
+   {
+    "id": "w4",
+    "t": "أفضل ~ على ~.",
+    "read": "ufaddilu ~ ʿalā ~.",
+    "ko": "~하는 것을 싫어해요.",
+    "en": "I hate + -ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "enjoy, want, plan을 써서 자신에 대해 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about yourself using enjoy, want and plan."
+   },
+   "must_include": [
+    {
+     "label": "أحب أن ~",
+     "match": [
+      "أحب أن"
+     ]
+    },
+    {
+     "label": "أستمتع بـ ~",
+     "match": [
+      "أستمتع"
+     ]
+    },
+    {
+     "label": "أنوي أن ~",
+     "match": [
+      "أنوي أن"
+     ]
+    }
+   ],
+   "model": "أحب أن أقرأ. أستمتع بالمشي. أنوي أن أسافر في الصيف.",
+   "model_trans": {
+    "ko": "나는 요리하는 것을 즐겨요. 나는 여행하고 싶어요. 나는 내년에 이사할 계획이에요.",
+    "en": "I enjoy cooking. I want to travel. I plan to move next year."
+   }
+  }
+ }
+}

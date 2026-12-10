@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "ar_a2_u32",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 32,
+  "concept": "A2.U32",
+  "status": "live",
+  "title": {
+   "target": "عند الطبيب",
+   "ko": "병원에서",
+   "en": "At the doctor's"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "صُدَاع",
+   "pos": "noun",
+   "read": "sudāʿ",
+   "ko": "두통",
+   "en": "headache",
+   "ex": {
+    "t": "عندي صداع قوي.",
+    "read": "ʿindī sudāʿun qawiyy.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "سُعَال",
+   "pos": "noun",
+   "read": "suʿāl",
+   "ko": "기침",
+   "en": "cough",
+   "ex": {
+    "t": "عندي سعال منذ يومين.",
+    "read": "ʿindī suʿālun mundhu yawmayn.",
+    "ko": "나는 기침이 나요.",
+    "en": "I have a cough."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "حُمَّى",
+   "pos": "noun",
+   "read": "hummā",
+   "ko": "열",
+   "en": "fever",
+   "ex": {
+    "t": "عندها حمى.",
+    "read": "ʿindahā hummā.",
+    "ko": "아이는 열이 있어요.",
+    "en": "The child has a fever."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مَعِدَة",
+   "pos": "noun",
+   "read": "maʿida",
+   "ko": "배",
+   "en": "stomach",
+   "ex": {
+    "t": "أشعر بألم في معدتي.",
+    "read": "ashʿuru bi'alamin fī maʿidatī.",
+    "ko": "배가 아파요.",
+    "en": "I have a stomach ache."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "طَبِيب",
+   "pos": "noun",
+   "read": "tabīb",
+   "ko": "의사",
+   "en": "doctor",
+   "ex": {
+    "t": "أريد أن أرى الطبيب.",
+    "read": "urīdu an arā at-tabīb.",
+    "ko": "의사에게 가야 해요.",
+    "en": "You should see a doctor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "دَوَاء",
+   "pos": "noun",
+   "read": "dawā'",
+   "ko": "약",
+   "en": "medicine",
+   "ex": {
+    "t": "خذ هذا الدواء مرتين يوميا.",
+    "read": "khudh hadhā ad-dawā'a marratayni yawmiyyan.",
+    "ko": "이 약을 드세요.",
+    "en": "Take this medicine."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مَوْعِد",
+   "pos": "verb",
+   "read": "mawʿid",
+   "ko": "쉬다",
+   "en": "rest",
+   "ex": {
+    "t": "عندي موعد عند الطبيب.",
+    "read": "ʿindī mawʿidun ʿinda at-tabīb.",
+    "ko": "집에서 쉬세요.",
+    "en": "Rest at home."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَرِيض",
+   "pos": "noun",
+   "read": "marīd",
+   "ko": "물",
+   "en": "water",
+   "ex": {
+    "t": "أنا مريض منذ أمس.",
+    "read": "anā marīdun mundhu ams.",
+    "ko": "물을 많이 마시세요.",
+    "en": "Drink plenty of water."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِرْتَحْ",
+   "pos": "adj",
+   "read": "irtah",
+   "ko": "아픈",
+   "en": "ill",
+   "ex": {
+    "t": "ارتح واشرب ماء.",
+    "read": "irtah wāshrab mā'an.",
+    "ko": "저는 아파서 학교에 못 갔어요.",
+    "en": "I was ill, so I didn't go to school."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "يَجِب",
+   "pos": "noun",
+   "read": "yajib",
+   "ko": "예약",
+   "en": "appointment",
+   "ex": {
+    "t": "يجب أن ترتاح.",
+    "read": "yajibu an tartāha.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "진료: عِنْدِي صُدَاع · أَشْعُرُ بِأَلَمٍ فِي ~ · يَجِبُ أَنْ تَأْخُذَ اَلدَّوَاء",
+   "en": "At the doctor's: عندي صداع · أشعر بألم في ~ · يجب أن تأخذ الدواء"
+  },
+  "explain": {
+   "ko": "증상은 'عندي + 증상'(~가 있다)이나 'أشعر بألم في + 신체 부위'(~가 아프다)로 말합니다: عندي صداع, أشعر بألم في معدتي. 기간은 'منذ يومين'(이틀 전부터)입니다. 의사의 조언은 명령형과 'يجب أن'으로 합니다: ارتح, اشرب ماء, يجب أن ترتاح. 약 복용은 'خذ الدواء مرتين يوميًا'(하루 두 번)입니다. 예약은 'عندي موعد عند الطبيب'입니다.",
+   "en": "Symptoms: عندي + symptom (I have ...) or أشعر بألم في + body part (I feel pain in ...): عندي صداع, أشعر بألم في معدتي. Duration: منذ يومين. A doctor advises with imperatives and يجب أن: ارتح, اشرب ماء, يجب أن ترتاح. Dosage: خذ الدواء مرتين يوميًا (twice a day). An appointment: عندي موعد عند الطبيب."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "عندي + 증상",
+     "~가 있다",
+     "عندي صداع."
+    ],
+    [
+     "أشعر بألم في ~",
+     "~가 아프다",
+     "أشعر بألم في معدتي."
+    ],
+    [
+     "منذ + 기간",
+     "~ 전부터",
+     "منذ يومين."
+    ],
+    [
+     "خذ ~ مرتين يوميًا",
+     "하루 두 번 드세요",
+     "خذ الدواء مرتين يوميًا."
+    ],
+    [
+     "يجب أن ترتاح",
+     "쉬어야 합니다",
+     "يجب أن ترتاح."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'عندي'는 A1 소유 표현과 같습니다.",
+    "en": "عندي is the A1 possession pattern."
+   },
+   {
+    "ko": "'يوميًا' = 매일.",
+    "en": "يوميًا = daily."
+   },
+   {
+    "ko": "'ما بك؟' = 어디가 아파요?",
+    "en": "ما بك؟ = what's wrong?"
+   }
+  ],
+  "examples": [
+   {
+    "t": "عندي صداع قوي.",
+    "read": "ʿindī sudāʿun qawiyy.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   },
+   {
+    "t": "أشعر بألم في معدتي.",
+    "read": "ashʿuru bi'alamin fī maʿidatī.",
+    "ko": "나는 열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough."
+   },
+   {
+    "t": "عندي سعال منذ يومين.",
+    "read": "ʿindī suʿālun mundhu yawmayn.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor."
+   },
+   {
+    "t": "خذ هذا الدواء مرتين يوميا.",
+    "read": "khudh hadhā ad-dawā'a marratayni yawmiyyan.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day."
+   },
+   {
+    "t": "يجب أن ترتاح وتشرب ماء.",
+    "read": "yajibu an tartāha watashraba mā'an.",
+    "ko": "집에서 쉬어야 해요.",
+    "en": "You have to rest at home."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ صداع قوي. (I have)",
+    "options": [
+     "عندي",
+     "ليس",
+     "كان"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "أشعر ___ في معدتي. (pain)",
+    "options": [
+     "بألم",
+     "بصداع",
+     "بحمى"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "عندي سعال ___ يومين.",
+    "options": [
+     "منذ",
+     "قبل",
+     "لمدة"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "خذ الدواء مرتين ___.",
+    "options": [
+     "يوميًا",
+     "أمس",
+     "غدًا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما بك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어디가 아파요?",
+     "en": "(Question) What's the matter?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "عندي صداع.",
+       "كنت في البيت.",
+       "أنا طالب."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "منذ متى عندك الحمى؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 약은 어떻게 먹어요?",
+     "en": "(Question) How do I take this medicine?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "منذ أمس.",
+       "لمدة غد.",
+       "غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما بك؟"
+      },
+      {
+       "s": "B",
+       "t": "عندي صداع وسعال منذ يومين."
+      },
+      {
+       "s": "A",
+       "t": "يجب أن ترتاح وتشرب ماء."
+      },
+      {
+       "s": "B",
+       "t": "وهل آخذ دواء؟"
+      },
+      {
+       "s": "A",
+       "t": "نعم، مرتين يوميًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어디가 아프세요?\nB: 머리가 아프고 열이 있어요.\nA: 언제부터 그랬어요?\nB: 이틀 전부터요. 기침도 해요.",
+     "en": "A: What's the matter?\nB: I have a headache and a fever.\nA: How long have you had them?\nB: For two days. I have a cough too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم مرة يأخذ B الدواء؟",
+      "options": [
+       "مرتين يوميًا",
+       "مرة واحدة",
+       "ثلاث مرات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أنا مريض منذ أمس. عندي صداع قوي وأشعر بألم في معدتي. عندي موعد عند الطبيب في الخامسة. سأسأله عن الدواء."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى موعد الطبيب؟",
+      "options": [
+       "في الخامسة",
+       "في الثالثة",
+       "غدًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما مشكلتك؟"
+      },
+      {
+       "s": "B",
+       "t": "عندي حمى وسعال."
+      },
+      {
+       "s": "A",
+       "t": "خذ هذا الدواء مرتين يوميًا."
+      },
+      {
+       "s": "B",
+       "t": "شكرًا يا دكتور."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 예약하셨어요?\n손님: 네, 3시에 예약했어요.\n직원: 성함이 어떻게 되세요?\n손님: 에바 리예요.",
+     "en": "Receptionist: Do you have an appointment?\nGuest: Yes, at three o'clock.\nReceptionist: What's your name?\nGuest: Eva Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "عنده حمى و ______",
+      "answers": [
+       "سعال"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الدواء ______ يوميًا",
+      "answers": [
+       "مرتين"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ صداع قوي.\n2) أشعر ___ في معدتي.\n3) عندي سعال ___ يومين.",
+    "trans": {
+     "ko": "1) 나는 머리가 아파요. 2) 의사에게 가는 게 좋겠어요. 3) 이 약을 하루에 두 번 드세요.",
+     "en": "1) I have a headache. 2) You should see a doctor. 3) Take this medicine twice a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ صداع قوي.",
+      "options": [
+       "عندي",
+       "ليس",
+       "كان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أشعر ___ في معدتي.",
+      "options": [
+       "بألم",
+       "بصداع",
+       "بحمى"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "عندي سعال ___ يومين.",
+      "options": [
+       "منذ",
+       "قبل",
+       "لمدة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أنا مريض (1) أمس. عندي صداع (2) ألم في معدتي. (3) أن أرتاح.",
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "منذ",
+       "قبل",
+       "لمدة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "وأشعر بـ",
+       "ولم",
+       "ولن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "يجب",
+       "ممنوع",
+       "لم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "وصفة طبية\nدواء: بنادول\nالجرعة: مرتان يوميًا\nالمدة: ثلاثة أيام",
+    "trans": {
+     "ko": "진료 카드\n환자: 에바 리\n증상: 두통, 열\n처방: 약 하루 2회",
+     "en": "PATIENT CARD\nName: Eva Lee\nSymptoms: headache, fever\nTreatment: medicine twice a day"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم يومًا؟",
+      "options": [
+       "ثلاثة",
+       "يومان",
+       "أسبوع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كم مرة يوميًا؟",
+      "options": [
+       "مرتان",
+       "مرة",
+       "ثلاث"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "عند ليلى حمى وسعال. ذهبت إلى الطبيب. قال لها أن ترتاح في البيت.",
+    "trans": {
+     "ko": "톰은 열이 나고 기침을 해요. 그는 의사에게 갔어요. 의사는 그에게 집에서 쉬라고 했어요.",
+     "en": "Tom has a fever and a cough. He went to the doctor. The doctor told him to rest at home."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ذهبت ليلى إلى الطبيب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "قال الطبيب سافري.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ليلى مريضة منذ شهر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ما بك؟",
+    "read": "mā bik?",
+    "ko": "어디가 아파요?",
+    "en": "What's the matter?",
+    "situation": {
+     "ko": "증상을 물을 때",
+     "en": "Asking what is wrong"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "عندي صداع وسعال.",
+    "read": "ʿindī sudāʿun wasuʿāl.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache.",
+    "situation": {
+     "ko": "증상을 말할 때",
+     "en": "Saying a symptom"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "أشعر بألم في معدتي.",
+    "read": "ashʿuru bi'alamin fī maʿidatī.",
+    "ko": "열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough.",
+    "situation": {
+     "ko": "여러 증상을 말할 때",
+     "en": "Saying more symptoms"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "منذ يومين.",
+    "read": "mundhu yawmayn.",
+    "ko": "언제부터 아팠어요?",
+    "en": "How long have you felt ill?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "عندي موعد عند الطبيب.",
+    "read": "ʿindī mawʿidun ʿinda at-tabīb.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "خذ هذا الدواء مرتين يوميا.",
+    "read": "khudh hadhā ad-dawā'a marratayni yawmiyyan.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day.",
+    "situation": {
+     "ko": "약 복용법을 말할 때",
+     "en": "Saying how to take medicine"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "يجب أن ترتاح.",
+    "read": "yajibu an tartāh.",
+    "ko": "물을 많이 마셔야 해요.",
+    "en": "You have to drink plenty of water.",
+    "situation": {
+     "ko": "필요한 일을 말할 때",
+     "en": "Saying what is necessary"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "اشرب ماء كثيرا.",
+    "read": "ishrab mā'an kathīran.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Talking about an appointment"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "عندي ~.",
+    "read": "ʿindī ~.",
+    "ko": "나는 ~이 아파요.",
+    "en": "I have a ~."
+   },
+   {
+    "id": "w2",
+    "t": "أشعر بألم في ~.",
+    "read": "ashʿuru bi'alamin fī ~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "You should ~."
+   },
+   {
+    "id": "w3",
+    "t": "خذ الدواء ~.",
+    "read": "khudhi ad-dawā'a ~.",
+    "ko": "~해야 해요.",
+    "en": "You have to ~."
+   },
+   {
+    "id": "w4",
+    "t": "يجب أن ~.",
+    "read": "yajibu an ~.",
+    "ko": "~하지 마세요.",
+    "en": "Don't ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "아플 때 하는 말을 3문장으로 써 보세요: 증상, 의사의 조언, 약 복용법.",
+    "en": "Write 3 sentences: your symptom, the doctor's advice and how to take the medicine."
+   },
+   "must_include": [
+    {
+     "label": "عندي ~",
+     "match": [
+      "عندي"
+     ]
+    },
+    {
+     "label": "ألم في ~ / منذ ~",
+     "match": [
+      "ألم",
+      "منذ"
+     ]
+    },
+    {
+     "label": "يجب أن / خذ",
+     "match": [
+      "يجب",
+      "خذ"
+     ]
+    }
+   ],
+   "model": "عندي صداع منذ أمس. أشعر بألم في معدتي. يجب أن ترتاح. خذ الدواء مرتين يوميًا.",
+   "model_trans": {
+    "ko": "나는 머리가 아파요. 의사가 집에서 쉬라고 했어요. 이 약을 하루에 두 번 먹어요.",
+    "en": "I have a headache. The doctor says I should rest at home. I take this medicine twice a day."
+   }
+  }
+ }
+}

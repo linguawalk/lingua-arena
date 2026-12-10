@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_a2_u28",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 28,
+  "concept": "A2.U28",
+  "status": "live",
+  "title": {
+   "target": "قليل وبضع وكثير",
+   "ko": "a few, a little, a lot of: 수량 표현",
+   "en": "A few, a little, a lot of"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بِضْعَة",
+   "pos": "det",
+   "read": "bidʿa",
+   "ko": "몇 개의 (셀 수 있는)",
+   "en": "a few",
+   "ex": {
+    "t": "اشتريت بضعة تفاحات.",
+    "read": "ishtaraytu bidʿa tuffāhāt.",
+    "ko": "나는 친구가 몇 명 있어요.",
+    "en": "I have a few friends."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "عَدَدٌ قَلِيلٌ مِنْ",
+   "pos": "det",
+   "read": "ʿadadun qalīlun min",
+   "ko": "조금의 (셀 수 없는)",
+   "en": "a little",
+   "ex": {
+    "t": "في الفصل عدد قليل من الطلاب.",
+    "read": "fī al-fasli ʿadadun qalīlun mina at-tullāb.",
+    "ko": "나는 우유를 조금 마셔요.",
+    "en": "I drink a little milk."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "كَثِيرٌ مِنَ",
+   "pos": "det",
+   "read": "kathīrun mina",
+   "ko": "많은",
+   "en": "a lot of",
+   "ex": {
+    "t": "في البيت كثير من الكتب.",
+    "read": "fī al-bayti kathīrun mina al-kutub.",
+    "ko": "그는 책이 많아요.",
+    "en": "He has a lot of books."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "وَفِير",
+   "pos": "det",
+   "read": "wafīr",
+   "ko": "별로 많지 않은 (수)",
+   "en": "not many",
+   "ex": {
+    "t": "هناك طعام وفير.",
+    "read": "hunāka taʿāmun wafīr.",
+    "ko": "나는 친구가 많지 않아요.",
+    "en": "I don't have many friends."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "لَيْسَ كَثِيرًا",
+   "pos": "det",
+   "read": "laysa kathīran",
+   "ko": "별로 많지 않은 (양)",
+   "en": "not much",
+   "ex": {
+    "t": "ليس عندي كثير.",
+    "read": "laysa ʿindī kathīrun.",
+    "ko": "나는 시간이 많지 않아요.",
+    "en": "I don't have much time."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "سُكَّر",
+   "pos": "det",
+   "read": "sukkar",
+   "ko": "많은 (수)",
+   "en": "many",
+   "ex": {
+    "t": "قليل من السكر.",
+    "read": "qalīlun mina as-sukkar.",
+    "ko": "공원에 사람이 많아요?",
+    "en": "Are there many people in the park?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تُفَّاحَة",
+   "pos": "det",
+   "read": "tuffāha",
+   "ko": "많은 (양)",
+   "en": "much",
+   "ex": {
+    "t": "تفاحة واحدة.",
+    "read": "tuffāha wāhida.",
+    "ko": "너 돈 많이 있어?",
+    "en": "Do you have much money?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "فَاكِهَة",
+   "pos": "noun",
+   "read": "fākiha",
+   "ko": "설탕",
+   "en": "sugar",
+   "ex": {
+    "t": "فواكه طازجة.",
+    "read": "fawākihu tāzija.",
+    "ko": "커피에 설탕을 조금 넣었어요.",
+    "en": "I put a little sugar in my coffee."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "عِنَب",
+   "pos": "noun",
+   "read": "ʿinab",
+   "ko": "사과",
+   "en": "apple",
+   "ex": {
+    "t": "بعض العنب.",
+    "read": "baʿdu al-ʿinab.",
+    "ko": "냉장고에 사과가 몇 개 있어요.",
+    "en": "There are a few apples in the fridge."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "لَا شَيْءَ",
+   "pos": "det",
+   "read": "lā shay'a",
+   "ko": "충분한",
+   "en": "plenty of",
+   "ex": {
+    "t": "لا شيء في الثلاجة.",
+    "read": "lā shay'a fī ath-thallāja.",
+    "ko": "우리는 시간이 충분해요.",
+    "en": "We have plenty of time."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "수량 표현: عَدَدٌ قَلِيلٌ مِنْ · بِضْعَة · مَا فِيهِ كَثِير · وَفِير",
+   "en": "Quantifiers: عدد قليل من · بضعة · ليس كثيرًا · وفير"
+  },
+  "explain": {
+   "ko": "셀 수 있는 것에는 'عدد قليل من + 복수'(적은 수의 ~), 'عدد كبير من'(많은 수의 ~), 'بضعة + 단수형 수사'(몇 개의 ~)를 씁니다: بضع تفاحات. 셀 수 없는 것에는 'قليل من + 단수'(약간의), 'كثير من'(많은)을 씁니다: قليل من السكر. '많지 않다'는 'ليس كثيرًا'이고 '풍부하다'는 'وفير'입니다. 부정에서는 'ليس عندي إلا قليل'(조금밖에 없다)도 자주 씁니다. '아무것도 없다'는 'لا شيء'입니다.",
+   "en": "For countable things: عدد قليل من + plural (a few), عدد كبير من (many), بضعة (several). For uncountable: قليل من + singular (a little), كثير من (a lot of): قليل من السكر. 'Not much' is ليس كثيرًا; 'plentiful' is وفير. 'Only a little' is ليس عندي إلا قليل. 'Nothing' is لا شيء."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "عدد قليل من + 복수",
+     "적은 수의 ~",
+     "عدد قليل من الطلاب"
+    ],
+    [
+     "بضعة + 명사",
+     "몇 개의 ~",
+     "بضع تفاحات"
+    ],
+    [
+     "قليل من + 단수",
+     "약간의 ~",
+     "قليل من السكر"
+    ],
+    [
+     "كثير من + 명사",
+     "많은 ~",
+     "كثير من الكتب"
+    ],
+    [
+     "لا شيء",
+     "아무것도 ~없다",
+     "لا شيء في الثلاجة"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'بضعة'는 3~9에 쓰며 뒤의 명사는 복수입니다.",
+    "en": "بضعة is for 3–9; the noun is plural."
+   },
+   {
+    "ko": "'قليل' 앞에 'ال'을 쓰면 뜻이 바뀝니다.",
+    "en": "Adding ال changes the meaning."
+   },
+   {
+    "ko": "'لا شيء'는 부정어입니다.",
+    "en": "لا شيء is itself negative."
+   }
+  ],
+  "examples": [
+   {
+    "t": "اشتريت بضعة تفاحات.",
+    "read": "ishtaraytu bidʿa tuffāhāt.",
+    "ko": "나는 친구가 몇 명 있어요.",
+    "en": "I have a few friends."
+   },
+   {
+    "t": "في الفصل عدد قليل من الطلاب.",
+    "read": "fī al-fasli ʿadadun qalīlun mina at-tullāb.",
+    "ko": "나는 우유를 조금 마셔요.",
+    "en": "I drink a little milk."
+   },
+   {
+    "t": "قليل من السكر يكفي.",
+    "read": "qalīlun mina as-sukkari yakfī.",
+    "ko": "그는 책이 많아요.",
+    "en": "He has a lot of books."
+   },
+   {
+    "t": "في البيت كثير من الكتب.",
+    "read": "fī al-bayti kathīrun mina al-kutub.",
+    "ko": "나는 시간이 많지 않아요.",
+    "en": "I don't have much time."
+   },
+   {
+    "t": "لا شيء في الثلاجة.",
+    "read": "lā shay'a fī ath-thallāja.",
+    "ko": "공원에 사람이 많아요?",
+    "en": "Are there many people in the park?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "اشتريت ___ تفاحات. (a few)",
+    "options": [
+     "بضع",
+     "قليل",
+     "كل"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "في الفصل عدد ___ من الطلاب. (few)",
+    "options": [
+     "قليل",
+     "كثير",
+     "بضع"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ من السكر يكفي.",
+    "options": [
+     "قليل",
+     "بضع",
+     "عدد"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ في الثلاجة. (nothing)",
+    "options": [
+     "لا شيء",
+     "بضع",
+     "كثير"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم تفاحة اشتريت؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 친구가 많아요?",
+     "en": "(Question) Do you have many friends?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بضع تفاحات.",
+       "في المحل.",
+       "أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل في الثلاجة سكر؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 우유가 얼마나 남았어요?",
+     "en": "(Question) How much milk is left?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، قليل.",
+       "في الثلاجة.",
+       "لا أدري."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم طالبًا في الفصل؟"
+      },
+      {
+       "s": "B",
+       "t": "عدد قليل فقط، خمسة طلاب."
+      },
+      {
+       "s": "A",
+       "t": "وكم كتابًا في البيت؟"
+      },
+      {
+       "s": "B",
+       "t": "كثير، أكثر من مئة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 냉장고에 뭐가 있어?\nB: 사과가 몇 개 있고 우유가 조금 있어.\nA: 채소는?\nB: 채소는 많이 있어. 하지만 달걀은 많지 않아.",
+     "en": "A: What's in the fridge?\nB: There are a few apples and a little milk.\nA: What about vegetables?\nB: There are a lot of vegetables. But there aren't many eggs."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم طالبًا في الفصل؟",
+      "options": [
+       "خمسة",
+       "عشرة",
+       "مئة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اشتريت بضع تفاحات وقليلًا من العنب. عندي في البيت كثير من الكتب. لكن ليس عندي سكر ولا لحم. في الثلاجة طعام وفير."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 친구가 많지 않아요. 몇 명뿐이에요. 하지만 모두 좋은 친구예요. 주말에는 시간이 많지 않지만 커피를 조금 마시며 이야기해요.",
+     "en": "I don't have many friends. Just a few. But they are all good friends. At weekends I don't have much time, but we talk over a little coffee."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا ليس عند المتحدث؟",
+      "options": [
+       "سكر ولحم",
+       "كتب",
+       "فواكه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندكم سكر؟"
+      },
+      {
+       "s": "B",
+       "t": "قليل فقط."
+      },
+      {
+       "s": "A",
+       "t": "وهل عندكم فواكه؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، كثير."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 설탕을 넣을까요?\n손님: 조금만 넣어 주세요.\n직원: 우유는요?\n손님: 많이 넣어 주세요.",
+     "en": "Clerk: Would you like sugar?\nGuest: Just a little, please.\nClerk: And milk?\nGuest: A lot, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "عندهم ______ من السكر",
+      "answers": [
+       "قليل"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الفواكه: ______",
+      "answers": [
+       "كثير"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) اشتريت ___ تفاحات.\n2) في الفصل عدد ___ من الطلاب.\n3) ___ في الثلاجة.",
+    "trans": {
+     "ko": "1) 나는 친구가 몇 명 있어요. 2) 나는 우유를 조금 마셔요. 3) 나는 시간이 많지 않아요.",
+     "en": "1) I have a few friends. 2) I drink a little milk. 3) I don't have much time."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "اشتريت ___ تفاحات.",
+      "options": [
+       "بضع",
+       "قليل",
+       "كل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "في الفصل عدد ___ من الطلاب.",
+      "options": [
+       "قليل",
+       "كثير",
+       "بضع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ في الثلاجة.",
+      "options": [
+       "لا شيء",
+       "بضع",
+       "كثير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "اشتريت (1) تفاحات وقليلًا من العنب. عندي (2) من الكتب. لكن ليس عندي (3) سكر.",
+    "trans": {
+     "ko": "저는 친구가 많지 않아요. 몇 명뿐이에요. 하지만 모두 좋은 친구예요. 주말에는 시간이 많지 않지만 커피를 조금 마시며 이야기해요.",
+     "en": "I don't have many friends. Just a few. But they are all good friends. At weekends I don't have much time, but we talk over a little coffee."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بضع",
+       "قليل",
+       "كل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "كثير",
+       "قليل",
+       "بضع"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أي",
+       "بعض",
+       "كثير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "جرد المطبخ\nتفاح: ٥\nعنب: قليل\nسكر: لا شيء\nأرز: كيس",
+    "trans": {
+     "ko": "냉장고 메모\n사과: 3개\n우유: 조금\n채소: 많음",
+     "en": "FRIDGE NOTE\nApples: 3\nMilk: a little\nVegetables: a lot"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كم تفاحة؟",
+      "options": [
+       "٥",
+       "٢",
+       "١٠"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الذي ليس فيه؟",
+      "options": [
+       "السكر",
+       "الأرز",
+       "التفاح"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "في بيت سامي عدد قليل من الكتب. لكن عند أخيه كثير. يحبان القراءة.",
+    "trans": {
+     "ko": "톰은 친구가 몇 명 있어요. 그는 시간이 많지 않아요. 그는 주말에 친구와 커피를 마셔요.",
+     "en": "Tom has a few friends. He doesn't have much time. At weekends he has coffee with his friends."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "عند سامي كتب قليلة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "عند أخي سامي كتب قليلة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الكتب عربية.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "كم تفاحة اشتريت؟",
+    "read": "kam tuffāha ishtarayt?",
+    "ko": "나는 친구가 몇 명 있어요.",
+    "en": "I have a few friends.",
+    "situation": {
+     "ko": "친구 수를 말할 때",
+     "en": "Saying how many friends"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "اشتريت بضع تفاحات.",
+    "read": "ishtaraytu bidʿa tuffāhāt.",
+    "ko": "우유를 조금 마셔요.",
+    "en": "I drink a little milk.",
+    "situation": {
+     "ko": "양을 말할 때",
+     "en": "Saying how much"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "عندي قليل من السكر.",
+    "read": "ʿindī qalīlun mina as-sukkar.",
+    "ko": "그는 책이 많아요.",
+    "en": "He has a lot of books.",
+    "situation": {
+     "ko": "많다고 말할 때",
+     "en": "Saying there are many"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "في الفصل عدد قليل من الطلاب.",
+    "read": "fī al-fasli ʿadadun qalīlun mina at-tullāb.",
+    "ko": "나는 시간이 많지 않아요.",
+    "en": "I don't have much time.",
+    "situation": {
+     "ko": "시간이 부족할 때",
+     "en": "Saying you are short of time"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "في البيت كثير من الكتب.",
+    "read": "fī al-bayti kathīrun mina al-kutub.",
+    "ko": "공원에 사람이 많아요?",
+    "en": "Are there many people in the park?",
+    "situation": {
+     "ko": "수를 물을 때",
+     "en": "Asking about number"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هناك طعام وفير.",
+    "read": "hunāka taʿāmun wafīr.",
+    "ko": "돈이 얼마나 있어요?",
+    "en": "How much money do you have?",
+    "situation": {
+     "ko": "양을 물을 때",
+     "en": "Asking about amount"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا شيء في الثلاجة.",
+    "read": "lā shay'a fī ath-thallāja.",
+    "ko": "냉장고에 사과가 몇 개 있어요.",
+    "en": "There are a few apples in the fridge.",
+    "situation": {
+     "ko": "물건 수를 말할 때",
+     "en": "Describing what is in the fridge"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هذا يكفي.",
+    "read": "hadhā yakfī.",
+    "ko": "커피에 설탕을 조금 넣었어요.",
+    "en": "I put a little sugar in my coffee.",
+    "situation": {
+     "ko": "음식 양을 말할 때",
+     "en": "Talking about food amounts"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "بضعة ~.",
+    "read": "bidʿa ~.",
+    "ko": "~이 몇 개 있어요.",
+    "en": "I have a few ~ (plural)."
+   },
+   {
+    "id": "w2",
+    "t": "قليل من ~.",
+    "read": "qalīlun mina ~.",
+    "ko": "~이 조금 있어요.",
+    "en": "I have a little ~ (uncountable)."
+   },
+   {
+    "id": "w3",
+    "t": "كثير من ~.",
+    "read": "kathīrun mina ~.",
+    "ko": "~이 많이 있어요.",
+    "en": "I have a lot of ~."
+   },
+   {
+    "id": "w4",
+    "t": "لا شيء ~.",
+    "read": "lā shay'a ~.",
+    "ko": "~이 많지 않아요.",
+    "en": "I don't have many / much ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "냉장고에 있는 것에 대해 a few, a little, a lot of를 써서 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about what is in your fridge using a few, a little and a lot of."
+   },
+   "must_include": [
+    {
+     "label": "بضع ~",
+     "match": [
+      "بضع"
+     ]
+    },
+    {
+     "label": "قليل من ~",
+     "match": [
+      "قليل"
+     ]
+    },
+    {
+     "label": "كثير من / لا شيء",
+     "match": [
+      "كثير",
+      "لا شيء"
+     ]
+    }
+   ],
+   "model": "اشتريت بضع تفاحات. عندي قليل من السكر. في البيت كثير من الكتب. لا شيء في الثلاجة.",
+   "model_trans": {
+    "ko": "냉장고에 사과가 몇 개 있어요. 우유가 조금 있어요. 채소는 많이 있어요.",
+    "en": "There are a few apples in the fridge. There is a little milk. There are a lot of vegetables."
+   }
+  }
+ }
+}

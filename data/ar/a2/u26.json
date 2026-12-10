@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_a2_u26",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 26,
+  "concept": "A2.U26",
+  "status": "live",
+  "title": {
+   "target": "الماضي أم الحاضر التام؟",
+   "ko": "현재완료와 과거형 구별하기",
+   "en": "Present perfect or past simple?"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "قَبْلَ",
+   "pos": "adv",
+   "read": "qabla",
+   "ko": "~ 전에",
+   "en": "ago",
+   "ex": {
+    "t": "زرتها قبل سنتين.",
+    "read": "zurtuhā qabla sanatayn.",
+    "ko": "나는 두 주 전에 파리에 갔어요.",
+    "en": "I went to Paris two weeks ago."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "فِي عَام",
+   "pos": "adj",
+   "read": "fī ʿām",
+   "ko": "지난",
+   "en": "last",
+   "ex": {
+    "t": "تخرجت في عام ألفين وعشرين.",
+    "read": "takharrajtu fī ʿāmi alfayni waʿishrīn.",
+    "ko": "지난 주말에 영화를 봤어요.",
+    "en": "I saw a film last weekend."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اَلْأُسْبُوعَ اَلْمَاضِي",
+   "pos": "adv",
+   "read": "al-usbūʿa al-mādī",
+   "ko": "~한 적 있다",
+   "en": "ever",
+   "ex": {
+    "t": "زرت المتحف الأسبوع الماضي.",
+    "read": "zurtu al-mathafa al-usbūʿa al-mādī.",
+    "ko": "너 파리에 가 본 적 있어?",
+    "en": "Have you ever been to Paris?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "سَبَقَ أَنْ",
+   "pos": "adv",
+   "read": "sabaqa an",
+   "ko": "한 번도 ~않다",
+   "en": "never",
+   "ex": {
+    "t": "سبق أن زرت بيروت.",
+    "read": "sabaqa an zurtu bayrūt.",
+    "ko": "나는 한 번도 스키를 안 타 봤어요.",
+    "en": "I have never skied."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَرَّتَيْن",
+   "pos": "prep",
+   "read": "marratayn",
+   "ko": "~에 (연도)",
+   "en": "in",
+   "ex": {
+    "t": "زرتها مرتين.",
+    "read": "zurtuhā marratayn.",
+    "ko": "그는 2019년에 졸업했어요.",
+    "en": "He graduated in 2019."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أَمْس",
+   "pos": "verb",
+   "read": "ams",
+   "ko": "방문하다",
+   "en": "visit",
+   "ex": {
+    "t": "وصلت أمس.",
+    "read": "wasaltu ams.",
+    "ko": "우리는 작년에 할머니를 방문했어요.",
+    "en": "We visited Grandma last year."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَخَرَّجَ",
+   "pos": "adv",
+   "read": "takharraja",
+   "ko": "두 번",
+   "en": "twice",
+   "ex": {
+    "t": "تخرج أخي من الجامعة.",
+    "read": "takharraja akhī mina al-jāmiʿa.",
+    "ko": "나는 거기에 두 번 가 봤어요.",
+    "en": "I have been there twice."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "زَارَ",
+   "pos": "noun",
+   "read": "zāra",
+   "ko": "경험",
+   "en": "experience",
+   "ex": {
+    "t": "زارنا خالي.",
+    "read": "zāranā khālī.",
+    "ko": "좋은 경험이었어요.",
+    "en": "It was a good experience."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَجْرِبَة",
+   "pos": "verb",
+   "read": "tajriba",
+   "ko": "졸업하다",
+   "en": "graduate",
+   "ex": {
+    "t": "كانت تجربة جميلة.",
+    "read": "kānat tajriba jamīla.",
+    "ko": "그녀는 2019년에 졸업했어요.",
+    "en": "She graduated in 2019."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "كَمْ مَرَّة",
+   "pos": "adv",
+   "read": "kam marra",
+   "ko": "어제",
+   "en": "yesterday",
+   "ex": {
+    "t": "كم مرة زرتها؟",
+    "read": "kam marra zurtahā?",
+    "ko": "어제 나는 친구를 만났어요.",
+    "en": "I met a friend yesterday."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "과거 시점: قَبْلَ + 기간 · فِي عَام ~ · اَلْأُسْبُوعَ اَلْمَاضِي vs سَبَقَ أَنْ",
+   "en": "Past time: قبل + duration · في عام ~ · الأسبوع الماضي vs سبق أن"
+  },
+  "explain": {
+   "ko": "경험은 'سبق أن'과 횟수(مرة، مرتين)로 말하고 시점을 말하지 않습니다: سبق أن زرت بيروت. 시점이 나오면 단순 과거형을 씁니다: زرتها قبل سنتين(2년 전에 방문했다), تخرجت في عام 2020, وصلت أمس, زرت المتحف الأسبوع الماضي. '~ 전에'는 'قبل + 기간'입니다. 연도는 'في عام + 연도'입니다. 대화 순서: 먼저 경험을 말하고(سبق أن زرت بيروت) 이어서 시점·내용을 과거형으로 말합니다(زرتها قبل سنتين وأكلت هناك).",
+   "en": "Experiences use سبق أن and counts (مرة, مرتين) without a time: سبق أن زرت بيروت. Once a time is given, use the simple past: زرتها قبل سنتين, تخرجت في عام 2020, وصلت أمس, زرت المتحف الأسبوع الماضي. 'Ago' is قبل + duration; years use في عام + year. A typical flow: state the experience (سبق أن زرت بيروت), then give time and details in the past (زرتها قبل سنتين وأكلت هناك)."
+  },
+  "table": {
+   "head": [
+    "상황 / حالة",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "경험 (시점 없음)",
+     "سبق أن + 과거",
+     "سبق أن زرت بيروت."
+    ],
+    [
+     "시점 있음",
+     "과거형 + قبل ~",
+     "زرتها قبل سنتين."
+    ],
+    [
+     "연도",
+     "في عام + 연도",
+     "تخرجت في عام ٢٠٢٠."
+    ],
+    [
+     "지난 ~",
+     "~ الماضي",
+     "الأسبوع الماضي"
+    ],
+    [
+     "횟수",
+     "مرة / مرتين",
+     "زرتها مرتين."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "시점이 나오면 'سبق أن'을 쓰지 않습니다.",
+    "en": "Don't use سبق أن with a stated time."
+   },
+   {
+    "ko": "'قبل + 쌍수'는 'قبل سنتين'입니다.",
+    "en": "قبل + dual: قبل سنتين."
+   },
+   {
+    "ko": "'الماضي' = 지난.",
+    "en": "الماضي = last/past."
+   }
+  ],
+  "examples": [
+   {
+    "t": "سبق أن زرت بيروت.",
+    "read": "sabaqa an zurtu bayrūt.",
+    "ko": "나는 두 주 전에 파리에 갔어요.",
+    "en": "I went to Paris two weeks ago."
+   },
+   {
+    "t": "زرتها قبل سنتين.",
+    "read": "zurtuhā qabla sanatayn.",
+    "ko": "나는 파리에 두 번 가 봤어요.",
+    "en": "I have been to Paris twice."
+   },
+   {
+    "t": "تخرجت في عام ألفين وعشرين.",
+    "read": "takharrajtu fī ʿāmi alfayni waʿishrīn.",
+    "ko": "너 스키 타 본 적 있어?",
+    "en": "Have you ever skied?"
+   },
+   {
+    "t": "وصلت أمس.",
+    "read": "wasaltu amsi.",
+    "ko": "그는 2019년에 졸업했어요.",
+    "en": "He graduated in 2019."
+   },
+   {
+    "t": "كم مرة زرتها؟",
+    "read": "kam marra zurtahā?",
+    "ko": "어제 나는 친구를 만났어요.",
+    "en": "I met a friend yesterday."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "سبق أن ___ بيروت. (I visited)",
+    "options": [
+     "زرت",
+     "أزور",
+     "سأزور"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "زرتها ___ سنتين. (ago)",
+    "options": [
+     "قبل",
+     "منذ",
+     "لمدة"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "تخرجت في ___ ٢٠٢٠.",
+    "options": [
+     "عام",
+     "أمس",
+     "مرة"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "زرت المتحف الأسبوع ___.",
+    "options": [
+     "الماضي",
+     "القادم",
+     "الآن"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل سبق أن زرت بيروت؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 파리에 가 본 적 있어요?",
+     "en": "(Question) Have you ever been to Paris?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، سبق أن زرتها.",
+       "نعم، سأزورها.",
+       "لا أدري."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى زرتها؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 언제 파리에 갔어요?",
+     "en": "(Question) When did you go to Paris?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "قبل سنتين.",
+       "غدًا.",
+       "منذ غد."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل سبق أن زرت بيروت؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، زرتها قبل سنتين."
+      },
+      {
+       "s": "A",
+       "t": "وماذا أكلت هناك؟"
+      },
+      {
+       "s": "B",
+       "t": "أكلت الحمص والفلافل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 너 스키 타 본 적 있어?\nB: 응, 두 번 타 봤어. 작년에 처음 탔어.\nA: 어디서 탔어?\nB: 강원도에서 탔어. 정말 재미있었어.",
+     "en": "A: Have you ever skied?\nB: Yes, I've skied twice. I first skied last year.\nA: Where did you ski?\nB: In Gangwon. It was great fun."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا أكل B؟",
+      "options": [
+       "الحمص والفلافل",
+       "السمك",
+       "اللحم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "سبق أن زرت بيروت مرتين. زرتها أول مرة قبل خمس سنوات وفي المرة الثانية قبل سنتين. تخرجت في الجامعة في عام ألفين وعشرين."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 파리에 두 번 가 봤어요. 처음 간 건 2019년이에요. 두 번째는 작년이었어요. 저는 에펠탑을 봤어요. 정말 좋은 경험이었어요.",
+     "en": "I have been to Paris twice. The first time was in 2019. The second time was last year. I saw the Eiffel Tower. It was a really good experience."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى زار المتحدث بيروت أول مرة؟",
+      "options": [
+       "قبل خمس سنوات",
+       "قبل سنتين",
+       "العام الماضي"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متى وصلتم؟"
+      },
+      {
+       "s": "B",
+       "t": "وصلنا أمس."
+      },
+      {
+       "s": "A",
+       "t": "وهل سبق أن زرتم المدينة؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، زرناها العام الماضي."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 스페인에 가 본 적 있으세요?\n손님: 네, 한 번요. 3년 전에 갔어요.\n직원: 어디에 가셨어요?\n손님: 바르셀로나요.",
+     "en": "Clerk: Have you ever been to Spain?\nGuest: Yes, once. I went three years ago.\nClerk: Where did you go?\nGuest: Barcelona."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "وصلوا ______",
+      "answers": [
+       "أمس"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "زاروا المدينة العام ______",
+      "answers": [
+       "الماضي"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) سبق أن ___ بيروت.\n2) زرتها ___ سنتين.\n3) تخرجت في ___ ٢٠٢٠.",
+    "trans": {
+     "ko": "1) 나는 두 주 전에 파리에 갔어요. 2) 나는 파리에 두 번 가 봤어요. 3) 너 스키 타 본 적 있어?",
+     "en": "1) I went to Paris two weeks ago. 2) I have been to Paris twice. 3) Have you ever skied?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "سبق أن ___ بيروت.",
+      "options": [
+       "زرت",
+       "أزور",
+       "سأزور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "زرتها ___ سنتين.",
+      "options": [
+       "قبل",
+       "منذ",
+       "لمدة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "تخرجت في ___ ٢٠٢٠.",
+      "options": [
+       "عام",
+       "أمس",
+       "مرة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) أن زرت بيروت مرتين. زرتها (2) سنتين. و(3) أكلت الحمص.",
+    "trans": {
+     "ko": "저는 파리에 두 번 가 봤어요. 처음 간 건 2019년이에요. 두 번째는 작년이었어요. 저는 에펠탑을 봤어요.",
+     "en": "I have been to Paris twice. The first time was in 2019. The second time was last year. I saw the Eiffel Tower."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "سبق",
+       "قبل",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "قبل",
+       "منذ",
+       "لمدة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "هناك",
+       "هنا",
+       "غدًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "بطاقة\nاسم: سامي\nتخرج: ٢٠٢٠\nزار بيروت: ٢٠٢٣",
+    "trans": {
+     "ko": "여행 기록\n파리: 2019년, 작년\n로마: 한 번도 안 가 봄",
+     "en": "TRAVEL LOG\nParis: 2019, last year\nRome: never been"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى تخرج سامي؟",
+      "options": [
+       "٢٠٢٠",
+       "٢٠٢٣",
+       "٢٠٢٥"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى زار بيروت؟",
+      "options": [
+       "٢٠٢٣",
+       "٢٠٢٠",
+       "٢٠١٩"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "سبق أن زار علي القاهرة. زارها العام الماضي. لم يزر الأقصر.",
+    "trans": {
+     "ko": "톰은 파리에 두 번 가 봤어요. 그는 2019년에 처음 갔어요. 그는 로마에는 한 번도 안 가 봤어요.",
+     "en": "Tom has been to Paris twice. He first went in 2019. He has never been to Rome."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "زار علي القاهرة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "زار علي الأقصر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علي سياسي.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هل سبق أن زرت بيروت؟",
+    "read": "hal sabaqa an zurta bayrūt?",
+    "ko": "너 파리에 가 본 적 있어?",
+    "en": "Have you ever been to Paris?",
+    "situation": {
+     "ko": "경험을 물을 때",
+     "en": "Asking about experience"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "نعم، زرتها قبل سنتين.",
+    "read": "naʿam, zurtuhā qabla sanatayn.",
+    "ko": "응, 두 번 가 봤어.",
+    "en": "Yes, I have been there twice.",
+    "situation": {
+     "ko": "경험을 말할 때",
+     "en": "Talking about experience"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "تخرجت في عام ألفين وعشرين.",
+    "read": "takharrajtu fī ʿāmi alfayni waʿishrīn.",
+    "ko": "언제 갔어?",
+    "en": "When did you go?",
+    "situation": {
+     "ko": "시점을 물을 때",
+     "en": "Asking when it happened"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "زرتها مرتين.",
+    "read": "zurtuhā marratayn.",
+    "ko": "두 주 전에 갔어요.",
+    "en": "I went two weeks ago.",
+    "situation": {
+     "ko": "시점을 말할 때",
+     "en": "Saying when it happened"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "وصلت أمس.",
+    "read": "wasaltu ams.",
+    "ko": "나는 한 번도 스키를 안 타 봤어요.",
+    "en": "I have never skied.",
+    "situation": {
+     "ko": "경험이 없다고 말할 때",
+     "en": "Saying you have never done it"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "كم مرة زرتها؟",
+    "read": "kam marra zurtahā?",
+    "ko": "그는 2019년에 졸업했어요.",
+    "en": "He graduated in 2019.",
+    "situation": {
+     "ko": "연도를 말할 때",
+     "en": "Using a year"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "زرتها العام الماضي.",
+    "read": "zurtuhā al-ʿāma al-mādī.",
+    "ko": "어제 나는 친구를 만났어요.",
+    "en": "I met a friend yesterday.",
+    "situation": {
+     "ko": "어제 일을 말할 때",
+     "en": "Talking about yesterday"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "أكلت هناك الحمص.",
+    "read": "akaltu hunāka al-hummus.",
+    "ko": "좋은 경험이었어요.",
+    "en": "It was a good experience.",
+    "situation": {
+     "ko": "느낌을 말할 때",
+     "en": "Saying how it was"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "سبق أن ~.",
+    "read": "sabaqa an ~.",
+    "ko": "~한 적 있어요.",
+    "en": "I have ~ed."
+   },
+   {
+    "id": "w2",
+    "t": "~ قبل ~.",
+    "read": "~ qabla ~.",
+    "ko": "~ 전에 …했어요.",
+    "en": "I ~ed ... ago."
+   },
+   {
+    "id": "w3",
+    "t": "~ في عام ~.",
+    "read": "~ fī ʿāmi ~.",
+    "ko": "너 ~한 적 있어?",
+    "en": "Have you ever ~ed?"
+   },
+   {
+    "id": "w4",
+    "t": "~ الأسبوع الماضي.",
+    "read": "~ al-usbūʿa al-mādī.",
+    "ko": "언제 ~했어요?",
+    "en": "When did you ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가 본 곳 한 곳에 대해, 가 본 적이 있다는 문장 1개와 언제 갔는지 말하는 문장 2개를 써 보세요.",
+    "en": "Write about one place you have been: one sentence saying you have been there and two saying when and what you did."
+   },
+   "must_include": [
+    {
+     "label": "سبق أن ~",
+     "match": [
+      "سبق أن"
+     ]
+    },
+    {
+     "label": "قبل ~",
+     "match": [
+      "قبل"
+     ]
+    },
+    {
+     "label": "في عام ~",
+     "match": [
+      "في عام",
+      "العام الماضي"
+     ]
+    }
+   ],
+   "model": "سبق أن زرت بيروت. زرتها قبل سنتين. تخرجت في عام ألفين وعشرين.",
+   "model_trans": {
+    "ko": "나는 파리에 두 번 가 봤어요. 언제 갔을까요? 나는 작년에 파리에 갔어요. 우리는 에펠탑을 봤어요.",
+    "en": "I have been to Paris twice. When did I go? I went to Paris last year. We saw the Eiffel Tower."
+   }
+  }
+ }
+}

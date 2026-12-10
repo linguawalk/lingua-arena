@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_a2_u06",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 6,
+  "concept": "A2.U06",
+  "status": "live",
+  "title": {
+   "target": "التوقعات والعروض",
+   "ko": "예측과 제안",
+   "en": "Predictions and offers"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "أَعْتَقِد",
+   "pos": "aux",
+   "read": "aʿtaqid",
+   "ko": "~할 것이다",
+   "en": "will",
+   "ex": {
+    "t": "أعتقد أنه سينجح.",
+    "read": "aʿtaqidu annahu sayanjah.",
+    "ko": "제가 도와드릴게요.",
+    "en": "I will help you."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَعِد",
+   "pos": "aux",
+   "read": "aʿid",
+   "ko": "~하지 않을 것이다",
+   "en": "won't",
+   "ex": {
+    "t": "أعدك أن أحضر.",
+    "read": "aʿiduka an ahdur.",
+    "ko": "그는 오지 않을 거예요.",
+    "en": "He won't come."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "سَاعَدَ",
+   "pos": "adv",
+   "read": "sāʿada",
+   "ko": "아마",
+   "en": "probably",
+   "ex": {
+    "t": "سأساعدك في الحقيبة.",
+    "read": "sa'usāʿiduka fī al-haqība.",
+    "ko": "아마 내일 비가 올 거예요.",
+    "en": "It will probably rain tomorrow."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "حَمَلَ",
+   "pos": "phrase",
+   "read": "hamala",
+   "ko": "~인 것 같다",
+   "en": "I think",
+   "ex": {
+    "t": "سأحمل الكيس.",
+    "read": "sa'ahmilu al-kīs.",
+    "ko": "저는 그게 재미있을 거라고 생각해요.",
+    "en": "I think it will be fun."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بَاب",
+   "pos": "verb",
+   "read": "bāb",
+   "ko": "약속하다",
+   "en": "promise",
+   "ex": {
+    "t": "سأفتح لك الباب.",
+    "read": "sa'aftahu laka al-bāb.",
+    "ko": "저는 늦지 않겠다고 약속해요.",
+    "en": "I promise I won't be late."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "حَارّ",
+   "pos": "verb",
+   "read": "hārr",
+   "ko": "돕다",
+   "en": "help",
+   "ex": {
+    "t": "سيكون الجو حارا غدا.",
+    "read": "sayakūnu al-jawwu hārran ghadan.",
+    "ko": "제가 도와드릴게요.",
+    "en": "I'll help you."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مَطَر",
+   "pos": "verb",
+   "read": "matar",
+   "ko": "나르다 · 들다",
+   "en": "carry",
+   "ex": {
+    "t": "ربما ينزل مطر.",
+    "read": "rubbamā yanzilu matar.",
+    "ko": "제가 가방을 들어 드릴게요.",
+    "en": "I'll carry your bag."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "لَنْ",
+   "pos": "noun",
+   "read": "lan",
+   "ko": "문",
+   "en": "door",
+   "ex": {
+    "t": "لن أتأخر.",
+    "read": "lan ata'akkhar.",
+    "ko": "제가 문을 열어 드릴게요.",
+    "en": "I'll open the door."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "غَالِبًا",
+   "pos": "adj",
+   "read": "ghāliban",
+   "ko": "더운",
+   "en": "hot",
+   "ex": {
+    "t": "غالبا سيأتي.",
+    "read": "ghāliban saya'tī.",
+    "ko": "내일은 더울 거예요.",
+    "en": "It will be hot tomorrow."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "لَا تَقْلَق",
+   "pos": "noun",
+   "read": "lā taqlaq",
+   "ko": "비",
+   "en": "rain",
+   "ex": {
+    "t": "لا تقلق، سأتصل بك.",
+    "read": "lā taqlaq, sa'attasilu bik.",
+    "ko": "오늘 밤에는 비가 올 거예요.",
+    "en": "There will be rain tonight."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "예측·제안·약속: سَـ / لَنْ · أَعْتَقِدُ أَنَّ ~ · سَأُسَاعِدُكَ",
+   "en": "Predictions, offers, promises: سـ / لن · أعتقد أن ~ · سأساعدك"
+  },
+  "explain": {
+   "ko": "예측은 'سـ'로 말하고, 'أعتقد أنّ'(나는 ~라고 생각한다) 뒤에는 'أنّ + 명사/접미 대명사'를 씁니다: أعتقد أنه سيكون حارًّا. 부정 예측은 'لن + 현재형'(لن تمطر)입니다. 제안은 'سأساعدك'(내가 도와줄게), 'سأحمل الكيس'처럼 바로 말합니다. 약속은 'أعدك أن + 현재형'(~하기로 약속해요)입니다. 안심시킬 때는 'لا تقلق'(걱정 마)입니다.",
+   "en": "Predictions use سـ; after أعتقد أنّ ('I think that') use أنّ + noun/suffix: أعتقد أنه سيكون حارًّا. Negative: لن + present (لن تمطر). Offers are direct: سأساعدك, سأحمل الكيس. Promises: أعدك أن + present. To reassure: لا تقلق."
+  },
+  "table": {
+   "head": [
+    "구조 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "أعتقد أنّ ~",
+     "~라고 생각한다",
+     "أعتقد أنه سيأتي."
+    ],
+    [
+     "سأساعدك",
+     "내가 도와줄게",
+     "سأساعدك."
+    ],
+    [
+     "أعدك أن ~",
+     "~하기로 약속해",
+     "أعدك أن أحضر."
+    ],
+    [
+     "لن ~",
+     "~하지 않을 것이다",
+     "لن أتأخر."
+    ],
+    [
+     "غالبًا / ربما",
+     "아마 / 대개",
+     "غالبًا سيأتي."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'أنّ' 뒤에는 접미 대명사를 씁니다: أنه, أنها, أنني.",
+    "en": "After أنّ use suffixes: أنه, أنها, أنني."
+   },
+   {
+    "ko": "'سأ ...ك'는 '내가 너를 ~할게'입니다.",
+    "en": "سأ...ك = I will ... you."
+   },
+   {
+    "ko": "'لا تقلق' = 걱정 마.",
+    "en": "لا تقلق = don't worry."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أعتقد أنه سينجح.",
+    "read": "aʿtaqidu annahu sayanjah.",
+    "ko": "제가 도와드릴게요.",
+    "en": "I'll help you."
+   },
+   {
+    "t": "سيكون الجو حارا غدا.",
+    "read": "sayakūnu al-jawwu hārran ghadan.",
+    "ko": "내일은 더울 거예요.",
+    "en": "It will be hot tomorrow."
+   },
+   {
+    "t": "سأساعدك في حقيبتك.",
+    "read": "sa'usāʿiduka fī haqībatik.",
+    "ko": "그는 아마 늦을 거예요.",
+    "en": "He will probably be late."
+   },
+   {
+    "t": "أعدك أن أحضر.",
+    "read": "aʿiduka an ahdur.",
+    "ko": "저는 늦지 않을 거예요.",
+    "en": "I won't be late."
+   },
+   {
+    "t": "لن أتأخر.",
+    "read": "lan ata'akkhar.",
+    "ko": "제가 문을 열어 드릴까요?",
+    "en": "Shall I open the door?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "أعتقد ___ سينجح.",
+    "options": [
+     "أنه",
+     "لم",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ أساعدك في الحقيبة.",
+    "options": [
+     "سأ",
+     "لم",
+     "قد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "أعدك ___ أحضر.",
+    "options": [
+     "أن",
+     "لن",
+     "هل"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ أتأخر. (I won't)",
+    "options": [
+     "لن",
+     "سأ",
+     "قد"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف سيكون الطقس غدًا؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 가방이 너무 무거워요. 도와줄래요?",
+     "en": "(Question) My bag is very heavy. Can you help me?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "سيكون حارًا.",
+       "كان حارًا.",
+       "هو حار."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يمكن أن تساعدني؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 내일 날씨는 어떨까요?",
+     "en": "(Question) What will the weather be like tomorrow?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بالطبع، سأساعدك.",
+       "كنت هناك.",
+       "لا أعرف."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "الحقيبة ثقيلة جدًا."
+      },
+      {
+       "s": "B",
+       "t": "سأحملها عنك."
+      },
+      {
+       "s": "A",
+       "t": "شكرًا! هل ستأتي غدًا؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، أعدك أن أحضر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 상자들이 너무 무거워.\nB: 내가 도와줄게. 문도 열어 줄게.\nA: 고마워! 늦지 않을 거라고 약속할게.\nB: 괜찮아, 걱정하지 마.",
+     "en": "A: These boxes are so heavy.\nB: I'll help you. I'll open the door too.\nA: Thanks! I promise I won't be late.\nB: That's fine, don't worry."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا سيفعل B؟",
+      "options": [
+       "سيحمل الحقيبة",
+       "سيسافر",
+       "سينام"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أعتقد أن الجو سيكون حارًا غدًا. ربما لن ينزل مطر. سأذهب إلى البحر مع أصدقائي. وأعدك يا أمي أن أرجع مبكرًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "내일 날씨를 알려 드릴게요. 아침에는 맑을 거예요. 오후에는 더울 거예요. 저녁에는 아마 비가 올 거예요.",
+     "en": "Here is tomorrow's weather. It will be sunny in the morning. It will be hot in the afternoon. In the evening it will probably rain."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى سيرجع المتحدث؟",
+      "options": [
+       "مبكرًا",
+       "متأخرًا",
+       "غدًا مساءً"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ستمطر غدًا؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، أعتقد أن الجو سيكون مشمسًا."
+      },
+      {
+       "s": "A",
+       "t": "هل سنذهب إلى الشاطئ؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، سأحضر الشمسية والماء."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 가방을 들어 드릴까요?\n손님: 네, 감사합니다.\n직원: 방은 3층이에요. 엘리베이터는 왼쪽에 있어요.\n손님: 감사합니다.",
+     "en": "Clerk: Shall I carry your bag?\nCustomer: Yes, thank you.\nClerk: Your room is on the third floor. The lift is on the left.\nCustomer: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الجو غدًا: ______",
+      "answers": [
+       "مشمس",
+       "مشمسا",
+       "مشمسًا"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "سيحضر الشمسية و ______",
+      "answers": [
+       "الماء"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) أعتقد ___ سينجح.\n2) ___ أساعدك في الحقيبة.\n3) ___ أتأخر.",
+    "trans": {
+     "ko": "1) 제가 도와드릴게요. 2) 내일은 더울 거예요. 3) 그는 아마 늦을 거예요.",
+     "en": "1) I will help you. 2) It will be hot tomorrow. 3) He will probably be late."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "أعتقد ___ سينجح.",
+      "options": [
+       "أنه",
+       "لم",
+       "هل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ أساعدك في الحقيبة.",
+      "options": [
+       "سأ",
+       "لم",
+       "قد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ أتأخر.",
+      "options": [
+       "لن",
+       "سأ",
+       "قد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "غدًا (1) الجو حارًا. (2) أن أذهب إلى البحر. (3) أن أرجع مبكرًا.",
+    "trans": {
+     "ko": "안녕, 톰! 걱정하지 마. 내일 내가 도와줄게. 가방도 들어 줄게. 아마 비가 올 거야. 우산 가져와!",
+     "en": "Hi Tom! Don't worry. Tomorrow I will help you. I'll carry your bag too. It will probably rain. Bring an umbrella!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "سيكون",
+       "كان",
+       "لن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "أنوي",
+       "نويت",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أعدك",
+       "وعدت",
+       "لم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "رسالة\nمرحبًا ليلى، أعتقد أنني سأتأخر قليلًا. لا تقلقي، سأتصل بك.",
+    "trans": {
+     "ko": "일기예보\n오전: 맑음\n오후: 더움\n저녁: 비",
+     "en": "WEATHER\nMorning: sunny\nAfternoon: hot\nEvening: rain"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يعتقد الكاتب؟",
+      "options": [
+       "أنه سيتأخر",
+       "أنه سيسافر",
+       "أنه سينجح"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا سيفعل؟",
+      "options": [
+       "سيتصل",
+       "سيزور",
+       "سيكتب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "وعد سامي أمه أن يحضر مبكرًا. ساعد أخاه في الواجب. لم يذهب إلى السينما.",
+    "trans": {
+     "ko": "리나는 내일 이사를 합니다. 그녀의 친구들이 상자를 들어 줄 거예요. 모두 열 시에 올 거예요.",
+     "en": "Lina is moving house tomorrow. Her friends will carry the boxes. Everyone will come at ten o'clock."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "وعد سامي أمه.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ذهب سامي إلى السينما.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ساعد سامي أخاه.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "أعتقد أن الجو سيكون حارا.",
+    "read": "aʿtaqidu anna al-jawwa sayakūnu hārran.",
+    "ko": "제가 도와드릴게요.",
+    "en": "I'll help you.",
+    "situation": {
+     "ko": "도움을 제안할 때",
+     "en": "Offering to help"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ربما ينزل مطر.",
+    "read": "rubbamā yanzilu matar.",
+    "ko": "제가 가방을 들어 드릴게요.",
+    "en": "I'll carry your bag.",
+    "situation": {
+     "ko": "짐을 들어 준다고 할 때",
+     "en": "Offering to carry something"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "سأساعدك.",
+    "read": "sa'usāʿiduka.",
+    "ko": "제가 문을 열어 드릴까요?",
+    "en": "Shall I open the door?",
+    "situation": {
+     "ko": "공손하게 제안할 때",
+     "en": "Making a polite offer"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "سأحمل الحقيبة عنك.",
+    "read": "sa'ahmilu al-haqība ʿank.",
+    "ko": "내일은 더울 것 같아요.",
+    "en": "I think it will be hot tomorrow.",
+    "situation": {
+     "ko": "날씨를 예측할 때",
+     "en": "Predicting the weather"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أعدك أن أحضر.",
+    "read": "aʿiduka an ahdur.",
+    "ko": "아마 비가 올 거예요.",
+    "en": "It will probably rain.",
+    "situation": {
+     "ko": "가능성을 말할 때",
+     "en": "Saying what is likely"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لا تقلق.",
+    "read": "lā taqlaq.",
+    "ko": "늦지 않겠다고 약속해요.",
+    "en": "I promise I won't be late.",
+    "situation": {
+     "ko": "약속할 때",
+     "en": "Making a promise"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لن أتأخر.",
+    "read": "lan ata'akkhar.",
+    "ko": "전화는 제가 받을게요.",
+    "en": "I'll answer the phone.",
+    "situation": {
+     "ko": "즉석에서 결정할 때",
+     "en": "Deciding on the spot"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "غالبا سيأتي.",
+    "read": "ghāliban saya'tī.",
+    "ko": "걱정하지 마세요, 괜찮을 거예요.",
+    "en": "Don't worry, it will be fine.",
+    "situation": {
+     "ko": "안심시킬 때",
+     "en": "Reassuring someone"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أعتقد أن ~.",
+    "read": "aʿtaqidu anna ~.",
+    "ko": "제가 ~할게요.",
+    "en": "I'll ~."
+   },
+   {
+    "id": "w2",
+    "t": "سأساعدك ~.",
+    "read": "sa'usāʿiduka ~.",
+    "ko": "아마 ~일 거예요.",
+    "en": "It will probably be ~."
+   },
+   {
+    "id": "w3",
+    "t": "أعدك أن ~.",
+    "read": "aʿiduka an ~.",
+    "ko": "저는 ~하지 않을 거예요.",
+    "en": "I won't ~."
+   },
+   {
+    "id": "w4",
+    "t": "لن ~.",
+    "read": "lan ~.",
+    "ko": "~할까요?",
+    "en": "Shall I ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "내일 날씨를 예측하는 문장 하나, 친구를 돕겠다는 문장 하나, 약속 하나를 쓰세요.",
+    "en": "Write one prediction about tomorrow's weather, one offer to help a friend and one promise."
+   },
+   "must_include": [
+    {
+     "label": "أعتقد أن ~",
+     "match": [
+      "أعتقد أن"
+     ]
+    },
+    {
+     "label": "سأساعدك",
+     "match": [
+      "سأ"
+     ]
+    },
+    {
+     "label": "أعدك أن ~",
+     "match": [
+      "أعدك"
+     ]
+    }
+   ],
+   "model": "أعتقد أن الجو سيكون حارًا غدًا. سأساعدك في الحقيبة. أعدك أن أحضر.",
+   "model_trans": {
+    "ko": "내일은 아마 더울 거예요. 제가 가방을 들어 드릴게요. 저는 늦지 않겠다고 약속해요.",
+    "en": "Tomorrow it will probably be hot. I'll carry your bag. I promise I won't be late."
+   }
+  }
+ }
+}
