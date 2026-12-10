@@ -1,0 +1,831 @@
+{
+ "meta": {
+  "id": "ar_b1_u48",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 48,
+  "concept": "B1.U48",
+  "status": "live",
+  "title": {
+   "target": "الاقتراح والإقناع",
+   "ko": "제안하고 설득하기",
+   "en": "Making suggestions and persuading"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "هَيَّا بِنَا",
+   "pos": "noun",
+   "read": "hayyā binā",
+   "ko": "제안",
+   "en": "suggestion",
+   "ex": {
+    "t": "هيا بنا نذهب إلى الشاطئ.",
+    "read": "hayyā binā nadhhabu ilā ash-shāti'.",
+    "ko": "좋은 제안이에요.",
+    "en": "That's a good suggestion."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مَا رَأْيُكَ فِي",
+   "pos": "verb",
+   "read": "mā ra'yuka fī",
+   "ko": "설득하다",
+   "en": "persuade",
+   "ex": {
+    "t": "ما رأيك في السفر؟",
+    "read": "mā ra'yuka fī as-safar?",
+    "ko": "그녀는 나를 설득해 여행에 함께 가게 했어요.",
+    "en": "She persuaded me to go on the trip."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "لِمَاذَا لَا",
+   "pos": "phrase",
+   "read": "limādhā lā",
+   "ko": "~하는 게 어때요",
+   "en": "how about",
+   "ex": {
+    "t": "لماذا لا نتناول الغداء؟",
+    "read": "limādhā lā natanāwalu al-ghadā'?",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "أَقْتَرِح",
+   "pos": "phrase",
+   "read": "aqtarih",
+   "ko": "~하지 않을래요",
+   "en": "why don't we",
+   "ex": {
+    "t": "أقترح أن نبدأ غدا.",
+    "read": "aqtarihu an nabda'a ghadan.",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مِنَ اَلْأَفْضَل",
+   "pos": "phrase",
+   "read": "mina al-afdal",
+   "ko": "~하자",
+   "en": "let's",
+   "ex": {
+    "t": "من الأفضل أن ننتظر.",
+    "read": "mina al-afdali an nantazir.",
+    "ko": "영화를 보러 가자.",
+    "en": "Let's go to the cinema."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "أُوَافِق",
+   "pos": "phrase",
+   "read": "uwāfiq",
+   "ko": "찬성하다",
+   "en": "be in favour of",
+   "ex": {
+    "t": "أوافقك تماما.",
+    "read": "uwāfiquka tamāman.",
+    "ko": "나는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "لَا أُوَافِق",
+   "pos": "verb",
+   "read": "lā uwāfiq",
+   "ko": "반대하다",
+   "en": "object to",
+   "ex": {
+    "t": "لا أوافق على هذا.",
+    "read": "lā uwāfiqu ʿalā hadhā.",
+    "ko": "일부 주민들은 새 도로에 반대해요.",
+    "en": "Some residents object to the new road."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُقْنِع",
+   "pos": "phrase",
+   "read": "muqniʿ",
+   "ko": "확신하다",
+   "en": "be sure",
+   "ex": {
+    "t": "هذا مقنع جدا.",
+    "read": "hadhā muqniʿun jiddan.",
+    "ko": "나는 이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "لِنَفْعَل",
+   "pos": "noun",
+   "read": "linafʿal",
+   "ko": "장점",
+   "en": "benefit",
+   "ex": {
+    "t": "لنجرب طريقة جديدة.",
+    "read": "linujarrib tarīqa jadīda.",
+    "ko": "운동의 장점은 건강이에요.",
+    "en": "A benefit of exercise is good health."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بِصَرَاحَة",
+   "pos": "verb",
+   "read": "bisarāha",
+   "ko": "타협하다",
+   "en": "compromise",
+   "ex": {
+    "t": "بصراحة، أفضل البقاء.",
+    "read": "bisarāha, ufaddilu al-baqā'.",
+    "ko": "우리는 가운데에서 타협했어요.",
+    "en": "We compromised and met in the middle."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "제안과 설득: هَيَّا بِنَا ~ · مَا رَأْيُكَ فِي ~؟ · لِمَاذَا لَا ~؟ · أَقْتَرِحُ أَنْ ~ · أَعْتَقِدُ أَنَّ مِنَ اَلْأَفْضَلِ ~",
+   "en": "Suggesting and persuading: هيا بنا ~ · ما رأيك في ~؟ · لماذا لا ~؟ · أقترح أن ~ · أعتقد أن من الأفضل ~"
+  },
+  "explain": {
+   "ko": "제안은 정도에 따라 다양합니다. 가장 가볍게는 'هيا بنا + 현재형(접속법)'(~하자), 'لنفعل'(~해 보자), 'لماذا لا + 현재형'(~하는 게 어때?), 'ما رأيك في + 명사 / أن + 접속법'(~는 어때?)입니다. 정중하게는 'أقترح أن + 접속법', 'من الأفضل أن + 접속법'입니다. 설득은 근거와 함께: 'أعتقد أن من الأفضل أن ~ لأن ~'. 동의는 'أوافقك / معك حق', 반대는 'لا أوافق / لست متأكدًا'입니다. 'هيا' 뒤에 'بنا'를 두고 동사는 접속법입니다: هيا بنا نذهب. '~합시다'는 'لنـ + 단축법'(لنذهب)입니다. 부드러운 반대는 'بصراحة'으로 엽니다.",
+   "en": "Suggestions vary in strength. Lightest: هيا بنا + subjunctive-like present (let's), لنـ + jussive (let's), لماذا لا + present (why don't we), ما رأيك في + noun / أن + subjunctive (how about). Polite: أقترح أن + subjunctive, من الأفضل أن + subjunctive. Persuade with a reason: أعتقد أن من الأفضل أن ~ لأن ~. Agree: أوافقك / معك حق; disagree: لا أوافق / لست متأكدًا. 'Let's' is also لنـ + jussive (لنذهب). Soften disagreement with بصراحة."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبير",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "هيا بنا ~",
+     "~하자",
+     "هيا بنا نذهب."
+    ],
+    [
+     "لماذا لا ~؟",
+     "~하는 게 어때?",
+     "لماذا لا نتناول الغداء؟"
+    ],
+    [
+     "ما رأيك في ~؟",
+     "~는 어때?",
+     "ما رأيك في السفر؟"
+    ],
+    [
+     "أقترح أن ~",
+     "~하자고 제안한다",
+     "أقترح أن نبدأ غدًا."
+    ],
+    [
+     "أوافقك / لا أوافق",
+     "동의 / 반대",
+     "أوافقك تمامًا."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'لنـ' 뒤는 단축법입니다: لنذهب.",
+    "en": "لنـ + jussive: لنذهب."
+   },
+   {
+    "ko": "제안에는 이유를 덧붙입니다.",
+    "en": "Add a reason to a suggestion."
+   },
+   {
+    "ko": "반대는 부드럽게 시작합니다.",
+    "en": "Soften disagreement."
+   }
+  ],
+  "examples": [
+   {
+    "t": "هيا بنا نذهب إلى الشاطئ.",
+    "read": "hayyā binā nadhhabu ilā ash-shāti'.",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?"
+   },
+   {
+    "t": "لماذا لا نتناول الغداء معا؟",
+    "read": "limādhā lā natanāwalu al-ghadā'a maʿan?",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?"
+   },
+   {
+    "t": "ما رأيك في السفر هذا الصيف؟",
+    "read": "mā ra'yuka fī as-safari hadhā as-sayf?",
+    "ko": "나는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan."
+   },
+   {
+    "t": "أقترح أن نبدأ غدا.",
+    "read": "aqtarihu an nabda'a ghadan.",
+    "ko": "나는 이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method."
+   },
+   {
+    "t": "أوافقك تماما.",
+    "read": "uwāfiquka tamāman.",
+    "ko": "우리는 가운데에서 타협했어요.",
+    "en": "We compromised and met in the middle."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ بنا نذهب إلى الشاطئ.",
+    "options": [
+     "هيا",
+     "هل",
+     "لم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ لا نتناول الغداء معًا؟",
+    "options": [
+     "لماذا",
+     "هل",
+     "ماذا"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ما ___ في السفر؟",
+    "options": [
+     "رأيك",
+     "رأي",
+     "رأيت"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "أقترح ___ نبدأ غدًا.",
+    "options": [
+     "أن",
+     "إن",
+     "لو"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا نفعل في العطلة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떻게 하면 좋을까요?",
+     "en": "(Question) What shall we do?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "هيا بنا نسافر.",
+       "سافرت.",
+       "لا أعرف."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما رأيك في هذه الفكرة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 제안을 어떻게 생각해요?",
+     "en": "(Question) What do you think of that suggestion?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أوافقك تمامًا.",
+       "لا أعرف.",
+       "سأذهب أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هيا بنا نسافر إلى الجبل."
+      },
+      {
+       "s": "B",
+       "t": "ما رأيك أن نذهب إلى البحر؟"
+      },
+      {
+       "s": "A",
+       "t": "لماذا لا نذهب إلى الجبل في الصيف وإلى البحر في الخريف؟"
+      },
+      {
+       "s": "B",
+       "t": "فكرة جيدة، أوافقك."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 주말에 뭐 할까?\nB: 등산하는 게 어때? 날씨도 좋잖아.\nA: 좋은 생각이야. 하지만 나는 일찍 일어나기 힘들어.\nB: 그럼 10시에 출발하는 걸로 타협하자.",
+     "en": "A: What shall we do this weekend?\nB: How about going hiking? The weather is good.\nA: Good idea. But it's hard for me to get up early.\nB: Then let's compromise and leave at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى يذهبان إلى البحر؟",
+      "options": [
+       "في الخريف",
+       "في الصيف",
+       "في الشتاء"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أقترح أن نقوم برحلة إلى الصحراء في الشتاء. الجو لطيف هناك، ومن الأفضل أن نذهب في مجموعة. لماذا لا نحجز مبكرًا؟ أعتقد أن الأسعار ستكون أرخص. ما رأيكم؟ إذا وافقتم سأبدأ الحجز."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 회사에 새로운 제안을 하고 싶습니다. 직원들이 한 달에 한 번 재택근무를 하는 것은 어떨까요? 출퇴근 시간이 줄고 업무 효율이 높아질 것이라고 확신합니다. 일부 직원이 반대하더라도 일단 3개월 동안 시도해 보면 좋겠습니다.",
+     "en": "I would like to make a new suggestion to the company. How about letting staff work from home once a month? I'm sure it will reduce commuting time and improve efficiency. Even if some staff object, I think we should try it for three months."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "متى يقترح الرحلة؟",
+      "options": [
+       "في الشتاء",
+       "في الصيف",
+       "في الخريف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما رأيك أن نغير الموعد؟"
+      },
+      {
+       "s": "B",
+       "t": "لا أوافق، من الأفضل أن ننتظر."
+      },
+      {
+       "s": "A",
+       "t": "لماذا؟"
+      },
+      {
+       "s": "B",
+       "t": "لأن الطقس سيكون أفضل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 동아리 모집 센터입니다.\n학생: 등산 동아리에 들어갈까 고민 중이에요.\n직원: 가입해 보세요. 건강에도 좋고 친구도 사귈 수 있어요.\n학생: 좋아요. 한번 해 볼게요.",
+     "en": "Staff: Club recruitment centre.\nStudent: I'm thinking about joining the hiking club.\nStaff: Why don't you join? It's good for your health and you can make friends.\nStudent: OK. I'll give it a try."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "لا يوافق، من الأفضل أن ______",
+      "answers": [
+       "ننتظر"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الطقس سيكون ______",
+      "answers": [
+       "أفضل"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ بنا نذهب إلى الشاطئ.\n2) ___ لا نتناول الغداء معًا؟\n3) أقترح ___ نبدأ غدًا.",
+    "trans": {
+     "ko": "1) 주말에 등산하는 게 어때요? 2) 함께 저녁을 먹지 않을래요? 3) 나는 그 계획에 찬성해요.",
+     "en": "1) How about going hiking at the weekend? 2) Why don't we have dinner together? 3) I'm in favour of that plan."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ بنا نذهب إلى الشاطئ.",
+      "options": [
+       "هيا",
+       "هل",
+       "لم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ لا نتناول الغداء معًا؟",
+      "options": [
+       "لماذا",
+       "هل",
+       "ماذا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أقترح ___ نبدأ غدًا.",
+      "options": [
+       "أن",
+       "إن",
+       "لو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أقترح أن نقوم برحلة في الشتاء. (1) لا نحجز مبكرًا؟ أعتقد أن الأسعار ستكون (2).",
+    "trans": {
+     "ko": "저는 회사에 새로운 제안을 하고 싶습니다. 직원들이 한 달에 한 번 재택근무를 하는 것은 어떨까요? 출퇴근 시간이 줄고 업무 효율이 높아질 것이라고 확신합니다. 일부 직원이 반대하더라도 일단 3개월 동안 시도해 보면 좋겠습니다.",
+     "en": "I would like to make a new suggestion to the company. How about letting staff work from home once a month? I'm sure it will reduce commuting time and improve efficiency. Even if some staff object, I think we should try it for three months."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "لماذا",
+       "هل",
+       "ماذا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "أرخص",
+       "الأرخص",
+       "رخيصة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "بطاقة اقتراحات\nأقترح أن نفتح المقصف حتى السادسة. من الأفضل أن نزيد عدد الكراسي. ما رأيكم في إضافة نباتات إلى القاعة؟",
+    "trans": {
+     "ko": "게시판\n동네 공원 청소 모임\n이번 토요일 오전 10시, 공원 입구\n함께하면 공원이 더 깨끗해져요! 장갑과 쓰레기봉투는 준비되어 있어요. 이웃들과 함께 참여해 보지 않으실래요?",
+     "en": "NOTICE BOARD\nPark clean-up\nThis Saturday, 10 a.m., at the park entrance\nTogether we can make the park cleaner! Gloves and bags are provided. Why don't you join in with your neighbours?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الاقتراح الأول؟",
+      "options": [
+       "فتح المقصف حتى السادسة",
+       "تقليل الكراسي",
+       "إغلاق القاعة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يقترح عن القاعة؟",
+      "options": [
+       "إضافة نباتات",
+       "طلاء",
+       "إغلاق"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "اقترحت ليلى أن يسافروا إلى بيروت. وافق سامي لكنه فضل أن يذهبوا في الربيع. قال إن الجو سيكون أفضل وإن الأسعار أرخص.",
+    "trans": {
+     "ko": "톰은 친구 메이에게 새 식당에 가 보자고 제안했어요. 처음에 메이는 너무 비싸다고 반대했지만 톰이 메뉴를 보여 주자 마음을 바꿨어요. 결국 둘은 함께 가기로 했어요.",
+     "en": "Tom suggested to his friend May that they try a new restaurant. At first May objected that it was too expensive, but when Tom showed her the menu she changed her mind. In the end they decided to go together."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "اقترحت ليلى السفر إلى بيروت.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "رفض سامي الفكرة تمامًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سيسافرون بالقطار.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "هيا بنا نذهب إلى الشاطئ.",
+    "read": "hayyā binā nadhhabu ilā ash-shāti'.",
+    "ko": "어떻게 하면 좋을까요?",
+    "en": "What shall we do?",
+    "situation": {
+     "ko": "의견을 구할 때",
+     "en": "Asking for ideas"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لماذا لا نتناول الغداء معا؟",
+    "read": "limādhā lā natanāwalu al-ghadā'a maʿan?",
+    "ko": "영화를 보러 가자.",
+    "en": "Let's go to the cinema.",
+    "situation": {
+     "ko": "가볍게 제안할 때",
+     "en": "Making a casual suggestion"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ما رأيك في السفر؟",
+    "read": "mā ra'yuka fī as-safar?",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?",
+    "situation": {
+     "ko": "제안할 때",
+     "en": "Suggesting an activity"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أقترح أن نبدأ غدا.",
+    "read": "aqtarihu an nabda'a ghadan.",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?",
+    "situation": {
+     "ko": "제안할 때",
+     "en": "Inviting someone"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "من الأفضل أن ننتظر.",
+    "read": "mina al-afdali an nantazir.",
+    "ko": "저는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan.",
+    "situation": {
+     "ko": "동의할 때",
+     "en": "Agreeing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "أوافقك تماما.",
+    "read": "uwāfiquka tamāman.",
+    "ko": "저는 그 점에는 동의하지 않아요.",
+    "en": "I'm afraid I don't agree.",
+    "situation": {
+     "ko": "반대할 때",
+     "en": "Disagreeing politely"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا أوافق على هذا.",
+    "read": "lā uwāfiqu ʿalā hadhā.",
+    "ko": "가운데에서 타협하면 어떨까요?",
+    "en": "Why don't we compromise?",
+    "situation": {
+     "ko": "타협을 제안할 때",
+     "en": "Suggesting a compromise"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "بصراحة، أفضل البقاء.",
+    "read": "bisarāha, ufaddilu al-baqā'.",
+    "ko": "이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method.",
+    "situation": {
+     "ko": "설득할 때",
+     "en": "Persuading"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "هيا بنا ~.",
+    "read": "hayyā binā ~.",
+    "ko": "~하자.",
+    "en": "Let's ~."
+   },
+   {
+    "id": "w2",
+    "t": "لماذا لا ~؟",
+    "read": "limādhā lā ~?",
+    "ko": "~하는 게 어때요?",
+    "en": "How about + -ing?"
+   },
+   {
+    "id": "w3",
+    "t": "أقترح أن ~.",
+    "read": "aqtarihu an ~.",
+    "ko": "~하지 않을래요?",
+    "en": "Why don't we ~?"
+   },
+   {
+    "id": "w4",
+    "t": "أوافقك / لا أوافق ~.",
+    "read": "uwāfiquka / lā uwāfiqu ~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "I think we should ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 주말 계획을 제안하고 설득하는 말을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences suggesting weekend plans to a friend and persuading them."
+   },
+   "must_include": [
+    {
+     "label": "هيا بنا / لماذا لا",
+     "match": [
+      "هيا بنا",
+      "لماذا لا"
+     ]
+    },
+    {
+     "label": "أقترح أن / ما رأيك",
+     "match": [
+      "أقترح أن",
+      "ما رأيك"
+     ]
+    },
+    {
+     "label": "أوافقك / من الأفضل",
+     "match": [
+      "أوافق",
+      "من الأفضل"
+     ]
+    }
+   ],
+   "model": "هيا بنا نذهب إلى الشاطئ. لماذا لا نتناول الغداء معا؟ أقترح أن نبدأ غدا. أوافقك تماما.",
+   "model_trans": {
+    "ko": "주말에 등산하는 게 어때요? 날씨도 좋고 건강에도 좋아요. 일찍 출발하지 않을래요? 저는 그러는 게 좋다고 생각해요. 함께 가면 분명히 즐거울 거예요.",
+    "en": "How about going hiking at the weekend? The weather is good and it's good for your health. Why don't we leave early? I think we should. I'm sure we'll enjoy it if we go together."
+   }
+  }
+ }
+}

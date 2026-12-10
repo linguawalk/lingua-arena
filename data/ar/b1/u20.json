@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_b1_u20",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 20,
+  "concept": "B1.U20",
+  "status": "live",
+  "title": {
+   "target": "مراجعة B1: كتابة رأي",
+   "ko": "B1 종합과 의견 쓰기",
+   "en": "B1 review and writing an opinion"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "فِي رَأْيِي",
+   "pos": "phrase",
+   "read": "fī ra'yī",
+   "ko": "제 생각에는",
+   "en": "in my opinion",
+   "ex": {
+    "t": "في رأيي السفر مفيد.",
+    "read": "fī ra'yī as-safaru mufīd.",
+    "ko": "제 생각에는 대중교통이 더 저렴해야 해요.",
+    "en": "In my opinion, public transport should be cheaper."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَعْتَقِدُ أَنَّ",
+   "pos": "phrase",
+   "read": "aʿtaqidu anna",
+   "ko": "~에 찬성하다",
+   "en": "agree with",
+   "ex": {
+    "t": "أعتقد أن التعليم مهم.",
+    "read": "aʿtaqidu anna at-taʿlīma muhimm.",
+    "ko": "저는 그의 의견에 전적으로 찬성해요.",
+    "en": "I completely agree with his opinion."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مِنْ نَاحِيَةٍ",
+   "pos": "phrase",
+   "read": "min nāhiya",
+   "ko": "~에 반대하다",
+   "en": "disagree with",
+   "ex": {
+    "t": "من ناحية هو رخيص.",
+    "read": "min nāhiya huwa rakhīs.",
+    "ko": "저는 그 계획에 반대해요.",
+    "en": "I disagree with that plan."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مِنْ نَاحِيَةٍ أُخْرَى",
+   "pos": "phrase",
+   "read": "min nāhiya ukhrā",
+   "ko": "한편으로는",
+   "en": "on the one hand",
+   "ex": {
+    "t": "من ناحية أخرى هو بطيء.",
+    "read": "min nāhiya ukhrā huwa batī'.",
+    "ko": "한편으로는 편리하지만 다른 한편으로는 비싸요.",
+    "en": "On the one hand it's convenient, but on the other it's expensive."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "أُوَافِقُ",
+   "pos": "noun",
+   "read": "uwāfiqu",
+   "ko": "장점",
+   "en": "advantage",
+   "ex": {
+    "t": "أوافق على هذه الفكرة.",
+    "read": "uwāfiqu ʿalā hadhihi al-fikra.",
+    "ko": "이 일의 가장 큰 장점은 유연한 시간이에요.",
+    "en": "The biggest advantage of this job is the flexible hours."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "لَا أُوَافِق",
+   "pos": "noun",
+   "read": "lā uwāfiq",
+   "ko": "단점",
+   "en": "disadvantage",
+   "ex": {
+    "t": "لا أوافق تماما.",
+    "read": "lā uwāfiqu tamāman.",
+    "ko": "단점은 출퇴근 시간이 길다는 거예요.",
+    "en": "The disadvantage is the long commute."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "فِي اَلْخِتَام",
+   "pos": "noun",
+   "read": "fī al-khitām",
+   "ko": "불만",
+   "en": "complaint",
+   "ex": {
+    "t": "في الختام أرى أن الأمر يستحق.",
+    "read": "fī al-khitāmi arā anna al-amra yastahiqq.",
+    "ko": "저는 서비스에 대해 불만이 있어요.",
+    "en": "I have a complaint about the service."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "أَوَّلًا",
+   "pos": "noun",
+   "read": "awwalan",
+   "ko": "환불",
+   "en": "refund",
+   "ex": {
+    "t": "أولا، التكلفة منخفضة.",
+    "read": "awwalan, at-taklifa munkhafida.",
+    "ko": "전액 환불을 요청하고 싶습니다.",
+    "en": "I would like to request a full refund."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مَيْزَة",
+   "pos": "adv",
+   "read": "mayza",
+   "ko": "마지막으로",
+   "en": "finally",
+   "ex": {
+    "t": "هذه ميزة كبيرة.",
+    "read": "hadhihi mayza kabīra.",
+    "ko": "마지막으로 모든 분께 감사드립니다.",
+    "en": "Finally, I would like to thank everyone."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "عَيْب",
+   "pos": "phrase",
+   "read": "ʿayb",
+   "ko": "결론적으로",
+   "en": "in conclusion",
+   "ex": {
+    "t": "العيب هو الوقت.",
+    "read": "al-ʿaybu huwa al-waqt.",
+    "ko": "결론적으로 저는 이 제안을 지지합니다.",
+    "en": "In conclusion, I support this proposal."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "B1 복습과 의견문: أَعْتَقِدُ أَنَّ ~ · فِي رَأْيِي · مِنْ نَاحِيَةٍ ~ وَمِنْ نَاحِيَةٍ أُخْرَى · وَلِذَلِكَ · فِي اَلْخِتَام",
+   "en": "B1 review and opinion writing: أعتقد أن ~ · في رأيي · من ناحية ~ ومن ناحية أخرى · ولذلك · في الختام"
+  },
+  "explain": {
+   "ko": "의견문은 도입 → 이유 → 반론 → 결론 순서로 씁니다. 의견은 'في رأيي / أعتقد أن / أرى أن'으로 시작하고, 이유는 'لأن / وذلك لأن'으로 설명합니다. 두 면을 보일 때는 'من ناحية ~ ومن ناحية أخرى ~'를 쓰고, 반론은 'لكن / ومع ذلك'로 잇습니다. 순서어는 'أولًا / ثانيًا / أخيرًا'입니다. 결론은 'في الختام / وبالتالي'로 마칩니다. 같은 B1 문법(과거, 완료, 조건, 수동, 간접 화법)을 한 글에 섞어 씁니다. 동의/반대는 'أوافق / لا أوافق'입니다. 5문장 이상으로 쓰고 연결어를 적절히 씁니다.",
+   "en": "An opinion text runs: introduction → reasons → counter-point → conclusion. Open with في رأيي / أعتقد أن / أرى أن; give reasons with لأن / وذلك لأن. For two sides use من ناحية ~ ومن ناحية أخرى ~; counter with لكن / ومع ذلك. Order words: أولًا / ثانيًا / أخيرًا. Close with في الختام / وبالتالي. Mix B1 grammar (past, perfect, conditionals, passive, reported speech). Agree/disagree: أوافق / لا أوافق. Aim for five or more sentences with suitable linkers."
+  },
+  "table": {
+   "head": [
+    "부분 / جزء",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "의견",
+     "في رأيي / أعتقد أن",
+     "في رأيي السفر مفيد."
+    ],
+    [
+     "이유",
+     "لأن / وذلك لأن",
+     "لأنه يعلمنا الكثير."
+    ],
+    [
+     "양면",
+     "من ناحية ~ ومن ناحية أخرى",
+     "من ناحية رخيص ومن ناحية بطيء."
+    ],
+    [
+     "순서",
+     "أولًا / ثانيًا / أخيرًا",
+     "أولًا، التكلفة منخفضة."
+    ],
+    [
+     "결론",
+     "في الختام",
+     "في الختام أرى أن الأمر يستحق."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "의견 뒤 'أن'에는 대명사가 붙습니다: أعتقد أنه.",
+    "en": "After أن attach a pronoun: أنه."
+   },
+   {
+    "ko": "'ومع ذلك'로 반론을 이끕니다.",
+    "en": "Introduce a counter-point with ومع ذلك."
+   },
+   {
+    "ko": "결론에서 주장을 다시 확인합니다.",
+    "en": "Restate your view in the conclusion."
+   }
+  ],
+  "examples": [
+   {
+    "t": "في رأيي السفر مفيد جدا.",
+    "read": "fī ra'yī as-safaru mufīdun jiddan.",
+    "ko": "제 생각에는 대중교통이 더 저렴해야 해요.",
+    "en": "In my opinion, public transport should be cheaper."
+   },
+   {
+    "t": "أعتقد أن التعليم مهم لأنه يفتح الأبواب.",
+    "read": "aʿtaqidu anna at-taʿlīma muhimmun li'annahu yaftahu al-abwāb.",
+    "ko": "저는 그 계획에 반대해요. 너무 비싸거든요.",
+    "en": "I disagree with the plan because it's too expensive."
+   },
+   {
+    "t": "من ناحية هو رخيص ومن ناحية أخرى هو بطيء.",
+    "read": "min nāhiya huwa rakhīsun wamin nāhiya ukhrā huwa batī'.",
+    "ko": "한편으로는 편리하지만 다른 한편으로는 비싸요.",
+    "en": "On the one hand it's convenient, but on the other it's expensive."
+   },
+   {
+    "t": "أولا، التكلفة منخفضة.",
+    "read": "awwalan, at-taklifa munkhafida.",
+    "ko": "지난주에 주문한 상품이 아직 오지 않았어요.",
+    "en": "The item I ordered last week hasn't arrived yet."
+   },
+   {
+    "t": "في الختام أرى أن الأمر يستحق.",
+    "read": "fī al-khitāmi arā anna al-amra yastahiqq.",
+    "ko": "결론적으로 저는 이 제안을 지지합니다.",
+    "en": "In conclusion, I support this proposal."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ رأيي السفر مفيد.",
+    "options": [
+     "في",
+     "من",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "أعتقد ___ التعليم مهم.",
+    "options": [
+     "أن",
+     "إن",
+     "لن"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "من ناحية رخيص، ومن ناحية ___ بطيء.",
+    "options": [
+     "أخرى",
+     "ثانية",
+     "واحدة"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "في ___ أرى أن الأمر يستحق.",
+    "options": [
+     "الختام",
+     "البداية",
+     "الوسط"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما رأيك في السفر؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 계획에 대해 어떻게 생각해요?",
+     "en": "(Question) What do you think of the plan?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "في رأيي هو مفيد.",
+       "سافرت أمس.",
+       "لا أعرف المدينة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل توافق؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 새 정책에 동의하세요?",
+     "en": "(Question) Do you agree with the new policy?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أوافق تمامًا.",
+       "ذهبت إلى البيت.",
+       "لا أحب الشاي."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما رأيك في العمل من البيت؟"
+      },
+      {
+       "s": "B",
+       "t": "من ناحية هو مريح، ومن ناحية أخرى قد يكون وحيدًا."
+      },
+      {
+       "s": "A",
+       "t": "وهل تؤيده؟"
+      },
+      {
+       "s": "B",
+       "t": "أعتقد أنه جيد إذا كان في الأسبوع يومين فقط."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 새 쇼핑몰 건설에 대해 어떻게 생각해?\nB: 한편으로는 일자리가 생겨서 좋지만 다른 한편으로는 작은 가게들이 문을 닫을 거야.\nA: 맞아. 교통도 더 복잡해질 거야.\nB: 그래서 나는 반대야. 시의회에 의견서를 보낼 거야.",
+     "en": "A: What do you think about the new shopping centre?\nB: On the one hand it will create jobs, but on the other small shops will close.\nA: True. And the traffic will get worse.\nB: So I'm against it. I'm going to send a letter to the council."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما عيب العمل من البيت؟",
+      "options": [
+       "قد يكون وحيدًا",
+       "مكلف",
+       "صعب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في رأيي السفر مفيد جدًا لأنه يفتح العقل. أولًا، يتعرف الإنسان إلى ثقافات جديدة. ثانيًا، يتعلم لغات أخرى. ومع ذلك فهو مكلف وقد يكون متعبًا. وفي الختام أعتقد أن الفوائد أكبر من العيوب."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안녕하세요. 저는 지난 주말 귀사의 호텔에 묵었던 마크 딘입니다. 객실이 청결하지 않았고 에어컨이 작동하지 않았습니다. 직원에게 알렸지만 아무 조치도 없었습니다. 전액 환불을 요청드리며, 7일 이내에 답변 주시기를 바랍니다.",
+     "en": "Hello. My name is Mark Dean, and I stayed at your hotel last weekend. The room wasn't clean and the air conditioning didn't work. I told the staff, but nothing was done. I would like to request a full refund, and I look forward to your reply within seven days."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما عيب السفر؟",
+      "options": [
+       "مكلف ومتعب",
+       "ممل",
+       "قصير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما رأيك في الخدمة؟"
+      },
+      {
+       "s": "B",
+       "t": "من ناحية الموظفون لطفاء، ومن ناحية أخرى الانتظار طويل."
+      },
+      {
+       "s": "A",
+       "t": "وهل ستنصح بنا أصدقاءك؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، أعتقد أن الأمر يستحق."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 고객 센터입니다.\n손님: 지난주에 주문한 코트가 아직 오지 않았어요.\n직원: 불편을 드려 죄송합니다. 주문 번호를 알려 주시겠어요?\n손님: 네, 7-3-9-2-1이에요.",
+     "en": "Agent: Customer service.\nCustomer: The coat I ordered last week still hasn't arrived.\nAgent: I'm sorry for the inconvenience. Could I have your order number?\nCustomer: Yes, it's 73921."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "الموظفون ______",
+      "answers": [
+       "لطفاء"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الانتظار ______",
+      "answers": [
+       "طويل"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ رأيي السفر مفيد.\n2) أعتقد ___ التعليم مهم.\n3) في ___ أرى أن الأمر يستحق.",
+    "trans": {
+     "ko": "1) 제 생각에는 대중교통이 더 저렴해야 해요. 2) 저는 그 계획에 반대해요. 너무 비싸거든요. 3) 결론적으로 저는 이 제안을 지지합니다.",
+     "en": "1) In my opinion, public transport should be cheaper. 2) I disagree with the plan because it's too expensive. 3) In conclusion, I support this proposal."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ رأيي السفر مفيد.",
+      "options": [
+       "في",
+       "من",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "أعتقد ___ التعليم مهم.",
+      "options": [
+       "أن",
+       "إن",
+       "لن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "في ___ أرى أن الأمر يستحق.",
+      "options": [
+       "الختام",
+       "البداية",
+       "الوسط"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) أرى أن السفر مفيد. أولًا، يتعلم الإنسان لغات. (2)، يتعرف إلى ثقافات. ومع ذلك فهو (3).",
+    "trans": {
+     "ko": "담당자님께. 귀사의 온라인 상점에서 지난주에 구매한 카메라가 설명과 달리 작동하지 않습니다. 저는 포장을 열자마자 사용해 보았지만 전원이 켜지지 않았습니다. 환불 또는 교환을 요청드립니다. 답변을 기다리겠습니다.",
+     "en": "Dear Sir or Madam, The camera I bought from your online shop last week doesn't work as described. I tried it as soon as I opened the package, but it wouldn't switch on. I would like to request a refund or an exchange. I look forward to hearing from you."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "في رأيي",
+       "في الختام",
+       "ثم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ثانيًا",
+       "أولًا",
+       "أخيرًا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "مكلف",
+       "رخيص",
+       "قصير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "رأي قارئ\nأعتقد أن المدينة بحاجة إلى حافلات أكثر. من ناحية السيارات تسبب ازدحامًا، ومن ناحية أخرى الحافلات أرخص. لذلك أرى أنه ينبغي أن تزيد البلدية عددها.",
+    "trans": {
+     "ko": "학교 시작 시간, 바꿔야 할까?\n학교를 오전 9시 이후에 시작하는 것에 찬성하는 사람들은 청소년에게 더 많은 수면이 필요하다고 말합니다. 반대하는 사람들은 맞벌이 부모의 출근 시간과 맞지 않는다고 지적합니다. 한 연구에서는 시작 시간을 늦춘 학교의 학생들이 성적이 올랐다고 합니다. 결국 결정은 지역 사회의 상황에 달려 있습니다.",
+     "en": "SHOULD SCHOOL START LATER?\nPeople who are in favour of starting school after nine say that teenagers need more sleep. Those who are against it point out that it doesn't fit the working hours of parents. One study found that students at schools with later start times got better grades. In the end, the decision depends on the local community."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما رأي القارئ؟",
+      "options": [
+       "نحتاج حافلات أكثر",
+       "نحتاج سيارات",
+       "لا نحتاج شيئًا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لماذا الحافلات أفضل؟",
+      "options": [
+       "أرخص",
+       "أسرع",
+       "أجمل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "يرى سامي أن الدراسة في الخارج مفيدة. من ناحية يتعلم لغة جديدة، ومن ناحية أخرى قد يشعر بالوحدة. في الختام ينصح كل طالب بأن يجربها.",
+    "trans": {
+     "ko": "수는 직장 근처로 이사할지 고민했어요. 한편으로는 출퇴근 시간이 줄어든다는 장점이 있지만 다른 한편으로는 월세가 훨씬 비싸요. 그녀는 결국 지금 집에 머물면서 자전거로 출근하기로 했어요.",
+     "en": "Sue was wondering whether to move closer to work. On the one hand there is the advantage of a shorter commute, but on the other the rent is much higher. In the end she decided to stay where she was and cycle to work."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "يرى سامي أن الدراسة في الخارج مفيدة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "يرفض سامي السفر.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سامي مهندس.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "في رأيي السفر مفيد.",
+    "read": "fī ra'yī as-safaru mufīd.",
+    "ko": "그 계획에 대해 어떻게 생각해요?",
+    "en": "What do you think of the plan?",
+    "situation": {
+     "ko": "의견을 물을 때",
+     "en": "Asking for an opinion"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "أعتقد أن التعليم مهم.",
+    "read": "aʿtaqidu anna at-taʿlīma muhimm.",
+    "ko": "제 생각에는 너무 비싸요.",
+    "en": "In my opinion, it's too expensive.",
+    "situation": {
+     "ko": "의견을 말할 때",
+     "en": "Giving an opinion"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "من ناحية هو رخيص.",
+    "read": "min nāhiya huwa rakhīsun.",
+    "ko": "저는 전적으로 동의해요.",
+    "en": "I completely agree.",
+    "situation": {
+     "ko": "동의할 때",
+     "en": "Agreeing"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "من ناحية أخرى هو بطيء.",
+    "read": "min nāhiya ukhrā huwa batī'.",
+    "ko": "그 점에는 동의하지 않아요.",
+    "en": "I'm afraid I disagree.",
+    "situation": {
+     "ko": "정중히 반대할 때",
+     "en": "Disagreeing politely"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "أولا، التكلفة منخفضة.",
+    "read": "awwalan, at-taklifa munkhafida.",
+    "ko": "한편으로는 좋지만 다른 한편으로는 비싸요.",
+    "en": "On the one hand it's good, but on the other it's expensive.",
+    "situation": {
+     "ko": "양쪽을 비교할 때",
+     "en": "Comparing both sides"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ومع ذلك هناك عيوب.",
+    "read": "wamaʿa dhalika hunāka ʿuyūb.",
+    "ko": "불만을 말씀드리려고 합니다.",
+    "en": "I'm writing to complain about the service.",
+    "situation": {
+     "ko": "불만을 시작할 때",
+     "en": "Starting a complaint"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أوافق على هذه الفكرة.",
+    "read": "uwāfiqu ʿalā hadhihi al-fikra.",
+    "ko": "전액 환불을 요청합니다.",
+    "en": "I would like to request a full refund.",
+    "situation": {
+     "ko": "요구할 때",
+     "en": "Making a request"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "في الختام أرى أن الأمر يستحق.",
+    "read": "fī al-khitāmi arā anna al-amra yastahiqq.",
+    "ko": "답변을 기다리겠습니다.",
+    "en": "I look forward to hearing from you.",
+    "situation": {
+     "ko": "이메일을 마칠 때",
+     "en": "Ending an email"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "في رأيي ~.",
+    "read": "fī ra'yī ~.",
+    "ko": "제 생각에는 ~예요.",
+    "en": "In my opinion, ~."
+   },
+   {
+    "id": "w2",
+    "t": "أعتقد أن ~ لأن ~.",
+    "read": "aʿtaqidu anna ~ li'anna ~.",
+    "ko": "저는 ~에 동의 / 반대해요.",
+    "en": "I agree / disagree with ~."
+   },
+   {
+    "id": "w3",
+    "t": "من ناحية ~ ومن ناحية أخرى ~.",
+    "read": "min nāhiya ~ wamin nāhiya ukhrā ~.",
+    "ko": "한편으로는 ~, 다른 한편으로는 ~예요.",
+    "en": "On the one hand ~, on the other ~."
+   },
+   {
+    "id": "w4",
+    "t": "في الختام ~.",
+    "read": "fī al-khitāmi ~.",
+    "ko": "~를 요청드립니다.",
+    "en": "I would like to request ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "주제에 대한 의견을 5문장으로 써 보세요: 자기 의견, 이유, 반대 의견 한 가지, 결론, 마무리 인사 또는 요청.",
+    "en": "Write 5 sentences giving your opinion on a topic: your view, a reason, an opposing view, a conclusion, and a closing request or greeting."
+   },
+   "must_include": [
+    {
+     "label": "في رأيي / أعتقد أن",
+     "match": [
+      "في رأيي",
+      "أعتقد أن"
+     ]
+    },
+    {
+     "label": "من ناحية ~ ومن ناحية أخرى",
+     "match": [
+      "من ناحية",
+      "ناحية أخرى"
+     ]
+    },
+    {
+     "label": "في الختام",
+     "match": [
+      "في الختام"
+     ]
+    }
+   ],
+   "model": "في رأيي السفر مفيد لأنه يفتح العقل. من ناحية هو مكلف ومن ناحية أخرى هو ممتع. في الختام أعتقد أن الأمر يستحق.",
+   "model_trans": {
+    "ko": "제 생각에는 대중교통이 더 저렴해야 해요. 그러면 더 많은 사람이 이용해서 교통 체증이 줄어요. 하지만 일부 사람들은 세금이 오를 것이라고 걱정해요. 결론적으로 저는 이 제안을 지지합니다. 의견을 검토해 주시기 바랍니다.",
+    "en": "In my opinion, public transport should be cheaper. If it were, more people would use it, so there would be less traffic. However, some people worry that taxes will rise. In conclusion, I support this proposal. I look forward to hearing from you."
+   }
+  }
+ }
+}

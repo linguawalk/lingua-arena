@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_b1_u28",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 28,
+  "concept": "B1.U28",
+  "status": "live",
+  "title": {
+   "target": "كلمات الكمية",
+   "ko": "수량 표현: some · any · much · many · each · every",
+   "en": "Quantifiers: some, any, much, many, each, every"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بَعْض",
+   "pos": "adj",
+   "read": "baʿd",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "بعض الناس يحبون الشاي.",
+    "read": "baʿdu an-nāsi yuhibbūna ash-shāy.",
+    "ko": "우리는 충분한 시간이 없어요.",
+    "en": "We don't have enough time."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "أَيّ",
+   "pos": "det",
+   "read": "ayy",
+   "ko": "조금도",
+   "en": "any",
+   "ex": {
+    "t": "هل عندك أي أسئلة؟",
+    "read": "hal ʿindaka ayyu as'ila?",
+    "ko": "냉장고에 우유가 조금도 없어요.",
+    "en": "There isn't any milk in the fridge."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "كَثِيرٌ مِنْ",
+   "pos": "det",
+   "read": "kathīrun min",
+   "ko": "많은(셀 수 있는)",
+   "en": "many",
+   "ex": {
+    "t": "كثير من الناس يسكنون هنا.",
+    "read": "kathīrun mina an-nāsi yaskunūna hunā.",
+    "ko": "이 도시에는 공원이 많지 않아요.",
+    "en": "There aren't many parks in this city."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "قَلِيلٌ مِنْ",
+   "pos": "det",
+   "read": "qalīlun min",
+   "ko": "많은(셀 수 없는)",
+   "en": "much",
+   "ex": {
+    "t": "قليل من الماء يكفي.",
+    "read": "qalīlun mina al-mā'i yakfī.",
+    "ko": "나는 돈이 많지 않아요.",
+    "en": "I don't have much money."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "عَدَدٌ مِنْ",
+   "pos": "det",
+   "read": "ʿadadun min",
+   "ko": "몇몇의",
+   "en": "a few",
+   "ex": {
+    "t": "عدد من الطلاب غابوا.",
+    "read": "ʿadadun mina at-tullābi ghābūā.",
+    "ko": "나는 영국에 친구가 몇 명 있어요.",
+    "en": "I have a few friends in England."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "كُلّ",
+   "pos": "det",
+   "read": "kull",
+   "ko": "약간의",
+   "en": "a little",
+   "ex": {
+    "t": "كل طالب نجح.",
+    "read": "kullu tālibin najah.",
+    "ko": "수프에 소금을 조금 넣으세요.",
+    "en": "Add a little salt to the soup."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "جَمِيع",
+   "pos": "det",
+   "read": "jamīʿ",
+   "ko": "각각",
+   "en": "each",
+   "ex": {
+    "t": "جميع الطلاب نجحوا.",
+    "read": "jamīʿu at-tullābi najahūā.",
+    "ko": "각 학생은 책을 한 권씩 가져야 해요.",
+    "en": "Each student must bring a book."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَا مِنْ",
+   "pos": "det",
+   "read": "mā min",
+   "ko": "모든",
+   "en": "every",
+   "ex": {
+    "t": "ما من أحد هنا.",
+    "read": "mā min ahadin hunā.",
+    "ko": "나는 매일 아침 운동을 해요.",
+    "en": "I exercise every morning."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "عَدِيدٌ مِنْ",
+   "pos": "det",
+   "read": "ʿadīdun min",
+   "ko": "대부분",
+   "en": "most",
+   "ex": {
+    "t": "عديد من المتاحف.",
+    "read": "ʿadīdun mina al-matāhif.",
+    "ko": "대부분의 사람들이 그 의견에 동의해요.",
+    "en": "Most people agree with that opinion."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "لَا شَيْء",
+   "pos": "pron",
+   "read": "lā shay'",
+   "ko": "아무도 ~않다",
+   "en": "no one",
+   "ex": {
+    "t": "لا شيء عندي.",
+    "read": "lā shay'a ʿindī.",
+    "ko": "아무도 그 문제에 답하지 못했어요.",
+    "en": "No one could answer the question."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "수량어: بَعْضُ · أَيُّ · كَثِيرٌ مِنْ · قَلِيلٌ مِنْ · عَدَدٌ مِنْ · كُلُّ · جَمِيعُ · وَلَا أَيُّ",
+   "en": "Quantifiers: بعض · أي · كثير من · قليل من · عدد من · كل · جميع · ولا أي"
+  },
+  "explain": {
+   "ko": "수량어는 뒤 명사의 수·한정 여부에 따라 달라집니다. 'بعض + 정관사 복수'(일부): بعض الناس يحبون الشاي. 'كثير من / قليل من + 정관사 명사'(많은/적은): كثير من الناس. 'كل + 단수 부정 명사'(각각의): كل طالب. 'جميع / كل + 정관사 복수'(모두): جميع الطلاب. 의문·부정에는 'أي'(어떤 ~라도): هل عندك أي أسئلة؟, ما عندي أي سؤال. 부정은 'لا أحد / لا شيء / ما من'을 씁니다. 'عدد من'은 가산 복수 앞에서 '여러'입니다. 'كثير'는 불가산(الماء)과 가산 모두 쓸 수 있습니다. 동사의 성·수는 명사에 맞춥니다.",
+   "en": "Quantifiers depend on the noun's number and definiteness. بعض + definite plural (some): بعض الناس يحبون الشاي. كثير من / قليل من + definite noun (many/much, few/little): كثير من الناس. كل + indefinite singular (each/every): كل طالب. جميع / كل + definite plural (all): جميع الطلاب. In questions and negatives use أي (any): هل عندك أي أسئلة؟, ما عندي أي سؤال. Negatives: لا أحد / لا شيء / ما من. عدد من + countable plural = several. كثير works for countable and uncountable. The verb agrees with the noun."
+  },
+  "table": {
+   "head": [
+    "수량어 / كمية",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "بعض + 정관사 복수",
+     "일부",
+     "بعض الناس يحبون الشاي."
+    ],
+    [
+     "كثير من / قليل من",
+     "많은 / 적은",
+     "كثير من الناس."
+    ],
+    [
+     "كل + 단수",
+     "각각",
+     "كل طالب نجح."
+    ],
+    [
+     "جميع + 정관사 복수",
+     "모두",
+     "جميع الطلاب نجحوا."
+    ],
+    [
+     "أي",
+     "어떤 ~도",
+     "هل عندك أي أسئلة؟"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'كل + 단수'는 동사 3인칭 단수와 맞춥니다.",
+    "en": "كل + singular → singular verb."
+   },
+   {
+    "ko": "'جميع + 복수'는 복수 동사입니다.",
+    "en": "جميع + plural → plural verb."
+   },
+   {
+    "ko": "부정문의 'أي'는 'ما / لا'와 함께 씁니다.",
+    "en": "Use أي with ما / لا in negatives."
+   }
+  ],
+  "examples": [
+   {
+    "t": "بعض الناس يحبون الشاي.",
+    "read": "baʿdu an-nāsi yuhibbūna ash-shāy.",
+    "ko": "우리는 충분한 시간이 없어요.",
+    "en": "We don't have enough time."
+   },
+   {
+    "t": "كثير من الناس يسكنون هنا.",
+    "read": "kathīrun mina an-nāsi yaskunūna hunā.",
+    "ko": "이 도시에는 공원이 많지 않아요.",
+    "en": "There aren't many parks in this city."
+   },
+   {
+    "t": "كل طالب نجح.",
+    "read": "kullu tālibin najah.",
+    "ko": "나는 돈이 많지 않아요.",
+    "en": "I don't have much money."
+   },
+   {
+    "t": "جميع الطلاب نجحوا.",
+    "read": "jamīʿu at-tullābi najahūā.",
+    "ko": "각 학생은 책을 한 권씩 가져야 해요.",
+    "en": "Each student must bring a book."
+   },
+   {
+    "t": "هل عندك أي أسئلة؟",
+    "read": "hal ʿindaka ayyu as'ila?",
+    "ko": "나는 매일 아침 운동을 해요.",
+    "en": "I exercise every morning."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الناس يحبون الشاي.",
+    "options": [
+     "بعض",
+     "كل",
+     "أي"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "كثير ___ الناس يسكنون هنا.",
+    "options": [
+     "من",
+     "في",
+     "على"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ طالب نجح.",
+    "options": [
+     "كل",
+     "جميع",
+     "بعض"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "هل عندك ___ أسئلة؟",
+    "options": [
+     "أي",
+     "كل",
+     "بعض"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندك أسئلة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 냉장고에 우유가 있어요?",
+     "en": "(Question) Is there any milk in the fridge?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، ما عندي أي سؤال.",
+       "نعم، سأسأل أمس.",
+       "بعض الأسئلة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كم طالبًا نجح؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 돈이 얼마나 있어요?",
+     "en": "(Question) How much money do you have?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نجح جميعهم.",
+       "لا أحد.",
+       "سأنجح."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل نجح جميع الطلاب؟"
+      },
+      {
+       "s": "B",
+       "t": "نجح معظمهم، ورسب عدد قليل."
+      },
+      {
+       "s": "A",
+       "t": "وهل رسب أي طالب من صفك؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، كل طالب في صفي نجح."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 파티에 사람이 몇 명 올까?\nB: 친구 몇 명이 올 거야. 많지는 않아.\nA: 음식이 충분할까?\nB: 응. 케이크도 조금 있고 과일도 많아.",
+     "en": "A: How many people are coming to the party?\nB: A few friends. Not many.\nA: Will there be enough food?\nB: Yes. There's a little cake and plenty of fruit."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من رسب؟",
+      "options": [
+       "عدد قليل",
+       "الجميع",
+       "لا أحد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في مدينتنا بعض الأسواق القديمة، وكثير من الناس يزورونها كل أسبوع. جميع المحلات تفتح في التاسعة، لكن قليلًا منها يغلق قبل المساء. ليس هناك أي موقف للسيارات قرب السوق، لذلك يأتي عدد من الزوار مشيًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 대부분의 이웃들은 친절하고 모두 서로를 알아요. 매일 아침 나는 공원에서 걸으며 하루를 시작해요.",
+     "en": "There aren't many parks in my neighbourhood, but there are a few cafés. Most of my neighbours are friendly and each one knows the others. Every morning I start the day with a walk in the park."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لماذا يأتي عدد من الزوار مشيًا؟",
+      "options": [
+       "لا موقف للسيارات",
+       "الطقس",
+       "القرب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل عندكم أي أسئلة؟"
+      },
+      {
+       "s": "B",
+       "t": "لا، لا شيء الآن."
+      },
+      {
+       "s": "A",
+       "t": "وهل جاء كل المسافرين؟"
+      },
+      {
+       "s": "B",
+       "t": "جاء معظمهم، وتأخر قليل منهم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 슈퍼마켓입니다.\n손님: 유제품 코너에 우유가 있나요?\n직원: 조금 남아 있지만 많지는 않습니다.\n손님: 그럼 두 병만 주세요.",
+     "en": "Assistant: Supermarket.\nGuest: Is there any milk in the dairy section?\nAssistant: There's a little left, but not much.\nGuest: Then I'll take two bottles."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "لا ______ الآن",
+      "answers": [
+       "شيء"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "تأخر ______ منهم",
+      "answers": [
+       "قليل"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الناس يحبون الشاي.\n2) كثير ___ الناس يسكنون هنا.\n3) ___ طالب نجح.",
+    "trans": {
+     "ko": "1) 우리는 충분한 시간이 없어요. 2) 이 도시에는 공원이 많지 않아요. 3) 나는 돈이 많지 않아요.",
+     "en": "1) We don't have enough time. 2) There aren't many parks in this city. 3) I don't have much money."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الناس يحبون الشاي.",
+      "options": [
+       "بعض",
+       "كل",
+       "أي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كثير ___ الناس يسكنون هنا.",
+      "options": [
+       "من",
+       "في",
+       "على"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ طالب نجح.",
+      "options": [
+       "كل",
+       "جميع",
+       "بعض"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "في مدينتنا (1) أسواق قديمة، و(2) الناس يزورونها. لكن ليس هناك (3) موقف للسيارات.",
+    "trans": {
+     "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 대부분의 이웃들은 친절하고 모두 서로를 알아요. 매일 아침 나는 공원에서 걸으며 하루를 시작해요.",
+     "en": "There aren't many parks in my neighbourhood, but there are a few cafés. Most of my neighbours are friendly and each one knows the others. Every morning I start the day with a walk in the park."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بعض",
+       "كل",
+       "أي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "كثير من",
+       "أي",
+       "كل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "أي",
+       "كل",
+       "بعض"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "لافتة المتجر\nجميع المنتجات عليها خصم ٢٠٪. بعض المنتجات عليها خصم ٥٠٪. لا يوجد أي استرجاع بعد ٣٠ يومًا.",
+    "trans": {
+     "ko": "공지\n각 학생은 다음 주 월요일까지 책 한 권을 가져와야 합니다. 소수의 학생만 이미 가져왔습니다. 도서관에는 책이 많이 없으니 미리 준비하세요.",
+     "en": "NOTICE\nEach student must bring a book by next Monday. Only a few students have brought one already. There aren't many books in the library, so prepare in advance."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الخصم على جميع المنتجات؟",
+      "options": [
+       "٢٠٪",
+       "٥٠٪",
+       "١٠٪"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى لا يوجد استرجاع؟",
+      "options": [
+       "بعد ٣٠ يومًا",
+       "بعد ٧ أيام",
+       "دائمًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "دعا سامي عددًا من أصدقائه إلى الحفل. جاء معظمهم، لكن قليلًا منهم لم يستطع الحضور. لم يعد أي أحد مبكرًا.",
+    "trans": {
+     "ko": "메이는 파티에 필요한 음식을 샀어요. 케이크는 충분하지만 음료수는 조금밖에 없어요. 그녀는 내일 더 사기로 했어요.",
+     "en": "May bought food for the party. There is enough cake, but there are only a few drinks. She decided to buy more tomorrow."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "حضر معظم الأصدقاء.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "لم يأت أي صديق.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "أقيم الحفل في المطعم.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "بعض الناس يحبون الشاي.",
+    "read": "baʿdu an-nāsi yuhibbūna ash-shāy.",
+    "ko": "돈이 얼마나 있어요?",
+    "en": "How much money do you have?",
+    "situation": {
+     "ko": "셀 수 없는 수량을 물을 때",
+     "en": "Asking about an uncountable amount"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "كثير من الناس يسكنون هنا.",
+    "read": "kathīrun mina an-nāsi yaskunūna hunā.",
+    "ko": "친구가 몇 명이에요?",
+    "en": "How many friends do you have?",
+    "situation": {
+     "ko": "셀 수 있는 수량을 물을 때",
+     "en": "Asking about a countable number"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "قليل من الماء يكفي.",
+    "read": "qalīlun mina al-mā'i yakfī.",
+    "ko": "우유가 조금도 없어요.",
+    "en": "There isn't any milk.",
+    "situation": {
+     "ko": "부정문에서",
+     "en": "In negative sentences"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "كل طالب نجح.",
+    "read": "kullu tālibin najah.",
+    "ko": "영국에 친구가 몇 명 있어요.",
+    "en": "I have a few friends in England.",
+    "situation": {
+     "ko": "조금 있음을 말할 때",
+     "en": "Saying there are some"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "جميع الطلاب نجحوا.",
+    "read": "jamīʿu at-tullābi najahūā.",
+    "ko": "수프에 소금을 조금 넣으세요.",
+    "en": "Add a little salt to the soup.",
+    "situation": {
+     "ko": "소량을 말할 때",
+     "en": "Saying a small amount"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هل عندك أي أسئلة؟",
+    "read": "hal ʿindaka ayyu as'ila?",
+    "ko": "각 학생은 책을 가져와야 해요.",
+    "en": "Each student must bring a book.",
+    "situation": {
+     "ko": "하나씩 말할 때",
+     "en": "Talking about one by one"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ما من أحد هنا.",
+    "read": "mā min ahadin hunā.",
+    "ko": "대부분의 사람들이 동의해요.",
+    "en": "Most people agree.",
+    "situation": {
+     "ko": "대다수를 말할 때",
+     "en": "Talking about the majority"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "عدد من الطلاب غابوا.",
+    "read": "ʿadadun mina at-tullābi ghābūā.",
+    "ko": "시간이 충분하지 않아요.",
+    "en": "We don't have enough time.",
+    "situation": {
+     "ko": "부족함을 말할 때",
+     "en": "Saying something is not enough"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "بعض ~.",
+    "read": "baʿdu ~.",
+    "ko": "~가 ~개 있어요.",
+    "en": "There are a few ~."
+   },
+   {
+    "id": "w2",
+    "t": "كثير من ~.",
+    "read": "kathīrun mina ~.",
+    "ko": "~가 약간 있어요.",
+    "en": "There is a little ~."
+   },
+   {
+    "id": "w3",
+    "t": "كل ~ / جميع ~.",
+    "read": "kullu ~ / jamīʿu ~.",
+    "ko": "~가 많지 않아요.",
+    "en": "There aren't many / much ~."
+   },
+   {
+    "id": "w4",
+    "t": "هل عندك أي ~؟",
+    "read": "hal ʿindaka ayyu ~?",
+    "ko": "각 ~는 ~해야 해요.",
+    "en": "Each / Every ~ must ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "우리 동네나 집에 있는 것과 없는 것을 수량 표현을 사용해 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about what there is and isn't in your neighbourhood or home, using quantifiers."
+   },
+   "must_include": [
+    {
+     "label": "بعض / كثير من",
+     "match": [
+      "بعض",
+      "كثير من"
+     ]
+    },
+    {
+     "label": "كل / جميع",
+     "match": [
+      "كل",
+      "جميع"
+     ]
+    },
+    {
+     "label": "أي",
+     "match": [
+      "أي"
+     ]
+    }
+   ],
+   "model": "بعض الناس يحبون الشاي. كثير من الناس يسكنون هنا. كل طالب نجح. هل عندك أي أسئلة؟",
+   "model_trans": {
+    "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 나는 집에 시간이 많지 않아서 매일 아침 일찍 일어나요. 대부분의 이웃들은 친절하고 모두 서로를 알아요.",
+    "en": "There aren't many parks in my neighbourhood. But there are a few cafés. I don't have much time at home, so I get up early every morning. Most of my neighbours are friendly and each one knows the others."
+   }
+  }
+ }
+}
