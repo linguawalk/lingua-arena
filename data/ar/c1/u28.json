@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c1_u28",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 28,
+  "concept": "C1.U28",
+  "status": "live",
+  "title": {
+   "target": "تحليل البيانات بعمق",
+   "ko": "자료 분석 심화",
+   "en": "Analysing data in depth"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "يُظْهِر",
+   "pos": "noun",
+   "read": "yuzhir",
+   "ko": "상관관계",
+   "en": "correlation",
+   "ex": {
+    "t": "يظهر الرسم ارتفاعا.",
+    "read": "yuzhiru ar-rasmu irtifāʿan.",
+    "ko": "두 변수 사이에 강한 상관관계가 있어요.",
+    "en": "There is a strong correlation between the two variables."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "تَضَاعَفَ",
+   "pos": "phrase",
+   "read": "tadāʿafa",
+   "ko": "차지하다",
+   "en": "account for",
+   "ex": {
+    "t": "تضاعف العدد.",
+    "read": "tadāʿafa al-ʿadadu.",
+    "ko": "여성이 전체 참가자의 60퍼센트를 차지해요.",
+    "en": "Women account for sixty per cent of participants."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "يَفُوقُ",
+   "pos": "noun",
+   "read": "yafūqu",
+   "ko": "격차",
+   "en": "disparity",
+   "ex": {
+    "t": "يفوق المتوسط.",
+    "read": "yafūqu al-mutawassit.",
+    "ko": "소득 격차가 커지고 있어요.",
+    "en": "The income disparity is widening."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "يُعْزَى",
+   "pos": "phrase",
+   "read": "yuʿzā",
+   "ko": "압도적 다수",
+   "en": "the vast majority",
+   "ex": {
+    "t": "يعزى ذلك إلى ~.",
+    "read": "yuʿzā dhalika ilā ~.",
+    "ko": "대다수가 이 정책에 찬성했어요.",
+    "en": "The vast majority supported the policy."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "عَلَى اَلنَّقِيضِ مِنْ",
+   "pos": "noun",
+   "read": "ʿalā an-naqīdi min",
+   "ko": "이상치",
+   "en": "outlier",
+   "ex": {
+    "t": "على النقيض من ذلك.",
+    "read": "ʿalā an-naqīdi min dhalik.",
+    "ko": "이 값은 이상치로 보여요.",
+    "en": "This value looks like an outlier."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مُتَوَسِّط",
+   "pos": "noun",
+   "read": "mutawassit",
+   "ko": "추세",
+   "en": "trend",
+   "ex": {
+    "t": "المتوسط الحسابي.",
+    "read": "al-mutawassitu al-hisābiyy.",
+    "ko": "상승 추세가 이어지고 있어요.",
+    "en": "The upward trend continues."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَذَبْذُب",
+   "pos": "adj",
+   "read": "tadhabdhub",
+   "ko": "두드러진",
+   "en": "pronounced",
+   "ex": {
+    "t": "تذبذب في الأسعار.",
+    "read": "tadhabdhubun fī al-asʿār.",
+    "ko": "지역 간 차이가 두드러져요.",
+    "en": "Regional differences are pronounced."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اِتِّجَاه",
+   "pos": "phrase",
+   "read": "ittijāh",
+   "ko": "비례하다",
+   "en": "be proportional to",
+   "ex": {
+    "t": "اتجاه تصاعدي.",
+    "read": "ittijāhun tasāʿudiyy.",
+    "ko": "소득은 학력에 비례해요.",
+    "en": "Income is proportional to education."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِرْتِبَاط",
+   "pos": "noun",
+   "read": "irtibāt",
+   "ko": "변동",
+   "en": "fluctuation",
+   "ex": {
+    "t": "ارتباط قوي.",
+    "read": "irtibātun qawiyy.",
+    "ko": "가격 변동이 심해요.",
+    "en": "Price fluctuations are large."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "سَبَبِيَّة",
+   "pos": "noun",
+   "read": "sababiyya",
+   "ko": "해석",
+   "en": "interpretation",
+   "ex": {
+    "t": "لا يعني ذلك سببية.",
+    "read": "lā yaʿnī dhalika sababiyya.",
+    "ko": "자료 해석은 신중해야 해요.",
+    "en": "Interpretation of data must be careful."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "자료의 심층 분석: يُظْهِرُ اَلرَّسْمُ اَلْبَيَانِيُّ أَنَّ ~ · بِنِسْبَةِ ~ · يَفُوقُ ~ بِمِقْدَارِ ~ · تَضَاعَفَ · يُعْزَى ذَلِكَ إِلَى ~ · عَلَى اَلنَّقِيضِ مِنْ ~",
+   "en": "Analysing data in depth: يظهر الرسم البياني أن ~ · بنسبة ~ · يفوق ~ بمقدار ~ · تضاعف · يعزى ذلك إلى ~ · على النقيض من ~"
+  },
+  "explain": {
+   "ko": "심층 분석은 수치 서술에 해석을 더합니다. ① 서술: 'يظهر الرسم أن ~ / يبلغ ~ بنسبة ~ / تضاعف العدد / يفوق ~ بمقدار ~'. ② 비교: 'على النقيض من ~ / بينما ~ / أقل من ~ بنسبة ~'. ③ 추세: 'اتجاه تصاعدي / تذبذب / استقرار نسبي'. ④ 해석: 'يعزى ذلك إلى ~ / ربما يعكس ~'. ⑤ 주의: 'الارتباط لا يعني السببية'(상관은 인과가 아니다). 'بنسبة'는 증감 폭, 'إلى'는 도달점: 'ارتفع من ~ إلى ~'. 숫자를 나열하지 말고 가장 의미 있는 변화 2~3개를 골라 해석합니다.",
+   "en": "In-depth analysis adds interpretation to figures. 1) Describe: يظهر الرسم أن ~ / يبلغ ~ بنسبة ~ / تضاعف العدد / يفوق ~ بمقدار ~. 2) Compare: على النقيض من ~ / بينما ~ / أقل من ~ بنسبة ~. 3) Trend: اتجاه تصاعدي / تذبذب / استقرار نسبي. 4) Interpret: يعزى ذلك إلى ~ / ربما يعكس ~. 5) Caution: الارتباط لا يعني السببية. بنسبة gives the size of change, إلى the endpoint: ارتفع من ~ إلى ~. Don't list numbers; pick the two or three most meaningful changes and interpret them."
+  },
+  "table": {
+   "head": [
+    "기능 / وظيفة",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "서술",
+     "يظهر الرسم أن ~",
+     "يظهر الرسم ارتفاعًا."
+    ],
+    [
+     "비교",
+     "يفوق ~ بمقدار ~",
+     "يفوق المتوسط بمقدار ٥٪."
+    ],
+    [
+     "추세",
+     "اتجاه تصاعدي / تذبذب",
+     "اتجاه تصاعدي."
+    ],
+    [
+     "해석",
+     "يعزى ذلك إلى ~",
+     "يعزى إلى ~"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'بنسبة'은 폭, 'إلى'는 도달점입니다.",
+    "en": "بنسبة gives the size, إلى the endpoint."
+   },
+   {
+    "ko": "상관과 인과를 구분합니다.",
+    "en": "Distinguish correlation from causation."
+   },
+   {
+    "ko": "의미 있는 변화만 해석합니다.",
+    "en": "Interpret only meaningful changes."
+   }
+  ],
+  "examples": [
+   {
+    "t": "يظهر الرسم البياني اتجاها تصاعديا.",
+    "read": "yuzhiru ar-rasmu al-bayāniyyu ittijāhan tasāʿudiyyan.",
+    "ko": "이 두 변수 사이에는 강한 상관관계가 있어요.",
+    "en": "There is a strong correlation between these two variables."
+   },
+   {
+    "t": "تضاعف العدد في خمس سنوات.",
+    "read": "tadāʿafa al-ʿadadu fī khamsi sanawāt.",
+    "ko": "여성이 전체의 60퍼센트를 차지해요.",
+    "en": "Women account for sixty per cent of the total."
+   },
+   {
+    "t": "يفوق المعدل المتوسط بمقدار خمسة في المئة.",
+    "read": "yafūqu al-muʿaddalu al-mutawassita bimiqdāri khamsa fī al-mi'a.",
+    "ko": "지역 간 소득 격차가 두드러져요.",
+    "en": "The income disparity between regions is pronounced."
+   },
+   {
+    "t": "يعزى ذلك إلى ارتفاع الدخل.",
+    "read": "yuʿzā dhalika ilā irtifāʿi ad-dakhl.",
+    "ko": "대다수가 새 제도에 찬성했어요.",
+    "en": "The vast majority supported the new system."
+   },
+   {
+    "t": "الارتباط لا يعني السببية.",
+    "read": "al-ārtibātu lā yaʿnī as-sababiyya.",
+    "ko": "상관관계가 인과 관계를 의미하는 것은 아니에요.",
+    "en": "Correlation does not imply causation."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الرسم البياني اتجاهًا تصاعديًا.",
+    "options": [
+     "يظهر",
+     "ظهر",
+     "مظهر"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "تضاعف العدد ___ خمس سنوات.",
+    "options": [
+     "في",
+     "على",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "يعزى ذلك ___ ارتفاع الدخل.",
+    "options": [
+     "إلى",
+     "على",
+     "من"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "الارتباط لا يعني ___.",
+    "options": [
+     "السببية",
+     "سبب",
+     "سببًا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا يبين الرسم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 자료는 무엇을 보여 주나요?",
+     "en": "(Question) What does this data show?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ارتفاعًا في المبيعات.",
+       "الرسم أمس غدًا.",
+       "لا رسم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل الارتباط يعني السببية؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 대다수는 어떤 의견인가요?",
+     "en": "(Question) What do the vast majority think?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، قد يوجد عامل ثالث.",
+       "نعم دائمًا.",
+       "لا ارتباط."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا يظهر الرسم البياني؟"
+      },
+      {
+       "s": "B",
+       "t": "يظهر أن العدد تضاعف في خمس سنوات."
+      },
+      {
+       "s": "A",
+       "t": "وكيف تفسر ذلك؟"
+      },
+      {
+       "s": "B",
+       "t": "يعزى ذلك إلى ارتفاع الدخل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 그래프 보면 소득과 소비 사이에 상관관계가 있어.\nB: 그렇다고 인과 관계라고 할 수는 없지.\nA: 맞아, 조심스럽게 해석해야 해.\nB: 추가 분석이 필요하겠어.",
+     "en": "A: This graph shows a correlation between income and spending.\nB: But that doesn't prove causation.\nA: Right, it must be interpreted carefully.\nB: We need further analysis."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "كيف فسر B التضاعف؟",
+      "options": [
+       "بارتفاع الدخل",
+       "بقلة السكان",
+       "بالحرب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "يظهر الرسم اتجاهًا تصاعديًا في المبيعات، إذ ارتفعت بنسبة أربعين في المئة. وعلى النقيض من ذلك انخفضت التكاليف قليلًا. ويعزى ذلك إلى تحسن الكفاءة. ولا يعني الارتباط بالضرورة سببية."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "조사 결과를 발표하겠습니다. 응답자의 70퍼센트가 대중교통을 이용한다고 답했습니다. 연령대별로는 20대가 가장 큰 비중을 차지했습니다. 지역 간 차이는 크지 않았습니다.",
+     "en": "I'll present the survey results. Seventy per cent of respondents said they use public transport. By age, people in their twenties accounted for the largest share. Differences between regions were not large."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما نسبة ارتفاع المبيعات؟",
+      "options": [
+       "أربعون في المئة",
+       "عشرة في المئة",
+       "مئة في المئة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما أبرز تغير؟"
+      },
+      {
+       "s": "B",
+       "t": "تضاعف عدد المستخدمين."
+      },
+      {
+       "s": "A",
+       "t": "وما التفسير؟"
+      },
+      {
+       "s": "B",
+       "t": "الإعلانات الجديدة ربما."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "분석가: 이 그래프를 보세요.\n동료: 값 하나가 유난히 높네요.\n분석가: 이상치일 수 있으니 따로 확인하겠습니다.\n동료: 네, 결론은 그 뒤에 내리죠.",
+     "en": "Analyst: Look at this graph.\nColleague: One value is unusually high.\nAnalyst: It may be an outlier; I'll check it separately.\nColleague: Yes, let's draw conclusions afterwards."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "تضاعف عدد ______",
+      "answers": [
+       "المستخدمين"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "الإعلانات الجديدة ______",
+      "answers": [
+       "ربما"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الرسم البياني اتجاهًا تصاعديًا.\n2) يعزى ذلك ___ ارتفاع الدخل.\n3) الارتباط لا يعني ___.",
+    "trans": {
+     "ko": "1) 이 두 변수 사이에는 강한 상관관계가 있어요. 2) 여성이 전체의 60퍼센트를 차지해요. 3) 지역 간 소득 격차가 두드러져요.",
+     "en": "1) There is a strong correlation between these two variables. 2) Women account for sixty per cent of the total. 3) The income disparity between regions is pronounced."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الرسم البياني اتجاهًا تصاعديًا.",
+      "options": [
+       "يظهر",
+       "ظهر",
+       "مظهر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "يعزى ذلك ___ ارتفاع الدخل.",
+      "options": [
+       "إلى",
+       "على",
+       "من"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الارتباط لا يعني ___.",
+      "options": [
+       "السببية",
+       "سبب",
+       "سببًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "ارتفعت المبيعات (1) أربعين في المئة. وعلى (2) من ذلك انخفضت التكاليف. ويعزى ذلك (3) تحسن الكفاءة.",
+    "trans": {
+     "ko": "이 보고서는 도시와 농촌의 소득 격차를 분석했습니다. 도시 지역의 평균 소득은 농촌의 두 배에 달했습니다. 학력이 높을수록 소득도 높은 경향이 있었지만, 이것이 곧 인과 관계를 뜻하지는 않습니다.",
+     "en": "This report analysed the income gap between urban and rural areas. Average urban income was twice the rural figure. Higher education tended to go with higher income, but this does not necessarily mean causation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بنسبة",
+       "نسبة",
+       "نسبي"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "النقيض",
+       "النقد",
+       "النقل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "إلى",
+       "على",
+       "من"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "تقرير\nيبين الجدول أن عدد الزوار تضاعف خلال ثلاث سنوات. ويفوق نمو الزوار الأجانب نمو المحليين بمقدار عشر نقاط. ويعزى ذلك إلى حملات الترويج. غير أن الارتباط بين الحملات وعدد الزوار لا يثبت وحده سببية.",
+    "trans": {
+     "ko": "보고서\n독서 습관 조사\n성인 천 명을 대상으로 한 조사에서 응답자의 40퍼센트는 한 달에 책을 한 권도 읽지 않는다고 답했다. 20대의 독서량이 가장 적었고 60대가 가장 많았다. 소득과 독서량 사이에는 뚜렷한 상관관계가 없었다.",
+     "en": "REPORT\nReading habits survey\nIn a survey of one thousand adults, forty per cent said they read no books in a month. Readers in their twenties read the least and those in their sixties the most. There was no clear correlation between income and reading volume."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا حدث لعدد الزوار؟",
+      "options": [
+       "تضاعف",
+       "انخفض",
+       "ثبت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما سبب النمو بحسب التقرير؟",
+      "options": [
+       "حملات الترويج",
+       "الطقس",
+       "الأسعار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ارتفع عدد الطلاب من مئتين إلى ثلاثمئة. وفاقت الفتيات الفتيان بقليل. ولم يتغير عدد المعلمين.",
+    "trans": {
+     "ko": "조사에는 성인 천 명이 참여했다. 20대의 독서량이 가장 많았다. 소득과 독서량 사이에는 뚜렷한 상관관계가 없었다.",
+     "en": "One thousand adults took part. Those in their twenties read the most. There was no clear correlation between income and reading."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ارتفع عدد الطلاب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "زاد عدد المعلمين.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "فاق الفتيان الفتيات.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "يظهر الرسم اتجاها تصاعديا.",
+    "read": "yuzhiru ar-rasmu ittijāhan tasāʿudiyyan.",
+    "ko": "이 자료는 두 변수 사이의 강한 상관관계를 보여 줍니다.",
+    "en": "The data show a strong correlation between the two variables.",
+    "situation": {
+     "ko": "관계를 분석할 때",
+     "en": "Analysing a relationship"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "تضاعف العدد في خمس سنوات.",
+    "read": "tadāʿafa al-ʿadadu fī khamsi sanawāt.",
+    "ko": "여성이 전체 응답자의 60퍼센트를 차지합니다.",
+    "en": "Women account for sixty per cent of respondents.",
+    "situation": {
+     "ko": "비율을 설명할 때",
+     "en": "Explaining proportions"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "يفوق المتوسط بمقدار خمسة.",
+    "read": "yafūqu al-mutawassita bimiqdāri khamsa.",
+    "ko": "지역 간 격차가 두드러집니다.",
+    "en": "The disparity between regions is pronounced.",
+    "situation": {
+     "ko": "차이를 지적할 때",
+     "en": "Pointing out a gap"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "يعزى ذلك إلى ارتفاع الدخل.",
+    "read": "yuʿzā dhalika ilā irtifāʿi ad-dakhl.",
+    "ko": "압도적 다수가 새 정책에 찬성했습니다.",
+    "en": "The vast majority supported the new policy.",
+    "situation": {
+     "ko": "다수를 말할 때",
+     "en": "Describing a majority"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "على النقيض من ذلك انخفضت التكاليف.",
+    "read": "ʿalā an-naqīdi min dhalika inkhafadati at-takālīf.",
+    "ko": "이 값은 이상치로 보이므로 별도로 분석해야 합니다.",
+    "en": "This value appears to be an outlier and should be analysed separately.",
+    "situation": {
+     "ko": "예외를 처리할 때",
+     "en": "Handling an exception"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "الارتباط لا يعني السببية.",
+    "read": "al-ārtibātu lā yaʿnī as-sababiyya.",
+    "ko": "상관관계가 곧 인과 관계는 아닙니다.",
+    "en": "Correlation does not necessarily imply causation.",
+    "situation": {
+     "ko": "해석을 경계할 때",
+     "en": "Cautioning about interpretation"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "تذبذب في الأسعار.",
+    "read": "tadhabdhubun fī al-asʿār.",
+    "ko": "상승 추세가 이어질 것으로 보입니다.",
+    "en": "The upward trend is likely to continue.",
+    "situation": {
+     "ko": "추세를 전망할 때",
+     "en": "Forecasting a trend"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "استقرار نسبي.",
+    "read": "istiqrārun nisbiyy.",
+    "ko": "이 결과는 조심스럽게 해석해야 합니다.",
+    "en": "These results must be interpreted with caution.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "يظهر ~ أن ~.",
+    "read": "yuzhiru ~ anna ~.",
+    "ko": "~와 ~ 사이에 상관관계가 있다.",
+    "en": "There is a correlation between ~ and ..."
+   },
+   {
+    "id": "w2",
+    "t": "يفوق ~ بمقدار ~.",
+    "read": "yafūqu ~ bimiqdāri ~.",
+    "ko": "~가 ~를 차지한다.",
+    "en": "~ account(s) for ..."
+   },
+   {
+    "id": "w3",
+    "t": "يعزى ذلك إلى ~.",
+    "read": "yuʿzā dhalika ilā ~.",
+    "ko": "~의 격차가 두드러진다.",
+    "en": "The disparity in ~ is pronounced."
+   },
+   {
+    "id": "w4",
+    "t": "على النقيض من ~.",
+    "read": "ʿalā an-naqīdi min ~.",
+    "ko": "대다수.",
+    "en": "the vast majority of ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 설문 자료를 분석해 비율·상관관계·차이·해석 순으로 4문장으로 써 보세요.",
+    "en": "Analyse an imaginary survey in 4 sentences: proportion, correlation, difference, interpretation."
+   },
+   "must_include": [
+    {
+     "label": "يظهر",
+     "match": [
+      "يظهر"
+     ]
+    },
+    {
+     "label": "يفوق",
+     "match": [
+      "تفوق",
+      "يفوق"
+     ]
+    },
+    {
+     "label": "يعزى إلى",
+     "match": [
+      "يعزى"
+     ]
+    },
+    {
+     "label": "على النقيض",
+     "match": [
+      "على النقيض"
+     ]
+    }
+   ],
+   "model": "يظهر الرسم أن المبيعات ارتفعت بنسبة أربعين في المئة وهي تفوق المتوسط. وعلى النقيض من ذلك انخفضت التكاليف، ويعزى ذلك إلى تحسن الكفاءة. والارتباط لا يعني السببية.",
+   "model_trans": {
+    "ko": "대중교통 이용자가 전체 응답자의 70퍼센트를 차지했습니다. 소득이 높을수록 자가용 이용률이 높은 상관관계가 나타났습니다. 연령대 간 차이는 두드러지지 않았습니다. 다만 표본이 작으므로 신중한 해석이 필요합니다.",
+    "en": "Public transport users account for seventy per cent of respondents. A correlation emerged between higher income and greater car use. Differences between age groups were not pronounced. However, the sample is small, so the results must be interpreted with caution."
+   }
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c1_u04",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 4,
+  "concept": "C1.U04",
+  "status": "live",
+  "title": {
+   "target": "الحذف والإضمار والاستبدال",
+   "ko": "생략과 대용",
+   "en": "Ellipsis and substitution"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "حَذْف",
+   "pos": "noun",
+   "read": "hadhf",
+   "ko": "반복",
+   "en": "repetition",
+   "ex": {
+    "t": "حذف الفعل جائز.",
+    "read": "hadhfu al-fiʿli jā'iz.",
+    "ko": "글에서 불필요한 반복을 피하세요.",
+    "en": "Avoid unnecessary repetition in writing."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "إِضْمَار",
+   "pos": "adj",
+   "read": "idmār",
+   "ko": "간결한",
+   "en": "concise",
+   "ex": {
+    "t": "الإضمار يوجز الكلام.",
+    "read": "al-idmāru yūjizu al-kalām.",
+    "ko": "간결한 문장이 더 설득력이 있어요.",
+    "en": "Concise sentences are more persuasive."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "كَذَلِكَ",
+   "pos": "verb",
+   "read": "kadhalika",
+   "ko": "생략하다",
+   "en": "omit",
+   "ex": {
+    "t": "وأنا كذلك.",
+    "read": "wa'anā kadhalika.",
+    "ko": "문맥으로 알 수 있으면 단어를 생략해도 돼요.",
+    "en": "You may omit words that are clear from context."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اَلْأَمْرُ نَفْسُه",
+   "pos": "verb",
+   "read": "al-amru nafsuh",
+   "ko": "대신하다",
+   "en": "substitute",
+   "ex": {
+    "t": "الأمر نفسه ينطبق علينا.",
+    "read": "al-amru nafsuhu yantabiqu ʿalaynā.",
+    "ko": "대명사가 명사를 대신해요.",
+    "en": "A pronoun substitutes for a noun."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "وَمَا شَابَهَ ذَلِك",
+   "pos": "noun",
+   "read": "wamā shābaha dhalik",
+   "ko": "문맥",
+   "en": "context",
+   "ex": {
+    "t": "الشاي والقهوة وما شابه ذلك.",
+    "read": "ash-shāy wālqahwa wamā shābaha dhalik.",
+    "ko": "문맥에 따라 뜻이 달라져요.",
+    "en": "The meaning changes with context."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بِهَذَا",
+   "pos": "verb",
+   "read": "bihadhā",
+   "ko": "명확하게 하다",
+   "en": "clarify",
+   "ex": {
+    "t": "نوافق على هذا.",
+    "read": "nuwāfiqu ʿalā hadhā.",
+    "ko": "그녀는 질문을 명확히 했어요.",
+    "en": "She clarified the question."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اَلْآخَر",
+   "pos": "adj",
+   "read": "al-ākhar",
+   "ko": "앞서 언급한",
+   "en": "aforementioned",
+   "ex": {
+    "t": "واحد منهما والآخر.",
+    "read": "wāhidun minhumā wālākhar.",
+    "ko": "앞서 언급한 문제를 해결해야 해요.",
+    "en": "We must resolve the aforementioned issue."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "ذَاتُهُ",
+   "pos": "adv",
+   "read": "dhātuhu",
+   "ko": "각각",
+   "en": "respectively",
+   "ex": {
+    "t": "القرار ذاته.",
+    "read": "al-qarāru dhātuh.",
+    "ko": "두 사람은 각각 의사와 변호사예요.",
+    "en": "They are a doctor and a lawyer respectively."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "إِيجَاز",
+   "pos": "verb",
+   "read": "ījāz",
+   "ko": "추측하다",
+   "en": "presume",
+   "ex": {
+    "t": "تحدث بإيجاز.",
+    "read": "tahaddatha bi'ījāz.",
+    "ko": "나는 그가 올 거라고 추측해요.",
+    "en": "I presume that he will come."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَكْرَار",
+   "pos": "phrase",
+   "read": "takrār",
+   "ko": "다시 말해",
+   "en": "in other words",
+   "ex": {
+    "t": "تجنب التكرار.",
+    "read": "tajannab at-takrār.",
+    "ko": "다시 말해 우리는 계획을 바꿔야 해요.",
+    "en": "In other words, we need to change the plan."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "생략과 대용: ذَلِكَ · كَذَلِكَ · اَلْأَمْرُ نَفْسُه · حَذْفُ اَلْمُبْتَدَإِ · اَلضَّمِيرُ اَلْعَائِد · وَمَا شَابَه",
+   "en": "Ellipsis and substitution: ذلك · كذلك · الأمر نفسه · حذف المبتدأ · الضمير العائد · وما شابه"
+  },
+  "explain": {
+   "ko": "격식체에서는 반복을 피하려고 생략과 대용을 씁니다. ① 대용: 'ذلك / ذلك الأمر / الأمر نفسه / كذلك'(이것·그것·마찬가지로) — 'ينطبق الأمر نفسه على ~'. ② 'أيضًا' 대신 'كما أن ~ / وكذلك ~ / ولا ~ كذلك'. ③ 생략: 'ليس ~ فحسب بل ~ أيضًا'에서 반복 요소 생략, 앞 절의 동사는 'نعم، وكذلك فعلت'처럼 'فعل'로 대용. ④ 'ما شابه ذلك / وغير ذلك / إلخ'로 열거를 마무리. 'ذات / نفس'은 '그 자체'로 소유 접미사와 함께 'ذاته / نفسه'로 쓰입니다.",
+   "en": "Formal Arabic avoids repetition through substitution and ellipsis. 1) Substitution: ذلك / ذلك الأمر / الأمر نفسه / كذلك: ينطبق الأمر نفسه على ~. 2) Instead of أيضًا: كما أن ~ / وكذلك ~ / ولا ~ كذلك. 3) Ellipsis: omit repeated elements in ليس ~ فحسب بل ~ أيضًا; substitute the verb فعل for a previous verb: نعم، وكذلك فعلت. 4) Close lists with ما شابه ذلك / وغير ذلك / إلخ. ذات / نفس mean 'itself' with a suffix: ذاته / نفسه."
+  },
+  "table": {
+   "head": [
+    "기능 / وظيفة",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "대용 / استبدال",
+     "الأمر نفسه / ذلك",
+     "ينطبق الأمر نفسه علينا."
+    ],
+    [
+     "마찬가지로 / كذلك",
+     "وكذلك / كما أن",
+     "وكذلك فعلت أنا."
+    ],
+    [
+     "열거 / تعداد",
+     "وما شابه ذلك",
+     "الشاي والقهوة وما شابه ذلك."
+    ],
+    [
+     "동사 대용 / بدل الفعل",
+     "فعل",
+     "كتب وكذلك فعل صديقه."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "앞 문장 전체는 'ذلك'로 가리킵니다.",
+    "en": "ذلك can refer to a whole earlier clause."
+   },
+   {
+    "ko": "'نفسه'는 강조와 대용을 겸합니다.",
+    "en": "نفسه both emphasises and substitutes."
+   },
+   {
+    "ko": "과도한 생략은 모호하게 합니다.",
+    "en": "Too much ellipsis obscures meaning."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ينطبق الأمر نفسه علينا.",
+    "read": "yantabiqu al-amru nafsuhu ʿalaynā.",
+    "ko": "그가 올 것 같아요? — 그럴 것 같아요.",
+    "en": "Do you think he'll come? — I think so."
+   },
+   {
+    "t": "كتب المدير تقريرا وكذلك فعل نائبه.",
+    "read": "kataba al-mudīru taqrīran wakadhalika faʿala nā'ibuh.",
+    "ko": "낡은 차는 팔고 새 것을 샀어요.",
+    "en": "I sold my old car and bought a new one."
+   },
+   {
+    "t": "الشاي والقهوة وما شابه ذلك.",
+    "read": "ash-shāyu wālqahwa wamā shābaha dhalik.",
+    "ko": "원하는 대로 하셔도 됩니다.",
+    "en": "You may do as you wish."
+   },
+   {
+    "t": "القرار ذاته يحتاج إلى مراجعة.",
+    "read": "al-qarāru dhātuhu yahtāju ilā murājaʿa.",
+    "ko": "가라고 했지만 그는 가지 않으려 했어요.",
+    "en": "I told him to go, but he didn't want to."
+   },
+   {
+    "t": "لا أحد يرفض ذلك.",
+    "read": "lā ahada yarfudu dhalik.",
+    "ko": "A는 의사이고 B는 변호사예요, 각각.",
+    "en": "A and B are a doctor and a lawyer respectively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "ينطبق الأمر ___ علينا.",
+    "options": [
+     "نفسه",
+     "نفس",
+     "نفوسه"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "كتب المدير تقريرًا وكذلك ___ نائبه.",
+    "options": [
+     "فعل",
+     "فعلت",
+     "يفعل"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "الشاي والقهوة وما ___ ذلك.",
+    "options": [
+     "شابه",
+     "شاب",
+     "يشابه"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لا أحد يرفض ___.",
+    "options": [
+     "ذلك",
+     "ذلكم",
+     "تلك"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تحب القهوة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 새 노트북은 어떤 것을 샀어요?",
+     "en": "(Question) Which laptop did you buy?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "نعم، وأحب الشاي كذلك.",
+       "أحب أمس غدًا.",
+       "لا قهوة قهوة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تأخر الجميع؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 회의에 올 것 같아요?",
+     "en": "(Question) Do you think he'll come to the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، والأمر نفسه ينطبق على الباقين.",
+       "تأخرت غدًا.",
+       "لا أحد أمس."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كتبت التقرير بالأمس."
+      },
+      {
+       "s": "B",
+       "t": "وكذلك فعلت أنا. والأمر نفسه ينطبق على زملائنا."
+      },
+      {
+       "s": "A",
+       "t": "إذن سنرسلها معًا."
+      },
+      {
+       "s": "B",
+       "t": "نعم، وما شابه ذلك من المستندات."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 파란 셔츠랑 흰 셔츠 중에 뭐가 나아?\nB: 나는 파란 것이 더 좋아 보여.\nA: 사실 나는 흰 것이 더 끌려.\nB: 그럼 두 개 다 사지 그래? 할인 중이야.",
+     "en": "A: Which looks better, the blue shirt or the white one?\nB: I think the blue one looks better.\nA: Actually, I prefer the white one.\nB: Why not buy both? They're on sale."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الذي سيرسله B؟",
+      "options": [
+       "التقرير مع مستندات أخرى",
+       "رسالة شخصية",
+       "هدية"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لا يكفي أن يقدم الطالب بحثًا جيدًا، بل ينبغي أن يناقشه أيضًا. وينطبق الأمر نفسه على الأساتذة. فهم يقرأون ويكتبون ويحاضرون وما شابه ذلك. ولا يتحقق ذلك إلا بالتنظيم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "회의 일정에 대해 안내드립니다. 앞서 언급한 대로 회의는 금요일로 옮겨졌습니다. 참석이 어려운 분은 미리 알려 주시고, 그렇게 하실 수 없으면 대리인을 보내 주세요. 자세한 내용은 이메일로 보내 드리겠습니다.",
+     "en": "A note about the meeting. As mentioned above, the meeting has moved to Friday. If you can't attend, please let us know in advance; if you can't do so, send a representative. Details will follow by email."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا ينبغي للطالب؟",
+      "options": [
+       "أن يناقش بحثه أيضًا",
+       "أن يتوقف",
+       "أن يسافر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تقرأ كثيرًا؟"
+      },
+      {
+       "s": "B",
+       "t": "نعم، وزوجتي كذلك."
+      },
+      {
+       "s": "A",
+       "t": "وماذا تقرآن؟"
+      },
+      {
+       "s": "B",
+       "t": "روايات وكتب تاريخ وما شابه ذلك."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 주문하시겠어요?\n손님: 샐러드는 큰 것으로, 수프는 작은 것으로 주세요.\n직원: 음료는요?\n손님: 저는 차를, 친구는 커피를 마실게요.",
+     "en": "Waiter: Would you like to order?\nCustomer: A large salad and a small soup, please.\nWaiter: Anything to drink?\nCustomer: I'll have tea and my friend coffee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "نعم، وزوجتي ______",
+      "answers": [
+       "كذلك"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "روايات وكتب تاريخ وما شابه ______",
+      "answers": [
+       "ذلك"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ينطبق الأمر ___ علينا.\n2) كتب المدير تقريرًا وكذلك ___ نائبه.\n3) الشاي والقهوة وما ___ ذلك.",
+    "trans": {
+     "ko": "1) 그가 올 것 같아요? — 그럴 것 같아요. 2) 낡은 차는 팔고 새 것을 샀어요. 3) 가라고 했지만 그는 가고 싶어 하지 않았어요.",
+     "en": "1) Do you think he'll come? — I think so. 2) I sold my old car and bought a new one. 3) I told him to go, but he didn't want to."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ينطبق الأمر ___ علينا.",
+      "options": [
+       "نفسه",
+       "نفس",
+       "نفوسه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "كتب المدير تقريرًا وكذلك ___ نائبه.",
+      "options": [
+       "فعل",
+       "فعلت",
+       "يفعل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الشاي والقهوة وما ___ ذلك.",
+      "options": [
+       "شابه",
+       "شاب",
+       "يشابه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "قرأت الكتاب (1) حتى النهاية، وصديقي (2). ولا يتحقق (3) الفهم بالقراءة السريعة.",
+    "trans": {
+     "ko": "우리는 두 개의 제안을 검토했습니다. 첫 번째는 비용이 적게 들고 두 번째는 시간이 적게 걸립니다. 어느 쪽을 선택할지 묻는다면 저는 첫 번째 것이라고 대답하겠습니다. 그렇게 하는 것이 장기적으로 더 이익이라고 생각합니다.",
+     "en": "We reviewed two proposals. The first is cheaper and the second quicker. If asked which to choose, I would say the first one. I believe doing so is more profitable in the long term."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "كله",
+       "كل",
+       "الكل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "كذلك",
+       "كذلك ذلك",
+       "كذا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ذلك",
+       "ذلكم",
+       "تلك"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nيواجه التعليم تحديات كثيرة منها قلة المعلمين وضعف الموارد. ولا تقل أهمية عنها فجوة المهارات. وينطبق الأمر نفسه على الجامعات التي تتأخر في تحديث مناهجها. ويجب أن تعالج هذه المشكلات معًا، وإلا فلن يتحقق ذلك.",
+    "trans": {
+     "ko": "이메일\n프로젝트 변경 안내\n앞서 언급한 대로 프로젝트 마감이 연장되었습니다. 팀원은 각자 자신의 보고서를 제출해 주세요. 담당자 두 명은 각각 디자인과 개발을 맡습니다. 궁금한 점이 있으면 그렇게 해 주세요.",
+     "en": "EMAIL\nProject update\nAs mentioned above, the project deadline has been extended. Team members should submit their own reports. The two leads will handle design and development respectively. If you have questions, please let us know."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما تحديات التعليم؟",
+      "options": [
+       "قلة المعلمين وضعف الموارد",
+       "كثرة المال",
+       "صغر المدارس"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "على من ينطبق الأمر نفسه؟",
+      "options": [
+       "الجامعات",
+       "المستشفيات",
+       "الشركات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "درست ليلى الطب، وكذلك فعلت أختها. والأمر نفسه ينطبق على ابنة عمهما. ويعمل ثلاثتهن في المستشفى نفسه.",
+    "trans": {
+     "ko": "프로젝트 마감이 연장되었다. 팀원들은 보고서를 함께 제출해야 한다. 담당자는 두 명이다.",
+     "en": "The project deadline has been extended. Team members must submit a joint report. There are two people in charge."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "درست ليلى وأختها الطب.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "عملت الأخت في مدرسة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ابنة العم أكبرهن.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ينطبق الأمر نفسه علينا.",
+    "read": "yantabiqu al-amru nafsuhu ʿalaynā.",
+    "ko": "비가 올까요? — 그렇지 않을 거예요.",
+    "en": "Will it rain? — I don't think so.",
+    "situation": {
+     "ko": "대답에서 so/not을 쓸 때",
+     "en": "Using so/not in an answer"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "وكذلك فعلت أنا.",
+    "read": "wakadhalika faʿaltu anā.",
+    "ko": "저는 빨간 것보다 파란 것이 더 좋아요.",
+    "en": "I prefer the blue one to the red one.",
+    "situation": {
+     "ko": "one/ones로 반복을 피할 때",
+     "en": "Avoiding repetition with one/ones"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "الشاي والقهوة وما شابه ذلك.",
+    "read": "ash-shāyu wālqahwa wamā shābaha dhalik.",
+    "ko": "그녀는 가고 싶어 했지만 저는 그러고 싶지 않았어요.",
+    "en": "She wanted to go, but I didn't want to.",
+    "situation": {
+     "ko": "to로 동사구를 생략할 때",
+     "en": "Omitting a verb phrase after to"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لا أحد يرفض ذلك.",
+    "read": "lā ahada yarfudu dhalik.",
+    "ko": "그렇게 해도 되지만 굳이 그럴 필요는 없어요.",
+    "en": "You can do so, but you needn't.",
+    "situation": {
+     "ko": "do so로 반복을 피할 때",
+     "en": "Using do so"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "القرار ذاته يحتاج إلى مراجعة.",
+    "read": "al-qarāru dhātuhu yahtāju ilā murājaʿa.",
+    "ko": "앞서 언급한 대로 일정이 변경되었습니다.",
+    "en": "As mentioned above, the schedule has changed.",
+    "situation": {
+     "ko": "공식 글에서 앞 내용을 가리킬 때",
+     "en": "Referring back in formal text"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "تجنب التكرار.",
+    "read": "tajannab at-takrār.",
+    "ko": "저는 커피를, 그는 차를 마셨어요.",
+    "en": "I had coffee and he tea.",
+    "situation": {
+     "ko": "gapping으로 간결하게 쓸 때",
+     "en": "Gapping for concision"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "واحد منهما والآخر.",
+    "read": "wāhidun minhumā wālākhar.",
+    "ko": "가능하면 일찍 오세요.",
+    "en": "Come early if possible.",
+    "situation": {
+     "ko": "문장 일부를 생략할 때",
+     "en": "Reducing a clause"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "تحدث بإيجاز.",
+    "read": "tahaddatha bi'ījāz.",
+    "ko": "다시 말해, 우리는 방향을 바꿔야 합니다.",
+    "en": "In other words, we must change direction.",
+    "situation": {
+     "ko": "요약해서 정리할 때",
+     "en": "Rephrasing to summarise"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ينطبق الأمر نفسه على ~.",
+    "read": "yantabiqu al-amru nafsuhu ʿalā ~.",
+    "ko": "~라고 생각해요 (so).",
+    "en": "I think/hope/suppose so."
+   },
+   {
+    "id": "w2",
+    "t": "وكذلك فعل ~.",
+    "read": "wakadhalika faʿala ~.",
+    "ko": "~하지 않을 것 같아요 (not).",
+    "en": "I hope/suppose/guess not."
+   },
+   {
+    "id": "w3",
+    "t": "~ وما شابه ذلك.",
+    "read": "~ wamā shābaha dhalik.",
+    "ko": "그것 (one/ones).",
+    "en": "the red one / the blue ones"
+   },
+   {
+    "id": "w4",
+    "t": "لا أحد ~ ذلك.",
+    "read": "lā ahada ~ dhalik.",
+    "ko": "그렇게 하다 (do so).",
+    "en": "You may do so."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "대용 표현과 생략을 써서 반복을 줄인 글을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences that avoid repetition using substitution and ellipsis."
+   },
+   "must_include": [
+    {
+     "label": "الأمر نفسه",
+     "match": [
+      "الأمر نفسه"
+     ]
+    },
+    {
+     "label": "وكذلك فعل",
+     "match": [
+      "كذلك"
+     ]
+    },
+    {
+     "label": "وما شابه ذلك",
+     "match": [
+      "ما شابه ذلك"
+     ]
+    },
+    {
+     "label": "ذلك",
+     "match": [
+      "ذلك"
+     ]
+    }
+   ],
+   "model": "قدمت تقريرا عن المبيعات وكذلك فعل زميلي. وينطبق الأمر نفسه على بقية الفريق. وقد ناقشنا الأرقام والأسعار وما شابه ذلك. ولا أحد يرفض ذلك.",
+   "model_trans": {
+    "ko": "저는 두 개의 사무실 중 더 큰 것을 선택했어요. 동료들은 작은 것이 더 조용하다고 했지만 저는 그렇게 생각하지 않았어요. 원하는 사람은 옮겨도 됩니다. 두 사무실은 각각 3층과 4층에 있어요. 저는 그러지 않을 것 같아요.",
+    "en": "I chose the larger of the two offices. My colleagues said the smaller one was quieter, but I didn't think so. Those who wish to move may do so. The two offices are on the third and fourth floors respectively. I don't think I will."
+   }
+  }
+ }
+}

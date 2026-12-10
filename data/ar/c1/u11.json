@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ar_c1_u11",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 11,
+  "concept": "C1.U11",
+  "status": "live",
+  "title": {
+   "target": "الربط المتقدم في الحجاج",
+   "ko": "논증 연결어 심화",
+   "en": "Advanced linking in argument"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "فَضْلًا عَنْ",
+   "pos": "adv",
+   "read": "fadlan ʿan",
+   "ko": "게다가",
+   "en": "moreover",
+   "ex": {
+    "t": "فضلا عن ذلك هناك مشاكل.",
+    "read": "fadlan ʿan dhalika hunāka mashākil.",
+    "ko": "게다가 그 계획은 비용도 많이 들어요.",
+    "en": "Moreover, the plan is expensive."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "نَاهِيكَ عَنْ",
+   "pos": "adv",
+   "read": "nāhīka ʿan",
+   "ko": "따라서",
+   "en": "consequently",
+   "ex": {
+    "t": "ناهيك عن التكاليف.",
+    "read": "nāhīka ʿani at-takālīf.",
+    "ko": "따라서 우리는 계획을 바꿔야 했어요.",
+    "en": "Consequently, we had to change the plan."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بَلْ إِنَّ",
+   "pos": "adv",
+   "read": "bal inna",
+   "ko": "그럼에도 불구하고",
+   "en": "nevertheless",
+   "ex": {
+    "t": "بل إنه أكثر من ذلك.",
+    "read": "bal innahu aktharu min dhalik.",
+    "ko": "그럼에도 불구하고 그는 계속 노력했어요.",
+    "en": "Nevertheless, he kept trying."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "وَمِنْ ثَمَّ",
+   "pos": "phrase",
+   "read": "wamin thamma",
+   "ko": "~을 고려하면",
+   "en": "in view of",
+   "ex": {
+    "t": "ومن ثم نقترح ~.",
+    "read": "wamin thamma naqtarih ~.",
+    "ko": "상황을 고려하면 연기하는 것이 좋겠어요.",
+    "en": "In view of the situation, it's best to postpone."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "وَعَلَيْهِ",
+   "pos": "conj",
+   "read": "waʿalayhi",
+   "ko": "~임을 감안하면",
+   "en": "given that",
+   "ex": {
+    "t": "وعليه يجب ~.",
+    "read": "waʿalayhi yajibu ~.",
+    "ko": "경험이 부족함을 감안하면 결과는 놀라워요.",
+    "en": "Given that he is inexperienced, the result is impressive."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بِعِبَارَةٍ أُخْرَى",
+   "pos": "phrase",
+   "read": "biʿibāra ukhrā",
+   "ko": "결과적으로",
+   "en": "as a result",
+   "ex": {
+    "t": "بعبارة أخرى ~.",
+    "read": "biʿibāra ukhrā ~.",
+    "ko": "결과적으로 매출이 감소했어요.",
+    "en": "As a result, sales fell."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "إِضَافَةً إِلَى",
+   "pos": "adv",
+   "read": "idāfa ilā",
+   "ko": "이와 반대로",
+   "en": "conversely",
+   "ex": {
+    "t": "إضافة إلى ما سبق.",
+    "read": "idāfa ilā mā sabaq.",
+    "ko": "반대로 다른 지역은 성장했어요.",
+    "en": "Conversely, other regions grew."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "فِي مُقَابِلِ ذَلِك",
+   "pos": "phrase",
+   "read": "fī muqābili dhalik",
+   "ko": "요컨대",
+   "en": "in sum",
+   "ex": {
+    "t": "في مقابل ذلك ~.",
+    "read": "fī muqābili dhalika ~.",
+    "ko": "요컨대 이 정책은 실패했어요.",
+    "en": "In sum, the policy failed."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "وَبِنَاءً عَلَيْه",
+   "pos": "phrase",
+   "read": "wabinā'an ʿalayh",
+   "ko": "~을 근거로",
+   "en": "on the grounds that",
+   "ex": {
+    "t": "وبناء عليه ~.",
+    "read": "wabinā'an ʿalayhi ~.",
+    "ko": "비용이 많이 든다는 이유로 반대했어요.",
+    "en": "They objected on the grounds that it was costly."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "لَا سِيَّمَا",
+   "pos": "adv",
+   "read": "lā siyyamā",
+   "ko": "그렇지 않으면",
+   "en": "otherwise",
+   "ex": {
+    "t": "لا سيما في المدن.",
+    "read": "lā siyyamā fī al-mudun.",
+    "ko": "서둘러요. 그렇지 않으면 놓칠 거예요.",
+    "en": "Hurry; otherwise, you'll miss it."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "논증의 고급 연결: فَضْلًا عَنْ ~ · نَاهِيكَ عَنْ ~ · بَلْ إِنَّ ~ · وَمِنْ ثَمَّ ~ · وَعَلَيْهِ ~ · أَيْ ~ · بِعِبَارَةٍ أُخْرَى ~",
+   "en": "Advanced linking in argument: فضلا عن ~ · ناهيك عن ~ · بل إن ~ · ومن ثم ~ · وعليه ~ · أي ~ · بعبارة أخرى ~"
+  },
+  "explain": {
+   "ko": "논증을 매끄럽게 하려면 연결어를 기능별로 씁니다. ① 추가: 'فضلًا عن ذلك / إضافة إلى ما سبق / ناهيك عن ~ / بل إن ~'(더욱이). ② 결과: 'ومن ثم / وعليه / وبناءً عليه'. ③ 환언: 'أي / بعبارة أخرى / بمعنى آخر'. ④ 대조: 'في المقابل / على العكس'. ⑤ 강조: 'لا سيما / خصوصًا'. 'فضلًا عن' 뒤에는 명사(속격)가 오고, 'بل إن' 뒤에는 'إن + 명사 대격'이 옵니다. 같은 연결어의 반복을 피하고 문단마다 논리 흐름이 보이게 선택합니다.",
+   "en": "Smooth argument uses linkers by function. 1) Addition: فضلًا عن ذلك / إضافة إلى ما سبق / ناهيك عن ~ / بل إن ~ (moreover). 2) Result: ومن ثم / وعليه / وبناءً عليه. 3) Rephrasing: أي / بعبارة أخرى / بمعنى آخر. 4) Contrast: في المقابل / على العكس. 5) Emphasis: لا سيما / خصوصًا. فضلًا عن takes a genitive noun; بل إن takes إن + accusative. Avoid repeating the same linker and choose them so each paragraph's logic is visible."
+  },
+  "table": {
+   "head": [
+    "기능 / وظيفة",
+    "연결어 / رابط",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "추가",
+     "فضلًا عن ~ / ناهيك عن ~",
+     "فضلًا عن ذلك هناك تكاليف."
+    ],
+    [
+     "강조 추가",
+     "بل إن ~",
+     "بل إنه أكثر من ذلك."
+    ],
+    [
+     "결과",
+     "ومن ثم / وعليه",
+     "وعليه يجب أن نتحرك."
+    ],
+    [
+     "환언",
+     "أي / بعبارة أخرى",
+     "بعبارة أخرى لا حل."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ناهيك عن'은 '말할 것도 없이'입니다.",
+    "en": "ناهيك عن means 'not to mention'."
+   },
+   {
+    "ko": "'بل إن' 뒤는 대격 명사입니다.",
+    "en": "بل إن is followed by an accusative."
+   },
+   {
+    "ko": "연결어를 기능별로 바꿔 씁니다.",
+    "en": "Vary linkers by function."
+   }
+  ],
+  "examples": [
+   {
+    "t": "فضلا عن ذلك هناك تكاليف خفية.",
+    "read": "fadlan ʿan dhalika hunāka takālīfu khafiyya.",
+    "ko": "게다가 그 계획은 환경에도 해로워요.",
+    "en": "Moreover, the plan is harmful to the environment."
+   },
+   {
+    "t": "ناهيك عن الوقت الضائع.",
+    "read": "nāhīka ʿani al-waqti ad-dā'iʿ.",
+    "ko": "그는 경험이 부족하지만 그럼에도 훌륭한 결과를 냈어요.",
+    "en": "He lacks experience; nevertheless, he achieved excellent results."
+   },
+   {
+    "t": "بل إنه أكثر تعقيدا من ذلك.",
+    "read": "bal innahu aktharu taʿqīdan min dhalik.",
+    "ko": "상황을 고려해서 회의는 연기되었어요.",
+    "en": "In view of the situation, the meeting was postponed."
+   },
+   {
+    "t": "ومن ثم يجب أن نعيد النظر.",
+    "read": "wamin thamma yajibu an nuʿīda an-nazar.",
+    "ko": "경험이 부족함을 감안하면 이 결과는 놀라워요.",
+    "en": "Given that she is inexperienced, this result is impressive."
+   },
+   {
+    "t": "بعبارة أخرى لا يوجد حل سريع.",
+    "read": "biʿibāra ukhrā lā yūjadu hallun sarīʿ.",
+    "ko": "결과적으로 매출이 20퍼센트 감소했어요.",
+    "en": "As a result, sales fell by twenty per cent."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ عن ذلك هناك تكاليف خفية.",
+    "options": [
+     "فضلًا",
+     "فضل",
+     "أفضل"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ عن الوقت الضائع.",
+    "options": [
+     "ناهيك",
+     "ناهي",
+     "ينهى"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "بل ___ أكثر تعقيدًا من ذلك.",
+    "options": [
+     "إنه",
+     "إنهم",
+     "أنه"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "ومن ___ يجب أن نعيد النظر.",
+    "options": [
+     "ثم",
+     "ثمن",
+     "ثمة"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لماذا تعارض الفكرة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 재택근무에 대해 어떤 장점이 있나요?",
+     "en": "(Question) What are the advantages of remote working?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لأنها مكلفة فضلًا عن أنها بطيئة.",
+       "عارضت أمس غدًا.",
+       "لا فكرة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تلخص رأيك؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그럼에도 불구하고 왜 반대하나요?",
+     "en": "(Question) Why do you object nevertheless?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "بعبارة أخرى نحتاج خطة جديدة.",
+       "لخصت أمس.",
+       "لا رأي."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "الفكرة مكلفة، فضلًا عن أنها بطيئة."
+      },
+      {
+       "s": "B",
+       "t": "بل إنها غير مضمونة."
+      },
+      {
+       "s": "A",
+       "t": "وعليه يجب أن نبحث عن بديل."
+      },
+      {
+       "s": "B",
+       "t": "بعبارة أخرى نحتاج خطة جديدة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 제안에 찬성이야?\nB: 부분적으로는 찬성이야. 비용이 줄어드는 것은 사실이지만 게다가 직원 만족도도 오를 거야.\nA: 그럼에도 불구하고 반대하는 사람도 있지 않아?\nB: 있지. 팀워크가 약해질까 걱정하거든.",
+     "en": "A: Do you support the proposal?\nB: In part. Costs will fall, and moreover staff satisfaction will rise.\nA: Nevertheless, some people object, don't they?\nB: Yes, they worry that teamwork will weaken."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما رأي B في الفكرة؟",
+      "options": [
+       "غير مضمونة",
+       "رخيصة",
+       "مثالية"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تتزايد الضغوط على المدن، لا سيما في الخدمات والنقل. وفضلًا عن ذلك ترتفع تكاليف السكن. ومن ثم يجب أن تراجع الحكومة سياساتها. بل إن بعض الخبراء يرى أن الحل يبدأ بالتخطيط."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지난 분기 매출이 크게 감소했습니다. 결과적으로 우리는 비용 절감 계획을 세워야 했습니다. 경쟁이 치열했음을 감안하면 이 정도 하락은 예상된 것입니다. 요컨대 올해는 안정이 목표입니다.",
+     "en": "Sales fell sharply last quarter. As a result, we had to draw up a cost-cutting plan. Given that competition was fierce, this decline was expected. In sum, our aim this year is stability."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الذي ترتفع تكاليفه؟",
+      "options": [
+       "السكن",
+       "التعليم",
+       "الطعام"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما أسباب الأزمة؟"
+      },
+      {
+       "s": "B",
+       "t": "ارتفاع الأسعار، ناهيك عن قلة الدخل."
+      },
+      {
+       "s": "A",
+       "t": "وما الحل؟"
+      },
+      {
+       "s": "B",
+       "t": "بعبارة أخرى نحتاج سياسة متكاملة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의장: 이 안건에 대한 의견을 듣겠습니다.\n위원: 이 계획은 비용이 많이 듭니다. 게다가 효과도 불확실합니다.\n의장: 그럼 반대하시는 건가요?\n위원: 네, 지금은 연기하는 것이 좋겠습니다.",
+     "en": "Chair: I'd like to hear views on this item.\nMember: This plan is costly. Moreover, its effect is uncertain.\nChair: So you are opposed?\nMember: Yes, it would be better to postpone it for now."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "ناهيك عن قلة ______",
+      "answers": [
+       "الدخل"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نحتاج سياسة ______",
+      "answers": [
+       "متكاملة"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ عن ذلك هناك تكاليف خفية.\n2) بل ___ أكثر تعقيدًا من ذلك.\n3) ومن ___ يجب أن نعيد النظر.",
+    "trans": {
+     "ko": "1) 게다가 그 계획은 환경에도 해로워요. 2) 그는 경험이 부족하지만 그럼에도 훌륭한 결과를 냈어요. 3) 결과적으로 매출이 감소했어요.",
+     "en": "1) Moreover, the plan is harmful to the environment. 2) He lacks experience; nevertheless, he achieved excellent results. 3) As a result, sales fell."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ عن ذلك هناك تكاليف خفية.",
+      "options": [
+       "فضلًا",
+       "فضل",
+       "أفضل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بل ___ أكثر تعقيدًا من ذلك.",
+      "options": [
+       "إنه",
+       "إنهم",
+       "أنه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ومن ___ يجب أن نعيد النظر.",
+      "options": [
+       "ثم",
+       "ثمن",
+       "ثمة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "الفكرة جيدة، (1) أنها رخيصة. و(2) ذلك فهي سريعة. وبناءً (3) نوصي باعتمادها.",
+    "trans": {
+     "ko": "도시의 자전거 도로 확대는 환경에 도움이 됩니다. 게다가 시민의 건강도 개선됩니다. 그럼에도 불구하고 일부 상점 주인은 주차 공간이 줄어든다고 반대합니다. 요컨대 충분한 협의가 필요합니다.",
+     "en": "Expanding the city's cycle lanes benefits the environment. Moreover, citizens' health improves. Nevertheless, some shop owners object that parking spaces will be reduced. In sum, adequate consultation is needed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "فضلًا عن",
+       "فضل",
+       "أفضل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "إضافة إلى",
+       "إضافة",
+       "أضاف"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "عليه",
+       "عليها",
+       "عليهم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nلا تقتصر مشكلات الازدحام على الضجيج. بل إنها تؤثر في الصحة والاقتصاد، لا سيما في المدن الكبرى. فضلًا عن ذلك تضيع ساعات طويلة في الطرق. ومن ثم يجب دعم النقل العام، أي جعله أسرع وأرخص.",
+    "trans": {
+     "ko": "사설\n수업 시간 단축\n수업 시간을 줄이자는 제안이 나왔다. 학생의 집중력을 고려하면 일리가 있다. 하지만 교사가 모든 내용을 가르치기에 시간이 부족하다는 우려도 있다. 따라서 충분한 시범 운영이 필요하다.",
+     "en": "EDITORIAL\nShorter lessons\nA proposal to shorten lessons has emerged. In view of students' concentration, it makes some sense. However, there is also concern that teachers will lack time to cover everything. Consequently, a thorough trial is needed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما أثر الازدحام؟",
+      "options": [
+       "يؤثر في الصحة والاقتصاد",
+       "يزيد الأرباح",
+       "يقلل السكان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما الحل المقترح؟",
+      "options": [
+       "دعم النقل العام",
+       "بناء طرق أكثر",
+       "منع السيارات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "الدواء فعال. بل إنه أرخص من غيره. وعليه أوصى الأطباء باستخدامه.",
+    "trans": {
+     "ko": "사설은 수업 시간 단축 제안에 일리가 있다고 본다. 교사는 모두 이 제안에 찬성한다. 사설은 시범 운영을 권한다.",
+     "en": "The editorial thinks the proposal to shorten lessons has some merit. All teachers support the proposal. The editorial recommends a trial."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "أوصى الأطباء باستخدام الدواء.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "الدواء غالٍ.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "الدواء جديد.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "فضلا عن ذلك هناك تكاليف.",
+    "read": "fadlan ʿan dhalika hunāka takālīf.",
+    "ko": "게다가 이 정책은 비용도 많이 듭니다.",
+    "en": "Moreover, this policy is costly.",
+    "situation": {
+     "ko": "논거를 덧붙일 때",
+     "en": "Adding a further argument"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ناهيك عن الوقت الضائع.",
+    "read": "nāhīka ʿani al-waqti ad-dā'iʿ.",
+    "ko": "그럼에도 불구하고 그는 계획을 포기하지 않았어요.",
+    "en": "Nevertheless, he did not abandon the plan.",
+    "situation": {
+     "ko": "반론을 인정하며 반박할 때",
+     "en": "Conceding yet pushing on"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "بل إنه أكثر تعقيدا.",
+    "read": "bal innahu aktharu taʿqīdan.",
+    "ko": "현 상황을 고려할 때 신중한 접근이 필요합니다.",
+    "en": "In view of the current situation, a cautious approach is needed.",
+    "situation": {
+     "ko": "근거를 제시할 때",
+     "en": "Giving grounds"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "ومن ثم يجب أن نعيد النظر.",
+    "read": "wamin thamma yajibu an nuʿīda an-nazar.",
+    "ko": "그가 신입이라는 점을 감안하면 결과는 훌륭해요.",
+    "en": "Given that he is new, the result is excellent.",
+    "situation": {
+     "ko": "맥락을 감안해 평가할 때",
+     "en": "Evaluating in context"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "وعليه نوصي بذلك.",
+    "read": "waʿalayhi nūsī bidhalik.",
+    "ko": "결과적으로 시장 점유율이 하락했습니다.",
+    "en": "As a result, market share declined.",
+    "situation": {
+     "ko": "결과를 제시할 때",
+     "en": "Presenting a result"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "بعبارة أخرى لا حل سريع.",
+    "read": "biʿibāra ukhrā lā halla sarīʿ.",
+    "ko": "반대로 일부 지역에서는 수요가 증가했어요.",
+    "en": "Conversely, demand rose in some regions.",
+    "situation": {
+     "ko": "대조를 제시할 때",
+     "en": "Presenting a contrast"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا سيما في المدن الكبيرة.",
+    "read": "lā siyyamā fī al-muduni al-kabīra.",
+    "ko": "비용이 지나치게 크다는 이유로 계획은 거부되었어요.",
+    "en": "The plan was rejected on the grounds that it was too costly.",
+    "situation": {
+     "ko": "이유를 밝힐 때",
+     "en": "Stating grounds"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "إضافة إلى ما سبق.",
+    "read": "idāfa ilā mā sabaq.",
+    "ko": "요컨대 지금 행동하지 않으면 늦을 것입니다.",
+    "en": "In sum, if we do not act now, it will be too late.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "فضلا عن ~.",
+    "read": "fadlan ʿan ~.",
+    "ko": "게다가 ~",
+    "en": "Moreover/Furthermore/What is more, ..."
+   },
+   {
+    "id": "w2",
+    "t": "بل إن ~.",
+    "read": "bal inna ~.",
+    "ko": "그럼에도 불구하고 ~",
+    "en": "Nevertheless/Nonetheless/Even so, ..."
+   },
+   {
+    "id": "w3",
+    "t": "ومن ثم ~.",
+    "read": "wamin thamma ~.",
+    "ko": "~을 고려하면 ~",
+    "en": "In view of/Given that ..., ..."
+   },
+   {
+    "id": "w4",
+    "t": "بعبارة أخرى ~.",
+    "read": "biʿibāra ukhrā ~.",
+    "ko": "결과적으로 ~",
+    "en": "As a result/Consequently, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "연결어를 사용해 한 가지 주장을 뒷받침하는 논증 단락을 4문장으로 써 보세요.",
+    "en": "Write a four-sentence argument paragraph using advanced linkers."
+   },
+   "must_include": [
+    {
+     "label": "فضلا عن",
+     "match": [
+      "فضلا عن"
+     ]
+    },
+    {
+     "label": "بل إن",
+     "match": [
+      "بل إن"
+     ]
+    },
+    {
+     "label": "ومن ثم",
+     "match": [
+      "من ثم",
+      "وعليه"
+     ]
+    },
+    {
+     "label": "بعبارة أخرى",
+     "match": [
+      "بعبارة أخرى",
+      "أي"
+     ]
+    }
+   ],
+   "model": "المشروع مكلف، فضلا عن أنه بطيء. بل إنه غير مضمون، ومن ثم يجب أن نبحث عن بديل. بعبارة أخرى نحتاج خطة جديدة.",
+   "model_trans": {
+    "ko": "재택근무는 생산성을 높일 수 있습니다. 게다가 통근 시간이 줄어 직원의 만족도도 높아집니다. 그럼에도 불구하고 팀워크가 약해질 수 있다는 우려가 있습니다. 요컨대 회사는 혼합 근무 제도를 도입해야 합니다.",
+    "en": "Remote working can raise productivity. Moreover, shorter commuting times improve staff satisfaction. Nevertheless, there is concern that teamwork may weaken. In sum, companies should introduce a hybrid working system."
+   }
+  }
+ }
+}

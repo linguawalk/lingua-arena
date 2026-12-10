@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "ar_c1_u07",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 7,
+  "concept": "C1.U07",
+  "status": "live",
+  "title": {
+   "target": "الجمل الشرطية المركبة ولولا",
+   "ko": "도치 조건문",
+   "en": "Inverted conditionals"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لَوْلَا",
+   "pos": "phrase",
+   "read": "lawlā",
+   "ko": "긴급한 경우",
+   "en": "in case of emergency",
+   "ex": {
+    "t": "لولا الدعم لما نجحنا.",
+    "read": "lawlā ad-daʿmu lamā najahnā.",
+    "ko": "긴급한 경우에는 이 번호로 전화하세요.",
+    "en": "In case of emergency, call this number."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "فِي حَال",
+   "pos": "phrase",
+   "read": "fī hāl",
+   "ko": "미리 알다",
+   "en": "know in advance",
+   "ex": {
+    "t": "في حال التأخير نبلغكم.",
+    "read": "fī hāli at-ta'khīri nuballighukum.",
+    "ko": "미리 알았더라면 준비했을 거예요.",
+    "en": "Had I known in advance, I would have prepared."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "إِذَا مَا",
+   "pos": "noun",
+   "read": "idhā mā",
+   "ko": "조건",
+   "en": "condition",
+   "ex": {
+    "t": "إذا ما تأخرت اتصل.",
+    "read": "idhā mā ta'akkharta ittasil.",
+    "ko": "이 조건이 충족되면 계약이 성립해요.",
+    "en": "The contract takes effect if this condition is met."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "حَتَّى لَوْ",
+   "pos": "phrase",
+   "read": "hattā law",
+   "ko": "필요하다면",
+   "en": "should you need",
+   "ex": {
+    "t": "سأحاول حتى لو فشلت.",
+    "read": "sa'uhāwilu hattā law fashilt.",
+    "ko": "필요하시면 언제든 연락 주세요.",
+    "en": "Should you need anything, please get in touch."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَا لَمْ",
+   "pos": "verb",
+   "read": "mā lam",
+   "ko": "취소하다",
+   "en": "cancel",
+   "ex": {
+    "t": "لن ينجح ما لم يجتهد.",
+    "read": "lan yanjaha mā lam yajtahid.",
+    "ko": "행사가 취소되면 알려 드릴게요.",
+    "en": "We will inform you should the event be cancelled."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "شَرْطٌ",
+   "pos": "noun",
+   "read": "shartun",
+   "ko": "가정",
+   "en": "hypothesis",
+   "ex": {
+    "t": "هذا شرط أساسي.",
+    "read": "hadhā shartun asāsiyy.",
+    "ko": "이 가정은 아직 검증되지 않았어요.",
+    "en": "This hypothesis hasn't been tested yet."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "جَوَاب",
+   "pos": "noun",
+   "read": "jawāb",
+   "ko": "만약의 경우",
+   "en": "contingency",
+   "ex": {
+    "t": "جواب الشرط.",
+    "read": "jawābu ash-shart.",
+    "ko": "만약의 경우를 대비한 계획이 필요해요.",
+    "en": "A contingency plan is needed."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اِفْتِرَاض",
+   "pos": "adj",
+   "read": "iftirād",
+   "ko": "피할 수 있었던",
+   "en": "avoidable",
+   "ex": {
+    "t": "افتراض غير واقعي.",
+    "read": "iftirādun ghayru wāqiʿiyy.",
+    "ko": "그 사고는 충분히 피할 수 있었어요.",
+    "en": "The accident was entirely avoidable."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "لَوْ كَانَ",
+   "pos": "verb",
+   "read": "law kāna",
+   "ko": "확신하다",
+   "en": "be convinced",
+   "ex": {
+    "t": "لو كان غنيا لساعد.",
+    "read": "law kāna ghaniyyan lasāʿad.",
+    "ko": "그녀가 맞았다고 확신해요.",
+    "en": "I am convinced she was right."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَحَقَّقَ",
+   "pos": "noun",
+   "read": "tahaqqaqa",
+   "ko": "재앙",
+   "en": "disaster",
+   "ex": {
+    "t": "تحقق الشرط.",
+    "read": "tahaqqaqa ash-shart.",
+    "ko": "대비하지 않으면 재앙이 될 수 있어요.",
+    "en": "It could end in disaster if we don't prepare."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "고급 조건문: لَوْلَا ~ لَمَا ~ · حَتَّى لَوْ ~ · فِي حَالِ ~ · إِذَا مَا ~ · لَئِنْ ~ لَـ~ · مَا لَمْ ~",
+   "en": "Advanced conditionals: لولا ~ لما ~ · حتى لو ~ · في حال ~ · إذا ما ~ · لئن ~ لـ~ · ما لم ~"
+  },
+  "explain": {
+   "ko": "'لولا + 명사 ~ لَـ/لَمَا + 완료'는 '~가 없었다면 ~했을 것이다'(비현실적 조건)입니다: لولا الدعم لما نجحنا. 'لو'는 비현실, 'إن / إذا'는 가능한 조건입니다. 'حتى لو / ولو'는 양보적 조건, 'في حال / في حالة + 명사 또는 أن'은 '~의 경우에'(공식), 'إذا ما'는 '~할 경우'(가능성 강조), 'ما لم + 단축법'은 '~하지 않는 한'입니다. 'لو' 답절은 완료형이며 긍정이면 'ل'을 붙이고 부정이면 'لما / لم'을 씁니다. 'لئن ~ لـ'는 문어적 강조 조건입니다.",
+   "en": "لولا + noun ~ لـ / لما + perfect means 'had it not been for … would have …' (unreal): لولا الدعم لما نجحنا. لو is unreal; إن / إذا is possible. حتى لو / ولو is concessive; في حال / في حالة + noun or أن means 'in the event of' (formal); إذا ما stresses possibility; ما لم + jussive means 'unless'. The answer to لو is perfect, with ل when positive and لما / لم when negative. لئن ~ لـ is a literary emphatic conditional."
+  },
+  "table": {
+   "head": [
+    "형태 / صيغة",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "لولا + 명사",
+     "~가 없었다면",
+     "لولا الدعم لما نجحنا."
+    ],
+    [
+     "حتى لو ~",
+     "~이더라도",
+     "سأحاول حتى لو فشلت."
+    ],
+    [
+     "في حال ~",
+     "~의 경우에",
+     "في حال التأخير نبلغكم."
+    ],
+    [
+     "ما لم + 단축법",
+     "~하지 않는 한",
+     "لن ينجح ما لم يجتهد."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'لولا' 뒤에는 명사(주격)가 옵니다.",
+    "en": "After لولا comes a nominative noun."
+   },
+   {
+    "ko": "'لو' 답절은 완료형입니다.",
+    "en": "The answer to لو is perfect."
+   },
+   {
+    "ko": "'ما لم'은 단축법을 취합니다.",
+    "en": "ما لم takes the jussive."
+   }
+  ],
+  "examples": [
+   {
+    "t": "لولا الدعم لما نجحنا.",
+    "read": "lawlā ad-daʿmu lamā najahnā.",
+    "ko": "미리 알았더라면 준비했을 거예요.",
+    "en": "Had I known, I would have prepared."
+   },
+   {
+    "t": "سأحاول حتى لو فشلت.",
+    "read": "sa'uhāwilu hattā law fashilt.",
+    "ko": "필요하시면 언제든 연락 주세요.",
+    "en": "Should you need any help, please contact us."
+   },
+   {
+    "t": "في حال التأخير سنبلغكم.",
+    "read": "fī hāli at-ta'khīri sanuballighukum.",
+    "ko": "그가 사과한다 해도 저는 용서하지 않을 거예요.",
+    "en": "Were he to apologise, I still wouldn't forgive him."
+   },
+   {
+    "t": "لن ينجح ما لم يجتهد.",
+    "read": "lan yanjaha mā lam yajtahid.",
+    "ko": "그 소식을 들었더라면 오지 않았을 거예요.",
+    "en": "Had we heard the news, we wouldn't have come."
+   },
+   {
+    "t": "لو كان غنيا لساعد الفقراء.",
+    "read": "law kāna ghaniyyan lasāʿada al-fuqarā'.",
+    "ko": "계획이 바뀐다면 알려 드리겠습니다.",
+    "en": "Should the plan change, we will let you know."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ الدعم لما نجحنا.",
+    "options": [
+     "لولا",
+     "لو",
+     "ولا"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "سأحاول ___ لو فشلت.",
+    "options": [
+     "حتى",
+     "حين",
+     "عن"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "في ___ التأخير سنبلغكم.",
+    "options": [
+     "حال",
+     "حالة",
+     "حالات"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لن ينجح ما ___ يجتهد.",
+    "options": [
+     "لم",
+     "لن",
+     "لا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل كنت ستنجح بدون دعم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 미리 알았더라면 어떻게 하셨을까요?",
+     "en": "(Question) What would you have done had you known in advance?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا، لولا الدعم لما نجحت.",
+       "نجحت غدًا.",
+       "لا دعم دعم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا تفعل إن تأخر القطار؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 일정이 바뀌면 어떻게 해야 하나요?",
+     "en": "(Question) What should I do if the schedule changes?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "في حال تأخر القطار سآخذ الحافلة.",
+       "تأخر غدًا.",
+       "لا قطار."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لولا مساعدتك لما أنهيت المشروع."
+      },
+      {
+       "s": "B",
+       "t": "لا شكر على واجب. حتى لو لم تطلب لساعدتك."
+      },
+      {
+       "s": "A",
+       "t": "وفي حال ظهرت مشكلة؟"
+      },
+      {
+       "s": "B",
+       "t": "اتصل بي فورًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그 행사가 취소된다는 걸 알았더라면 호텔을 예약하지 않았을 텐데.\nB: 환불은 받을 수 있어?\nA: 취소가 확정되면 전액 환불해 준대.\nB: 그럼 연락을 기다려 보자.",
+     "en": "A: Had I known the event would be cancelled, I wouldn't have booked the hotel.\nB: Can you get a refund?\nA: Should the cancellation be confirmed, they'll refund in full.\nB: Then let's wait to hear from them."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يفعل A عند ظهور مشكلة؟",
+      "options": [
+       "يتصل بـ B فورًا",
+       "يصمت",
+       "يسافر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "لولا الاستثمار المبكر لما نمت الشركة بهذه السرعة. وفي حال انخفض الطلب ستراجع الخطة. ولن تحقق الشركة أهدافها ما لم تدرب موظفيها. حتى لو توفرت الموارد فالتنفيذ يحتاج إلى وقت."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원 여러분께 안내드립니다. 비상 상황이 발생하면 즉시 안내 방송을 따라 주세요. 엘리베이터를 사용하지 마시고 계단으로 이동하세요. 도움이 필요하시면 가까운 직원에게 알려 주세요.",
+     "en": "Attention all staff. Should an emergency occur, follow the announcements at once. Do not use the lifts; use the stairs. Should you need help, tell the nearest member of staff."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما شرط تحقيق الأهداف؟",
+      "options": [
+       "تدريب الموظفين",
+       "زيادة الأسعار",
+       "تقليل العمل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماذا لو فشل المشروع؟"
+      },
+      {
+       "s": "B",
+       "t": "سنحاول حتى لو فشل."
+      },
+      {
+       "s": "A",
+       "t": "وما الشرط للنجاح؟"
+      },
+      {
+       "s": "B",
+       "t": "لن ينجح ما لم يتوفر التمويل."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 호텔 프런트입니다.\n손님: 방을 바꾸고 싶은데요.\n직원: 다른 방이 필요하시면 말씀해 주세요. 가능한 방을 확인해 드리겠습니다.\n손님: 감사합니다. 조용한 방이면 좋겠어요.",
+     "en": "Receptionist: Front desk.\nGuest: I'd like to change my room.\nReceptionist: Should you need another room, just say so. I'll check what's available.\nGuest: Thank you. A quiet room would be great."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "سنحاول حتى لو ______",
+      "answers": [
+       "فشل"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لن ينجح ما لم يتوفر ______",
+      "answers": [
+       "التمويل"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ الدعم لما نجحنا.\n2) سأحاول ___ لو فشلت.\n3) لن ينجح ما ___ يجتهد.",
+    "trans": {
+     "ko": "1) 미리 알았더라면 준비했을 거예요. 2) 필요하시면 언제든 연락 주세요. 3) 그가 사과한다 해도 저는 용서하지 않을 거예요.",
+     "en": "1) Had I known, I would have prepared. 2) Should you need any help, please contact us. 3) Were he to apologise, I still wouldn't forgive him."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ الدعم لما نجحنا.",
+      "options": [
+       "لولا",
+       "لو",
+       "ولا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "سأحاول ___ لو فشلت.",
+      "options": [
+       "حتى",
+       "حين",
+       "عن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لن ينجح ما ___ يجتهد.",
+      "options": [
+       "لم",
+       "لن",
+       "لا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "لولا (1) لما حققنا الهدف. وفي (2) حدوث مشكلة نعدل الخطة. ولن نكمل (3) لم نحصل على التمويل.",
+    "trans": {
+     "ko": "그 도시에 폭우가 내렸을 때 많은 주민이 피해를 입었다. 경보가 조금만 일찍 발령되었더라면 피해는 줄었을 것이다. 앞으로 비슷한 폭우가 다시 온다면 시는 더 빠르게 대피령을 내릴 계획이다. 주민은 알림 서비스에 가입해야 한다.",
+     "en": "Many residents suffered when heavy rain hit the city. Had the warning been issued a little earlier, the damage would have been smaller. Should similar rain return, the city plans to issue evacuation orders more quickly. Residents are advised to register for the alert service."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "الجهد",
+       "جهد",
+       "جاهد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "حال",
+       "حالة",
+       "حالات"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ما",
+       "لا",
+       "هل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nلولا الإصلاحات الأخيرة لما استقر الاقتصاد. وفي حال استمر النمو فسيرتفع الدخل. ولن تتحسن الأوضاع ما لم تستثمر الدولة في التعليم. وحتى لو تأخرت النتائج فالطريق صحيح.",
+    "trans": {
+     "ko": "이메일\n계약 변경 안내\n귀하께서 계약 조건을 변경하기를 원하시면 이번 주 금요일까지 서면으로 알려 주십시오. 변경 요청이 접수되지 않는다면 기존 조건이 유지됩니다. 추가 문의가 있으시면 연락 주십시오.",
+     "en": "EMAIL\nContract changes\nShould you wish to change the contract terms, please inform us in writing by this Friday. Were no request to be received, the existing terms will remain. Should you have further questions, please contact us."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لماذا استقر الاقتصاد؟",
+      "options": [
+       "بسبب الإصلاحات",
+       "بسبب الحرب",
+       "بسبب الحظ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما شرط التحسن؟",
+      "options": [
+       "الاستثمار في التعليم",
+       "زيادة الأسعار",
+       "تقليل الوظائف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "لولا المنحة لما استطاعت ريم الدراسة. وفي حال تفوقت ستحصل على منحة أخرى. وستواصل حتى لو وجدت صعوبات.",
+    "trans": {
+     "ko": "고객은 금요일까지 서면으로 변경을 요청해야 한다. 요청이 없으면 계약 조건이 바뀐다. 문의가 있으면 연락할 수 있다.",
+     "en": "The customer must request changes in writing by Friday. If there is no request, the terms change. Customers can contact the company with questions."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ساعدت المنحة ريم على الدراسة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ريم رفضت المنحة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ريم من عمان.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "لولا الدعم لما نجحنا.",
+    "read": "lawlā ad-daʿmu lamā najahnā.",
+    "ko": "미리 알았더라면 다르게 준비했을 거예요.",
+    "en": "Had I known earlier, I would have prepared differently.",
+    "situation": {
+     "ko": "과거 가정을 격식 있게 말할 때",
+     "en": "A formal past hypothesis"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "سأحاول حتى لو فشلت.",
+    "read": "sa'uhāwilu hattā law fashilt.",
+    "ko": "필요하시면 언제든지 연락 주세요.",
+    "en": "Should you need any assistance, please do not hesitate to contact us.",
+    "situation": {
+     "ko": "이메일 마무리",
+     "en": "Closing an email"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "في حال التأخير سنبلغكم.",
+    "read": "fī hāli at-ta'khīri sanuballighukum.",
+    "ko": "그가 지금 사직한다면 회사는 큰 손실을 입을 거예요.",
+    "en": "Were he to resign now, the company would suffer a major loss.",
+    "situation": {
+     "ko": "가능성이 낮은 가정",
+     "en": "An unlikely hypothesis"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "لن ينجح ما لم يجتهد.",
+    "read": "lan yanjaha mā lam yajtahid.",
+    "ko": "그 사실이 알려졌더라면 결과는 달랐을 거예요.",
+    "en": "Had that fact been known, the outcome would have been different.",
+    "situation": {
+     "ko": "역사적 가정",
+     "en": "A historical hypothesis"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لو كان غنيا لساعد.",
+    "read": "law kāna ghaniyyan lasāʿad.",
+    "ko": "행사가 취소되면 즉시 알려 드리겠습니다.",
+    "en": "Should the event be cancelled, we will notify you immediately.",
+    "situation": {
+     "ko": "공지문",
+     "en": "A notice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "إذا ما تأخرت اتصل بي.",
+    "read": "idhā mā ta'akkharta ittasil bī.",
+    "ko": "그런 일이 일어났다면 우리는 큰 곤란을 겪었을 거예요.",
+    "en": "Had that happened, we would have been in serious trouble.",
+    "situation": {
+     "ko": "아슬아슬했던 상황을 말할 때",
+     "en": "Describing a narrow escape"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هذا شرط أساسي.",
+    "read": "hadhā shartun asāsiyy.",
+    "ko": "조금만 더 신중했더라면 피할 수 있었을 거예요.",
+    "en": "Had we been a little more careful, it could have been avoided.",
+    "situation": {
+     "ko": "아쉬움을 정중하게 말할 때",
+     "en": "Politely expressing regret"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "تحقق الشرط.",
+    "read": "tahaqqaqa ash-shart.",
+    "ko": "만일 그렇게 된다면 그때 다시 논의합시다.",
+    "en": "Should that happen, let us discuss it again then.",
+    "situation": {
+     "ko": "회의를 마무리할 때",
+     "en": "Wrapping up a meeting"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "لولا ~ لما ~.",
+    "read": "lawlā ~ lamā ~.",
+    "ko": "~했더라면 ~했을 것이다.",
+    "en": "Had I/we ~, I/we would have ..."
+   },
+   {
+    "id": "w2",
+    "t": "حتى لو ~.",
+    "read": "hattā law ~.",
+    "ko": "만약 ~한다면 ~할 것이다.",
+    "en": "Should you/it ~, please/we will ..."
+   },
+   {
+    "id": "w3",
+    "t": "في حال ~.",
+    "read": "fī hāli ~.",
+    "ko": "만약 ~라면 ~일 것이다.",
+    "en": "Were he/it to ~, ... would ..."
+   },
+   {
+    "id": "w4",
+    "t": "~ ما لم ~.",
+    "read": "~ mā lam ~.",
+    "ko": "~가 아니었다면 ~했을 것이다.",
+    "en": "Had it not been for ~, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "도치 조건문(Had, Should, Were)을 사용해 공식적인 안내문이나 후회를 4문장으로 써 보세요.",
+    "en": "Write 4 sentences using inverted conditionals (Had, Should, Were) in a formal notice or a regret."
+   },
+   "must_include": [
+    {
+     "label": "لولا لما",
+     "match": [
+      "لولا",
+      "لما"
+     ]
+    },
+    {
+     "label": "حتى لو",
+     "match": [
+      "حتى لو"
+     ]
+    },
+    {
+     "label": "في حال",
+     "match": [
+      "في حال"
+     ]
+    },
+    {
+     "label": "ما لم",
+     "match": [
+      "ما لم"
+     ]
+    }
+   ],
+   "model": "لولا دعم أسرتي لما أنهيت دراستي. سأواصل حتى لو واجهت صعوبات. وفي حال ظهرت مشكلة سأطلب المساعدة. ولن أنجح ما لم أنظم وقتي.",
+   "model_trans": {
+    "ko": "미리 알았더라면 더 철저히 준비했을 것입니다. 일정이 바뀐다면 즉시 알려 드리겠습니다. 지원이 필요하시면 언제든지 연락 주세요. 그런 일이 다시 일어난다면 우리는 다른 방식으로 대응할 것입니다.",
+    "en": "Had I known, I would have prepared more thoroughly. Should the schedule change, we will let you know immediately. Should you need support, please contact us at any time. Were that to happen again, we would respond in a different way."
+   }
+  }
+ }
+}

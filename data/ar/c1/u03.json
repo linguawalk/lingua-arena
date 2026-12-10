@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "ar_c1_u03",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 3,
+  "concept": "C1.U03",
+  "status": "live",
+  "title": {
+   "target": "التقديم والنفي والحصر في الأسلوب الراقي",
+   "ko": "부정어 도치 심화",
+   "en": "Advanced inversion"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مَا مِنْ",
+   "pos": "adv",
+   "read": "mā min",
+   "ko": "좀처럼 ~하지 않는",
+   "en": "seldom",
+   "ex": {
+    "t": "ما من أحد إلا ويخطئ.",
+    "read": "mā min ahadin illā wayukhti'.",
+    "ko": "그는 좀처럼 불평하지 않아요.",
+    "en": "Seldom does he complain."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "لَا إِلَّا بِـ",
+   "pos": "adv",
+   "read": "lā illā biـ",
+   "ko": "~하자마자",
+   "en": "no sooner",
+   "ex": {
+    "t": "لا نجاح إلا بالجهد.",
+    "read": "lā najāha illā biāljuhd.",
+    "ko": "도착하자마자 비가 내리기 시작했어요.",
+    "en": "No sooner had we arrived than it began to rain."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "قَلَّمَا",
+   "pos": "phrase",
+   "read": "qallamā",
+   "ko": "결코 ~않다",
+   "en": "under no circumstances",
+   "ex": {
+    "t": "قلما يحدث ذلك.",
+    "read": "qallamā yahduthu dhalik.",
+    "ko": "어떤 경우에도 문을 열어서는 안 돼요.",
+    "en": "Under no circumstances should the door be opened."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "نَادِرًا مَا",
+   "pos": "adj",
+   "read": "nādiran mā",
+   "ko": "놀라운",
+   "en": "remarkable",
+   "ex": {
+    "t": "نادرا ما يتأخر.",
+    "read": "nādiran mā yata'akkhar.",
+    "ko": "그의 회복은 놀라웠어요.",
+    "en": "His recovery was remarkable."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مَا كَانَ لِـ",
+   "pos": "verb",
+   "read": "mā kāna liـ",
+   "ko": "성취하다",
+   "en": "accomplish",
+   "ex": {
+    "t": "ما كان له أن يتجاهل ذلك.",
+    "read": "mā kāna lahu an yatajāhala dhalik.",
+    "ko": "그녀는 불가능해 보이던 일을 해냈어요.",
+    "en": "She accomplished what seemed impossible."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "عَلَى اَلْإِطْلَاق",
+   "pos": "phrase",
+   "read": "ʿalā al-itlāq",
+   "ko": "~뿐만 아니라",
+   "en": "not only",
+   "ex": {
+    "t": "لا أوافق على الإطلاق.",
+    "read": "lā uwāfiqu ʿalā al-itlāq.",
+    "ko": "그는 똑똑할 뿐만 아니라 친절해요.",
+    "en": "Not only is he clever, but he is also kind."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "بِأَيِّ حَالٍ",
+   "pos": "adv",
+   "read": "bi'ayyi hālin",
+   "ko": "거의 ~않다",
+   "en": "hardly",
+   "ex": {
+    "t": "لا يجوز ذلك بأي حال.",
+    "read": "lā yajūzu dhalika bi'ayyi hāl.",
+    "ko": "거의 시작하자마자 정전이 되었어요.",
+    "en": "Hardly had we started when the power failed."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "حَتْمًا",
+   "pos": "phrase",
+   "read": "hatman",
+   "ko": "그제서야",
+   "en": "only then",
+   "ex": {
+    "t": "سيحدث ذلك حتما.",
+    "read": "sayahduthu dhalika hatman.",
+    "ko": "그제서야 나는 상황을 이해했어요.",
+    "en": "Only then did I understand the situation."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِسْتِثْنَاء",
+   "pos": "phrase",
+   "read": "istithnā'",
+   "ko": "예외 없이",
+   "en": "without exception",
+   "ex": {
+    "t": "لا قاعدة بلا استثناء.",
+    "read": "lā qāʿida bilā istithnā'.",
+    "ko": "예외 없이 모든 학생이 참석해야 해요.",
+    "en": "All students must attend without exception."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "شَرْطٌ أَسَاسِيّ",
+   "pos": "verb",
+   "read": "shartun asāsiyy",
+   "ko": "강조하다",
+   "en": "emphasise",
+   "ex": {
+    "t": "الصدق شرط أساسي.",
+    "read": "as-sidqu shartun asāsiyy.",
+    "ko": "그녀는 이 점을 강조했어요.",
+    "en": "She emphasised this point."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "고급 도치·강조: مَا مِنْ ~ إِلَّا ~ · لَا ~ إِلَّا بِـ ~ · قَلَّمَا ~ · نَادِرًا مَا ~ · مَا كَانَ لِـ ~ أَنْ ~ · لَنْ ~ أَبَدًا",
+   "en": "Advanced inversion and emphasis: ما من ~ إلا ~ · لا ~ إلا بـ ~ · قلما ~ · نادرا ما ~ · ما كان لـ ~ أن ~ · لن ~ أبدا"
+  },
+  "explain": {
+   "ko": "강한 부정·한정은 'ما من ~ إلا ~'(~하지 않은 …는 없다), 'لا ~ إلا بـ ~'(~ 없이는 ~할 수 없다), 'ما ~ إلا ~'(오직 ~뿐)로 씁니다. 부사 'قلّما / نادرًا ما'는 '거의 ~하지 않는다'로 동사 앞에 옵니다: قلّما يحدث ذلك. 'ما كان له أن + 접속법'은 '~할 권리·이유가 없었다'로 격식체입니다. 'ما من' 뒤 명사는 'من'으로 인해 속격이며, 'إلا' 뒤 절은 'و + 동사'로 이어지기도 합니다. 강조를 위한 도치이므로 많이 쓰지 않고 요점에만 사용합니다.",
+   "en": "Strong negation and restriction use ما من ~ إلا ~ (there is no … that doesn't), لا ~ إلا بـ ~ (nothing without), ما ~ إلا ~ (only). Adverbs قلّما / نادرًا ما mean 'rarely' and come before the verb: قلّما يحدث ذلك. ما كان له أن + subjunctive (he had no right or reason to) is formal. The noun after ما من is genitive because of من, and the clause after إلا may continue with و + verb. These are emphatic structures, so use them sparingly at key points."
+  },
+  "table": {
+   "head": [
+    "형태 / صيغة",
+    "뜻 / Meaning",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "ما من ~ إلا ~",
+     "~하지 않은 …는 없다",
+     "ما من أحد إلا ويخطئ."
+    ],
+    [
+     "لا ~ إلا بـ ~",
+     "~ 없이는 ~ 없다",
+     "لا نجاح إلا بالجهد."
+    ],
+    [
+     "قلّما / نادرًا ما",
+     "거의 ~하지 않는다",
+     "قلّما يحدث ذلك."
+    ],
+    [
+     "ما كان له أن ~",
+     "~할 이유가 없었다",
+     "ما كان له أن يتجاهل ذلك."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ما من' 뒤는 속격입니다.",
+    "en": "After ما من the noun is genitive."
+   },
+   {
+    "ko": "'إلا'는 한정, 'إلا بـ'는 조건입니다.",
+    "en": "إلا restricts; إلا بـ states a condition."
+   },
+   {
+    "ko": "도치는 요점에만 씁니다.",
+    "en": "Use emphatic inversion sparingly."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ما من أحد إلا ويخطئ أحيانا.",
+    "read": "mā min ahadin illā wayukhti'u ahyānan.",
+    "ko": "그렇게 아름다운 곳은 본 적이 없어요.",
+    "en": "Never have I seen such a beautiful place."
+   },
+   {
+    "t": "لا نجاح إلا بالجهد والصبر.",
+    "read": "lā najāha illā biāljuhdi wālssabr.",
+    "ko": "도착하자마자 비가 내리기 시작했어요.",
+    "en": "No sooner had we arrived than it began to rain."
+   },
+   {
+    "t": "قلما يحدث ذلك في هذا المكتب.",
+    "read": "qallamā yahduthu dhalika fī hadhā al-maktab.",
+    "ko": "그는 똑똑할 뿐만 아니라 친절하기도 해요.",
+    "en": "Not only is he clever, but he is also kind."
+   },
+   {
+    "t": "نادرا ما يتأخر عن موعده.",
+    "read": "nādiran mā yata'akkharu ʿan mawʿidih.",
+    "ko": "어떤 경우에도 이 문을 열면 안 됩니다.",
+    "en": "Under no circumstances should this door be opened."
+   },
+   {
+    "t": "ما كان له أن يتجاهل التحذير.",
+    "read": "mā kāna lahu an yatajāhala at-tahdhīr.",
+    "ko": "마감일이 지나서야 그는 실수를 깨달았어요.",
+    "en": "Only after the deadline had passed did he realise his mistake."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "ما ___ أحد إلا ويخطئ أحيانًا.",
+    "options": [
+     "من",
+     "في",
+     "عن"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "لا نجاح ___ بالجهد.",
+    "options": [
+     "إلا",
+     "ألا",
+     "إلى"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ يحدث ذلك في هذا المكتب.",
+    "options": [
+     "قلما",
+     "قلة",
+     "قليلًا"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "ما كان له أن ___ التحذير.",
+    "options": [
+     "يتجاهل",
+     "تجاهل",
+     "يتجاهلون"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يخطئ الجميع؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그렇게 아름다운 곳을 본 적이 있나요?",
+     "en": "(Question) Have you ever seen such a beautiful place?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "ما من أحد إلا ويخطئ.",
+       "الجميع أمس غدًا.",
+       "لا أحد."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل ينجح المرء بلا جهد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 도착하자마자 무슨 일이 있었나요?",
+     "en": "(Question) What happened as soon as you arrived?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "لا نجاح إلا بالجهد.",
+       "ينجح بلا ينجح.",
+       "لا جهد غدًا."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل تأخر خالد اليوم؟"
+      },
+      {
+       "s": "B",
+       "t": "نادرًا ما يتأخر، فهو دقيق."
+      },
+      {
+       "s": "A",
+       "t": "وكيف نجح في عمله؟"
+      },
+      {
+       "s": "B",
+       "t": "لا نجاح إلا بالجهد والصبر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 콘서트 어땠어?\nB: 정말 최고였어. 그렇게 훌륭한 공연은 처음 봤어.\nA: 도착하자마자 시작했어?\nB: 아니, 우리가 자리에 앉자마자 불이 꺼졌어.",
+     "en": "A: How was the concert yesterday?\nB: Fantastic. Never have I seen such a brilliant performance.\nA: Did it start as soon as you arrived?\nB: No, no sooner had we sat down than the lights went out."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما رأي B في خالد؟",
+      "options": [
+       "نادرًا ما يتأخر",
+       "يتأخر دائمًا",
+       "لا يعمل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ما من مشروع كبير إلا وتواجهه صعوبات. وقلما ينجح فريق دون تواصل جيد. ولا استمرارية إلا بالتخطيط. وما كان لنا أن نتجاهل التحذيرات المبكرة."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 팀은 이번 프로젝트에서 놀라운 성과를 냈습니다. 일정을 맞췄을 뿐만 아니라 예산도 절약했습니다. 좀처럼 이런 결과를 보기 어렵습니다. 팀원 모두에게 감사드립니다.",
+     "en": "Our team achieved remarkable results in this project. Not only did we meet the schedule, but we also saved money. Rarely do we see such results. Thank you to everyone on the team."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا لا ينجح بدونه الفريق؟",
+      "options": [
+       "تواصل جيد",
+       "مال كثير",
+       "مكتب كبير"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هل يعتمد النجاح على الحظ؟"
+      },
+      {
+       "s": "B",
+       "t": "قلما يكون الحظ وحده كافيًا."
+      },
+      {
+       "s": "A",
+       "t": "فما الشرط الأساسي؟"
+      },
+      {
+       "s": "B",
+       "t": "لا شيء يغني عن العمل المنظم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안내원: 박물관 규칙입니다.\n손님: 사진을 찍어도 되나요?\n안내원: 전시실에서는 어떤 경우에도 플래시를 사용하시면 안 됩니다.\n손님: 알겠습니다. 휴대전화는 괜찮나요?",
+     "en": "Guide: These are the museum rules.\nVisitor: May I take photos?\nGuide: Under no circumstances may you use a flash in the galleries.\nVisitor: Understood. Is a phone fine?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "قلما يكون الحظ وحده ______",
+      "answers": [
+       "كافيا",
+       "كافيًا"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لا شيء يغني عن العمل ______",
+      "answers": [
+       "المنظم"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ما ___ أحد إلا ويخطئ أحيانًا.\n2) لا نجاح ___ بالجهد.\n3) ___ يحدث ذلك في هذا المكتب.",
+    "trans": {
+     "ko": "1) 그렇게 아름다운 곳은 본 적이 없어요. 2) 도착하자마자 비가 내리기 시작했어요. 3) 그는 똑똑할 뿐만 아니라 친절해요.",
+     "en": "1) Never have I seen such a beautiful place. 2) No sooner had we arrived than it began to rain. 3) Not only is he clever, but he is also kind."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما ___ أحد إلا ويخطئ أحيانًا.",
+      "options": [
+       "من",
+       "في",
+       "عن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "لا نجاح ___ بالجهد.",
+      "options": [
+       "إلا",
+       "ألا",
+       "إلى"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ يحدث ذلك في هذا المكتب.",
+      "options": [
+       "قلما",
+       "قلة",
+       "قليلًا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "ما من (1) إلا وله نقاط ضعف. و(2) ما يعترف بها الناس. ولا تقدم (3) بالاعتراف بالخطأ.",
+    "trans": {
+     "ko": "그 도시는 좀처럼 눈이 오지 않는 곳입니다. 올겨울에는 어떤 경우에도 예상하지 못한 폭설이 내렸습니다. 눈이 쌓이자마자 교통이 마비되었고, 그제서야 시민들은 사태의 심각성을 깨달았습니다.",
+     "en": "The city is a place where snow seldom falls. This winter, an unexpected heavy snowfall hit. No sooner had the snow settled than traffic was paralysed, and only then did residents grasp how serious the situation was."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "إنسان",
+       "إنسانًا",
+       "الإنسان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "نادرًا",
+       "نادر",
+       "ندرة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "إلا",
+       "ألا",
+       "إلى"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقال\nلا تتقدم الأمم إلا بالتعليم. وما من دولة نهضت دون أن تستثمر في عقول أبنائها. وقلما تنجح الإصلاحات إذا غابت المتابعة. وما كان لأي حكومة أن تتجاهل هذا الدرس.",
+    "trans": {
+     "ko": "블로그\n나의 첫 마라톤\n나는 결승선을 통과하자마자 눈물이 났다. 그렇게 힘든 경주는 처음이었다. 몸이 아팠을 뿐만 아니라 마음도 흔들렸다. 그러나 끝까지 달려낸 것이 자랑스럽다.",
+     "en": "BLOG\nMy first marathon\nNo sooner had I crossed the finish line than I burst into tears. Never had I run such a hard race. Not only did my body ache, but my mind wavered. But I am proud that I ran to the end."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بماذا تتقدم الأمم؟",
+      "options": [
+       "بالتعليم",
+       "بالتجارة",
+       "بالسلاح"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متى تنجح الإصلاحات قلما؟",
+      "options": [
+       "إذا غابت المتابعة",
+       "إذا زاد المال",
+       "إذا كثر الناس"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "نادرًا ما يتحدث عمر في الاجتماعات. لكنه اليوم قدم اقتراحًا مهمًا. وأعجب الجميع بفكرته.",
+    "trans": {
+     "ko": "에밀리는 처음으로 마라톤을 뛰었다. 그녀는 결승선 앞에서 포기했다. 이 글은 개인 블로그에 올라와 있다.",
+     "en": "Emily ran her first marathon. She gave up just before the finish line. This text is posted on a personal blog."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "نادرًا ما يتحدث عمر في الاجتماعات.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "يتحدث عمر دائمًا.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "عمر مدير الشركة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ما من أحد إلا ويخطئ.",
+    "read": "mā min ahadin illā wayukhti'.",
+    "ko": "저는 그렇게 어려운 시험을 본 적이 없어요.",
+    "en": "Never have I taken such a difficult exam.",
+    "situation": {
+     "ko": "경험을 강조할 때",
+     "en": "Emphasising an experience"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "لا نجاح إلا بالجهد.",
+    "read": "lā najāha illā biāljuhd.",
+    "ko": "우리가 나가자마자 눈이 오기 시작했어요.",
+    "en": "No sooner had we left than it started to snow.",
+    "situation": {
+     "ko": "연속된 두 사건을 말할 때",
+     "en": "Two events in quick succession"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "قلما يحدث ذلك.",
+    "read": "qallamā yahduthu dhalik.",
+    "ko": "그는 사과하지 않았을 뿐만 아니라 책임도 부인했어요.",
+    "en": "Not only did he not apologise, but he also denied responsibility.",
+    "situation": {
+     "ko": "의외의 사실을 덧붙일 때",
+     "en": "Adding a surprising fact"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "نادرا ما يتأخر.",
+    "read": "nādiran mā yata'akkhar.",
+    "ko": "그런 일은 좀처럼 일어나지 않아요.",
+    "en": "Rarely does such a thing happen.",
+    "situation": {
+     "ko": "드문 일을 말할 때",
+     "en": "Describing something rare"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "ما كان له أن يتجاهل.",
+    "read": "mā kāna lahu an yatajāhal.",
+    "ko": "어떤 이유로도 비밀번호를 알려 주면 안 돼요.",
+    "en": "On no account must you give out your password.",
+    "situation": {
+     "ko": "금지를 강하게 말할 때",
+     "en": "A strong prohibition"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لا يجوز ذلك بأي حال.",
+    "read": "lā yajūzu dhalika bi'ayyi hāl.",
+    "ko": "그제서야 나는 내가 얼마나 틀렸는지 깨달았어요.",
+    "en": "Only then did I realise how wrong I had been.",
+    "situation": {
+     "ko": "깨달음을 말할 때",
+     "en": "Describing a realisation"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لا قاعدة بلا استثناء.",
+    "read": "lā qāʿida bilā istithnā'.",
+    "ko": "그렇게 훌륭한 연설은 처음 들었어요.",
+    "en": "Seldom have I heard such an inspiring speech.",
+    "situation": {
+     "ko": "감탄을 표현할 때",
+     "en": "Expressing admiration"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "الصدق شرط أساسي.",
+    "read": "as-sidqu shartun asāsiyy.",
+    "ko": "이 점은 아무리 강조해도 지나치지 않아요.",
+    "en": "This point cannot be emphasised enough.",
+    "situation": {
+     "ko": "결론에서 강조할 때",
+     "en": "Emphasising a conclusion"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ما من ~ إلا ~.",
+    "read": "mā min ~ illā ~.",
+    "ko": "~한 적이 없다 (Never have I ~).",
+    "en": "Never have I ~."
+   },
+   {
+    "id": "w2",
+    "t": "لا ~ إلا بـ ~.",
+    "read": "lā ~ illā biـ ~.",
+    "ko": "~하자마자 ~했다.",
+    "en": "No sooner had ~ than ..."
+   },
+   {
+    "id": "w3",
+    "t": "قلما ~.",
+    "read": "qallamā ~.",
+    "ko": "~뿐만 아니라 ~도.",
+    "en": "Not only did/is ~, but ... also ..."
+   },
+   {
+    "id": "w4",
+    "t": "ما كان له أن ~.",
+    "read": "mā kāna lahu an ~.",
+    "ko": "~해서야 비로소 ~했다.",
+    "en": "Only when/after ~ did ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "부정어 도치를 사용해 인상 깊었던 경험이나 놀라운 사건을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about a striking experience or surprising event using negative inversion."
+   },
+   "must_include": [
+    {
+     "label": "ما من إلا",
+     "match": [
+      "ما من"
+     ]
+    },
+    {
+     "label": "لا إلا بـ",
+     "match": [
+      "إلا ب"
+     ]
+    },
+    {
+     "label": "قلما / نادرا ما",
+     "match": [
+      "قلما",
+      "نادرا ما"
+     ]
+    },
+    {
+     "label": "ما كان له أن",
+     "match": [
+      "ما كان"
+     ]
+    }
+   ],
+   "model": "ما من نجاح إلا بالجهد، فلا تقدم إلا بالعمل المنظم. قلما ينجح من يتجاهل التخطيط. وما كان لنا أن نهمل التحذيرات.",
+   "model_trans": {
+    "ko": "그렇게 아름다운 일출은 본 적이 없었어요. 정상에 도착하자마자 구름이 걷히기 시작했어요. 풍경이 아름다웠을 뿐만 아니라 공기도 아주 맑았어요. 그제서야 오르기 힘들었던 시간이 보상받는 느낌이었어요.",
+    "en": "Never had I seen such a beautiful sunrise. No sooner had we reached the summit than the clouds began to clear. Not only was the view stunning, but the air was also remarkably clear. Only then did the hard climb feel rewarded."
+   }
+  }
+ }
+}

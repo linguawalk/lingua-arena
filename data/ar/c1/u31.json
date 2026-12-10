@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "ar_c1_u31",
+  "lang": "ar",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 31,
+  "concept": "C1.U31",
+  "status": "live",
+  "title": {
+   "target": "إدارة النقاش والمشاركة فيه",
+   "ko": "토론 진행과 참여",
+   "en": "Chairing and joining discussions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "أَفْتَحُ بَابَ اَلنِّقَاش",
+   "pos": "verb",
+   "read": "aftahu bāba an-niqāsh",
+   "ko": "사회를 보다",
+   "en": "chair",
+   "ex": {
+    "t": "أفتح باب النقاش.",
+    "read": "aftahu bāba an-niqāsh.",
+    "ko": "그녀가 회의의 사회를 봤어요.",
+    "en": "She chaired the meeting."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اَلتَّعْقِيب",
+   "pos": "phrase",
+   "read": "at-taʿqīb",
+   "ko": "의견을 끌어내다",
+   "en": "draw out",
+   "ex": {
+    "t": "أود التعقيب.",
+    "read": "awaddu at-taʿqība.",
+    "ko": "조용한 참석자의 의견을 끌어내세요.",
+    "en": "Draw out the quieter participants."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "هَلْ لِي أَنْ",
+   "pos": "verb",
+   "read": "hal lī an",
+   "ko": "끼어들다",
+   "en": "interject",
+   "ex": {
+    "t": "هل لي أن أضيف؟",
+    "read": "hal lī an udīf?",
+    "ko": "잠깐 끼어들어도 될까요?",
+    "en": "May I interject for a moment?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لِنَعُدْ إِلَى",
+   "pos": "phrase",
+   "read": "linaʿud ilā",
+   "ko": "덧붙이다",
+   "en": "build on",
+   "ex": {
+    "t": "لنعد إلى الموضوع.",
+    "read": "linaʿud ilā al-mawdūʿ.",
+    "ko": "그 의견에 덧붙이고 싶어요.",
+    "en": "I'd like to build on that point."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "نَكْتَفِي",
+   "pos": "phrase",
+   "read": "naktafī",
+   "ko": "본론으로 돌아가다",
+   "en": "get back to the point",
+   "ex": {
+    "t": "نكتفي بهذا.",
+    "read": "naktafī bihadhā.",
+    "ko": "본론으로 돌아가 볼게요.",
+    "en": "Let's get back to the point."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اَلْكَلِمَةُ لَكَ",
+   "pos": "phrase",
+   "read": "al-kalima laka",
+   "ko": "요약하다",
+   "en": "sum up",
+   "ex": {
+    "t": "الكلمة لك.",
+    "read": "al-kalima lak.",
+    "ko": "지금까지의 논의를 요약하겠습니다.",
+    "en": "Let me sum up the discussion so far."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مُدَاخَلَة",
+   "pos": "noun",
+   "read": "mudākhala",
+   "ko": "이의",
+   "en": "objection",
+   "ex": {
+    "t": "مداخلة قصيرة.",
+    "read": "mudākhala qasīra.",
+    "ko": "이의가 있으신가요?",
+    "en": "Does anyone have an objection?"
+   }
+  },
+  {
+   "id": "v8",
+   "t": "نُلَخِّص",
+   "pos": "noun",
+   "read": "nulakkhis",
+   "ko": "의제",
+   "en": "agenda",
+   "ex": {
+    "t": "نلخص ما قيل.",
+    "read": "nulakkhisu mā qīl.",
+    "ko": "의제에 따라 진행합시다.",
+    "en": "Let's follow the agenda."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "قَاطَعَ",
+   "pos": "phrase",
+   "read": "qātaʿa",
+   "ko": "합의에 도달하다",
+   "en": "reach a consensus",
+   "ex": {
+    "t": "لا أريد أن أقاطعك.",
+    "read": "lā urīdu an uqātiʿak.",
+    "ko": "우리는 합의에 도달해야 해요.",
+    "en": "We need to reach a consensus."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "رَئِيسُ اَلْجَلْسَة",
+   "pos": "noun",
+   "read": "ra'īsu al-jalsa",
+   "ko": "발언권",
+   "en": "the floor",
+   "ex": {
+    "t": "رئيس الجلسة يدير.",
+    "read": "ra'īsu al-jalsa yudīr.",
+    "ko": "발언권을 넘기겠습니다.",
+    "en": "I'll hand over the floor."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "토론 진행과 참여: أَفْتَحُ بَابَ اَلنِّقَاش · هَلْ لِي أَنْ أُضِيفَ ~؟ · أَوَدُّ اَلتَّعْقِيبَ عَلَى ~ · لِنَعُدْ إِلَى ~ · نَكْتَفِي بِهَذَا · مَنْ يُرِيدُ اَلتَّعْلِيقَ؟",
+   "en": "Chairing and joining discussions: أفتح باب النقاش · هل لي أن أضيف ~؟ · أود التعقيب على ~ · لنعد إلى ~ · نكتفي بهذا · من يريد التعليق؟"
+  },
+  "explain": {
+   "ko": "사회자는 시작·발언권 배분·정리·마무리를 맡습니다. ① 시작: 'أفتح باب النقاش / موضوعنا اليوم هو ~'. ② 발언권: 'الكلمة لك يا ~ / من يريد التعليق؟'. ③ 정리: 'لنلخص ما قيل / لنعد إلى ~ / نكتفي بهذا'. 참가자는 ④ 끼어들기를 정중히: 'هل لي أن أضيف ~؟ / أود التعقيب على ~ / عذرًا على المقاطعة'. ⑤ 동의·반대: 'أتفق مع ~ في ~ / لي رأي مختلف'. 'هل لي أن + 접속법'은 '~해도 될까요?'이며, 한 번에 한 가지 논점을 말하고 시간을 지킵니다.",
+   "en": "A chair opens, allocates the floor, summarises and closes. 1) Open: أفتح باب النقاش / موضوعنا اليوم هو ~. 2) Floor: الكلمة لك يا ~ / من يريد التعليق؟. 3) Summarise: لنلخص ما قيل / لنعد إلى ~ / نكتفي بهذا. Participants 4) interrupt politely: هل لي أن أضيف ~؟ / أود التعقيب على ~ / عذرًا على المقاطعة. 5) agree or differ: أتفق مع ~ في ~ / لي رأي مختلف. هل لي أن + subjunctive means 'may I …?'. Make one point at a time and respect the time."
+  },
+  "table": {
+   "head": [
+    "역할 / دور",
+    "표현 / تعبير",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "시작",
+     "أفتح باب النقاش",
+     "أفتح باب النقاش حول ~"
+    ],
+    [
+     "발언권",
+     "الكلمة لك",
+     "الكلمة لك يا سامي."
+    ],
+    [
+     "끼어들기",
+     "هل لي أن أضيف ~؟",
+     "هل لي أن أضيف نقطة؟"
+    ],
+    [
+     "정리",
+     "نكتفي بهذا",
+     "لنلخص ما قيل."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "사회자는 중립을 지킵니다.",
+    "en": "A chair stays neutral."
+   },
+   {
+    "ko": "끼어들 때는 먼저 양해를 구합니다.",
+    "en": "Ask leave before interrupting."
+   },
+   {
+    "ko": "한 번에 한 논점만 말합니다.",
+    "en": "Make one point at a time."
+   }
+  ],
+  "examples": [
+   {
+    "t": "أفتح باب النقاش حول الميزانية.",
+    "read": "aftahu bāba an-niqāshi hawla al-mīzāniyya.",
+    "ko": "잠깐 끼어들어도 될까요?",
+    "en": "May I interject for a moment?"
+   },
+   {
+    "t": "الكلمة لك يا سامي.",
+    "read": "al-kalima laka yā sāmī.",
+    "ko": "그 의견에 덧붙이고 싶습니다.",
+    "en": "I'd like to build on that point."
+   },
+   {
+    "t": "هل لي أن أضيف نقطة؟",
+    "read": "hal lī an udīfa nuqta?",
+    "ko": "본론으로 돌아가 봅시다.",
+    "en": "Let's get back to the point."
+   },
+   {
+    "t": "أود التعقيب على ما قالته زميلتي.",
+    "read": "awaddu at-taʿqība ʿalā mā qālathu zamīlatī.",
+    "ko": "지금까지의 논의를 요약하겠습니다.",
+    "en": "Let me sum up the discussion so far."
+   },
+   {
+    "t": "لنلخص ما قيل ثم نكتفي بهذا.",
+    "read": "linulakkhis mā qīla thumma naktafī bihadhā.",
+    "ko": "이 점에 대해 합의에 도달할 수 있을까요?",
+    "en": "Can we reach a consensus on this?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ باب النقاش حول الميزانية.",
+    "options": [
+     "أفتح",
+     "فتح",
+     "مفتوح"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "الكلمة ___ يا سامي.",
+    "options": [
+     "لك",
+     "عليك",
+     "منك"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "هل ___ أن أضيف نقطة؟",
+    "options": [
+     "لي",
+     "لك",
+     "له"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "لنلخص ما قيل ثم ___ بهذا.",
+    "options": [
+     "نكتفي",
+     "اكتفى",
+     "كفى"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تبدأ النقاش؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의를 어떻게 시작하겠습니까?",
+     "en": "(Question) How would you open the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "أفتح باب النقاش.",
+       "فتحت أمس غدًا.",
+       "لا نقاش."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "كيف تطلب الكلمة؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 논의가 본론에서 벗어나면 어떻게 하겠습니까?",
+     "en": "(Question) What do you do if the discussion drifts?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ما الجواب الأنسب؟",
+      "options": [
+       "هل لي أن أضيف نقطة؟",
+       "أنا أصمت أمس.",
+       "لا كلمة."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "أفتح باب النقاش حول الميزانية. من يريد التعليق؟"
+      },
+      {
+       "s": "B",
+       "t": "هل لي أن أضيف نقطة؟"
+      },
+      {
+       "s": "A",
+       "t": "تفضل."
+      },
+      {
+       "s": "B",
+       "t": "أود التعقيب على ارتفاع التكاليف."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 잠깐 끼어들어도 될까요? 비용 문제를 짚고 싶습니다.\nB: 네, 말씀하세요.\nA: 그 의견에 덧붙이자면 예산이 한정되어 있습니다.\nB: 좋은 지적입니다. 그 점도 논의하죠.",
+     "en": "A: May I interject? I'd like to raise the cost issue.\nB: Please do.\nA: Building on that, the budget is limited.\nB: A good point. Let's discuss that too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بماذا يعقب B؟",
+      "options": [
+       "ارتفاع التكاليف",
+       "الأجازات",
+       "السفر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "في الاجتماع افتتحت الرئيسة النقاش وحددت الوقت. ثم أعطت الكلمة لكل متحدث بالتناوب. وحين خرجوا عن الموضوع قالت لنعد إلى جدول الأعمال. وفي النهاية لخصت ما قيل واكتفت بهذا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지금까지의 논의를 정리하겠습니다. 첫째, 우리는 신제품 출시를 연기하기로 했습니다. 둘째, 예산을 재검토하기로 했습니다. 이의가 있으신 분은 지금 말씀해 주세요.",
+     "en": "Let me sum up the discussion so far. First, we decided to postpone the product launch. Second, we agreed to review the budget. If anyone has an objection, please say so now."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا قالت الرئيسة حين خرجوا عن الموضوع؟",
+      "options": [
+       "لنعد إلى جدول الأعمال",
+       "انتهينا",
+       "اخرجوا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من يريد التعليق؟"
+      },
+      {
+       "s": "B",
+       "t": "أود التعقيب بإيجاز."
+      },
+      {
+       "s": "A",
+       "t": "تفضل، لكن في دقيقتين."
+      },
+      {
+       "s": "B",
+       "t": "شكرًا، سأكون موجزًا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의장: 이제 두 번째 안건입니다.\n위원: 잠깐 끼어들어도 될까요?\n의장: 네, 말씀하세요.\n위원: 지난 회의에서 합의된 내용부터 확인하면 좋겠습니다.",
+     "en": "Chair: Now the second agenda item.\nMember: May I interject?\nChair: Please do.\nMember: I'd like to confirm what we agreed at the last meeting first."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "أود التعقيب ب______",
+      "answers": [
+       "إيجاز"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "لكن في ______",
+      "answers": [
+       "دقيقتين"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ باب النقاش حول الميزانية.\n2) الكلمة ___ يا سامي.\n3) هل ___ أن أضيف نقطة؟",
+    "trans": {
+     "ko": "1) 잠깐 끼어들어도 될까요? 2) 그 의견에 덧붙이고 싶습니다. 3) 본론으로 돌아가 봅시다.",
+     "en": "1) May I interject for a moment? 2) I'd like to build on that point. 3) Let's get back to the point."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ باب النقاش حول الميزانية.",
+      "options": [
+       "أفتح",
+       "فتح",
+       "مفتوح"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "الكلمة ___ يا سامي.",
+      "options": [
+       "لك",
+       "عليك",
+       "منك"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هل ___ أن أضيف نقطة؟",
+      "options": [
+       "لي",
+       "لك",
+       "له"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "أود (1) على ما قاله الزميل. هل لي أن (2) نقطة؟ ثم (3) إلى جدول الأعمال.",
+    "trans": {
+     "ko": "좋은 사회자는 모든 참석자의 의견을 균형 있게 끌어냅니다. 말이 많은 사람에게는 정중하게 발언을 마무리해 달라고 요청하고, 조용한 사람에게는 의견을 묻습니다. 논의가 길어지면 지금까지의 내용을 요약하고 다음 안건으로 넘어갑니다.",
+     "en": "A good chair draws out balanced views from all participants. They politely ask talkative people to wrap up, and invite quieter people to speak. When discussion drags on, they summarise so far and move on to the next item."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "التعقيب",
+       "عقب",
+       "معقب"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "أضيف",
+       "أضاف",
+       "إضافة"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "نعود",
+       "عاد",
+       "عودة"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نصائح\nيحتاج رئيس الجلسة إلى الحياد وضبط الوقت. فيفتح باب النقاش بوضوح، ويوزع الكلمة بإنصاف، ويعيد المتحدثين إلى الموضوع بلطف. وفي النهاية يلخص ما قيل ويحدد الخطوات التالية.",
+    "trans": {
+     "ko": "메모\n회의 진행 요령\n회의를 시작할 때는 목적과 의제를 분명히 알려라. 발언은 한 명씩 하도록 하고, 끼어들 때는 정중하게 허락을 구하라. 논의가 벗어나면 본론으로 돌려야 하며, 끝에서는 합의 사항과 담당자를 정리하라.",
+     "en": "MEMO\nTips for running a meeting\nWhen starting, state the purpose and agenda clearly. Let one person speak at a time, and ask permission politely when interrupting. If the discussion drifts, steer back to the point, and at the end record agreements and owners."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماذا يحتاج رئيس الجلسة؟",
+      "options": [
+       "الحياد وضبط الوقت",
+       "الانحياز",
+       "الصمت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ماذا يفعل في النهاية؟",
+      "options": [
+       "يلخص ويحدد الخطوات",
+       "يغادر",
+       "يبدأ من جديد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "طلبت منى الكلمة في الاجتماع. عقبت على اقتراح الميزانية. ووافقها اثنان من الحاضرين.",
+    "trans": {
+     "ko": "회의 시작 때 목적과 의제를 알려야 한다. 회의 중 끼어드는 것은 어떤 경우에도 허용되지 않는다. 끝에서는 합의 사항을 정리해야 한다.",
+     "en": "State the purpose and agenda at the start. Interrupting is never allowed in any circumstances. At the end, agreements should be recorded."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "طلبت منى الكلمة.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "رفض الجميع كلامها.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "كان الاجتماع في الصباح.",
+      "options": [
+       "صحيح",
+       "خطأ",
+       "غير مذكور"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "أفتح باب النقاش.",
+    "read": "aftahu bāba an-niqāsh.",
+    "ko": "회의를 시작하겠습니다. 오늘 의제는 세 가지입니다.",
+    "en": "Let's begin. There are three items on today's agenda.",
+    "situation": {
+     "ko": "회의를 시작할 때",
+     "en": "Opening a meeting"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "الكلمة لك يا سامي.",
+    "read": "al-kalima laka yā sāmī.",
+    "ko": "먼저 지은 씨의 의견을 들어 보겠습니다.",
+    "en": "Let me bring in Jieun first.",
+    "situation": {
+     "ko": "발언자를 지명할 때",
+     "en": "Calling on a speaker"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هل لي أن أضيف نقطة؟",
+    "read": "hal lī an udīfa nuqta?",
+    "ko": "잠깐 끼어들어도 될까요?",
+    "en": "If I could just interject for a moment?",
+    "situation": {
+     "ko": "끼어들 때",
+     "en": "Interjecting"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "أود التعقيب على ذلك.",
+    "read": "awaddu at-taʿqība ʿalā dhalik.",
+    "ko": "그 의견에 덧붙이자면 비용도 고려해야 합니다.",
+    "en": "To build on that, we should also consider costs.",
+    "situation": {
+     "ko": "의견을 보태며 말할 때",
+     "en": "Building on a point"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "لنعد إلى جدول الأعمال.",
+    "read": "linaʿud ilā jadwali al-aʿmāl.",
+    "ko": "본론에서 벗어난 것 같으니 돌아가겠습니다.",
+    "en": "We seem to have drifted; let me return to the point.",
+    "situation": {
+     "ko": "논의를 되돌릴 때",
+     "en": "Refocusing the discussion"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "نكتفي بهذا.",
+    "read": "naktafī bihadhā.",
+    "ko": "지금까지의 논의를 요약하겠습니다.",
+    "en": "Let me sum up where we are.",
+    "situation": {
+     "ko": "정리할 때",
+     "en": "Summarising"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "أتفق معك في هذه النقطة.",
+    "read": "attafiqu maʿaka fī hadhihi an-nuqta.",
+    "ko": "이의가 있으신 분 계신가요?",
+    "en": "Does anyone have any objections?",
+    "situation": {
+     "ko": "이의를 물을 때",
+     "en": "Inviting objections"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "لي رأي مختلف.",
+    "read": "lī ra'yun mukhtalif.",
+    "ko": "합의된 사항을 정리하고 마치겠습니다.",
+    "en": "Let me record what we've agreed and close.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Closing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "أفتح ~.",
+    "read": "aftahu ~.",
+    "ko": "~씨의 의견을 들어 봅시다.",
+    "en": "Let me bring in ... / Over to you, ..."
+   },
+   {
+    "id": "w2",
+    "t": "هل لي أن ~؟",
+    "read": "hal lī an ~?",
+    "ko": "~에 덧붙이자면.",
+    "en": "To build on that, ..."
+   },
+   {
+    "id": "w3",
+    "t": "أود التعقيب على ~.",
+    "read": "awaddu at-taʿqība ʿalā ~.",
+    "ko": "본론으로 돌아가면.",
+    "en": "Let's return to the point."
+   },
+   {
+    "id": "w4",
+    "t": "لنعد إلى ~.",
+    "read": "linaʿud ilā ~.",
+    "ko": "~를 요약하자면.",
+    "en": "To sum up, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "회의 진행자의 말을 시작·발언 요청·정리·마무리 순으로 4문장으로 써 보세요.",
+    "en": "Write four lines for a meeting chair: opening, calling on someone, summarising, closing."
+   },
+   "must_include": [
+    {
+     "label": "أفتح",
+     "match": [
+      "أفتح"
+     ]
+    },
+    {
+     "label": "هل لي أن",
+     "match": [
+      "هل لي أن"
+     ]
+    },
+    {
+     "label": "أود التعقيب",
+     "match": [
+      "أود التعقيب"
+     ]
+    },
+    {
+     "label": "لنعد إلى",
+     "match": [
+      "لنعد إلى"
+     ]
+    }
+   ],
+   "model": "أفتح باب النقاش حول الميزانية. هل لي أن أضيف نقطة؟ أود التعقيب على ارتفاع التكاليف. ولنعد إلى جدول الأعمال.",
+   "model_trans": {
+    "ko": "회의를 시작하겠습니다. 먼저 지은 씨의 의견을 들어 보겠습니다. 지금까지의 논의를 요약하자면 비용 절감에는 모두 동의했습니다. 합의된 사항을 정리하고 오늘 회의를 마치겠습니다.",
+    "en": "Let's begin. Let me bring in Jieun first. To sum up so far, we all agree on cutting costs. Let me record what we've agreed and close today's meeting."
+   }
+  }
+ }
+}
