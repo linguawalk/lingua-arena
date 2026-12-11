@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c1_u09",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 9,
+  "concept": "C1.U09",
+  "status": "live",
+  "title": {
+   "target": "بندهای مستقل و جمله‌های فشرده",
+   "ko": "독립 분사구문과 간결한 문장",
+   "en": "Absolute and reduced clauses"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "دَر صورَتِ مُساعِد بودَنِ هَوا",
+   "pos": "phrase",
+   "read": "dar surate mosā'ed budane havā",
+   "ko": "날씨가 허락한다면",
+   "en": "weather permitting",
+   "ex": {
+    "t": "در صورت مساعد بودن هوا می‌رویم.",
+    "read": "dar surate mosā'ed budane havā mi-rowym.",
+    "ko": "날씨가 허락한다면 내일 출발해요.",
+    "en": "Weather permitting, we leave tomorrow."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "با دَر نَظَر گِرِفتَنِ هَمه‌چیز",
+   "pos": "phrase",
+   "read": "bā dar nazar gereftane hame-chiz",
+   "ko": "모든 것을 고려하면",
+   "en": "all things considered",
+   "ex": {
+    "t": "با در نظر گرفتن همه‌چیز، تصمیم درست بود.",
+    "read": "bā dar nazar gereftane hame-chiz, tasmim dorost bud.",
+    "ko": "모든 것을 고려하면 좋은 결과예요.",
+    "en": "All things considered, it's a good result."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "تَکمیل کَردَن",
+   "pos": "verb",
+   "read": "takmil kardan",
+   "ko": "완료하다",
+   "en": "complete",
+   "ex": {
+    "t": "کار را تکمیل کردم.",
+    "read": "kār rā takmil kardam.",
+    "ko": "일을 끝낸 뒤 우리는 집으로 갔어요.",
+    "en": "The work completed, we went home."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "بی‌پایان",
+   "pos": "adv",
+   "read": "bi-pāyān",
+   "ko": "끝없이",
+   "en": "endlessly",
+   "ex": {
+    "t": "بحث بی‌پایانی بود.",
+    "read": "bahse bi-pāyāni bud.",
+    "ko": "그들은 끝없이 논쟁을 벌였어요.",
+    "en": "They argued endlessly."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "دَر مُقابِل",
+   "pos": "phrase",
+   "read": "dar moqābel",
+   "ko": "대조적으로",
+   "en": "by contrast",
+   "ex": {
+    "t": "در مقابل، او آرام بود.",
+    "read": "dar moqābel, āv ārām bud.",
+    "ko": "대조적으로 B는 훨씬 나아요.",
+    "en": "By contrast, B is much better."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "رُوی‌هَم‌رَفتِه",
+   "pos": "phrase",
+   "read": "ruy-ham-rafte",
+   "ko": "종합하면",
+   "en": "all in all",
+   "ex": {
+    "t": "روی‌هم‌رفته خوب بود.",
+    "read": "ruy-ham-rafte khub bud.",
+    "ko": "종합하면 성공적인 행사였어요.",
+    "en": "All in all, it was a successful event."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "پُرتَنِش",
+   "pos": "adj",
+   "read": "portanesh",
+   "ko": "긴장된",
+   "en": "tense",
+   "ex": {
+    "t": "فضای پرتنشی بود.",
+    "read": "fazāye portaneshi bud.",
+    "ko": "분위기가 긴장되어 있었어요.",
+    "en": "The atmosphere was tense."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "قَطع شُدَن",
+   "pos": "verb",
+   "read": "qat' shodan",
+   "ko": "방해받다",
+   "en": "be interrupted",
+   "ex": {
+    "t": "صحبتم قطع شد.",
+    "read": "sohbatam qat' shod.",
+    "ko": "회의가 도중에 중단되었어요.",
+    "en": "The meeting was interrupted midway."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "دَر صورَتِ اِمکان",
+   "pos": "phrase",
+   "read": "dar surate emkān",
+   "ko": "가능하다면",
+   "en": "if possible",
+   "ex": {
+    "t": "در صورت امکان بیایید.",
+    "read": "dar surate emkān biyāyid.",
+    "ko": "가능하면 일찍 오세요.",
+    "en": "Come early if possible."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "فُشرِده کَردَن",
+   "pos": "verb",
+   "read": "foshrede kardan",
+   "ko": "압축하다",
+   "en": "condense",
+   "ex": {
+    "t": "متن را فشرده کردم.",
+    "read": "matn rā foshrede kardam.",
+    "ko": "긴 글을 짧게 압축했어요.",
+    "en": "I condensed the long text."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "독립 분사구문: در صورت مساعد بودن هوا ~ · پس از پایان کار ~ · با چشمان بسته ~ · با در نظر گرفتن همه‌چیز ~",
+   "en": "Absolute and reduced clauses: در صورت مساعد بودن هوا ~ · پس از پایان کار ~ · با چشمان بسته ~ · با در نظر گرفتن همه‌چیز ~"
+  },
+  "explain": {
+   "ko": "영어의 독립분사구문은 페르시아어에서 'در صورت ~ بودن'(~라면) · 'پس از ~'(~한 뒤) · 'با ~'(~한 채로) · 'با در نظر گرفتن ~'(~를 고려하면)로 옮깁니다. 조건: 'در صورت مساعد بودن هوا، ~'. 시간: 'پس از پایان کار، ~'. 상태: 'با چشمان بسته، ~'. 종합: 'با در نظر گرفتن همه‌چیز، ~ · روی‌هم‌رفته ~'. 어휘: تکمیل کردن · بی‌پایان · در مقابل · پرتنش · قطع شدن · فشرده کردن. 문장을 간결하게 만듭니다.",
+   "en": "English absolute clauses become در صورت ~ بودن (if ~), پس از ~ (after), با ~ (with), با در نظر گرفتن ~ (considering). Condition: در صورت مساعد بودن هوا، ~. Time: پس از پایان کار، ~. State: با چشمان بسته، ~. Summary: با در نظر گرفتن همه‌چیز، ~ · روی‌هم‌رفته ~. Words: تکمیل کردن · بی‌پایان · در مقابل · پرتنش · قطع شدن · فشرده کردن. They make sentences compact."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "در صورت ~ بودن",
+     "~이면",
+     "در صورت مساعد بودن هوا"
+    ],
+    [
+     "پس از پایان ~",
+     "~이 끝난 뒤",
+     "پس از پایان کار"
+    ],
+    [
+     "با ~ ",
+     "~한 채",
+     "با چشمان بسته"
+    ],
+    [
+     "با در نظر گرفتن ~",
+     "~를 고려하면",
+     "با در نظر گرفتن همه‌چیز"
+    ],
+    [
+     "روی‌هم‌رفته",
+     "종합하면",
+     "روی‌هم‌رفته خوب بود."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'با' + 명사 = 부대 상황입니다.",
+    "en": "با + noun gives an accompanying state."
+   },
+   {
+    "ko": "쉼표로 주절과 나눕니다.",
+    "en": "Separate from the main clause with a comma."
+   },
+   {
+    "ko": "'در صورت'은 명사와 함께 씁니다.",
+    "en": "در صورت takes a noun."
+   }
+  ],
+  "examples": [
+   {
+    "t": "در صورت مساعد بودن هوا می‌رویم.",
+    "read": "dar surate mosā'ed budane havā mi-rowym.",
+    "ko": "날씨가 허락한다면 내일 소풍을 갈 거예요.",
+    "en": "Weather permitting, we will go on a picnic tomorrow."
+   },
+   {
+    "t": "پس از پایان کار، استراحت کردم.",
+    "read": "pas az pāyāne kār, esterāhat kardam.",
+    "ko": "일을 마치고 우리는 집으로 돌아갔어요.",
+    "en": "The work done, we went home."
+   },
+   {
+    "t": "با چشمان بسته آرام نشست.",
+    "read": "bā cheshmāne baste ārām neshast.",
+    "ko": "모든 것을 고려하면 이번 결과는 꽤 좋아요.",
+    "en": "All things considered, this result is quite good."
+   },
+   {
+    "t": "با در نظر گرفتن همه‌چیز، تصمیم درست بود.",
+    "read": "bā dar nazar gereftane hame-chiz, tasmim dorost bud.",
+    "ko": "다리를 꼰 채 그는 신문을 읽었어요.",
+    "en": "His legs crossed, he read the newspaper."
+   },
+   {
+    "t": "روی‌هم‌رفته خوب بود.",
+    "read": "ruy-ham-rafte khub bud.",
+    "ko": "문이 잠겨 있어서 우리는 들어갈 수 없었어요.",
+    "en": "The door being locked, we couldn't get in."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "در صورت ___ بودن هوا می‌رویم.",
+    "options": [
+     "مساعد",
+     "مساعدی",
+     "مساعدها"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ از پایان کار، استراحت کردم.",
+    "options": [
+     "پس",
+     "پیش",
+     "بعد؟"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "با چشمان ___ آرام نشست.",
+    "options": [
+     "بسته",
+     "بستن",
+     "بست"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "روی‌هم‌رفته ___ بود.",
+    "options": [
+     "خوب",
+     "خوبی",
+     "خوب‌ها"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اگر هوا خوب باشد چه می‌کنید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 내일 소풍은 어떻게 될까요?",
+     "en": "(Question) What will happen with tomorrow's picnic?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "به پیاده‌روی می‌روم.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "روی‌هم‌رفته چطور بود؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 결정에 대해 어떻게 생각해요?",
+     "en": "(Question) What do you think of the decision?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "روی‌هم‌رفته خوب بود.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "در صورت مساعد بودن هوا می‌رویم."
+      },
+      {
+       "s": "B",
+       "t": "پس از پایان کار؟"
+      },
+      {
+       "s": "A",
+       "t": "بله، در صورت امکان."
+      },
+      {
+       "s": "B",
+       "t": "خوب است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 내일 야외 행사는 예정대로 진행하나요?\nB: 날씨가 허락하면요. 비가 오면 실내로 옮길 거예요.\nA: 준비가 모두 끝나면 몇 시에 시작해요?\nB: 열 시에 시작할 거예요.",
+     "en": "A: Is tomorrow's outdoor event going ahead?\nB: Weather permitting. If it rains, we'll move indoors.\nA: The preparations done, what time will it start?\nB: At ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه زمانی می‌روند؟",
+      "options": [
+       "در صورت مساعد بودن هوا",
+       "هر روز",
+       "هرگز"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "بحث بی‌پایان بود و فضا پرتنش. با در نظر گرفتن همه‌چیز، تصمیم درست بود. پس از تکمیل کار، با چشمان بسته نشست. روی‌هم‌رفته نتیجه خوب بود و متن فشرده شد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "회의가 막 끝났습니다. 모든 것을 고려하면 이번 회의는 성공적이었습니다. 다음 단계가 정해졌고 일정도 확정되었습니다. 필요하다면 다음 주에 한 번 더 모이겠습니다.",
+     "en": "The meeting has just finished. All things considered, it was a success. The next steps decided, and the schedule confirmed. If necessary, we will meet once more next week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "فضای بحث چگونه بود؟",
+      "options": [
+       "پرتنش",
+       "آرام",
+       "شاد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه شد؟"
+      },
+      {
+       "s": "B",
+       "t": "صحبتم قطع شد."
+      },
+      {
+       "s": "A",
+       "t": "در مقابل او چه کرد؟"
+      },
+      {
+       "s": "B",
+       "t": "آرام ماند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "안내원: 박물관 투어입니다.\n관광객: 날씨가 나빠지면 어떻게 되나요?\n안내원: 날씨가 허락하지 않으면 실내 전시로 바꿉니다.\n관광객: 알겠습니다.",
+     "en": "Guide: This is the museum tour.\nTourist: What happens if the weather turns bad?\nGuide: Weather not permitting, we switch to the indoor exhibition.\nTourist: I see."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "مهمان: صحبتم ______ شد",
+      "answers": [
+       "قطع"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "او ______ ماند",
+      "answers": [
+       "آرام"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) در صورت ___ بودن هوا می‌رویم.\n2) ___ از پایان کار، استراحت کردم.\n3) با چشمان ___ آرام نشست.",
+    "trans": {
+     "ko": "1) 날씨가 허락한다면 내일 소풍을 갈 거예요. 2) 일을 마치고 우리는 집으로 돌아갔어요. 3) 모든 것을 고려하면 결과는 꽤 좋아요.",
+     "en": "1) Weather permitting, we will go on a picnic tomorrow. 2) The work done, we went home. 3) All things considered, the result is quite good."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "در صورت ___ بودن هوا می‌رویم.",
+      "options": [
+       "مساعد",
+       "مساعدی",
+       "مساعدها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ از پایان کار، استراحت کردم.",
+      "options": [
+       "پس",
+       "پیش",
+       "بعد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "با چشمان ___ آرام نشست.",
+      "options": [
+       "بسته",
+       "بستن",
+       "بست"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "بحث بی‌پایان و فضا (1) بود. با در نظر (2) همه‌چیز، تصمیم درست بود. روی‌هم‌رفته (3) خوب بود.",
+    "trans": {
+     "ko": "행사 안내입니다. 날씨가 허락한다면 행사는 공원에서 열립니다. 모든 참가자가 도착한 후에 개막식이 시작됩니다. 시간이 한정되어 있으므로 연설은 짧게 진행됩니다.",
+     "en": "Event notice. Weather permitting, the event will be held in the park. All participants having arrived, the opening ceremony will begin. Time being limited, the speeches will be brief."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "پرتنش",
+       "آرام",
+       "شاد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "گرفتن",
+       "گرفتم",
+       "می‌گیرم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "نتیجه",
+       "نتیجه‌ای",
+       "نتایج"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "برنامه‌یِ سفر\nدر صورت مساعد بودن هوا، صبح حرکت می‌کنیم. پس از پایان بازدید، ناهار می‌خوریم. دَر صورت امکان شب برمی‌گردیم.",
+    "trans": {
+     "ko": "블로그\n여행 후기\n비행기가 연착되어 우리는 한밤중에 도착했다. 짐을 찾은 뒤 호텔로 이동했고, 프런트가 문을 닫은 상태여서 한참을 기다렸다. 모든 것을 고려하면 그래도 즐거운 여행이었다.",
+     "en": "BLOG\nTravel review\nThe flight delayed, we arrived in the middle of the night. Our luggage collected, we headed to the hotel, and the reception being closed, we waited for a long time. All things considered, it was still an enjoyable trip."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه زمانی حرکت می‌کنند؟",
+      "options": [
+       "صبح",
+       "شب",
+       "ظهر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "پس از بازدید چه می‌کنند؟",
+      "options": [
+       "ناهار می‌خورند",
+       "برمی‌گردند",
+       "می‌خوابند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا با چشمان بسته نشست. پس از پایان گفتگو، بحث قطع شد. روی‌هم‌رفته جلسه پرتنش بود.",
+    "trans": {
+     "ko": "글쓴이의 비행기는 연착되었다. 호텔 프런트는 열려 있었다. 글쓴이는 그래도 여행이 즐거웠다고 말한다.",
+     "en": "The writer's flight was delayed. The hotel reception was open. The writer says the trip was still enjoyable."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "جلسه آرام بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "بحث قطع شد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا غایب بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "در صورت مساعد بودن هوا می‌رویم.",
+    "read": "dar surate mosā'ed budane havā mi-rowym.",
+    "ko": "날씨가 허락한다면 행사는 야외에서 열릴 거예요.",
+    "en": "Weather permitting, the event will be held outdoors.",
+    "situation": {
+     "ko": "조건을 간결하게 말할 때",
+     "en": "Stating a condition concisely"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "پس از پایان کار، استراحت کردم.",
+    "read": "pas az pāyāne kār, esterāhat kardam.",
+    "ko": "모든 것을 고려하면 이번 결정은 현명했어요.",
+    "en": "All things considered, the decision was wise.",
+    "situation": {
+     "ko": "평가를 정리할 때",
+     "en": "Summing up an evaluation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "با چشمان بسته آرام نشست.",
+    "read": "bā cheshmāne baste ārām neshast.",
+    "ko": "회의가 끝나자 모두 자리를 떠났어요.",
+    "en": "The meeting over, everyone left.",
+    "situation": {
+     "ko": "연속된 상황을 말할 때",
+     "en": "Describing sequence"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "با در نظر گرفتن همه‌چیز، تصمیم درست بود.",
+    "read": "bā dar nazar gereftane hame-chiz, tasmim dorost bud.",
+    "ko": "눈을 감은 채 그녀는 음악을 들었어요.",
+    "en": "Her eyes closed, she listened to the music.",
+    "situation": {
+     "ko": "동시에 일어나는 동작을 묘사할 때",
+     "en": "Describing a simultaneous state"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "روی‌هم‌رفته خوب بود.",
+    "read": "ruy-ham-rafte khub bud.",
+    "ko": "시간이 부족해서 우리는 계획을 줄여야 했어요.",
+    "en": "Time being short, we had to reduce the plan.",
+    "situation": {
+     "ko": "이유를 간결하게 말할 때",
+     "en": "Giving a reason concisely"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "فضای پرتنشی بود.",
+    "read": "fazāye portaneshi bud.",
+    "ko": "가능하다면 금요일까지 보내 주세요.",
+    "en": "If possible, send it by Friday.",
+    "situation": {
+     "ko": "요청을 간결하게 할 때",
+     "en": "A concise request"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "صحبتم قطع شد.",
+    "read": "sohbatam qat' shod.",
+    "ko": "그 일을 마친 뒤에 우리는 휴식을 취했어요.",
+    "en": "Having finished the job, we took a rest.",
+    "situation": {
+     "ko": "완료 후의 행동을 말할 때",
+     "en": "Action after completion"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "در صورت امکان بیایید.",
+    "read": "dar surate emkān biyāyid.",
+    "ko": "종합하면 그 프로젝트는 성공적이었어요.",
+    "en": "All in all, the project was a success.",
+    "situation": {
+     "ko": "마무리 평가를 할 때",
+     "en": "A closing evaluation"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "در صورت مساعد بودن ~، ~.",
+    "read": "dar surate mosā'ed budane ~, ~.",
+    "ko": "~가 허락한다면.",
+    "en": "Weather/Time permitting, ..."
+   },
+   {
+    "id": "w2",
+    "t": "پس از پایان ~، ~.",
+    "read": "pas az pāyāne ~, ~.",
+    "ko": "~가 끝난 뒤.",
+    "en": "The work done/over, ..."
+   },
+   {
+    "id": "w3",
+    "t": "با ~ ~.",
+    "read": "bā ~ ~.",
+    "ko": "~인 채로 ~했다.",
+    "en": "Her eyes closed, she ..."
+   },
+   {
+    "id": "w4",
+    "t": "با در نظر گرفتن همه‌چیز، ~.",
+    "read": "bā dar nazar gereftane hame-chiz, ~.",
+    "ko": "모든 것을 고려하면.",
+    "en": "All things considered, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "독립 분사구문을 사용해 하루의 일과나 계획을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about a day or a plan using absolute constructions."
+   },
+   "must_include": [
+    {
+     "label": "در صورت ~",
+     "match": [
+      "در صورت"
+     ]
+    },
+    {
+     "label": "پس از ~",
+     "match": [
+      "پس از"
+     ]
+    },
+    {
+     "label": "با در نظر گرفتن",
+     "match": [
+      "در نظر"
+     ]
+    }
+   ],
+   "model": "در صورت مساعد بودن هوا می‌رویم. پس از پایان کار استراحت کردم. با چشمان بسته نشست. با در نظر گرفتن همه‌چیز، تصمیم درست بود.",
+   "model_trans": {
+    "ko": "날씨가 허락한다면 우리는 내일 해변에 갈 것입니다. 준비가 끝나면 아침 일찍 출발할 것입니다. 점심시간이 짧아서 우리는 간단한 도시락을 준비할 것입니다. 모든 것을 고려하면 좋은 계획입니다.",
+    "en": "Weather permitting, we will go to the beach tomorrow. The preparations finished, we will set off early in the morning. Lunchtime being short, we will pack a simple lunch. All things considered, it is a good plan."
+   }
+  }
+ }
+}

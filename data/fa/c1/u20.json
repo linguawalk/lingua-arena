@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c1_u20",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 20,
+  "concept": "C1.U20",
+  "status": "live",
+  "title": {
+   "target": "ساختار استدلال دَر مقاله‌یِ علمی",
+   "ko": "학술 에세이의 논증 구조",
+   "en": "Argument structure in academic essays"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مُدَّعایِ اَصلی",
+   "pos": "noun",
+   "read": "modda'āye asli",
+   "ko": "논지",
+   "en": "thesis statement",
+   "ex": {
+    "t": "مدعای اصلی مقاله روشن است.",
+    "read": "modda'āye aslye maqāle rushan ast.",
+    "ko": "서론에서 논지를 분명히 밝히세요.",
+    "en": "State your thesis clearly in the introduction."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "جُمَلِه‌یِ مَوضوعی",
+   "pos": "noun",
+   "read": "jomale-ye mowzu'i",
+   "ko": "주제문",
+   "en": "topic sentence",
+   "ex": {
+    "t": "هر بند جمله‌ی موضوعی دارد.",
+    "read": "har band jomale-ye mowzu'i dārad.",
+    "ko": "각 단락은 주제문으로 시작해요.",
+    "en": "Each paragraph begins with a topic sentence."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اِستِدلالِ مُقابِل",
+   "pos": "noun",
+   "read": "estedlāle moqābel",
+   "ko": "반론",
+   "en": "counter-argument",
+   "ex": {
+    "t": "استدلال مقابل را آوردم.",
+    "read": "estedlāle moqābel rā āvardam.",
+    "ko": "반론을 인정한 뒤 반박하세요.",
+    "en": "Acknowledge a counter-argument and then refute it."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "رَدّیِه",
+   "pos": "noun",
+   "read": "raddye",
+   "ko": "반박",
+   "en": "refutation",
+   "ex": {
+    "t": "ردیه‌ی آن درست بود.",
+    "read": "raddye-ye ān dorost bud.",
+    "ko": "그의 반박은 설득력 있었어요.",
+    "en": "His refutation was convincing."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "پُشتیبانی کَردَن",
+   "pos": "verb",
+   "read": "poshtibāni kardan",
+   "ko": "뒷받침하다",
+   "en": "support",
+   "ex": {
+    "t": "شواهد ادعا را پشتیبانی می‌کنند.",
+    "read": "shavāhed edde'ā rā poshtibāni mi-konand.",
+    "ko": "근거로 주장을 뒷받침하세요.",
+    "en": "Support your claim with evidence."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "شَواهِد",
+   "pos": "noun",
+   "read": "shavāhed",
+   "ko": "근거",
+   "en": "evidence",
+   "ex": {
+    "t": "شواهد کافی دارم.",
+    "read": "shavāhede kāfi dāram.",
+    "ko": "충분한 근거가 필요해요.",
+    "en": "Sufficient evidence is needed."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مُنسَجِم",
+   "pos": "adj",
+   "read": "monsajem",
+   "ko": "일관된",
+   "en": "coherent",
+   "ex": {
+    "t": "متنی منسجم نوشتم.",
+    "read": "matni monsajem neveshtam.",
+    "ko": "논리가 일관되어야 해요.",
+    "en": "The logic must be coherent."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "پیش‌فَرض",
+   "pos": "noun",
+   "read": "pish-farz",
+   "ko": "전제",
+   "en": "premise",
+   "ex": {
+    "t": "پیش‌فرض بحث نادرست است.",
+    "read": "pish-farze bahs nādorost ast.",
+    "ko": "그 주장의 전제는 잘못되었어요.",
+    "en": "The premise of the argument is flawed."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "نَتیجِه‌گیری",
+   "pos": "noun",
+   "read": "natije-giri",
+   "ko": "결론",
+   "en": "conclusion",
+   "ex": {
+    "t": "نتیجه‌گیری مقاله کوتاه بود.",
+    "read": "natije-girye maqāle kutāh bud.",
+    "ko": "결론은 서론의 논지로 돌아가요.",
+    "en": "The conclusion returns to the thesis."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَناقُض",
+   "pos": "noun",
+   "read": "tanāqoz",
+   "ko": "모순",
+   "en": "contradiction",
+   "ex": {
+    "t": "تناقضی در متن هست.",
+    "read": "tanāqozi dar matn hast.",
+    "ko": "논지에 모순이 있어요.",
+    "en": "There is a contradiction in the argument."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "학술 에세이: این مقاله استدلال می‌کند که ~ · برخی ادعا می‌کنند ~، اما ~ · این را ~ تأیید می‌کند · در مجموع ~",
+   "en": "Argument structure: این مقاله استدلال می‌کند که ~ · برخی ادعا می‌کنند ~، اما ~ · این را ~ تأیید می‌کند · در مجموع ~"
+  },
+  "explain": {
+   "ko": "학술 에세이는 논지 → 근거 → 반론 → 반박 → 결론 순입니다. 논지: 'اِین مقاله استدلال می‌کند کِه ~'. 반론: 'برخی ادعا می‌کنند کِه ~، اما ~'. 뒷받침: 'اِین ادعا را ~ پشتیبانی می‌کند'. 결론: 'دَر مجموع · به‌طور کلی ~'. 어휘: مدعا · جمله‌یِ موضوعی · استدلال مقابل · ردیه · شواهد · منسجم · پیش‌فرض · نتیجه‌گیری · تناقض. 일관성을 위해 연결어를 씁니다.",
+   "en": "An academic essay runs thesis → evidence → counterargument → refutation → conclusion. Thesis: اِین مقاله استدلال می‌کند کِه ~. Counter: برخی ادعا می‌کنند کِه ~، اما ~. Support: شواهد اِین ادعا را پشتیبانی می‌کنند. Conclusion: دَر مجموع · به‌طور کلی ~. Words: مدعا · جمله‌یِ موضوعی · استدلال مقابل · ردیه · شواهد · منسجم · پیش‌فرض · نتیجه‌گیری · تناقض. Use connectors for coherence."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "استدلال می‌کند که ~",
+     "~라고 논증한다",
+     "این مقاله استدلال می‌کند که ..."
+    ],
+    [
+     "برخی ادعا می‌کنند ~",
+     "일부는 ~라고 주장한다",
+     "برخی ادعا می‌کنند ..."
+    ],
+    [
+     "پشتیبانی می‌کند",
+     "뒷받침한다",
+     "شواهد پشتیبانی می‌کنند."
+    ],
+    [
+     "در مجموع ~",
+     "종합하면",
+     "در مجموع روشن است."
+    ],
+    [
+     "تناقض",
+     "모순",
+     "تناقضی هست."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "논지는 첫 단락에 둡니다.",
+    "en": "State the thesis early."
+   },
+   {
+    "ko": "반론 뒤에는 반드시 반박을 씁니다.",
+    "en": "Follow a counterargument with a refutation."
+   },
+   {
+    "ko": "'منسجم'은 일관성입니다.",
+    "en": "منسجم = coherent."
+   }
+  ],
+  "examples": [
+   {
+    "t": "این مقاله استدلال می‌کند که روش مفید است.",
+    "read": "in maqāle estedlāl mi-konad ke rush mofid ast.",
+    "ko": "서론에서 논지를 분명히 밝혀야 해요.",
+    "en": "You should state your thesis clearly in the introduction."
+   },
+   {
+    "t": "برخی ادعا می‌کنند که گران است، اما این درست نیست.",
+    "read": "barkhi edde'ā mi-konand ke gerān ast, ammā in dorost nist.",
+    "ko": "각 단락은 주제문으로 시작해야 해요.",
+    "en": "Each paragraph should begin with a topic sentence."
+   },
+   {
+    "t": "شواهد ادعا را پشتیبانی می‌کنند.",
+    "read": "shavāhed edde'ā rā poshtibāni mi-konand.",
+    "ko": "반론을 인정한 뒤 반박하는 것이 효과적이에요.",
+    "en": "It is effective to acknowledge a counter-argument and then refute it."
+   },
+   {
+    "t": "در مجموع نتیجه روشن است.",
+    "read": "dar majmu' natije rushan ast.",
+    "ko": "충분한 근거가 주장을 뒷받침해요.",
+    "en": "Sufficient evidence supports the claim."
+   },
+   {
+    "t": "تناقضی در متن هست.",
+    "read": "tanāqozi dar matn hast.",
+    "ko": "결론은 서론의 논지로 돌아가야 해요.",
+    "en": "The conclusion should return to the thesis."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "این مقاله ___ می‌کند که روش مفید است.",
+    "options": [
+     "استدلال",
+     "استدلالی",
+     "استدلال‌ها"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "برخی ___ می‌کنند که گران است، اما ...",
+    "options": [
+     "ادعا",
+     "ادعایی",
+     "اجازه"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "شواهد ادعا را ___ می‌کنند.",
+    "options": [
+     "پشتیبانی",
+     "پشتیبان",
+     "پشتی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "در ___ نتیجه روشن است.",
+    "options": [
+     "مجموع",
+     "مجمع",
+     "مجموعه"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ادعای اصلی مقاله چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 에세이의 논지는 무엇인가요?",
+     "en": "(Question) What is the thesis of this essay?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "روش مفید است.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "آیا مقاله منسجم است؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 반론은 어떻게 반박하나요?",
+     "en": "(Question) How is the counter-argument refuted?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، منسجم است.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این مقاله استدلال می‌کند که روش مفید است."
+      },
+      {
+       "s": "B",
+       "t": "برخی ادعا می‌کنند گران است."
+      },
+      {
+       "s": "A",
+       "t": "شواهد این را رد می‌کنند."
+      },
+      {
+       "s": "B",
+       "t": "در مجموع قانع‌کننده است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 에세이 서론을 썼는데 논지가 분명한지 봐 줄래?\nB: '이 글은 재택근무가 생산성을 높인다고 주장한다'가 논지구나. 명확해.\nA: 반론도 넣어야 할까?\nB: 응, 반론을 소개하고 반박하면 더 설득력 있어.",
+     "en": "A: I've written my introduction; is my thesis clear?\nB: 'This essay argues that remote working boosts productivity' — that's clear.\nA: Should I include a counter-argument?\nB: Yes, introducing and refuting one makes it more convincing."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "برخی چه ادعا می‌کنند؟",
+      "options": [
+       "گران است",
+       "ارزان است",
+       "بی‌فایده است"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هَر بند جمله‌یِ موضوعی دارد و متن منسجم است. نویسنده استدلال مقابل را می‌آورد و رد می‌کند. شواهد ادعا را پشتیبانی می‌کنند و تناقضی دَر پیش‌فرض‌ها نیست. نتیجه‌گیری کوتاه است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "좋은 학술 에세이는 서론, 본론, 결론으로 구성됩니다. 서론에서는 논지를 밝히고, 본론의 각 단락은 주제문으로 시작합니다. 반론을 인정하고 반박하면 논증이 더 탄탄해집니다. 결론에서는 논지를 다시 정리합니다.",
+     "en": "A good academic essay has an introduction, body and conclusion. The introduction states the thesis, and each body paragraph starts with a topic sentence. Acknowledging and refuting a counter-argument strengthens the argument. The conclusion restates the thesis."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نتیجه‌گیری چگونه است؟",
+      "options": [
+       "کوتاه",
+       "طولانی",
+       "نیست"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مدعا کجاست؟"
+      },
+      {
+       "s": "B",
+       "t": "در مقدمه."
+      },
+      {
+       "s": "A",
+       "t": "ردیه؟"
+      },
+      {
+       "s": "B",
+       "t": "در بند چهارم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 에세이를 읽었습니다.\n학생: 어땠나요?\n교수: 논지는 분명하지만 반론이 없습니다.\n학생: 반론을 추가하고 반박하겠습니다.",
+     "en": "Professor: I read your essay.\nStudent: What did you think?\nProfessor: The thesis is clear, but there's no counter-argument.\nStudent: I'll add one and refute it."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "مدعا در ______",
+      "answers": [
+       "مقدمه"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "ردیه در بند ______",
+      "answers": [
+       "چهارم"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) این مقاله ___ می‌کند که روش مفید است.\n2) برخی ___ می‌کنند که گران است، اما ...\n3) شواهد ادعا را ___ می‌کنند.",
+    "trans": {
+     "ko": "1) 서론에서 논지를 분명히 밝혀야 해요. 2) 각 단락은 주제문으로 시작해야 해요. 3) 반론을 인정한 뒤 반박하는 것이 효과적이에요.",
+     "en": "1) You should state your thesis clearly in the introduction. 2) Each paragraph should begin with a topic sentence. 3) It is effective to acknowledge a counter-argument and then refute it."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "این مقاله ___ می‌کند که روش مفید است.",
+      "options": [
+       "استدلال",
+       "استدلالی",
+       "استدلال‌ها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "برخی ___ می‌کنند که گران است، اما ...",
+      "options": [
+       "ادعا",
+       "ادعایی",
+       "اجازه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "شواهد ادعا را ___ می‌کنند.",
+      "options": [
+       "پشتیبانی",
+       "پشتیبان",
+       "پشتی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "نویسنده استدلال (1) را می‌آورد و (2) می‌کند. شواهد ادعا را پشتیبانی می‌کنند. (3) در متن نیست.",
+    "trans": {
+     "ko": "이 에세이는 도시의 자전거 도로 확대가 환경에 도움이 된다고 주장합니다. 일부는 비용이 너무 크다고 반대합니다. 그러나 장기적으로는 교통 정체와 오염이 줄어들어 비용을 상회하는 이익이 생깁니다. 따라서 도시는 계획을 추진해야 합니다.",
+     "en": "This essay argues that expanding urban cycle lanes benefits the environment. Some object that the cost is too high. In the long term, however, congestion and pollution fall, producing benefits that outweigh the cost. Therefore cities should go ahead with the plan."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "مقابل",
+       "مقابلی",
+       "مقابله"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "رد",
+       "رده",
+       "ردی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "تناقضی",
+       "تناقض‌ها",
+       "تناقضات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "راهنمای مقاله‌نویسی\nمقاله باید مدعایی روشن دَر مقدمه داشته باشد. هَر بند با جمله‌یِ موضوعی آغاز می‌شود. استدلال مقابل را بیاورید و رد کنید و دَر مجموع نتیجه‌گیری کنید.",
+    "trans": {
+     "ko": "학습 가이드\n논증 에세이\n좋은 논증 에세이는 분명한 논지로 시작한다. 본론에서는 근거로 논지를 뒷받침하고 반론을 소개한다. 반론은 반드시 반박되어야 한다. 결론은 논지로 돌아가 핵심을 정리한다.",
+     "en": "STUDY GUIDE\nArgument essays\nA good argument essay starts with a clear thesis. The body supports the thesis with evidence and introduces counter-arguments. Counter-arguments must be refuted. The conclusion returns to the thesis and summarises key points."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مدعا کجا بیاید؟",
+      "options": [
+       "دَر مقدمه",
+       "دَر پایان",
+       "دَر عنوان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هَر بند با چِه آغاز می‌شود؟",
+      "options": [
+       "جمله‌یِ موضوعی",
+       "نتیجه",
+       "پرسش"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا مقاله‌ای منسجم نوشت. او استدلال مقابل را رد کرد. شواهدش ادعا را پشتیبانی می‌کرد.",
+    "trans": {
+     "ko": "논증 에세이는 분명한 논지로 시작한다. 반론은 소개하지 않아도 된다. 결론은 핵심을 정리한다.",
+     "en": "An argument essay starts with a clear thesis. Counter-arguments need not be introduced. The conclusion summarises the key points."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مقاله منسجم نبود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا استدلال مقابل را رد کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا مدیر بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "این مقاله استدلال می‌کند که روش مفید است.",
+    "read": "in maqāle estedlāl mi-konad ke rush mofid ast.",
+    "ko": "이 에세이의 논지는 재택근무가 생산성을 높인다는 것입니다.",
+    "en": "The thesis of this essay is that remote working boosts productivity.",
+    "situation": {
+     "ko": "논지를 소개할 때",
+     "en": "Introducing the thesis"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "برخی ادعا می‌کنند که گران است، اما این درست نیست.",
+    "read": "barkhi edde'ā mi-konand ke gerān ast, ammā in dorost nist.",
+    "ko": "첫째 단락은 비용 절감에 초점을 맞춥니다.",
+    "en": "The first paragraph focuses on cost savings.",
+    "situation": {
+     "ko": "단락 구조를 안내할 때",
+     "en": "Signposting"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "شواهد ادعا را پشتیبانی می‌کنند.",
+    "read": "shavāhed edde'ā rā poshtibāni mi-konand.",
+    "ko": "일부는 팀워크가 약해진다고 주장합니다.",
+    "en": "Some argue that teamwork is weakened.",
+    "situation": {
+     "ko": "반론을 소개할 때",
+     "en": "Introducing a counter-argument"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "در مجموع نتیجه روشن است.",
+    "read": "dar majmu' natije rushan ast.",
+    "ko": "그러나 이 주장은 최근 연구에 의해 반박됩니다.",
+    "en": "However, this claim is refuted by recent research.",
+    "situation": {
+     "ko": "반박할 때",
+     "en": "Refuting"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "تناقضی در متن هست.",
+    "read": "tanāqozi dar matn hast.",
+    "ko": "이를 뒷받침하는 근거로 두 가지 연구를 들 수 있습니다.",
+    "en": "Two studies can be cited in support of this.",
+    "situation": {
+     "ko": "근거를 제시할 때",
+     "en": "Providing evidence"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "مدعای اصلی مقاله روشن است.",
+    "read": "modda'āye aslye maqāle rushan ast.",
+    "ko": "이 논리에는 모순이 있습니다.",
+    "en": "There is a contradiction in this logic.",
+    "situation": {
+     "ko": "논리를 비판할 때",
+     "en": "Criticising logic"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "متنی منسجم نوشتم.",
+    "read": "matni monsajem neveshtam.",
+    "ko": "종합하면 재택근무의 이점이 단점을 상회합니다.",
+    "en": "In sum, the benefits of remote working outweigh the drawbacks.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "استدلال مقابل را آوردم.",
+    "read": "estedlāle moqābel rā āvardam.",
+    "ko": "따라서 기업은 유연한 근무 제도를 도입해야 합니다.",
+    "en": "Therefore, companies should introduce flexible working arrangements.",
+    "situation": {
+     "ko": "제안으로 마무리할 때",
+     "en": "Ending with a recommendation"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "این مقاله استدلال می‌کند که ~.",
+    "read": "in maqāle estedlāl mi-konad ke ~.",
+    "ko": "이 에세이는 ~라고 주장한다.",
+    "en": "This essay argues that ..."
+   },
+   {
+    "id": "w2",
+    "t": "برخی ادعا می‌کنند که ~، اما ~.",
+    "read": "barkhi edde'ā mi-konand ke ~, ammā ~.",
+    "ko": "일부는 ~라고 주장하지만 ~",
+    "en": "Some claim that ..., but ..."
+   },
+   {
+    "id": "w3",
+    "t": "~ را پشتیبانی می‌کند.",
+    "read": "~ rā poshtibāni mi-konad.",
+    "ko": "이를 뒷받침하는 근거는 ~이다.",
+    "en": "This is supported by ..."
+   },
+   {
+    "id": "w4",
+    "t": "در مجموع ~.",
+    "read": "dar majmu' ~.",
+    "ko": "종합하면 ~이다.",
+    "en": "In sum / On balance, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "논지·반론·반박·결론이 모두 들어간 4문장의 논증 에세이 요약을 써 보세요.",
+    "en": "Write a four-sentence summary of an argument essay that includes thesis, counter-argument, refutation and conclusion."
+   },
+   "must_include": [
+    {
+     "label": "استدلال می‌کند",
+     "match": [
+      "استدلال"
+     ]
+    },
+    {
+     "label": "برخی ادعا می‌کنند",
+     "match": [
+      "برخی"
+     ]
+    },
+    {
+     "label": "در مجموع",
+     "match": [
+      "مجموع"
+     ]
+    }
+   ],
+   "model": "این مقاله استدلال می‌کند که روش مفید است. برخی ادعا می‌کنند گران است، اما این درست نیست. شواهد ادعا را پشتیبانی می‌کنند. در مجموع نتیجه روشن است.",
+   "model_trans": {
+    "ko": "이 에세이는 재택근무가 생산성을 높인다고 주장합니다. 일부는 팀워크가 약해진다고 주장합니다. 그러나 최근 연구는 온라인 협업 도구가 이 문제를 줄인다는 것을 보여 줍니다. 종합하면 기업은 유연한 근무 제도를 도입해야 합니다.",
+    "en": "This essay argues that remote working boosts productivity. Some claim that teamwork is weakened. However, recent studies show that online collaboration tools reduce this problem. In sum, companies should introduce flexible working arrangements."
+   }
+  }
+ }
+}

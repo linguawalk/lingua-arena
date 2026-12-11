@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c1_u04",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 4,
+  "concept": "C1.U04",
+  "status": "live",
+  "title": {
+   "target": "حذف و جایگزینی",
+   "ko": "생략과 대용",
+   "en": "Ellipsis and substitution"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "تَکرار",
+   "pos": "noun",
+   "read": "takrār",
+   "ko": "반복",
+   "en": "repetition",
+   "ex": {
+    "t": "از تکرار کلمات دوری کنید.",
+    "read": "az takrāre kalemāt duri konid.",
+    "ko": "글에서 불필요한 반복을 피하세요.",
+    "en": "Avoid unnecessary repetition in writing."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مُختَصَر",
+   "pos": "adj",
+   "read": "mokhtasar",
+   "ko": "간결한",
+   "en": "concise",
+   "ex": {
+    "t": "جمله‌ی مختصری نوشت.",
+    "read": "jomale-ye mokhtasari nevesht.",
+    "ko": "간결한 문장이 더 설득력이 있어요.",
+    "en": "Concise sentences are more persuasive."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "حَذف کَردَن",
+   "pos": "verb",
+   "read": "hazf kardan",
+   "ko": "생략하다",
+   "en": "omit",
+   "ex": {
+    "t": "کلمه‌ی اضافی را حذف کردم.",
+    "read": "kaleme-ye ezāfi rā hazf kardam.",
+    "ko": "문맥으로 알 수 있으면 단어를 생략해도 돼요.",
+    "en": "You may omit words that are clear from context."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "جایگُزین کَردَن",
+   "pos": "verb",
+   "read": "jāygozin kardan",
+   "ko": "대신하다",
+   "en": "substitute",
+   "ex": {
+    "t": "اسم را با ضمیر جایگزین کردم.",
+    "read": "esm rā bā zamir jāygozin kardam.",
+    "ko": "대명사가 명사를 대신해요.",
+    "en": "A pronoun substitutes for a noun."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بافت",
+   "pos": "noun",
+   "read": "bāft",
+   "ko": "문맥",
+   "en": "context",
+   "ex": {
+    "t": "معنا به بافت بستگی دارد.",
+    "read": "ma'nā be bāft bastgi dārad.",
+    "ko": "문맥에 따라 뜻이 달라져요.",
+    "en": "The meaning changes with context."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "روشَن کَردَن",
+   "pos": "verb",
+   "read": "rushan kardan",
+   "ko": "명확하게 하다",
+   "en": "clarify",
+   "ex": {
+    "t": "منظورم را روشن کردم.",
+    "read": "manzuram rā rushan kardam.",
+    "ko": "그녀는 질문을 명확히 했어요.",
+    "en": "She clarified the question."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "پیش‌گُفتِه",
+   "pos": "adj",
+   "read": "pish-gofte",
+   "ko": "앞서 언급한",
+   "en": "aforementioned",
+   "ex": {
+    "t": "موضوع پیش‌گفته مهم است.",
+    "read": "mowzu'e pish-gofte mohem ast.",
+    "ko": "앞서 언급한 문제를 해결해야 해요.",
+    "en": "We must resolve the aforementioned issue."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "بِه تَرتیب",
+   "pos": "adv",
+   "read": "be tartib",
+   "ko": "각각",
+   "en": "respectively",
+   "ex": {
+    "t": "اسم‌ها به ترتیب آمدند.",
+    "read": "esm-hā be tartib āmadand.",
+    "ko": "두 사람은 각각 의사와 변호사예요.",
+    "en": "They are a doctor and a lawyer respectively."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "فَرض کَردَن",
+   "pos": "verb",
+   "read": "farz kardan",
+   "ko": "추측하다",
+   "en": "presume",
+   "ex": {
+    "t": "فرض می‌کنم درست است.",
+    "read": "farz mi-konam dorost ast.",
+    "ko": "나는 그가 올 거라고 추측해요.",
+    "en": "I presume that he will come."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بِه عِبارَتِ دیگَر",
+   "pos": "phrase",
+   "read": "be ebārate digar",
+   "ko": "다시 말해",
+   "en": "in other words",
+   "ex": {
+    "t": "به عبارت دیگر، موفق نشد.",
+    "read": "be ebārate digar, movaffaq nashod.",
+    "ko": "다시 말해 우리는 계획을 바꿔야 해요.",
+    "en": "In other words, we need to change the plan."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "생략과 대용: فکر می‌کنم همین‌طور است · امیدوارم نه · آن قرمزه / آن‌های آبی · می‌توانید چنین کنید",
+   "en": "Ellipsis and substitution: فکر می‌کنم همین‌طور است · امیدوارم نه · آن قرمزه / آن‌های آبی · می‌توانید چنین کنید"
+  },
+  "explain": {
+   "ko": "생략은 문맥으로 알 수 있는 부분을 줄이는 것입니다. 대용: 'همین‌طور · چنین · چنان'(그렇게): فکر می‌کنم همین‌طور است. 부정 대용: 'امیدوارم نه · گمان نمی‌کنم'. 명사 대용: 'آن قرمزی / آن‌های آبی'(빨간 것·파란 것들) — 'آن' + 형용사. 동사구 대용: 'می‌توانید چنین کنید'(그렇게 하세요). 동사 생략: 'من چای خوردم، او قهوه.'(두 번째 'خورد'가 생략). 어휘: تکرار · مختصر · حذف · جایگزین · بافت · پیش‌گفته · به ترتیب.",
+   "en": "Ellipsis drops what context already supplies. Substitutes: همین‌طور · چنین · چنان (so): فکر می‌کنم همین‌طور است. Negative: امیدوارم نه · گمان نمی‌کنم. Noun substitution: آن قرمزی / آن‌های آبی (the red one / the blue ones). Verb phrase: می‌توانید چنین کنید. Verb ellipsis: من چای خوردم، او قهوه. Words: تکرار · مختصر · حذف · جایگزین · بافت · پیش‌گفته · به ترتیب."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "همین‌طور است",
+     "그렇다",
+     "فکر می‌کنم همین‌طور است."
+    ],
+    [
+     "امیدوارم نه",
+     "아니길 바란다",
+     "امیدوارم نه."
+    ],
+    [
+     "آن قرمزی",
+     "빨간 것",
+     "آن قرمزی را بدهید."
+    ],
+    [
+     "چنین کنید",
+     "그렇게 하세요",
+     "می‌توانید چنین کنید."
+    ],
+    [
+     "به ترتیب",
+     "각각",
+     "به ترتیب آمدند."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'همین‌طور'는 앞 내용을 가리킵니다.",
+    "en": "همین‌طور points back."
+   },
+   {
+    "ko": "'آن' 뒤에 형용사만 쓸 수 있습니다.",
+    "en": "آن can precede an adjective alone."
+   },
+   {
+    "ko": "과도한 생략은 모호해집니다.",
+    "en": "Too much ellipsis is vague."
+   }
+  ],
+  "examples": [
+   {
+    "t": "فکر می‌کنم همین‌طور است.",
+    "read": "fekr mi-konam hamin-tur ast.",
+    "ko": "그가 올 것 같아요? — 그럴 것 같아요.",
+    "en": "Do you think he'll come? — I think so."
+   },
+   {
+    "t": "امیدوارم نه.",
+    "read": "omiduvāram na.",
+    "ko": "낡은 차는 팔고 새 것을 샀어요.",
+    "en": "I sold my old car and bought a new one."
+   },
+   {
+    "t": "آن قرمزی را بدهید.",
+    "read": "ān qeremezi rā bedehid.",
+    "ko": "원하는 대로 하셔도 됩니다.",
+    "en": "You may do as you wish."
+   },
+   {
+    "t": "می‌توانید چنین کنید.",
+    "read": "mi-tavānid chonin konid.",
+    "ko": "가라고 했지만 그는 가지 않으려 했어요.",
+    "en": "I told him to go, but he didn't want to."
+   },
+   {
+    "t": "من چای خوردم، او قهوه.",
+    "read": "man chāy khurdam, āv qahuh.",
+    "ko": "A는 의사이고 B는 변호사예요, 각각.",
+    "en": "A and B are a doctor and a lawyer respectively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "فکر می‌کنم ___ است.",
+    "options": [
+     "همین‌طور",
+     "همین‌جا",
+     "همین‌که"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "آن ___ را بدهید. (the red one)",
+    "options": [
+     "قرمزی",
+     "قرمزها",
+     "قرمزی؟"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "می‌توانید ___ کنید. (do so)",
+    "options": [
+     "چنین",
+     "چنان‌که",
+     "چندان"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "من چای خوردم، او ___.",
+    "options": [
+     "قهوه",
+     "قهوه‌ای",
+     "قهوه‌ها؟"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "فکر می‌کنید موفق می‌شود؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 새 노트북은 어떤 것을 샀어요?",
+     "en": "(Question) Which laptop did you buy?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "فکر می‌کنم همین‌طور است.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "کدام را می‌خواهید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 회의에 올 것 같아요?",
+     "en": "(Question) Do you think he'll come to the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "آن آبی را.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "فکر می‌کنم همین‌طور است."
+      },
+      {
+       "s": "B",
+       "t": "امیدوارم نه."
+      },
+      {
+       "s": "A",
+       "t": "آن قرمزی را بدهید."
+      },
+      {
+       "s": "B",
+       "t": "چشم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 파란 셔츠랑 흰 셔츠 중에 뭐가 나아?\nB: 나는 파란 것이 더 좋아 보여.\nA: 사실 나는 흰 것이 더 끌려.\nB: 그럼 두 개 다 사지 그래? 할인 중이야.",
+     "en": "A: Which looks better, the blue shirt or the white one?\nB: I think the blue one looks better.\nA: Actually, I prefer the white one.\nB: Why not buy both? They're on sale."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "A کدام را می‌خواهد؟",
+      "options": [
+       "قرمز",
+       "آبی",
+       "سبز"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نویسنده می‌کوشد از تکرار دوری کند و جمله‌ها را مختصر بنویسد. اسم‌ها را با ضمیر جایگزین می‌کند و کلمه‌یِ اضافی را حذف می‌کند. با اِین حال باید بافت جمله معنا را روشن نگه دارد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "회의 일정에 대해 안내드립니다. 앞서 언급한 대로 회의는 금요일로 옮겨졌습니다. 참석이 어려운 분은 미리 알려 주시고, 그렇게 하실 수 없으면 대리인을 보내 주세요. 자세한 내용은 이메일로 보내 드리겠습니다.",
+     "en": "A note about the meeting. As mentioned above, the meeting has moved to Friday. If you can't attend, please let us know in advance; if you can't do so, send a representative. Details will follow by email."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی معنا را روشن نگه می‌دارد؟",
+      "options": [
+       "بافت",
+       "تکرار",
+       "حذف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چِه چیزی را حذف می‌کنیم؟"
+      },
+      {
+       "s": "B",
+       "t": "دانش‌آموز: کلمه‌یِ تکراری را."
+      },
+      {
+       "s": "A",
+       "t": "درست است. چِه چیزی را جایگزین می‌کنیم؟"
+      },
+      {
+       "s": "B",
+       "t": "دانش‌آموز: اسم را با ضمیر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 주문하시겠어요?\n손님: 샐러드는 큰 것으로, 수프는 작은 것으로 주세요.\n직원: 음료는요?\n손님: 저는 차를, 친구는 커피를 마실게요.",
+     "en": "Waiter: Would you like to order?\nCustomer: A large salad and a small soup, please.\nWaiter: Anything to drink?\nCustomer: I'll have tea and my friend coffee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "کلمه‌یِ ______ را حذف می‌کنیم",
+      "answers": [
+       "تکراری"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "اسم را با ______ جایگزین می‌کنیم",
+      "answers": [
+       "ضمیر"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) فکر می‌کنم ___ است.\n2) آن ___ را بدهید. (the red one)\n3) می‌توانید ___ کنید. (do so)",
+    "trans": {
+     "ko": "1) 그가 올 것 같아요? — 그럴 것 같아요. 2) 낡은 차는 팔고 새 것을 샀어요. 3) 가라고 했지만 그는 가고 싶어 하지 않았어요.",
+     "en": "1) Do you think he'll come? — I think so. 2) I sold my old car and bought a new one. 3) I told him to go, but he didn't want to."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "فکر می‌کنم ___ است.",
+      "options": [
+       "همین‌طور",
+       "همین‌جا",
+       "همین‌که"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "آن ___ را بدهید. (the red one)",
+      "options": [
+       "قرمزی",
+       "قرمزها",
+       "قرمزیی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "می‌توانید ___ کنید. (do so)",
+      "options": [
+       "چنین",
+       "چنان‌که",
+       "چندان"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "برای پرهیز از (1) باید کلمه‌ها را (2) یا با ضمیر (3) کرد. اما بافت باید روشن بماند.",
+    "trans": {
+     "ko": "우리는 두 개의 제안을 검토했습니다. 첫 번째는 비용이 적게 들고 두 번째는 시간이 적게 걸립니다. 어느 쪽을 선택할지 묻는다면 저는 첫 번째 것이라고 대답하겠습니다. 그렇게 하는 것이 장기적으로 더 이익이라고 생각합니다.",
+     "en": "We reviewed two proposals. The first is cheaper and the second quicker. If asked which to choose, I would say the first one. I believe doing so is more profitable in the long term."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "تکرار",
+       "تکراری",
+       "تکرارها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "حذف",
+       "حذفی",
+       "حذف‌ها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "جایگزین",
+       "جایگزینی",
+       "جایگزین‌ها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "راهنمای نگارش\nدر نوشته‌یِ رسمی، مختصر بنویسید. اَگَر معنا از بافت روشن است، کلمه‌های پیش‌گفته را حذف کنید. اما مطمئن شوید خواننده گم نمی‌شود.",
+    "trans": {
+     "ko": "이메일\n프로젝트 변경 안내\n앞서 언급한 대로 프로젝트 마감이 연장되었습니다. 팀원은 각자 자신의 보고서를 제출해 주세요. 담당자 두 명은 각각 디자인과 개발을 맡습니다. 궁금한 점이 있으면 그렇게 해 주세요.",
+     "en": "EMAIL\nProject update\nAs mentioned above, the project deadline has been extended. Team members should submit their own reports. The two leads will handle design and development respectively. If you have questions, please let us know."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه زمانی کلمه را حذف کنیم؟",
+      "options": [
+       "وقتی بافت روشن است",
+       "همیشه",
+       "هرگز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "نباید چه شود؟",
+      "options": [
+       "خواننده گم شود",
+       "جمله کوتاه شود",
+       "متن تمام شود"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی فکر می‌کند کِه امتحان آسان بود. مینا امیدوار است کِه نَه. هَر دو به ترتیب نمره‌یِ خود را گرفتند.",
+    "trans": {
+     "ko": "프로젝트 마감이 연장되었다. 팀원들은 보고서를 함께 제출해야 한다. 담당자는 두 명이다.",
+     "en": "The project deadline has been extended. Team members must submit a joint report. There are two people in charge."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا فکر می‌کند امتحان آسان بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علی فکر می‌کند امتحان آسان بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "آنها معلم‌اند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "فکر می‌کنم همین‌طور است.",
+    "read": "fekr mi-konam hamin-tur ast.",
+    "ko": "비가 올까요? — 그렇지 않을 거예요.",
+    "en": "Will it rain? — I don't think so.",
+    "situation": {
+     "ko": "대답에서 so/not을 쓸 때",
+     "en": "Using so/not in an answer"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "امیدوارم نه.",
+    "read": "omiduvāram na.",
+    "ko": "저는 빨간 것보다 파란 것이 더 좋아요.",
+    "en": "I prefer the blue one to the red one.",
+    "situation": {
+     "ko": "one/ones로 반복을 피할 때",
+     "en": "Avoiding repetition with one/ones"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "آن قرمزی را بدهید.",
+    "read": "ān qeremezi rā bedehid.",
+    "ko": "그녀는 가고 싶어 했지만 저는 그러고 싶지 않았어요.",
+    "en": "She wanted to go, but I didn't want to.",
+    "situation": {
+     "ko": "to로 동사구를 생략할 때",
+     "en": "Omitting a verb phrase after to"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "می‌توانید چنین کنید.",
+    "read": "mi-tavānid chonin konid.",
+    "ko": "그렇게 해도 되지만 굳이 그럴 필요는 없어요.",
+    "en": "You can do so, but you needn't.",
+    "situation": {
+     "ko": "do so로 반복을 피할 때",
+     "en": "Using do so"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "من چای خوردم، او قهوه.",
+    "read": "man chāy khurdam, āv qahuh.",
+    "ko": "앞서 언급한 대로 일정이 변경되었습니다.",
+    "en": "As mentioned above, the schedule has changed.",
+    "situation": {
+     "ko": "공식 글에서 앞 내용을 가리킬 때",
+     "en": "Referring back in formal text"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "جمله‌ی مختصری نوشت.",
+    "read": "jomale-ye mokhtasari nevesht.",
+    "ko": "저는 커피를, 그는 차를 마셨어요.",
+    "en": "I had coffee and he tea.",
+    "situation": {
+     "ko": "gapping으로 간결하게 쓸 때",
+     "en": "Gapping for concision"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "معنا به بافت بستگی دارد.",
+    "read": "ma'nā be bāft bastgi dārad.",
+    "ko": "가능하면 일찍 오세요.",
+    "en": "Come early if possible.",
+    "situation": {
+     "ko": "문장 일부를 생략할 때",
+     "en": "Reducing a clause"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "به عبارت دیگر، موفق نشد.",
+    "read": "be ebārate digar, movaffaq nashod.",
+    "ko": "다시 말해, 우리는 방향을 바꿔야 합니다.",
+    "en": "In other words, we must change direction.",
+    "situation": {
+     "ko": "요약해서 정리할 때",
+     "en": "Rephrasing to summarise"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "فکر می‌کنم همین‌طور است.",
+    "read": "fekr mi-konam hamin-tur ast.",
+    "ko": "~라고 생각해요 (so).",
+    "en": "I think/hope/suppose so."
+   },
+   {
+    "id": "w2",
+    "t": "امیدوارم نه.",
+    "read": "omiduvāram na.",
+    "ko": "~하지 않을 것 같아요 (not).",
+    "en": "I hope/suppose/guess not."
+   },
+   {
+    "id": "w3",
+    "t": "آن قرمزی / آن‌های آبی.",
+    "read": "ān qeremezi / ān-hāye ābi.",
+    "ko": "그것 (one/ones).",
+    "en": "the red one / the blue ones"
+   },
+   {
+    "id": "w4",
+    "t": "می‌توانید چنین کنید.",
+    "read": "mi-tavānid chonin konid.",
+    "ko": "그렇게 하다 (do so).",
+    "en": "You may do so."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "대용 표현과 생략을 써서 반복을 줄인 글을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences that avoid repetition using substitution and ellipsis."
+   },
+   "must_include": [
+    {
+     "label": "همین‌طور",
+     "match": [
+      "همین‌طور"
+     ]
+    },
+    {
+     "label": "امیدوارم نه",
+     "match": [
+      "نه"
+     ]
+    },
+    {
+     "label": "چنین",
+     "match": [
+      "چنین"
+     ]
+    }
+   ],
+   "model": "فکر می‌کنم همین‌طور است. امیدوارم نه. آن قرمزی را بدهید. می‌توانید چنین کنید.",
+   "model_trans": {
+    "ko": "저는 두 개의 사무실 중 더 큰 것을 선택했어요. 동료들은 작은 것이 더 조용하다고 했지만 저는 그렇게 생각하지 않았어요. 원하는 사람은 옮겨도 됩니다. 두 사무실은 각각 3층과 4층에 있어요. 저는 그러지 않을 것 같아요.",
+    "en": "I chose the larger of the two offices. My colleagues said the smaller one was quieter, but I didn't think so. Those who wish to move may do so. The two offices are on the third and fourth floors respectively. I don't think I will."
+   }
+  }
+ }
+}
