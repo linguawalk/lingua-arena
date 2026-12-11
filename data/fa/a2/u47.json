@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_a2_u47",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 47,
+  "concept": "A2.U47",
+  "status": "live",
+  "title": {
+   "target": "سؤال تأییدی",
+   "ko": "부가의문문: isn't it? don't you?",
+   "en": "Question tags"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مَگَر نَه؟",
+   "pos": "phrase",
+   "read": "magar na?",
+   "ko": "그렇죠?",
+   "en": "isn't it",
+   "ex": {
+    "t": "امروز سرد است، مگر نه؟",
+    "read": "emruz sard ast, magar na?",
+    "ko": "오늘 날씨가 좋네요, 그렇죠?",
+    "en": "It's a nice day, isn't it?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "نیستید؟",
+   "pos": "phrase",
+   "read": "nistid?",
+   "ko": "그렇지 않아요?",
+   "en": "aren't you",
+   "ex": {
+    "t": "شما معلم هستید، نیستید؟",
+    "read": "shomā mo'allem hastid, nistid?",
+    "ko": "너 학생이지, 아니야?",
+    "en": "You're a student, aren't you?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نِمی‌خورید؟",
+   "pos": "phrase",
+   "read": "nemi-khurid?",
+   "ko": "하지 않아요?",
+   "en": "don't you",
+   "ex": {
+    "t": "شما گوشت نمی‌خورید، درست است؟",
+    "read": "shomā gusht nemi-khurid, dorost ast?",
+    "ko": "너 커피 좋아하지, 그렇지?",
+    "en": "You like coffee, don't you?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "نَکَردید؟",
+   "pos": "phrase",
+   "read": "nakardid?",
+   "ko": "했죠?",
+   "en": "didn't you",
+   "ex": {
+    "t": "دیروز کار نکردید، نه؟",
+    "read": "diruz kār nakardid, na?",
+    "ko": "너 어제 갔지, 그렇지?",
+    "en": "You went yesterday, didn't you?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "نِمی‌توانید؟",
+   "pos": "phrase",
+   "read": "nemi-tuvānid?",
+   "ko": "할 수 있죠?",
+   "en": "can't you",
+   "ex": {
+    "t": "شما شنا نمی‌توانید، مگر نه؟",
+    "read": "shomā shenā nemi-tuvānid, magar na?",
+    "ko": "너 수영할 수 있지, 그렇지?",
+    "en": "You can swim, can't you?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "دُرُست اَست؟",
+   "pos": "adv",
+   "read": "dorost ast?",
+   "ko": "맞죠?",
+   "en": "right",
+   "ex": {
+    "t": "اینجا بهترین جا است، درست است؟",
+    "read": "āynjā behtarin jā ast, dorost ast?",
+    "ko": "맞죠?",
+    "en": "Right?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "بَرَرسی کَردَن",
+   "pos": "verb",
+   "read": "bararsi kardan",
+   "ko": "확인하다",
+   "en": "check",
+   "ex": {
+    "t": "بررسی کنید.",
+    "read": "bararsi konid.",
+    "ko": "내가 맞는지 확인할게요.",
+    "en": "Let me check that I'm right."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُوافِق بودَن",
+   "pos": "verb",
+   "read": "movāfeq budan",
+   "ko": "동의하다",
+   "en": "agree",
+   "ex": {
+    "t": "با شما موافقم.",
+    "read": "bā shomā movāfeqam.",
+    "ko": "나는 동의해요.",
+    "en": "I agree."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "البَتِّه",
+   "pos": "phrase",
+   "read": "ālbatte",
+   "ko": "물론",
+   "en": "of course",
+   "ex": {
+    "t": "البته، موافقم.",
+    "read": "ālbatte, movāfeqam.",
+    "ko": "물론이죠.",
+    "en": "Of course."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "نَه، نیست",
+   "pos": "phrase",
+   "read": "na, nist",
+   "ko": "그렇지 않아요",
+   "en": "no, it isn't",
+   "ex": {
+    "t": "نه، نیست.",
+    "read": "na, nist.",
+    "ko": "아니요, 그렇지 않아요.",
+    "en": "No, it isn't."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "확인 질문: ~ ، درست است؟ · ~ ، نه؟ · ~ ، مگر نه؟ · ~ ، این‌طور نیست؟",
+   "en": "Tag questions: ~ ، درست است؟ · ~ ، نه؟ · ~ ، مگر نه؟ · ~ ، این‌طور نیست؟"
+  },
+  "explain": {
+   "ko": "페르시아어의 부가의문문은 문장 끝에 'درست است؟' · 'مگر نه؟' · 'نه؟' · 'این‌طور نیست؟'를 붙입니다: امروز سرد است، مگر نه? · شما معلم هستید، درست است؟ 영어처럼 동사 형태를 바꾸지 않습니다. 대답은 'بله، درست است' / 'نه، نیست'. 동의: 'موافقم' · 'البته'. 'بررسی کردن'은 확인하다. 부정문에 붙이면 '그렇죠?'의 뜻입니다.",
+   "en": "A tag in Persian is added to the end: درست است؟ · مگر نه؟ · نه؟ · این‌طور نیست؟ — امروز سرد است، مگر نه؟ · شما معلم هستید، درست است؟ The verb does not change as in English. Answer بله، درست است / نه، نیست. Agree: موافقم · البته. بررسی کردن = to check."
+  },
+  "table": {
+   "head": [
+    "확인어 / برچسب",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "مگر نه؟",
+     "그렇지 않아요?",
+     "سرد است، مگر نه؟"
+    ],
+    [
+     "درست است؟",
+     "맞죠?",
+     "معلم هستید، درست است؟"
+    ],
+    [
+     "نه؟",
+     "그죠?",
+     "رفتی، نه؟"
+    ],
+    [
+     "این‌طور نیست؟",
+     "그렇지 않나요?",
+     "خوب است، این‌طور نیست؟"
+    ],
+    [
+     "موافقم",
+     "동의합니다",
+     "بله، موافقم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "동사는 바뀌지 않고 꼬리표만 붙입니다.",
+    "en": "The tag is added; the verb stays."
+   },
+   {
+    "ko": "답은 'بله / نه'로 합니다.",
+    "en": "Answer بله / نه."
+   },
+   {
+    "ko": "'مگر نه؟'는 확신을 나타냅니다.",
+    "en": "مگر نه؟ shows you expect agreement."
+   }
+  ],
+  "examples": [
+   {
+    "t": "امروز سرد است، مگر نه؟",
+    "read": "emruz sard ast, magar na?",
+    "ko": "오늘 날씨가 좋네요, 그렇죠?",
+    "en": "It's a nice day, isn't it?"
+   },
+   {
+    "t": "شما معلم هستید، درست است؟",
+    "read": "shomā mo'allem hastid, dorost ast?",
+    "ko": "너 학생이지, 아니야?",
+    "en": "You're a student, aren't you?"
+   },
+   {
+    "t": "دیروز کار نکردید، نه؟",
+    "read": "diruz kār nakardid, na?",
+    "ko": "너 커피 좋아하지, 그렇지?",
+    "en": "You like coffee, don't you?"
+   },
+   {
+    "t": "شما شنا نمی‌توانید، مگر نه؟",
+    "read": "shomā shenā nemi-tuvānid, magar na?",
+    "ko": "너 어제 갔지, 그렇지?",
+    "en": "You went yesterday, didn't you?"
+   },
+   {
+    "t": "با شما موافقم.",
+    "read": "bā shomā movāfeqam.",
+    "ko": "너 수영할 수 있지, 그렇지?",
+    "en": "You can swim, can't you?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "امروز سرد است، ___؟",
+    "options": [
+     "مگر نه",
+     "مگر بله",
+     "هرگز"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "شما معلم هستید، ___ است؟",
+    "options": [
+     "درست",
+     "غلط",
+     "سرد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "دیروز کار نکردید، ___؟",
+    "options": [
+     "نه",
+     "چرا",
+     "کجا"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "با شما ___. (I agree)",
+    "options": [
+     "موافقم",
+     "مخالفم",
+     "نمی‌دانم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "امروز سرد است، مگر نه؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 오늘 날씨가 좋네요, 그렇죠?",
+     "en": "(Question) It's a nice day, isn't it?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، درست است.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "شما معلم هستید، درست است؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 커피 좋아하죠, 그렇죠?",
+     "en": "(Question) You like coffee, don't you?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، معلم هستم.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "امروز هوا خوب است، مگر نه؟"
+      },
+      {
+       "s": "B",
+       "t": "بله، موافقم."
+      },
+      {
+       "s": "A",
+       "t": "شما شنا می‌توانید، درست است؟"
+      },
+      {
+       "s": "B",
+       "t": "بله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 오늘 날씨가 좋네, 그렇지?\nB: 응, 정말 좋아. 너 어제 파티에 갔지, 그렇지?\nA: 응, 갔어. 너도 올 수 있었지, 안 그래?\nB: 아니, 일해야 했어.",
+     "en": "A: It's a nice day, isn't it?\nB: Yes, it's lovely. You went to the party yesterday, didn't you?\nA: Yes, I did. You could come too, couldn't you?\nB: No, I had to work."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B موافق است؟",
+      "options": [
+       "بله",
+       "نه",
+       "نمی‌داند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "او معلم است، درست است؟ شما دیروز کار نکردید، نه؟ با شما موافقم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "에바는 영어를 잘해요, 그렇죠? 그녀는 프랑스어도 할 수 있어요, 그렇죠? 그녀는 학생이 아니에요, 그렇죠? 아니요, 그녀는 선생님이에요.",
+     "en": "Eva speaks English well, doesn't she? She can speak French too, can't she? She isn't a student, is she? No, she's a teacher."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "دیروز چه کرد؟",
+      "options": [
+       "کار نکرد",
+       "کار کرد",
+       "رفت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این رستوران خوب است، مگر نه؟"
+      },
+      {
+       "s": "B",
+       "t": "بله، البته."
+      },
+      {
+       "s": "A",
+       "t": "غذایش گران نیست، درست است؟"
+      },
+      {
+       "s": "B",
+       "t": "نه، نیست."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 오늘 날씨가 좋네요, 그렇죠?\n손님: 네, 정말 좋아요.\n직원: 커피 좋아하시죠, 그렇죠?\n손님: 네, 좋아해요.",
+     "en": "Assistant: It's a nice day, isn't it?\nGuest: Yes, it's lovely.\nAssistant: You like coffee, don't you?\nGuest: Yes, I do."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "رستوران: ______",
+      "answers": [
+       "خوب"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "غذا: گران ______",
+      "answers": [
+       "نیست"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) امروز سرد است، ___؟\n2) شما معلم هستید، ___ است؟\n3) دیروز کار نکردید، ___؟",
+    "trans": {
+     "ko": "1) 오늘 날씨가 좋네요, 그렇죠? 2) 너 커피 좋아하지, 그렇지? 3) 그는 학생이 아니에요, 그렇죠?",
+     "en": "1) It's a nice day, isn't it? 2) You like coffee, don't you? 3) He isn't a student, is he?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "امروز سرد است، ___؟",
+      "options": [
+       "مگر نه",
+       "مگر بله",
+       "هرگز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "شما معلم هستید، ___ است؟",
+      "options": [
+       "درست",
+       "غلط",
+       "سرد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "دیروز کار نکردید، ___؟",
+      "options": [
+       "نه",
+       "چرا",
+       "کجا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! هوا (1) است، مگر نه؟ شما (2) هستید، درست است؟ با شما (3).",
+    "trans": {
+     "ko": "에바는 영어를 잘해요, 그렇죠? 그녀는 프랑스어도 할 수 있어요, 그렇죠? 그녀는 학생이 아니에요, 그렇죠? 아니요, 그녀는 선생님이에요.",
+     "en": "Eva speaks English well, doesn't she? She can speak French too, can't she? She isn't a student, is she? No, she's a teacher."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "خوب",
+       "خوبی",
+       "خوبها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "معلم",
+       "معلمی",
+       "معلمها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "موافقم",
+       "مخالفم",
+       "نمی‌دانم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "گفتگو\nA: ساعت هشت است، مگر نه؟\nB: نه، نیست.\nB: ساعت نه است.",
+    "trans": {
+     "ko": "메모\n날씨가 좋네요, 그렇죠?\n모두 파티에 올 거죠, 그렇죠?",
+     "en": "NOTE\nIt's a nice day, isn't it?\nYou're all coming to the party, aren't you?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ساعت چند است؟",
+      "options": [
+       "نه",
+       "هشت",
+       "ده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "A درست گفت؟",
+      "options": [
+       "نه",
+       "بله",
+       "نمی‌دانم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا معلم است. علی می‌پرسد: شما معلم هستید، درست است؟ مینا می‌گوید بله.",
+    "trans": {
+     "ko": "에바는 영어를 잘해요. 그녀는 프랑스어도 할 수 있어요. 그녀는 학생이 아니라 선생님이에요.",
+     "en": "Eva speaks English well. She can speak French too. She is not a student; she is a teacher."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا معلم نیست.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علی سؤال می‌کند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا مدرسه دارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "امروز سرد است، مگر نه؟",
+    "read": "emruz sard ast, magar na?",
+    "ko": "오늘 날씨가 좋네요, 그렇죠?",
+    "en": "It's a nice day, isn't it?",
+    "situation": {
+     "ko": "동의를 구할 때",
+     "en": "Asking for agreement"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "شما معلم هستید، درست است؟",
+    "read": "shomā mo'allem hastid, dorost ast?",
+    "ko": "너 학생이지, 아니야?",
+    "en": "You're a student, aren't you?",
+    "situation": {
+     "ko": "확인할 때",
+     "en": "Checking something"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "دیروز کار نکردید، نه؟",
+    "read": "diruz kār nakardid, na?",
+    "ko": "너 커피 좋아하지, 그렇지?",
+    "en": "You like coffee, don't you?",
+    "situation": {
+     "ko": "취향을 확인할 때",
+     "en": "Checking a preference"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "شما شنا نمی‌توانید، مگر نه؟",
+    "read": "shomā shenā nemi-tuvānid, magar na?",
+    "ko": "너 어제 갔지, 그렇지?",
+    "en": "You went yesterday, didn't you?",
+    "situation": {
+     "ko": "과거 일을 확인할 때",
+     "en": "Checking a past event"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "با شما موافقم.",
+    "read": "bā shomā movāfeqam.",
+    "ko": "너 수영할 수 있지, 그렇지?",
+    "en": "You can swim, can't you?",
+    "situation": {
+     "ko": "능력을 확인할 때",
+     "en": "Checking ability"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "البته، موافقم.",
+    "read": "ālbatte, movāfeqam.",
+    "ko": "그는 학생이 아니에요, 그렇죠?",
+    "en": "He isn't a student, is he?",
+    "situation": {
+     "ko": "부정문에 쓸 때",
+     "en": "Using a tag with a negative"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "اینجا بهترین جا است، درست است؟",
+    "read": "āynjā behtarin jā ast, dorost ast?",
+    "ko": "물론이죠.",
+    "en": "Yes, of course.",
+    "situation": {
+     "ko": "대답할 때",
+     "en": "Answering"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "نه، نیست.",
+    "read": "na, nist.",
+    "ko": "아니요, 그렇지 않아요.",
+    "en": "No, it isn't.",
+    "situation": {
+     "ko": "부정으로 대답할 때",
+     "en": "Answering no"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ است، مگر نه؟",
+    "read": "~ ast, magar na?",
+    "ko": "긍정문 → 부정 꼬리",
+    "en": "positive, negative tag"
+   },
+   {
+    "id": "w2",
+    "t": "~ هستید، درست است؟",
+    "read": "~ hastid, dorost ast?",
+    "ko": "부정문 → 긍정 꼬리",
+    "en": "negative, positive tag"
+   },
+   {
+    "id": "w3",
+    "t": "~ نکردید، نه؟",
+    "read": "~ nakardid, na?",
+    "ko": "be 동사 → isn't it?",
+    "en": "is / are → isn't / aren't"
+   },
+   {
+    "id": "w4",
+    "t": "با شما ~.",
+    "read": "bā shomā ~.",
+    "ko": "일반동사 → don't you?",
+    "en": "do / does / did → don't / doesn't / didn't"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "부가의문문 3개를 써 보세요 (be동사, 일반동사, 부정문).",
+    "en": "Write 3 question tags (with be, with another verb and with a negative)."
+   },
+   "must_include": [
+    {
+     "label": "~ مگر نه؟",
+     "match": [
+      "مگر نه"
+     ]
+    },
+    {
+     "label": "~ درست است؟",
+     "match": [
+      "درست است"
+     ]
+    },
+    {
+     "label": "~ نه؟",
+     "match": [
+      "نه؟"
+     ]
+    }
+   ],
+   "model": "امروز سرد است، مگر نه؟ شما معلم هستید، درست است؟ دیروز کار نکردید، نه؟",
+   "model_trans": {
+    "ko": "오늘 날씨가 좋네요, 그렇죠? 너 커피 좋아하지, 그렇지? 그는 학생이 아니에요, 그렇죠?",
+    "en": "It's a nice day, isn't it? You like coffee, don't you? He isn't a student, is he?"
+   }
+  }
+ }
+}

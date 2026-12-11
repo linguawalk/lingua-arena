@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_a2_u41",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 41,
+  "concept": "A2.U41",
+  "status": "live",
+  "title": {
+   "target": "اگر داشتم، می‌خریدم",
+   "ko": "가정해 보기: 제2 조건문 (If I had...)",
+   "en": "If I had...: imaginary situations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "لاتاری",
+   "pos": "noun",
+   "read": "lātāri",
+   "ko": "복권",
+   "en": "lottery",
+   "ex": {
+    "t": "اگر لاتاری می‌بردم ثروتمند می‌شدم.",
+    "read": "āgar lātāri mi-bordam sarvatmand mi-shodam.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "ثَروَتمَند",
+   "pos": "adj",
+   "read": "sarvatmand",
+   "ko": "부자인",
+   "en": "rich",
+   "ex": {
+    "t": "اگر ثروتمند بودم خانه می‌خریدم.",
+    "read": "āgar sarvatmand budam khāne mi-kharidam.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "وَقتِ بیشتَر",
+   "pos": "phrase",
+   "read": "vaqte bishtar",
+   "ko": "시간이 더 있다면",
+   "en": "more time",
+   "ex": {
+    "t": "اگر وقت بیشتری داشتم سفر می‌کردم.",
+    "read": "āgar vaqte bishtari dāshtam safar mi-kardam.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "خَریدَن",
+   "pos": "verb",
+   "read": "kharidan",
+   "ko": "살다",
+   "en": "buy",
+   "ex": {
+    "t": "اگر پول داشتم ماشین می‌خریدم.",
+    "read": "āgar pul dāshtam māshin mi-kharidam.",
+    "ko": "차를 살 거예요.",
+    "en": "I would buy a car."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "سَفَر کَردَن",
+   "pos": "verb",
+   "read": "safar kardan",
+   "ko": "여행하다",
+   "en": "travel",
+   "ex": {
+    "t": "اگر می‌توانستم دور دنیا سفر می‌کردم.",
+    "read": "āgar mi-tuvānestam dure doniyā safar mi-kardam.",
+    "ko": "세계를 여행할 거예요.",
+    "en": "I would travel around the world."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "کَمَک کَردَن",
+   "pos": "verb",
+   "read": "kamak kardan",
+   "ko": "도와주다",
+   "en": "help",
+   "ex": {
+    "t": "اگر می‌توانستم کمکت می‌کردم.",
+    "read": "āgar mi-tuvānestam kamakat mi-kardam.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اگَر جایِ تو بودَم",
+   "pos": "phrase",
+   "read": "āgar jāye tu budam",
+   "ko": "만약 내가 너라면",
+   "en": "if I were you",
+   "ex": {
+    "t": "اگر جای تو بودم صبر می‌کردم.",
+    "read": "āgar jāye tu budam sabr mi-kardam.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "رُویا",
+   "pos": "noun",
+   "read": "ruyā",
+   "ko": "꿈",
+   "en": "dream",
+   "ex": {
+    "t": "رویایم این است.",
+    "read": "ruyāyam in ast.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَرک کَردَن",
+   "pos": "verb",
+   "read": "tark kardan",
+   "ko": "그만두다",
+   "en": "quit",
+   "ex": {
+    "t": "اگر جای تو بودم کارم را ترک می‌کردم.",
+    "read": "āgar jāye tu budam kāram rā tark mi-kardam.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "شاید",
+   "pos": "adv",
+   "read": "shāyd",
+   "ko": "아마",
+   "en": "maybe",
+   "ex": {
+    "t": "شاید فردا بیایم.",
+    "read": "shāyd fardā biyāyam.",
+    "ko": "아마 파리에 갈 거예요.",
+    "en": "Maybe I would go to Paris."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "가정법: اگر + 과거형 ~ ، 과거형(می‌) ~ · 만약 내가 너라면",
+   "en": "Imaginary conditional: اگر + past ~ ، می‌ + past ~ · اگر من جای تو بودم"
+  },
+  "explain": {
+   "ko": "현재 사실과 다른 가정은 'اگر + 과거형(داشتم) ~ ، می‌ + 과거 어간 + 인칭어미 ~'로 말합니다: اگر پول داشتم، ماشین می‌خریدم(돈이 있다면 차를 살 텐데). 'اگر جای تو بودم، ~'(내가 너라면 ~했을 거야) 는 충고에 씁니다. 'می‌توانستم'(할 수 있다면) · 'می‌شدم'(될 텐데). 가능한 일은 현재 조건문('اگر بیایی ~')으로 구별합니다. 'شاید'는 불확실을 나타냅니다.",
+   "en": "A situation that is not real now uses اگر + past (داشتم) ~ ، می‌ + past stem + ending ~: اگر پول داشتم، ماشین می‌خریدم ('if I had money I'd buy a car'). اگر جای تو بودم ~ ('if I were you') gives advice. می‌توانستم = 'if I could'; می‌شدم = 'I would become'. Real possibilities use the present conditional (اگر بیایی ~). شاید marks uncertainty."
+  },
+  "table": {
+   "head": [
+    "조건절 / شرط",
+    "결과절 / نتیجه",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "اگر + 과거",
+     "می‌ + 과거",
+     "اگر داشتم می‌خریدم."
+    ],
+    [
+     "اگر پول داشتم",
+     "می‌خریدم",
+     "ماشین می‌خریدم."
+    ],
+    [
+     "اگر جای تو بودم",
+     "می‌ + 과거",
+     "صبر می‌کردم."
+    ],
+    [
+     "اگر می‌توانستم",
+     "می‌کردم",
+     "کمکت می‌کردم."
+    ],
+    [
+     "شاید",
+     "불확실",
+     "شاید بیایم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "가정에서는 과거형이 현재를 가리킵니다.",
+    "en": "In an imaginary conditional the past refers to now."
+   },
+   {
+    "ko": "결과절은 'می‌ + 과거'입니다.",
+    "en": "The result is می‌ + past."
+   },
+   {
+    "ko": "충고: 'اگر جای تو بودم'.",
+    "en": "Advice: اگر جای تو بودم."
+   }
+  ],
+  "examples": [
+   {
+    "t": "اگر پول داشتم ماشین می‌خریدم.",
+    "read": "āgar pul dāshtam māshin mi-kharidam.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   },
+   {
+    "t": "اگر وقت بیشتری داشتم سفر می‌کردم.",
+    "read": "āgar vaqte bishtari dāshtam safar mi-kardam.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   },
+   {
+    "t": "اگر ثروتمند بودم خانه می‌خریدم.",
+    "read": "āgar sarvatmand budam khāne mi-kharidam.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   },
+   {
+    "t": "اگر جای تو بودم صبر می‌کردم.",
+    "read": "āgar jāye tu budam sabr mi-kardam.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   },
+   {
+    "t": "اگر می‌توانستم کمکت می‌کردم.",
+    "read": "āgar mi-tuvānestam kamakat mi-kardam.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "اگر پول ___، ماشین می‌خریدم.",
+    "options": [
+     "داشتم",
+     "دارم",
+     "خواهم داشت"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "اگر وقت بیشتری داشتم، سفر ___.",
+    "options": [
+     "می‌کردم",
+     "می‌کنم",
+     "کردم"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "اگر ثروتمند ___، خانه می‌خریدم.",
+    "options": [
+     "بودم",
+     "هستم",
+     "می‌شوم"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "اگر جای تو ___، صبر می‌کردم.",
+    "options": [
+     "بودم",
+     "هستم",
+     "باشم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اگر پول داشتید چه می‌کردید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 복권에 당첨되면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you won the lottery?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "ماشین می‌خریدم.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اگر جای من بودید چه می‌کردید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 시간이 더 있다면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you had more time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "صبر می‌کردم.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اگر لاتاری می‌بردی چه می‌کردی؟"
+      },
+      {
+       "s": "B",
+       "t": "خانه می‌خریدم."
+      },
+      {
+       "s": "A",
+       "t": "و بعد؟"
+      },
+      {
+       "s": "B",
+       "t": "سفر می‌کردم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 복권에 당첨되면 뭘 할래?\nB: 세계를 여행할 거야. 너는?\nA: 나는 큰 집을 사고 가난한 사람들을 도울 거야.\nB: 정말 좋은 생각이야.",
+     "en": "A: What would you do if you won the lottery?\nB: I would travel around the world. What about you?\nA: I would buy a big house and help poor people.\nB: That's a really good idea."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B اول چه می‌کند؟",
+      "options": [
+       "خانه می‌خرد",
+       "سفر می‌کند",
+       "کار می‌کند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اگر وقت بیشتری داشتم سفر می‌کردم. اگر ثروتمند بودم خانه می‌خریدم. اگر جای تو بودم صبر می‌کردم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요. 하지만 지금은 학교에 가야 해요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris. But now I have to go to school."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "با وقت بیشتر چه می‌کرد؟",
+      "options": [
+       "سفر",
+       "کار",
+       "خواب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "اَگَر جای تو بودم کارم را ترک می‌کردم."
+      },
+      {
+       "s": "B",
+       "t": "واقعاً؟"
+      },
+      {
+       "s": "A",
+       "t": "بَله، چون خسته‌ام."
+      },
+      {
+       "s": "B",
+       "t": "شاید حق با توست."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 복권에 당첨되면 뭘 하실 거예요?\n손님: 큰 집을 살 거예요.\n직원: 일은 그만두실 거예요?\n손님: 아니요, 그만두지 않을 거예요.",
+     "en": "Interviewer: What would you do if you won the lottery?\nGuest: I would buy a big house.\nInterviewer: Would you quit your job?\nGuest: No, I wouldn't quit."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "علی: ______ را ترک می‌کردم",
+      "answers": [
+       "کارم"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "دلیل: چون ______",
+      "answers": [
+       "خسته‌ام"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) اگر پول ___، ماشین می‌خریدم.\n2) اگر وقت بیشتری داشتم، سفر ___.\n3) اگر جای تو ___، صبر می‌کردم.",
+    "trans": {
+     "ko": "1) 복권에 당첨되면 여행할 거예요. 2) 내가 부자라면 큰 집을 살 거예요. 3) 내가 너라면 의사에게 갈 거예요.",
+     "en": "1) If I won the lottery, I would travel. 2) If I were rich, I would buy a big house. 3) If I were you, I would see a doctor."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "اگر پول ___، ماشین می‌خریدم.",
+      "options": [
+       "داشتم",
+       "دارم",
+       "خواهم داشت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "اگر وقت بیشتری داشتم، سفر ___.",
+      "options": [
+       "می‌کردم",
+       "می‌کنم",
+       "کردم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "اگر جای تو ___، صبر می‌کردم.",
+      "options": [
+       "بودم",
+       "هستم",
+       "باشم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! اگر (1) داشتم سفر می‌کردم. اگر ثروتمند (2) خانه می‌خریدم. (3) فردا بیایم.",
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "وقت",
+       "وقتی",
+       "وقتها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "بودم",
+       "هستم",
+       "باشم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "شاید",
+       "شاید که",
+       "شایدی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "رویاها\nمینا: سفر دور دنیا\nعلی: خرید خانه\nرضا: ترک کار",
+    "trans": {
+     "ko": "퀴즈\n복권에 당첨되면 뭘 할래요?\nA 여행하기\nB 집 사기\nC 저금하기",
+     "en": "QUIZ\nWhat would you do if you won the lottery?\nA travel\nB buy a house\nC save the money"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مینا چه می‌خواهد؟",
+      "options": [
+       "سفر دور دنیا",
+       "خرید خانه",
+       "ترک کار"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چه کسی می‌خواهد کار را ترک کند؟",
+      "options": [
+       "رضا",
+       "علی",
+       "مینا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا می‌گوید اگر پول داشت سفر می‌کرد. او الان پول ندارد. شاید سال دیگر برود.",
+    "trans": {
+     "ko": "에바의 꿈은 작가가 되는 거예요. 시간이 더 있다면 그녀는 매일 글을 쓸 거예요. 그녀는 파리에서 살고 싶어요.",
+     "en": "Eva's dream is to be a writer. If she had more time, she would write every day. She would like to live in Paris."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا الان پول دارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا دوست دارد سفر کند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا شغل دارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "اگر پول داشتم ماشین می‌خریدم.",
+    "read": "āgar pul dāshtam māshin mi-kharidam.",
+    "ko": "복권에 당첨되면 뭘 할 거예요?",
+    "en": "What would you do if you won the lottery?",
+    "situation": {
+     "ko": "가정 질문을 할 때",
+     "en": "Asking an imaginary question"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "اگر وقت بیشتری داشتم سفر می‌کردم.",
+    "read": "āgar vaqte bishtari dāshtam safar mi-kardam.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel.",
+    "situation": {
+     "ko": "상상을 말할 때",
+     "en": "Describing an imaginary situation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "اگر ثروتمند بودم خانه می‌خریدم.",
+    "read": "āgar sarvatmand budam khāne mi-kharidam.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house.",
+    "situation": {
+     "ko": "부자라고 가정할 때",
+     "en": "Imagining being rich"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "اگر جای تو بودم صبر می‌کردم.",
+    "read": "āgar jāye tu budam sabr mi-kardam.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise.",
+    "situation": {
+     "ko": "소망을 말할 때",
+     "en": "Saying what you wish"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "اگر می‌توانستم کمکت می‌کردم.",
+    "read": "āgar mi-tuvānestam kamakat mi-kardam.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "اگر لاتاری می‌بردم ثروتمند می‌شدم.",
+    "read": "āgar lātāri mi-bordam sarvatmand mi-shodam.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job.",
+    "situation": {
+     "ko": "부정 가정을 말할 때",
+     "en": "Saying what you wouldn't do"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "رویایم این است.",
+    "read": "ruyāyam in ast.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people.",
+    "situation": {
+     "ko": "좋은 계획을 말할 때",
+     "en": "Saying a kind plan"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "شاید فردا بیایم.",
+    "read": "shāyd fardā biyāyam.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer.",
+    "situation": {
+     "ko": "꿈을 말할 때",
+     "en": "Talking about a dream"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "اگر ~ داشتم ~ می‌کردم.",
+    "read": "āgar ~ dāshtam ~ mi-kardam.",
+    "ko": "만약 ~라면 …할 거예요.",
+    "en": "If I ~ (past), I would ~."
+   },
+   {
+    "id": "w2",
+    "t": "اگر ~ بودم ~.",
+    "read": "āgar ~ budam ~.",
+    "ko": "내가 너라면 ~할 거예요.",
+    "en": "If I were you, I would ~."
+   },
+   {
+    "id": "w3",
+    "t": "اگر جای تو بودم ~.",
+    "read": "āgar jāye tu budam ~.",
+    "ko": "~하지 않을 거예요.",
+    "en": "I wouldn't ~."
+   },
+   {
+    "id": "w4",
+    "t": "شاید ~.",
+    "read": "shāyd ~.",
+    "ko": "너라면 뭘 할래요?",
+    "en": "What would you do if ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "제2 조건문으로 상상하는 문장 3개를 써 보세요 (복권, 시간, 조언).",
+    "en": "Write 3 second-conditional sentences (lottery, time, advice)."
+   },
+   "must_include": [
+    {
+     "label": "اگر ~ داشتم",
+     "match": [
+      "اگر"
+     ]
+    },
+    {
+     "label": "اگر جای تو بودم",
+     "match": [
+      "جای تو بودم"
+     ]
+    },
+    {
+     "label": "شاید ~",
+     "match": [
+      "شاید"
+     ]
+    }
+   ],
+   "model": "اگر پول داشتم ماشین می‌خریدم. اگر جای تو بودم صبر می‌کردم. شاید فردا بیایم.",
+   "model_trans": {
+    "ko": "복권에 당첨되면 세계를 여행할 거예요. 시간이 더 있다면 운동할 거예요. 내가 너라면 의사에게 갈 거예요.",
+    "en": "If I won the lottery, I would travel around the world. If I had more time, I would exercise. If I were you, I would see a doctor."
+   }
+  }
+ }
+}

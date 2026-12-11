@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_a2_u11",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 11,
+  "concept": "A2.U11",
+  "status": "live",
+  "title": {
+   "target": "غذا و مقدار",
+   "ko": "음식과 양",
+   "en": "Food and quantities"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مِقداری",
+   "pos": "det",
+   "read": "meqdāri",
+   "ko": "약간 · 조금 (긍정문)",
+   "en": "some",
+   "ex": {
+    "t": "مقداری آب می‌خواهم.",
+    "read": "meqdāri āb mi-khāham.",
+    "ko": "저는 우유를 조금 샀어요.",
+    "en": "I bought some milk."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "هیچ",
+   "pos": "det",
+   "read": "hich",
+   "ko": "하나도 · 조금도 (부정·의문)",
+   "en": "any",
+   "ex": {
+    "t": "هیچ شیری در یخچال نیست.",
+    "read": "hich shiri dar yakhchāl nist.",
+    "ko": "우유가 하나도 없어요.",
+    "en": "We haven't got any milk."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "زیاد (غیرِ قابِل شُمارِش)",
+   "pos": "det",
+   "read": "ziyād (ghire qābel shomāresh)",
+   "ko": "많은 (셀 수 없는)",
+   "en": "much",
+   "ex": {
+    "t": "من آب زیاد نمی‌نوشم.",
+    "read": "man ābe ziyād nemi-nusham.",
+    "ko": "우리는 시간이 많지 않아요.",
+    "en": "We don't have much time."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "زیاد (قابِل شُمارِش)",
+   "pos": "det",
+   "read": "ziyād (qābel shomāresh)",
+   "ko": "많은 (셀 수 있는)",
+   "en": "many",
+   "ex": {
+    "t": "کتاب‌های زیادی دارم.",
+    "read": "ketāb-hāy ziyādi dāram.",
+    "ko": "사과가 많이 있어요?",
+    "en": "Are there many apples?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "خیلی",
+   "pos": "det",
+   "read": "khili",
+   "ko": "많은",
+   "en": "a lot of",
+   "ex": {
+    "t": "خیلی میوه می‌خورم.",
+    "read": "khili mive mi-khoram.",
+    "ko": "그는 물을 많이 마셔요.",
+    "en": "He drinks a lot of water."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "چَند تا",
+   "pos": "det",
+   "read": "chand tā",
+   "ko": "몇 개 (셀 수 있는)",
+   "en": "a few",
+   "ex": {
+    "t": "چند تا سیب دارم.",
+    "read": "chand tā sib dāram.",
+    "ko": "달걀이 몇 개 있어요.",
+    "en": "There are a few eggs."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "کَمی",
+   "pos": "det",
+   "read": "kami",
+   "ko": "조금 (셀 수 없는)",
+   "en": "a little",
+   "ex": {
+    "t": "کمی شکر می‌خواهم.",
+    "read": "kami shakar mi-khāham.",
+    "ko": "설탕을 조금 주세요.",
+    "en": "I'd like a little sugar."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "بُطری",
+   "pos": "noun",
+   "read": "botri",
+   "ko": "병",
+   "en": "bottle",
+   "ex": {
+    "t": "یک بطری آب می‌خرم.",
+    "read": "yek botrye āb mi-kharam.",
+    "ko": "물 한 병 주세요.",
+    "en": "A bottle of water, please."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "کیسِه",
+   "pos": "noun",
+   "read": "kise",
+   "ko": "봉지",
+   "en": "bag",
+   "ex": {
+    "t": "یک کیسه‌ی برنج لازم دارم.",
+    "read": "yek kise-ye berenj lāzem dāram.",
+    "ko": "쌀 한 봉지를 샀어요.",
+    "en": "I bought a bag of rice."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "کافی",
+   "pos": "det",
+   "read": "kāfi",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "پول کافی دارم.",
+    "read": "pul kāfi dāram.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "양: مقداری · هیچ · چقدر / چند · زیاد · چند تا · کمی · کافی",
+   "en": "Quantity: مقداری · هیچ · چقدر / چند · زیاد · چند تا · کمی · کافی"
+  },
+  "explain": {
+   "ko": "'약간'은 مقداری · کمی로 말하며 긍정문에 씁니다: مقداری آب می‌خواهم. 부정·의문에서 '하나도'는 هیچ를 부정 동사와 씁니다: هیچ شیری نیست. 양을 물을 때: 셀 수 없는 것은 'چقدر ~؟', 셀 수 있는 것은 'چند ~؟'. 많음은 زیاد · خیلی, 몇 개는 'چند تا', 조금은 کمی. 충분함은 کافی: پول کافی دارم / کافی نیست. 용기: بطری(병) · کیسه(봉지).",
+   "en": "'Some' is مقداری / کمی in positive sentences: مقداری آب می‌خواهم. In negatives and questions 'any' is هیچ with a negative verb: هیچ شیری نیست. Ask amounts: چقدر ~؟ (uncountable), چند ~؟ (countable). 'A lot' is زیاد · خیلی; 'a few' is چند تا; 'a little' is کمی. Enough = کافی: پول کافی دارم / کافی نیست. Containers: بطری, کیسه."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "مقداری · کمی",
+     "약간",
+     "مقداری آب"
+    ],
+    [
+     "هیچ ~ نیست",
+     "하나도 없다",
+     "هیچ شیری نیست."
+    ],
+    [
+     "چقدر ~؟ · چند ~؟",
+     "얼마나 · 몇",
+     "چقدر آب؟ چند سیب؟"
+    ],
+    [
+     "زیاد · خیلی",
+     "많이",
+     "زیاد میوه می‌خورم."
+    ],
+    [
+     "کافی",
+     "충분한",
+     "پول کافی دارم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "셀 수 있으면 چند, 없으면 چقدر.",
+    "en": "چند for countables, چقدر for uncountables."
+   },
+   {
+    "ko": "هیچ는 부정 동사와 함께 씁니다.",
+    "en": "هیچ takes a negative verb."
+   },
+   {
+    "ko": "'کافی نیست'는 '충분하지 않다'입니다.",
+    "en": "کافی نیست = not enough."
+   }
+  ],
+  "examples": [
+   {
+    "t": "مقداری آب می‌خواهم.",
+    "read": "meqdāri āb mi-khāham.",
+    "ko": "저는 우유를 조금 샀어요.",
+    "en": "I bought some milk."
+   },
+   {
+    "t": "هیچ شیری در یخچال نیست.",
+    "read": "hich shiri dar yakhchāl nist.",
+    "ko": "우리는 우유가 하나도 없어요.",
+    "en": "We haven't got any milk."
+   },
+   {
+    "t": "چند تا سیب دارم.",
+    "read": "chand tā sib dāram.",
+    "ko": "사과가 많이 있어요?",
+    "en": "Are there many apples?"
+   },
+   {
+    "t": "کمی شکر می‌خواهم.",
+    "read": "kami shakar mi-khāham.",
+    "ko": "저는 물을 조금 마셨어요.",
+    "en": "I drank a little water."
+   },
+   {
+    "t": "پول کافی دارم.",
+    "read": "pul kāfi dāram.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "من ___ آب می‌خواهم. (some)",
+    "options": [
+     "مقداری",
+     "هیچ",
+     "چند"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ شیری در یخچال نیست. (any)",
+    "options": [
+     "هیچ",
+     "مقداری",
+     "کمی"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ سیب دارید؟ (how many)",
+    "options": [
+     "چند",
+     "چقدر",
+     "هیچ"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "پول ___ ندارم. (enough)",
+    "options": [
+     "کافی",
+     "زیاد؟",
+     "هیچ"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چقدر آب می‌خواهید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 우유가 좀 있어요?",
+     "en": "(Question) Is there any milk?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "مقداری، لطفاً.",
+       "ده سال دارم.",
+       "دَر سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چند سیب لازم دارید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 달걀이 몇 개 필요해요?",
+     "en": "(Question) How many eggs do you need?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "چهار تا.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "در یخچال هیچ شیری نیست."
+      },
+      {
+       "s": "B",
+       "t": "پس مقداری شیر می‌خرم."
+      },
+      {
+       "s": "A",
+       "t": "چند بطری؟"
+      },
+      {
+       "s": "B",
+       "t": "دو بطری."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 빵이 좀 있어?\nB: 응, 조금 있어. 그런데 우유는 하나도 없어.\nA: 그럼 우유 두 병이랑 달걀 몇 개 사 올게.\nB: 고마워!",
+     "en": "A: Is there any bread?\nB: Yes, there is a little. But there isn't any milk.\nA: Then I'll buy two bottles of milk and a few eggs.\nB: Thanks!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B چند بطری می‌خرد؟",
+      "options": [
+       "دو",
+       "سه",
+       "یک"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من زیاد میوه می‌خورم. چند تا سیب و کمی شکر لازم دارم. یک کیسه برنج هم می‌خرم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘 저녁에는 친구 여섯 명이 와요. 쌀이 충분하지 않아서 한 봉지 사야 해요. 달걀은 많이 있지만 우유는 하나도 없어요.",
+     "en": "Six friends are coming this evening. We haven't got enough rice, so I need to buy a bag. We have a lot of eggs but we haven't got any milk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "گوینده چه می‌خرد؟",
+      "options": [
+       "یک کیسه برنج",
+       "یک بطری آب",
+       "چند کتاب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چقدر می‌خواهید؟"
+      },
+      {
+       "s": "B",
+       "t": "دو بطری آب."
+      },
+      {
+       "s": "A",
+       "t": "چیز دیگری؟"
+      },
+      {
+       "s": "B",
+       "t": "یک کیسه برنج."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 무엇을 드릴까요?\n손님: 물 두 병과 사과 몇 개 주세요.\n직원: 사과는 몇 개요?\n손님: 다섯 개요.",
+     "en": "Clerk: What would you like?\nCustomer: Two bottles of water and a few apples, please.\nClerk: How many apples?\nCustomer: Five."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "آب: ______ بطری",
+      "answers": [
+       "دو"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "برنج: یک ______",
+      "answers": [
+       "کیسه"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) من ___ آب می‌خواهم. (some)\n2) ___ شیری در یخچال نیست. (any)\n3) ___ سیب دارید؟ (how many)",
+    "trans": {
+     "ko": "1) 저는 우유를 조금 샀어요. 2) 우리는 우유가 하나도 없어요. 3) 사과가 많이 있어요?",
+     "en": "1) I bought some milk. 2) We haven't got any milk. 3) Are there many apples?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من ___ آب می‌خواهم. (some)",
+      "options": [
+       "مقداری",
+       "هیچ",
+       "چند"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ شیری در یخچال نیست. (any)",
+      "options": [
+       "هیچ",
+       "مقداری",
+       "کمی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ سیب دارید؟ (how many)",
+      "options": [
+       "چند",
+       "چقدر",
+       "هیچ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! من (1) میوه می‌خورم. (2) تا سیب دارم. پول (3) هم دارم.",
+    "trans": {
+     "ko": "안녕, 엄마! 오늘 쇼핑하러 갈게요. 우유는 하나도 없어요. 달걀이랑 쌀 한 봉지가 필요해요. 시간은 많지 않아요!",
+     "en": "Hi Mum! I'm going shopping today. We haven't got any milk. We need some eggs and a bag of rice. I haven't got much time!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "زیاد",
+       "هیچ",
+       "کم؟"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "چند",
+       "چقدر",
+       "هیچ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "کافی",
+       "هیچ",
+       "زیاد؟"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "فهرست خرید\nآب: ۲ بطری\nبرنج: ۱ کیسه\nسیب: ۶ تا",
+    "trans": {
+     "ko": "쇼핑 목록\n우유: 2병\n달걀: 6개\n쌀: 1봉지\n사과: 5개",
+     "en": "SHOPPING LIST\nMilk: 2 bottles\nEggs: 6\nRice: 1 bag\nApples: 5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چند بطری آب لازم است؟",
+      "options": [
+       "۲",
+       "۱",
+       "۶"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چند سیب لازم است؟",
+      "options": [
+       "۶",
+       "۲",
+       "۱"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا مقداری برنج دارد. اما شکر ندارد. او به بازار می‌رود و یک کیسه شکر می‌خرد.",
+    "trans": {
+     "ko": "집에는 사과가 많이 있어요. 오렌지는 몇 개뿐이에요. 우유는 하나도 없어요.",
+     "en": "There are a lot of apples at home. There are only a few oranges. There isn't any milk."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا برنج ندارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا شکر ندارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا شیر می‌خرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "مقداری آب می‌خواهم.",
+    "read": "meqdāri āb mi-khāham.",
+    "ko": "우유가 좀 있어요?",
+    "en": "Is there any milk?",
+    "situation": {
+     "ko": "있는지 물을 때",
+     "en": "Asking if something is available"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "هیچ شیری در یخچال نیست.",
+    "read": "hich shiri dar yakhchāl nist.",
+    "ko": "달걀이 몇 개 있어요.",
+    "en": "There are a few eggs.",
+    "situation": {
+     "ko": "수가 적다고 말할 때",
+     "en": "Saying there are a few"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "چند تا سیب دارم.",
+    "read": "chand tā sib dāram.",
+    "ko": "설탕을 조금 주세요.",
+    "en": "I'd like a little sugar.",
+    "situation": {
+     "ko": "조금 요청할 때",
+     "en": "Asking for a small amount"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "کمی شکر می‌خواهم.",
+    "read": "kami shakar mi-khāham.",
+    "ko": "사과는 몇 개 있어요?",
+    "en": "How many apples are there?",
+    "situation": {
+     "ko": "수를 물을 때",
+     "en": "Asking how many"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "یک بطری آب می‌خرم.",
+    "read": "yek botrye āb mi-kharam.",
+    "ko": "우유는 얼마나 필요해요?",
+    "en": "How much milk do you need?",
+    "situation": {
+     "ko": "양을 물을 때",
+     "en": "Asking how much"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "یک کیسه‌ی برنج لازم دارم.",
+    "read": "yek kise-ye berenj lāzem dāram.",
+    "ko": "우리는 빵이 충분해요.",
+    "en": "We have enough bread.",
+    "situation": {
+     "ko": "충분하다고 말할 때",
+     "en": "Saying it is enough"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "پول کافی دارم.",
+    "read": "pul kāfi dāram.",
+    "ko": "물 한 병 주세요.",
+    "en": "A bottle of water, please.",
+    "situation": {
+     "ko": "병 단위로 주문할 때",
+     "en": "Ordering by the bottle"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "من میوه‌ی زیاد می‌خورم.",
+    "read": "man mive-ye ziyād mi-khoram.",
+    "ko": "저는 시간이 많지 않아요.",
+    "en": "I don't have much time.",
+    "situation": {
+     "ko": "부족하다고 말할 때",
+     "en": "Saying there is not much"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "مقداری ~ می‌خواهم.",
+    "read": "meqdāri ~ mi-khāham.",
+    "ko": "~가 좀 있어요.",
+    "en": "I have some ~."
+   },
+   {
+    "id": "w2",
+    "t": "هیچ ~ نیست.",
+    "read": "hich ~ nist.",
+    "ko": "~가 하나도 없어요.",
+    "en": "There isn't any ~."
+   },
+   {
+    "id": "w3",
+    "t": "چند تا ~ دارم.",
+    "read": "chand tā ~ dāram.",
+    "ko": "~는 얼마나 있어요?",
+    "en": "How much ~ is there?"
+   },
+   {
+    "id": "w4",
+    "t": "~ کافی دارم.",
+    "read": "~ kāfi dāram.",
+    "ko": "~는 몇 개 있어요?",
+    "en": "How many ~ are there?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "냉장고에 있는 것과 없는 것을 3문장으로 쓰세요. some, any, a lot of를 쓰세요.",
+    "en": "Write 3 sentences about what is and isn't in your fridge. Use some, any and a lot of."
+   },
+   "must_include": [
+    {
+     "label": "مقداری ~",
+     "match": [
+      "مقداری"
+     ]
+    },
+    {
+     "label": "هیچ ~ نیست",
+     "match": [
+      "هیچ"
+     ]
+    },
+    {
+     "label": "چند تا ~",
+     "match": [
+      "چند تا"
+     ]
+    }
+   ],
+   "model": "من مقداری آب می‌خواهم. هیچ شیری نیست. چند تا سیب دارم.",
+   "model_trans": {
+    "ko": "냉장고에 우유가 조금 있어요. 달걀은 하나도 없어요. 사과는 많이 있어요.",
+    "en": "There is some milk in the fridge. There aren't any eggs. There are a lot of apples."
+   }
+  }
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_a2_u43",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 43,
+  "concept": "A2.U43",
+  "status": "live",
+  "title": {
+   "target": "مجهول گذشته",
+   "ko": "과거 수동태: 어떤 일이 있었나",
+   "en": "Past passive: what was done"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "ساخته شُدَن",
+   "pos": "verb",
+   "read": "sākhte shodan",
+   "ko": "짓다",
+   "en": "build",
+   "ex": {
+    "t": "این پل در سال ۱۹۶۰ ساخته شد.",
+    "read": "in pol dar sāle ۱۹۶۰ sākhte shod.",
+    "ko": "그 다리는 1990년에 지어졌어요.",
+    "en": "The bridge was built in 1990."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "نوشته شُدَن",
+   "pos": "verb",
+   "read": "nushte shodan",
+   "ko": "쓰다 (글)",
+   "en": "write",
+   "ex": {
+    "t": "این کتاب در پاریس نوشته شد.",
+    "read": "in ketāb dar pāris nushte shod.",
+    "ko": "이 책은 유명한 작가가 썼어요.",
+    "en": "This book was written by a famous writer."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نَقّاشی شُدَن",
+   "pos": "verb",
+   "read": "naqqāshi shodan",
+   "ko": "그리다",
+   "en": "paint",
+   "ex": {
+    "t": "این تابلو را مردی نقاشی کرد.",
+    "read": "in tāblu rā mardi naqqāshi kard.",
+    "ko": "이 그림은 100년 전에 그려졌어요.",
+    "en": "This picture was painted 100 years ago."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِختِراع شُدَن",
+   "pos": "verb",
+   "read": "ekhterā' shodan",
+   "ko": "발명하다",
+   "en": "invent",
+   "ex": {
+    "t": "تلفن در قرن نوزدهم اختراع شد.",
+    "read": "telefon dar qarne nuzdahom ekhterā' shod.",
+    "ko": "전화는 1876년에 발명됐어요.",
+    "en": "The telephone was invented in 1876."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "دُزدیده شُدَن",
+   "pos": "verb",
+   "read": "dozdide shodan",
+   "ko": "도둑맞다",
+   "en": "steal",
+   "ex": {
+    "t": "کیفم دزدیده شد.",
+    "read": "kifam dozdide shod.",
+    "ko": "내 가방이 도둑맞았어요.",
+    "en": "My bag was stolen."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "پیدا شُدَن",
+   "pos": "verb",
+   "read": "pidā shodan",
+   "ko": "찾다",
+   "en": "find",
+   "ex": {
+    "t": "کلید پیدا شد.",
+    "read": "kelid pidā shod.",
+    "ko": "열쇠를 찾았어요.",
+    "en": "The keys were found."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "دَعوَت شُدَن",
+   "pos": "verb",
+   "read": "da'vat shodan",
+   "ko": "초대하다",
+   "en": "invite",
+   "ex": {
+    "t": "ما به مهمانی دعوت شدیم.",
+    "read": "mā be mehmāni da'vat shodim.",
+    "ko": "우리는 파티에 초대받았어요.",
+    "en": "We were invited to the party."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَجروح شُدَن",
+   "pos": "verb",
+   "read": "majruh shodan",
+   "ko": "다치다",
+   "en": "injure",
+   "ex": {
+    "t": "دو نفر مجروح شدند.",
+    "read": "du nafar majruh shodand.",
+    "ko": "두 사람이 다쳤어요.",
+    "en": "Two people were injured."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِفتِتاح شُدَن",
+   "pos": "verb",
+   "read": "eftetāh shodan",
+   "ko": "열다",
+   "en": "open",
+   "ex": {
+    "t": "موزه در سال ۲۰۰۰ افتتاح شد.",
+    "read": "muze dar sāle ۲۰۰۰ eftetāh shod.",
+    "ko": "그 박물관은 2005년에 문을 열었어요.",
+    "en": "The museum was opened in 2005."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مَشهور",
+   "pos": "adj",
+   "read": "mashhur",
+   "ko": "유명한",
+   "en": "famous",
+   "ex": {
+    "t": "این بنا مشهور است.",
+    "read": "in benā mashhur ast.",
+    "ko": "그는 유명한 화가였어요.",
+    "en": "He was a famous painter."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "과거 수동: 과거분사형 + شد · ساخته شد · نوشته شد · دزدیده شد",
+   "en": "Past passive: past participle + شد · ساخته شد · نوشته شد · دزدیده شد"
+  },
+  "explain": {
+   "ko": "과거 수동은 '과거분사형 + شد'입니다: ساخته شد(지어졌다) · نوشته شد(쓰였다) · دزدیده شد(도난당했다) · پیدا شد(발견되었다). 복수 주어는 'شدند'. 시점 표현과 함께: 'در سال ۱۹۶۰ ساخته شد'. 행위자는 'توسط'로 나타냅니다: توسط یک معمار ساخته شد. 일반 사건 설명(건물·책·발명)에 자주 씁니다.",
+   "en": "The past passive is past participle + شد: ساخته شد (was built) · نوشته شد (was written) · دزدیده شد (was stolen) · پیدا شد (was found). Plural subjects take شدند. Pair it with dates: در سال ۱۹۶۰ ساخته شد. The agent takes توسط: توسط یک معمار ساخته شد. It is common for buildings, books and inventions."
+  },
+  "table": {
+   "head": [
+    "동사 / فعل",
+    "수동(과거) / مجهول",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "ساختن",
+     "ساخته شد",
+     "پل ساخته شد."
+    ],
+    [
+     "نوشتن",
+     "نوشته شد",
+     "کتاب نوشته شد."
+    ],
+    [
+     "دزدیدن",
+     "دزدیده شد",
+     "کیفم دزدیده شد."
+    ],
+    [
+     "پیدا کردن",
+     "پیدا شد",
+     "کلید پیدا شد."
+    ],
+    [
+     "복수 / جمع",
+     "~ شدند",
+     "دو نفر مجروح شدند."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "복수 주어는 'شدند'.",
+    "en": "Plural subjects take شدند."
+   },
+   {
+    "ko": "연도는 'در سال ~'.",
+    "en": "Years take در سال ~."
+   },
+   {
+    "ko": "행위자는 'توسط'.",
+    "en": "The agent takes توسط."
+   }
+  ],
+  "examples": [
+   {
+    "t": "این پل در سال ۱۹۶۰ ساخته شد.",
+    "read": "in pol dar sāle ۱۹۶۰ sākhte shod.",
+    "ko": "그 다리는 1990년에 지어졌어요.",
+    "en": "The bridge was built in 1990."
+   },
+   {
+    "t": "این کتاب در پاریس نوشته شد.",
+    "read": "in ketāb dar pāris nushte shod.",
+    "ko": "이 책은 유명한 작가가 썼어요.",
+    "en": "This book was written by a famous writer."
+   },
+   {
+    "t": "کیفم دزدیده شد.",
+    "read": "kifam dozdide shod.",
+    "ko": "전화는 1876년에 발명됐어요.",
+    "en": "The telephone was invented in 1876."
+   },
+   {
+    "t": "کلید پیدا شد.",
+    "read": "kelid pidā shod.",
+    "ko": "내 가방이 도둑맞았어요.",
+    "en": "My bag was stolen."
+   },
+   {
+    "t": "دو نفر مجروح شدند.",
+    "read": "du nafar majruh shodand.",
+    "ko": "우리는 파티에 초대받았어요.",
+    "en": "We were invited to the party."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "این پل در سال ۱۹۶۰ ___ شد.",
+    "options": [
+     "ساخته",
+     "ساخت",
+     "بساز"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "کیفم ___ شد. (stolen)",
+    "options": [
+     "دزدیده",
+     "دزدید",
+     "بدزد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "کلید ___ شد. (found)",
+    "options": [
+     "پیدا",
+     "پیدایی",
+     "پیداها"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "دو نفر مجروح ___.",
+    "options": [
+     "شدند",
+     "شد",
+     "می‌شوند"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این پل کی ساخته شد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 다리는 언제 지어졌어요?",
+     "en": "(Question) When was this bridge built?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "در سال ۱۹۶۰.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "کیفتان چه شد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 책은 누가 썼어요?",
+     "en": "(Question) Who was this book written by?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "دزدیده شد.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این کتاب کجا نوشته شد؟"
+      },
+      {
+       "s": "B",
+       "t": "در پاریس."
+      },
+      {
+       "s": "A",
+       "t": "کی؟"
+      },
+      {
+       "s": "B",
+       "t": "در سال ۱۹۸۰."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 다리는 언제 지어졌어?\nB: 1990년에 지어졌어. 유명한 건축가가 설계했어.\nA: 내 가방이 어제 도둑맞았어.\nB: 정말? 경찰에 알렸어?",
+     "en": "A: When was this bridge built?\nB: It was built in 1990. It was designed by a famous architect.\nA: My bag was stolen yesterday.\nB: Really? Did you tell the police?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "کتاب کجا نوشته شد؟",
+      "options": [
+       "پاریس",
+       "تهران",
+       "لندن"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تلفن در قرن نوزدهم اختراع شد. این موزه در سال ۲۰۰۰ افتتاح شد. این بنا مشهور است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "뉴스입니다. 어젯밤 시내 은행에서 사고가 있었습니다. 두 사람이 다쳤고 경찰이 도착했습니다. 큰 가방이 도둑맞았고 아직 찾지 못했습니다.",
+     "en": "Here is the news. There was an accident at a city bank last night. Two people were injured and the police arrived. A large bag was stolen and it has not been found yet."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "موزه کی افتتاح شد؟",
+      "options": [
+       "۲۰۰۰",
+       "۱۹۸۰",
+       "۱۹۶۰"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه چیزی دزدیده شد؟"
+      },
+      {
+       "s": "B",
+       "t": "کیفم."
+      },
+      {
+       "s": "A",
+       "t": "کی؟"
+      },
+      {
+       "s": "B",
+       "t": "دیشب."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 가방은 언제 도둑맞았어요?\n손님: 어젯밤이요.\n직원: 어디에서요?\n손님: 지하철에서요.",
+     "en": "Officer: When was your bag stolen?\nGuest: Last night.\nOfficer: Where was it stolen?\nGuest: On the subway."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دزدیده شد: ______",
+      "answers": [
+       "کیف"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "زمان: ______",
+      "answers": [
+       "دیشب"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) این پل در سال ۱۹۶۰ ___ شد.\n2) کیفم ___ شد. (stolen)\n3) کلید ___ شد. (found)",
+    "trans": {
+     "ko": "1) 그 다리는 1990년에 지어졌어요. 2) 이 책은 유명한 작가가 썼어요. 3) 전화는 1876년에 발명됐어요.",
+     "en": "1) The bridge was built in 1990. 2) This book was written by a famous writer. 3) The telephone was invented in 1876."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "این پل در سال ۱۹۶۰ ___ شد.",
+      "options": [
+       "ساخته",
+       "ساخت",
+       "بساز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "کیفم ___ شد. (stolen)",
+      "options": [
+       "دزدیده",
+       "دزدید",
+       "بدزد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "کلید ___ شد. (found)",
+      "options": [
+       "پیدا",
+       "پیدایی",
+       "پیداها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "این موزه در سال (1) افتتاح شد. این کتاب در (2) نوشته شد. این بنا (3) است.",
+    "trans": {
+     "ko": "뉴스입니다. 어젯밤 시내 은행에서 사고가 있었습니다. 두 사람이 다쳤고 큰 가방이 도둑맞았습니다.",
+     "en": "Here is the news. There was an accident at a city bank last night. Two people were injured and a large bag was stolen."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "۲۰۰۰",
+       "هزار",
+       "دوم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "پاریس",
+       "پاریسی",
+       "پاریسها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "مشهور",
+       "مشهوری",
+       "مشهورها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "تاریخچه\n۱۹۶۰: پل ساخته شد.\n۱۹۸۰: کتاب نوشته شد.\n۲۰۰۰: موزه افتتاح شد.",
+    "trans": {
+     "ko": "박물관 안내\n이 박물관은 2005년에 문을 열었습니다.\n건축가: 앨런 스미스",
+     "en": "MUSEUM NOTICE\nThis museum was opened in 2005.\nArchitect: Alan Smith"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پل کی ساخته شد؟",
+      "options": [
+       "۱۹۶۰",
+       "۱۹۸۰",
+       "۲۰۰۰"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "موزه کی افتتاح شد؟",
+      "options": [
+       "۲۰۰۰",
+       "۱۹۶۰",
+       "۱۹۸۰"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی دیشب کیفش را گم کرد. کیف دزدیده شد. پلیس کیف را پیدا کرد.",
+    "trans": {
+     "ko": "톰의 가방이 어제 도둑맞았어요. 그것은 지하철에서 일어났어요. 경찰이 가방을 찾았어요.",
+     "en": "Tom's bag was stolen yesterday. It happened on the subway. The police found the bag."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "کیف دزدیده نشد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "کیف پیدا شد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی دوباره کیف خرید.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "این پل در سال ۱۹۶۰ ساخته شد.",
+    "read": "in pol dar sāle ۱۹۶۰ sākhte shod.",
+    "ko": "이 다리는 언제 지어졌어요?",
+    "en": "When was this bridge built?",
+    "situation": {
+     "ko": "과거 사실을 물을 때",
+     "en": "Asking when something was built"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "این کتاب در پاریس نوشته شد.",
+    "read": "in ketāb dar pāris nushte shod.",
+    "ko": "그 다리는 1990년에 지어졌어요.",
+    "en": "The bridge was built in 1990.",
+    "situation": {
+     "ko": "연도를 말할 때",
+     "en": "Saying a year"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "کیفم دزدیده شد.",
+    "read": "kifam dozdide shod.",
+    "ko": "이 책은 누가 썼어요?",
+    "en": "Who was this book written by?",
+    "situation": {
+     "ko": "작가를 물을 때",
+     "en": "Asking who wrote something"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "کلید پیدا شد.",
+    "read": "kelid pidā shod.",
+    "ko": "이 책은 유명한 작가가 썼어요.",
+    "en": "This book was written by a famous writer.",
+    "situation": {
+     "ko": "작가를 말할 때",
+     "en": "Saying the writer"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "دو نفر مجروح شدند.",
+    "read": "du nafar majruh shodand.",
+    "ko": "전화는 1876년에 발명됐어요.",
+    "en": "The telephone was invented in 1876.",
+    "situation": {
+     "ko": "발명을 말할 때",
+     "en": "Talking about an invention"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "تلفن در قرن نوزدهم اختراع شد.",
+    "read": "telefon dar qarne nuzdahom ekhterā' shod.",
+    "ko": "내 가방이 도둑맞았어요.",
+    "en": "My bag was stolen.",
+    "situation": {
+     "ko": "사건을 말할 때",
+     "en": "Reporting a crime"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "موزه در سال ۲۰۰۰ افتتاح شد.",
+    "read": "muze dar sāle ۲۰۰۰ eftetāh shod.",
+    "ko": "우리는 파티에 초대받았어요.",
+    "en": "We were invited to the party.",
+    "situation": {
+     "ko": "초대를 말할 때",
+     "en": "Talking about an invitation"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "ما به مهمانی دعوت شدیم.",
+    "read": "mā be mehmāni da'vat shodim.",
+    "ko": "두 사람이 다쳤어요.",
+    "en": "Two people were injured.",
+    "situation": {
+     "ko": "사고를 말할 때",
+     "en": "Reporting an accident"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ در سال ~ ساخته شد.",
+    "read": "~ dar sāle ~ sākhte shod.",
+    "ko": "~은(는) …됐어요.",
+    "en": "~ was / were + past participle."
+   },
+   {
+    "id": "w2",
+    "t": "~ دزدیده شد.",
+    "read": "~ dozdide shod.",
+    "ko": "~ 년에 …됐어요.",
+    "en": "~ was built in ~."
+   },
+   {
+    "id": "w3",
+    "t": "~ پیدا شد.",
+    "read": "~ pidā shod.",
+    "ko": "누가 ~했어요?",
+    "en": "Who was ~ by?"
+   },
+   {
+    "id": "w4",
+    "t": "~ مجروح شدند.",
+    "read": "~ majruh shodand.",
+    "ko": "~에게 …당했어요.",
+    "en": "~ was stolen."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "과거 수동태로 유명한 건물이나 물건에 대해 3문장으로 써 보세요.",
+    "en": "Write 3 past-passive sentences about a famous building or object."
+   },
+   "must_include": [
+    {
+     "label": "~ ساخته شد",
+     "match": [
+      "ساخته شد"
+     ]
+    },
+    {
+     "label": "~ دزدیده شد",
+     "match": [
+      "دزدیده شد"
+     ]
+    },
+    {
+     "label": "~ پیدا شد",
+     "match": [
+      "پیدا شد"
+     ]
+    }
+   ],
+   "model": "پل در سال ۱۹۶۰ ساخته شد. کیفم دزدیده شد. کلید پیدا شد.",
+   "model_trans": {
+    "ko": "그 다리는 1990년에 지어졌어요. 그 설계는 유명한 건축가가 했어요. 매년 많은 사람이 그곳을 방문해요.",
+    "en": "The bridge was built in 1990. It was designed by a famous architect. Many people visit it every year."
+   }
+  }
+ }
+}
