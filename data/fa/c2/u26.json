@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u26",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 26,
+  "concept": "C2.U26",
+  "status": "live",
+  "title": {
+   "target": "استعاره و استعاره‌یِ مفهومی",
+   "ko": "은유와 개념적 은유",
+   "en": "Metaphor and conceptual metaphor"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِستِعارِه",
+   "pos": "noun",
+   "read": "este'āre",
+   "ko": "은유",
+   "en": "metaphor",
+   "ex": {
+    "t": "این شعر پر از استعاره است.",
+    "read": "in she'r por az este'āre ast.",
+    "ko": "시인은 풍부한 은유를 썼어요.",
+    "en": "The poet used rich metaphors."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "تَشبیه",
+   "pos": "noun",
+   "read": "tashbih",
+   "ko": "직유",
+   "en": "simile",
+   "ex": {
+    "t": "تشبیهی زیبا نوشت.",
+    "read": "tashbihi zibā nevesht.",
+    "ko": "'장미 같은'은 직유예요.",
+    "en": "'Like a rose' is a simile."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مُشَبَّه",
+   "pos": "noun",
+   "read": "moshabbah",
+   "ko": "비유의 본뜻",
+   "en": "tenor",
+   "ex": {
+    "t": "مشبه را پیدا کنید.",
+    "read": "moshabbah rā pidā konid.",
+    "ko": "본뜻과 매개를 구분하세요.",
+    "en": "Distinguish the tenor from the vehicle."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مُشَبَّهٌ‌بِه",
+   "pos": "noun",
+   "read": "moshabbahon-be",
+   "ko": "비유의 매개",
+   "en": "vehicle",
+   "ex": {
+    "t": "مشبه‌به کدام است؟",
+    "read": "moshabbahon-be kedām ast?",
+    "ko": "이 은유의 매개는 여행이에요.",
+    "en": "The vehicle of this metaphor is a journey."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "اِستِعارِه‌یِ مُرده",
+   "pos": "phrase",
+   "read": "este'āre-ye morde",
+   "ko": "죽은 은유",
+   "en": "dead metaphor",
+   "ex": {
+    "t": "«پای میز» استعاره‌ی مرده است.",
+    "read": "«pāye miz» este'āre-ye morde ast.",
+    "ko": "'table leg'는 죽은 은유예요.",
+    "en": "'Table leg' is a dead metaphor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اِستِعارِه‌یِ مَفهومی",
+   "pos": "phrase",
+   "read": "este'āre-ye mafhumi",
+   "ko": "개념적 은유",
+   "en": "conceptual metaphor",
+   "ex": {
+    "t": "استعاره‌ی مفهومی در زبان هست.",
+    "read": "este'āre-ye mafhumi dar zabān hast.",
+    "ko": "'시간은 돈이다'는 개념적 은유예요.",
+    "en": "'Time is money' is a conceptual metaphor."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِستِعارِه‌یِ آمیخته",
+   "pos": "phrase",
+   "read": "este'āre-ye āmikhte",
+   "ko": "혼합 은유",
+   "en": "mixed metaphor",
+   "ex": {
+    "t": "استعاره‌ی آمیخته گیج‌کننده است.",
+    "read": "este'āre-ye āmikhte gij-konande ast.",
+    "ko": "그 연설은 혼합 은유로 가득했어요.",
+    "en": "The speech was full of mixed metaphors."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "کِلیشِه‌ای",
+   "pos": "adj",
+   "read": "kelishe-āy",
+   "ko": "상투적인",
+   "en": "clichéd",
+   "ex": {
+    "t": "تعبیری کلیشه‌ای بود.",
+    "read": "ta'biri kelishe-āy bud.",
+    "ko": "그 표현은 상투적이에요.",
+    "en": "That expression is clichéd."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَداعی کَردَن",
+   "pos": "verb",
+   "read": "tadā'i kardan",
+   "ko": "함축하다",
+   "en": "evoke",
+   "ex": {
+    "t": "واژه خاطره را تداعی کرد.",
+    "read": "vāzhe khātere rā tadā'i kard.",
+    "ko": "그 이미지는 향수를 불러일으켜요.",
+    "en": "The image evokes nostalgia."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بِه صورَتِ مَجازی",
+   "pos": "adv",
+   "read": "be surate majāzi",
+   "ko": "비유적으로",
+   "en": "figuratively",
+   "ex": {
+    "t": "به صورت مجازی به کار رفت.",
+    "read": "be surate majāzi be kār reft.",
+    "ko": "그 말은 비유적으로 쓰였어요.",
+    "en": "The word was used figuratively."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "은유: الف ب است · مشبّه و مشبّه‌به · استعاره‌یِ مرده · مجازی به کار رفتن",
+   "en": "Metaphor: الف ب است · مشبّه و مشبّه‌به · استعاره‌یِ مرده · مجازی به کار رفتن"
+  },
+  "explain": {
+   "ko": "은유는 'الف ب است'(A는 B다)로 직접 말합니다. 직유는 'مانند / چون'을 씁니다. 용어: 'مشبه'(본뜻), 'مشبه‌به'(매개), 'استعاره‌یِ مرده'(죽은 은유), 'استعاره‌یِ مفهومی'(개념적 은유), 'استعاره‌یِ آمیخته'(혼합 은유). 'تداعی کردن'(함축하다). 'به صورت مجازی به کار رفتن'(비유적으로 쓰이다). 상투적이면 'کلیشه‌ای'입니다.",
+   "en": "A metaphor says directly الف ب است (A is B); a simile uses مانند / چون. Terms: مشبه (tenor), مشبه‌به (vehicle), استعاره‌یِ مرده (dead), استعاره‌یِ مفهومی (conceptual), استعاره‌یِ آمیخته (mixed). تداعی کردن = evoke. به صورت مجازی به کار رفتن = used figuratively. Overused = کلیشه‌ای."
+  },
+  "table": {
+   "head": [
+    "용어 / اصطلاح",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "استعاره",
+     "은유",
+     "زندگی سفر است."
+    ],
+    [
+     "تشبیه",
+     "직유",
+     "مانند ماه زیباست."
+    ],
+    [
+     "مشبه / مشبه‌به",
+     "본뜻 / 매개",
+     "زندگی / سفر"
+    ],
+    [
+     "استعاره‌یِ مرده",
+     "죽은 은유",
+     "پای میز."
+    ],
+    [
+     "کلیشه‌ای",
+     "상투적인",
+     "تعبیری کلیشه‌ای."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "직유는 'مانند'를 씁니다.",
+    "en": "Simile uses مانند."
+   },
+   {
+    "ko": "죽은 은유는 은유임을 잊습니다.",
+    "en": "Dead metaphors are no longer felt."
+   },
+   {
+    "ko": "혼합 은유는 피합니다.",
+    "en": "Avoid mixed metaphors."
+   }
+  ],
+  "examples": [
+   {
+    "t": "زندگی سفر است.",
+    "read": "zendegi safar ast.",
+    "ko": "시인은 풍부한 은유를 썼어요.",
+    "en": "The poet used rich metaphors."
+   },
+   {
+    "t": "این شعر پر از استعاره است.",
+    "read": "in she'r por az este'āre ast.",
+    "ko": "'시간은 돈이다'는 개념적 은유예요.",
+    "en": "'Time is money' is a conceptual metaphor."
+   },
+   {
+    "t": "«پای میز» استعاره‌ی مرده است.",
+    "read": "«pāye miz» este'āre-ye morde ast.",
+    "ko": "'장미 같은'은 직유예요.",
+    "en": "'Like a rose' is a simile."
+   },
+   {
+    "t": "تعبیری کلیشه‌ای بود.",
+    "read": "ta'biri kelishe-āy bud.",
+    "ko": "그 표현은 상투적이에요.",
+    "en": "That expression is clichéd."
+   },
+   {
+    "t": "به صورت مجازی به کار رفت.",
+    "read": "be surate majāzi be kār reft.",
+    "ko": "그 말은 비유적으로 쓰였어요.",
+    "en": "The word was used figuratively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "زندگی ___ است.",
+    "options": [
+     "سفر",
+     "مسافر",
+     "سفره"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "«پای میز» استعاره‌یِ ___ است.",
+    "options": [
+     "مرده",
+     "زنده",
+     "تازه"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "تعبیری ___ بود.",
+    "options": [
+     "کلیشه‌ای",
+     "کلیشه",
+     "کلیشی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "به صورت ___ به کار رفت.",
+    "options": [
+     "مجازی",
+     "مجاز",
+     "مجازات"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این شعر چه دارد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) '시간은 돈이다'는 어떤 은유인가요?",
+     "en": "(Question) What kind of metaphor is 'time is money'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "استعاره دارد.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "زندگی چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 은유의 본뜻과 매개란 무엇인가요?",
+     "en": "(Question) What are the tenor and vehicle of a metaphor?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "زندگی سفر است.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "زندگی سفر است."
+      },
+      {
+       "s": "B",
+       "t": "اِین استعاره است."
+      },
+      {
+       "s": "A",
+       "t": "پای میز استعاره‌یِ مرده است."
+      },
+      {
+       "s": "B",
+       "t": "بَله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: '논쟁은 전쟁이다'가 무슨 뜻이야?\nB: 우리가 논쟁을 전쟁처럼 말한다는 뜻이야.\nA: 예를 들면?\nB: 입장을 공격하고 방어한다고 하지.",
+     "en": "A: What does 'argument is war' mean?\nB: It means we talk about argument as if it were war.\nA: For example?\nB: We say we attack and defend positions."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پای میز چیست؟",
+      "options": [
+       "استعاره‌یِ مرده",
+       "تشبیه",
+       "نماد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "شاعر زندگی را سفر می‌داند و اِین استعاره‌ای مفهومی است. مشبه زندگی و مشبه‌به سفر است. پای میز استعاره‌یِ مرده است. استعاره‌یِ آمیخته گیج‌کننده است و تعبیر کلیشه‌ای خواننده را خسته می‌کند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "개념적 은유 이론에 따르면 은유는 단순한 장식이 아니라 사고의 방식입니다. 우리는 시간을 돈처럼, 논쟁을 전쟁처럼 이해합니다. 이런 은유는 일상 언어에 깊이 스며들어 있어서 대부분 의식하지 못합니다.",
+     "en": "According to conceptual metaphor theory, metaphor is not mere decoration but a way of thinking. We understand time as money and argument as war. Such metaphors are so deeply embedded in everyday language that we mostly do not notice them."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مشبه‌به چیست؟",
+      "options": [
+       "سفر",
+       "زندگی",
+       "شاعر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مشبه؟"
+      },
+      {
+       "s": "B",
+       "t": "دانش‌آموز: زندگی."
+      },
+      {
+       "s": "A",
+       "t": "مشبه‌به؟"
+      },
+      {
+       "s": "B",
+       "t": "دانش‌آموز: سفر."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교사: 이 시의 은유를 분석해 봅시다.\n학생: 본뜻은 삶이고 매개는 강입니다.\n교사: 그 이미지는 무엇을 불러일으키나요?\n학생: 흐름과 변화를 불러일으킵니다.",
+     "en": "Teacher: Let's analyse the metaphor in this poem.\nStudent: The tenor is life and the vehicle is a river.\nTeacher: What does the image evoke?\nStudent: It evokes flow and change."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دانش‌آموز: ______",
+      "answers": [
+       "زندگی"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "دانش‌آموز: ______",
+      "answers": [
+       "سفر"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) زندگی ___ است.\n2) «پای میز» استعاره‌یِ ___ است.\n3) به صورت ___ به کار رفت.",
+    "trans": {
+     "ko": "1) 시인은 풍부한 은유를 썼어요. 2) '시간은 돈이다'는 개념적 은유예요. 3) 그 표현은 상투적이에요.",
+     "en": "1) The poet used rich metaphors. 2) 'Time is money' is a conceptual metaphor. 3) That expression is clichéd."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "زندگی ___ است.",
+      "options": [
+       "سفر",
+       "مسافر",
+       "سفره"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "«پای میز» استعاره‌یِ ___ است.",
+      "options": [
+       "مرده",
+       "زنده",
+       "تازه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "به صورت ___ به کار رفت.",
+      "options": [
+       "مجازی",
+       "مجاز",
+       "مجازات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "شاعر زندگی را سفر می‌داند. (1) زندگی است. (2) سفر است. استعاره‌یِ (3) گیج‌کننده است.",
+    "trans": {
+     "ko": "연설은 혼합 은유로 가득했다. 정치인은 배를 이끌면서 동시에 불을 끄겠다고 말했다. 청중은 이미지가 흐려졌다고 느꼈다.",
+     "en": "The speech was full of mixed metaphors. The politician said he would steer the ship and put out fires at the same time. The audience felt the image was blurred."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "مشبه",
+       "مشبه‌به",
+       "مشتق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "مشبه‌به",
+       "مشبه",
+       "مشتق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "آمیخته",
+       "آمیزه",
+       "آمیزش"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقاله\nاستعاره‌ها فقط زیور شعر نیستند؛ شیوه‌یِ اندیشیدن را شکل می‌دهند. وقتی زندگی را سفر می‌نامیم، مفهومی انتزاعی را با تجربه‌ای ملموس می‌فهمیم. اما استعاره‌های کلیشه‌ای اثر خود را از دست می‌دهند.",
+    "trans": {
+     "ko": "언어 칼럼\n은유로 생각하기\n우리는 시간을 돈처럼 쓰고 아낀다. 이런 은유는 일상 언어에 너무 깊이 스며 있어 대부분 의식하지 못한다. 그러나 은유를 의식하면 사고의 틀을 비판적으로 살필 수 있다.",
+     "en": "LANGUAGE COLUMN\nThinking in metaphor\nWe spend and save time as if it were money. Such metaphors are so deeply embedded in daily language that we mostly fail to notice them. But once we notice metaphor, we can examine our frames of thought critically."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "استعاره‌ها چِه می‌کنند؟",
+      "options": [
+       "شیوه‌یِ اندیشیدن را شکل می‌دهند",
+       "فقط زیور اند",
+       "بی‌اثرند"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "استعاره‌یِ کلیشه‌ای چِه می‌شود؟",
+      "options": [
+       "اثرش را از دست می‌دهد",
+       "قوی‌تر می‌شود",
+       "تازه می‌شود"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا شعری خواند. او مشبه و مشبه‌به را پیدا کرد. استاد او را تشویق کرد.",
+    "trans": {
+     "ko": "칼럼은 우리가 시간을 돈처럼 쓰고 아낀다고 본다. 칼럼은 우리가 은유를 항상 의식한다고 본다. 칼럼은 은유를 의식하면 사고의 틀을 살필 수 있다고 본다.",
+     "en": "The column says we spend and save time as if it were money. The column says we always notice metaphors. The column says noticing metaphor lets us examine frames of thought."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا چیزی پیدا نکرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "استاد او را تشویق کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا مهندس است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "زندگی سفر است.",
+    "read": "zendegi safar ast.",
+    "ko": "우리는 시간을 돈처럼 쓰고 아끼고 낭비합니다.",
+    "en": "We spend, save and waste time as if it were money.",
+    "situation": {
+     "ko": "개념적 은유를 설명할 때",
+     "en": "Explaining a conceptual metaphor"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "این شعر پر از استعاره است.",
+    "read": "in she'r por az este'āre ast.",
+    "ko": "논쟁에서 우리는 입장을 공격하고 방어합니다.",
+    "en": "In an argument we attack and defend positions.",
+    "situation": {
+     "ko": "논쟁은 전쟁이라는 은유",
+     "en": "The argument-is-war metaphor"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "«پای میز» استعاره‌ی مرده است.",
+    "read": "«pāye miz» este'āre-ye morde ast.",
+    "ko": "은유의 본뜻과 매개를 구분해야 합니다.",
+    "en": "One must distinguish the tenor of a metaphor from its vehicle.",
+    "situation": {
+     "ko": "분석할 때",
+     "en": "Analysing a metaphor"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "تعبیری کلیشه‌ای بود.",
+    "read": "ta'biri kelishe-āy bud.",
+    "ko": "table leg는 이미 죽은 은유가 되었습니다.",
+    "en": "'Table leg' has become a dead metaphor.",
+    "situation": {
+     "ko": "죽은 은유를 말할 때",
+     "en": "Speaking of dead metaphors"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "به صورت مجازی به کار رفت.",
+    "read": "be surate majāzi be kār reft.",
+    "ko": "혼합 은유는 이미지를 흐리게 합니다.",
+    "en": "Mixed metaphors blur the image.",
+    "situation": {
+     "ko": "문체를 비판할 때",
+     "en": "Criticising style"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "استعاره‌ی مفهومی در زبان هست.",
+    "read": "este'āre-ye mafhumi dar zabān hast.",
+    "ko": "그 상투적인 은유는 더 이상 효과가 없습니다.",
+    "en": "That clichéd metaphor no longer has any effect.",
+    "situation": {
+     "ko": "상투성을 비판할 때",
+     "en": "Criticising cliché"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "واژه خاطره را تداعی کرد.",
+    "read": "vāzhe khātere rā tadā'i kard.",
+    "ko": "그 이미지는 상실감을 불러일으킵니다.",
+    "en": "The image evokes a sense of loss.",
+    "situation": {
+     "ko": "효과를 말할 때",
+     "en": "Describing effect"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "تشبیهی زیبا نوشت.",
+    "read": "tashbihi zibā nevesht.",
+    "ko": "은유는 단순한 장식이 아니라 사고의 방식입니다.",
+    "en": "Metaphor is not mere decoration but a way of thinking.",
+    "situation": {
+     "ko": "핵심 주장을 말할 때",
+     "en": "Stating a key claim"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ ~ است.",
+    "read": "~ ~ ast.",
+    "ko": "A는 B이다.",
+    "en": "A is B"
+   },
+   {
+    "id": "w2",
+    "t": "مشبه و مشبه‌به.",
+    "read": "moshabbah o moshabbahon-be.",
+    "ko": "본뜻과 매개.",
+    "en": "tenor and vehicle"
+   },
+   {
+    "id": "w3",
+    "t": "استعاره‌ی مرده.",
+    "read": "este'āre-ye morde.",
+    "ko": "죽은 은유.",
+    "en": "dead metaphor"
+   },
+   {
+    "id": "w4",
+    "t": "به صورت مجازی به کار رفت.",
+    "read": "be surate majāzi be kār reft.",
+    "ko": "비유적으로 쓰이다.",
+    "en": "be used figuratively"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "은유를 사용해 4문장을 쓰고, 마지막 문장에서 본뜻과 매개를 밝혀 보세요.",
+    "en": "Write four sentences using a metaphor and identify its tenor and vehicle in the last sentence."
+   },
+   "must_include": [
+    {
+     "label": "استعاره",
+     "match": [
+      "استعاره"
+     ]
+    },
+    {
+     "label": "مشبه",
+     "match": [
+      "مشبه"
+     ]
+    },
+    {
+     "label": "استعاره‌یِ مرده",
+     "match": [
+      "مرده"
+     ]
+    }
+   ],
+   "model": "زندگی سفر است. مشبه و مشبه‌به را پیدا کنید. اِین استعاره‌یِ مرده است. به صورت مجازی به کار رفت.",
+   "model_trans": {
+    "ko": "인생은 긴 여행이에요. 우리는 길을 잃기도 하고 지름길을 찾기도 해요. 그 이미지는 방향을 찾는 삶을 불러일으켜요. 이 은유에서 본뜻은 인생이고 매개는 여행이에요.",
+    "en": "Life is a long journey. We lose our way and sometimes find shortcuts. The image evokes a life searching for direction. In this metaphor the tenor is life and the vehicle is the journey."
+   }
+  }
+ }
+}

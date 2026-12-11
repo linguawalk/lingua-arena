@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u44",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 44,
+  "concept": "C2.U44",
+  "status": "live",
+  "title": {
+   "target": "صورت‌جلسه و مکاتبات رسمی",
+   "ko": "회의록과 공식 서신",
+   "en": "Minutes and formal correspondence"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "صورت‌جَلسِه",
+   "pos": "noun",
+   "read": "surt-jalse",
+   "ko": "회의록",
+   "en": "minutes",
+   "ex": {
+    "t": "صورت‌جلسه را نوشتم.",
+    "read": "surt-jalse rā neveshtam.",
+    "ko": "회의록은 이틀 안에 배포돼요.",
+    "en": "The minutes are circulated within two days."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مُصَوَّباتِ اِجرایی",
+   "pos": "phrase",
+   "read": "mosavvabāte ejrāyi",
+   "ko": "실행 사항",
+   "en": "action points",
+   "ex": {
+    "t": "مصوبات اجرایی را فهرست کردم.",
+    "read": "mosavvabāte ejrāyi rā fehrest kardam.",
+    "ko": "실행 사항을 정리했어요.",
+    "en": "I listed the action points."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اِین نامِه را می‌نِویسَم",
+   "pos": "phrase",
+   "read": "in nāme rā mi-neuysam",
+   "ko": "~하기 위해 편지를 씁니다",
+   "en": "I am writing to",
+   "ex": {
+    "t": "این نامه را برای پیگیری می‌نویسم.",
+    "read": "in nāme rā barāye pigiri mi-neuysam.",
+    "ko": "문의하고자 편지를 씁니다.",
+    "en": "I am writing to enquire."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "پیوَست تَقدیم مِی‌شَوَد",
+   "pos": "phrase",
+   "read": "pivast taqdim mi-shavad",
+   "ko": "첨부해 드립니다",
+   "en": "please find attached",
+   "ex": {
+    "t": "پیوست گزارش تقدیم می‌شود.",
+    "read": "pivaste gozāresh taqdim mi-shavad.",
+    "ko": "보고서를 첨부해 드립니다.",
+    "en": "Please find attached the report."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "با اِحتِرام",
+   "pos": "phrase",
+   "read": "bā ehterām",
+   "ko": "경구(격식 있는 맺음말)",
+   "en": "yours faithfully",
+   "ex": {
+    "t": "با احترام.",
+    "read": "bā ehterām.",
+    "ko": "받는 사람을 모를 때는 yours faithfully로 맺어요.",
+    "en": "Use yours faithfully when you do not know the recipient."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "با اَفسوس اِطِّلاع مِی‌دَهیم",
+   "pos": "phrase",
+   "read": "bā afsus ettelā' mi-dahim",
+   "ko": "유감스럽게도 알려 드립니다",
+   "en": "regret to inform",
+   "ex": {
+    "t": "با افسوس اطلاع می‌دهیم که رد شد.",
+    "read": "bā afsus ettelā' mi-dahim ke radd shod.",
+    "ko": "유감스럽게도 알려 드립니다.",
+    "en": "We regret to inform you."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "حاضِر",
+   "pos": "noun",
+   "read": "hāzer",
+   "ko": "참석자",
+   "en": "attendee",
+   "ex": {
+    "t": "هشت حاضر بودند.",
+    "read": "hasht hāzer budand.",
+    "ko": "참석자는 열 명이었어요.",
+    "en": "There were ten attendees."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "دَستورِ جَلسِه",
+   "pos": "phrase",
+   "read": "dasture jalse",
+   "ko": "안건",
+   "en": "agenda item",
+   "ex": {
+    "t": "دستور جلسه را خواندیم.",
+    "read": "dasture jalse rā khānadim.",
+    "ko": "첫 안건은 예산이었어요.",
+    "en": "The first agenda item was the budget."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَصویب کَردَن",
+   "pos": "verb",
+   "read": "tasuyb kardan",
+   "ko": "승인하다",
+   "en": "approve",
+   "ex": {
+    "t": "طرح را تصویب کردند.",
+    "read": "tarh rā tasuyb kardand.",
+    "ko": "위원회는 계획을 승인했어요.",
+    "en": "The committee approved the plan."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "چَشم‌بِه‌راه",
+   "pos": "phrase",
+   "read": "chashm-be-rāh",
+   "ko": "회신을 기다리다",
+   "en": "look forward to your reply",
+   "ex": {
+    "t": "چشم‌به‌راه پاسخ هستم.",
+    "read": "chashm-be-rāhe pāsokh hastam.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to your reply."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "회의록·공식 서신: این نامه را برای ~ می‌نویسم · پیوست ~ تقدیم می‌شود · با افسوس به اطلاع می‌رسانیم ~ · منتظر پاسخ شما هستم",
+   "en": "Minutes and letters: این نامه را برای ~ می‌نویسم · پیوست ~ تقدیم می‌شود · با افسوس به اطلاع می‌رسانیم ~ · منتظر پاسخ شما هستم"
+  },
+  "explain": {
+   "ko": "공식 서신은 정해진 틀이 있습니다. 목적: 'این نامه را برای ~ می‌نویسم'. 첨부: 'پیوست ~ تقدیم می‌شود'. 불행한 소식: 'با افسوس به اطلاع می‌رسانیم ~'. 맺음: 'منتظر پاسخ شما هستم', '경구'는 'با احترام'. 회의록: 'صورت‌جلسه', '실행 사항'은 'مصوبات اجرایی', '안건'은 'دستور جلسه', '승인하다'는 'تصویب کردن', '참석자'는 'حاضر'. 간결하고 정중하게 씁니다.",
+   "en": "Formal letters follow a fixed frame. Purpose: این نامه را برای ~ می‌نویسم. Attachment: پیوست ~ تقدیم می‌شود. Bad news: با افسوس به اطلاع می‌رسانیم ~. Closing: منتظر پاسخ شما هستم; با احترام (yours faithfully). Minutes: صورت‌جلسه; action points: مصوبات اجرایی; agenda: دستور جلسه; approve: تصویب کردن; attendee: حاضر. Be concise and polite."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "این نامه را برای ~ می‌نویسم",
+     "~하기 위해 씁니다",
+     "برای پیگیری می‌نویسم."
+    ],
+    [
+     "پیوست ~ تقدیم می‌شود",
+     "~를 첨부합니다",
+     "پیوست گزارش تقدیم می‌شود."
+    ],
+    [
+     "با افسوس به اطلاع می‌رسانیم",
+     "유감스럽게도 알립니다",
+     "رد شد."
+    ],
+    [
+     "منتظر پاسخ شما هستم",
+     "회신을 기다립니다",
+     "منتظر پاسخ هستم."
+    ],
+    [
+     "صورت‌جلسه",
+     "회의록",
+     "صورت‌جلسه نوشتم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'پیوست'는 첨부 서류입니다.",
+    "en": "پیوست = attachment."
+   },
+   {
+    "ko": "'با احترام'은 맺음말입니다.",
+    "en": "با احترام closes the letter."
+   },
+   {
+    "ko": "격식 있는 문체를 유지합니다.",
+    "en": "Keep the formal register."
+   }
+  ],
+  "examples": [
+   {
+    "t": "صورت‌جلسه را نوشتم.",
+    "read": "surt-jalse rā neveshtam.",
+    "ko": "회의록은 이틀 안에 배포돼요.",
+    "en": "The minutes are circulated within two days."
+   },
+   {
+    "t": "این نامه را برای پیگیری می‌نویسم.",
+    "read": "in nāme rā barāye pigiri mi-neuysam.",
+    "ko": "실행 사항을 정리했어요.",
+    "en": "I listed the action points."
+   },
+   {
+    "t": "پیوست گزارش تقدیم می‌شود.",
+    "read": "pivaste gozāresh taqdim mi-shavad.",
+    "ko": "문의하고자 편지를 씁니다.",
+    "en": "I am writing to enquire."
+   },
+   {
+    "t": "با افسوس اطلاع می‌دهیم که رد شد.",
+    "read": "bā afsus ettelā' mi-dahim ke radd shod.",
+    "ko": "보고서를 첨부해 드립니다.",
+    "en": "Please find attached the report."
+   },
+   {
+    "t": "چشم‌به‌راه پاسخ هستم.",
+    "read": "chashm-be-rāhe pāsokh hastam.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to your reply."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "این ___ را برای پیگیری می‌نویسم.",
+    "options": [
+     "نامه",
+     "نام",
+     "نامی"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ گزارش تقدیم می‌شود.",
+    "options": [
+     "پیوست",
+     "پیوند",
+     "پیوسته"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "با ___ اطلاع می‌دهیم.",
+    "options": [
+     "افسوس",
+     "افسون",
+     "افسر"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "طرح را ___ کردند.",
+    "options": [
+     "تصویب",
+     "تصویر",
+     "تصور"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نامه را چرا نوشتید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 회의록에는 무엇을 기록하나요?",
+     "en": "(Question) What do you record in minutes?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "برای پیگیری.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نتیجه چه شد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 'Yours faithfully'는 언제 쓰나요?",
+     "en": "(Question) When do you use 'Yours faithfully'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "تصویب شد.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این نامه را برای پیگیری می‌نویسم."
+      },
+      {
+       "s": "B",
+       "t": "پیوست گزارش تقدیم می‌شود."
+      },
+      {
+       "s": "A",
+       "t": "منتظر پاسخ هستم."
+      },
+      {
+       "s": "B",
+       "t": "با احترام."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 편지를 어떻게 시작해야 할까?\nB: I am writing to enquire about로 시작해.\nA: 첨부 파일은?\nB: Please find attached라고 써.",
+     "en": "A: How should I begin the letter?\nB: Begin with 'I am writing to enquire about'.\nA: And the attachment?\nB: Write 'Please find attached'."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی پیوست شد؟",
+      "options": [
+       "گزارش",
+       "عکس",
+       "پول"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "صورت‌جلسه نوشته شد و دستور جلسه خوانده شد. هشت نفر حاضر بودند و طرح را تصویب کردند. مصوبات اجرایی فهرست شد. با افسوس به اطلاع می‌رسانیم که درخواست رد شد. منتظر پاسخ شما هستم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "공식 서신은 정해진 형식과 격식 있는 표현을 따릅니다. 수신인을 알면 Yours sincerely, 모르면 Yours faithfully로 맺습니다. 회의록은 참석자, 안건, 결정, 실행 사항을 객관적이고 간결하게 기록하며 현재 또는 과거 시제의 수동태를 즐겨 씁니다.",
+     "en": "Formal correspondence follows a set format and formal expressions. When the recipient is known, close with Yours sincerely; when unknown, with Yours faithfully. Minutes record attendees, agenda items, decisions and action points objectively and concisely, often using the passive in the present or past tense."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چند نفر حاضر بودند؟",
+      "options": [
+       "هشت",
+       "ده",
+       "دو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نتیجه؟"
+      },
+      {
+       "s": "B",
+       "t": "تصویب شد."
+      },
+      {
+       "s": "A",
+       "t": "حاضران؟"
+      },
+      {
+       "s": "B",
+       "t": "هشت."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "비서: 회의록은 언제까지 배포할까요?\n의장: 이틀 안에 부탁드립니다.\n비서: 실행 사항은 어떻게 기록할까요?\n의장: 담당자와 기한을 함께 적어 주세요.",
+     "en": "Secretary: By when should I circulate the minutes?\nChair: Within two days, please.\nSecretary: How should I record the action points?\nChair: Please include the person responsible and the deadline."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "عضو: ______ شد",
+      "answers": [
+       "تصویب"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "عضو: ______",
+      "answers": [
+       "هشت"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) این ___ را برای پیگیری می‌نویسم.\n2) ___ گزارش تقدیم می‌شود.\n3) طرح را ___ کردند.",
+    "trans": {
+     "ko": "1) 회의록은 이틀 안에 배포돼요. 2) 실행 사항을 정리했어요. 3) 보고서를 첨부해 드립니다.",
+     "en": "1) The minutes are circulated within two days. 2) I listed the action points. 3) Please find attached the report."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "این ___ را برای پیگیری می‌نویسم.",
+      "options": [
+       "نامه",
+       "نام",
+       "نامی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ گزارش تقدیم می‌شود.",
+      "options": [
+       "پیوست",
+       "پیوند",
+       "پیوسته"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "طرح را ___ کردند.",
+      "options": [
+       "تصویب",
+       "تصویر",
+       "تصور"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) جلسه نوشته شد. (2) اجرایی فهرست شد. منتظر (3) شما هستم.",
+    "trans": {
+     "ko": "위원회는 계획을 승인하기로 결정했다. 참석자는 열 명이었다. 실행 사항은 담당자와 기한과 함께 기록되었다.",
+     "en": "The committee resolved to approve the plan. There were ten attendees. The action points were recorded with the person responsible and the deadline."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "صورت‌جلسه",
+       "صورت",
+       "جلسه‌ای"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "مصوبات",
+       "مصوب",
+       "مصیبت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "پاسخ",
+       "پاسخی",
+       "پاسخگو"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نامه\nآقای محترم، این نامه را برای پیگیری درخواست شما می‌نویسم. با افسوس به اطلاع می‌رسانیم که درخواست رد شد. پیوست توضیحات تقدیم می‌شود. منتظر پاسخ شما هستم.",
+    "trans": {
+     "ko": "업무 가이드\n공식 서신 쓰기\n서신은 I am writing to ...로 목적을 밝히며 시작하세요. 본문은 간결하게 쓰고 첨부 파일이 있으면 알려 주세요. 수신인을 모르면 Yours faithfully로 맺으세요.",
+     "en": "BUSINESS GUIDE\nWriting formal letters\nBegin a letter by stating its purpose with I am writing to ... Keep the body concise and mention any attachments. If the recipient is unknown, close with Yours faithfully."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نامه برای چه نوشته شده؟",
+      "options": [
+       "پیگیری درخواست",
+       "دعوت",
+       "تشکر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "درخواست چه شد؟",
+      "options": [
+       "رد شد",
+       "تصویب شد",
+       "نیمه‌کاره ماند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا صورت‌جلسه را نوشت. او مصوبات اجرایی را فهرست کرد. مدیر آن را تصویب کرد.",
+    "trans": {
+     "ko": "가이드는 서신을 목적을 밝히며 시작하라고 한다. 가이드는 수신인을 모를 때 Yours sincerely로 맺으라고 한다. 가이드는 본문을 간결하게 쓰라고 한다.",
+     "en": "The guide says to begin a letter by stating its purpose. The guide says to close with Yours sincerely when the recipient is unknown. The guide says to keep the body concise."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مدیر آن را رد کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا صورت‌جلسه نوشت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا خبرنگار است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "صورت‌جلسه را نوشتم.",
+    "read": "surt-jalse rā neveshtam.",
+    "ko": "위원회는 예산안을 승인하기로 결정했습니다.",
+    "en": "The committee resolved to approve the budget proposal.",
+    "situation": {
+     "ko": "회의록에서 결정을 기록할 때",
+     "en": "Recording a decision in minutes"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "این نامه را برای پیگیری می‌نویسم.",
+    "read": "in nāme rā barāye pigiri mi-neuysam.",
+    "ko": "실행 사항은 담당자와 기한과 함께 기록되었습니다.",
+    "en": "The action points were recorded with the person responsible and the deadline.",
+    "situation": {
+     "ko": "실행 사항을 기록할 때",
+     "en": "Recording action points"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "پیوست گزارش تقدیم می‌شود.",
+    "read": "pivaste gozāresh taqdim mi-shavad.",
+    "ko": "문의하고자 이 편지를 씁니다.",
+    "en": "I am writing to enquire about the position.",
+    "situation": {
+     "ko": "서신을 시작할 때",
+     "en": "Opening a letter"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "با افسوس اطلاع می‌دهیم که رد شد.",
+    "read": "bā afsus ettelā' mi-dahim ke radd shod.",
+    "ko": "보고서를 첨부해 드립니다.",
+    "en": "Please find attached the report for your review.",
+    "situation": {
+     "ko": "첨부를 안내할 때",
+     "en": "Mentioning attachments"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "چشم‌به‌راه پاسخ هستم.",
+    "read": "chashm-be-rāhe pāsokh hastam.",
+    "ko": "지원해 주셔서 감사하지만 유감스럽게도 알려 드립니다.",
+    "en": "Thank you for applying, but we regret to inform you of our decision.",
+    "situation": {
+     "ko": "거절을 전할 때",
+     "en": "Delivering a refusal"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "دستور جلسه را خواندیم.",
+    "read": "dasture jalse rā khānadim.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to hearing from you.",
+    "situation": {
+     "ko": "서신을 마칠 때",
+     "en": "Closing a letter"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "طرح را تصویب کردند.",
+    "read": "tarh rā tasuyb kardand.",
+    "ko": "수신인을 모를 때는 'Dear Sir or Madam'과 'Yours faithfully'를 씁니다.",
+    "en": "When the recipient is unknown, use 'Dear Sir or Madam' and 'Yours faithfully'.",
+    "situation": {
+     "ko": "서신 형식",
+     "en": "Letter format"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هشت حاضر بودند.",
+    "read": "hasht hāzer budand.",
+    "ko": "회의록은 객관적이고 간결해야 합니다.",
+    "en": "Minutes must be objective and concise.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "این نامه را برای ~ می‌نویسم.",
+    "read": "in nāme rā barāye ~ mi-neuysam.",
+    "ko": "~하기 위해 편지를 씁니다.",
+    "en": "I am writing to ..."
+   },
+   {
+    "id": "w2",
+    "t": "پیوست ~ تقدیم می‌شود.",
+    "read": "pivaste ~ taqdim mi-shavad.",
+    "ko": "첨부해 드립니다.",
+    "en": "Please find attached ..."
+   },
+   {
+    "id": "w3",
+    "t": "با افسوس اطلاع می‌دهیم که ~.",
+    "read": "bā afsus ettelā' mi-dahim ke ~.",
+    "ko": "유감스럽게도 알려 드립니다.",
+    "en": "We regret to inform you ..."
+   },
+   {
+    "id": "w4",
+    "t": "منتظر پاسخ شما هستم.",
+    "read": "montazere pāsokhe shomā hastam.",
+    "ko": "회신을 기다리겠습니다.",
+    "en": "I look forward to hearing from you."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "회의록 형식으로 결정, 실행 사항, 다음 회의를 4문장으로 써 보세요.",
+    "en": "Write four sentences in minutes style covering a decision, action points and the next meeting."
+   },
+   "must_include": [
+    {
+     "label": "می‌نویسم",
+     "match": [
+      "می‌نویسم"
+     ]
+    },
+    {
+     "label": "پیوست",
+     "match": [
+      "پیوست"
+     ]
+    },
+    {
+     "label": "منتظر",
+     "match": [
+      "منتظر"
+     ]
+    }
+   ],
+   "model": "این نامه را برای پیگیری می‌نویسم. پیوست گزارش تقدیم می‌شود. با افسوس اطلاع می‌دهیم که رد شد. منتظر پاسخ شما هستم.",
+   "model_trans": {
+    "ko": "위원회는 예산안을 승인하기로 결정했습니다. 재무 담당자는 다음 주까지 수정안을 제출해야 합니다. 실행 사항은 담당자와 기한과 함께 기록되었습니다. 다음 회의는 다음 달 첫째 주에 열립니다.",
+    "en": "The committee resolved to approve the budget proposal. The finance officer is to submit a revised version by next week. The action points were recorded with the person responsible and the deadline. The next meeting will be held in the first week of next month."
+   }
+  }
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u03",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 3,
+  "concept": "C2.U03",
+  "status": "live",
+  "title": {
+   "target": "جمله‌یِ شکافته و تأکید بر کانون",
+   "ko": "분열문과 의사분열문으로 초점 두기",
+   "en": "Cleft and pseudo-cleft focus"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "تَعیین‌کُنَنده",
+   "pos": "adj",
+   "read": "ta'iin-konande",
+   "ko": "결정적인",
+   "en": "decisive",
+   "ex": {
+    "t": "نقشی تعیین‌کننده داشت.",
+    "read": "naqshi ta'iin-konande dāsht.",
+    "ko": "그것이 결정적인 요인이었어요.",
+    "en": "That was the decisive factor."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "تَأکید کَردَن",
+   "pos": "verb",
+   "read": "tākid kardan",
+   "ko": "강조하다",
+   "en": "stress",
+   "ex": {
+    "t": "بر دقت تأکید کرد.",
+    "read": "bar deqqat tākid kard.",
+    "ko": "그는 정직의 중요성을 강조했어요.",
+    "en": "He stressed the importance of honesty."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "باعِث شُدَن",
+   "pos": "phrase",
+   "read": "bā'es shodan",
+   "ko": "원인이 되다",
+   "en": "give rise to",
+   "ex": {
+    "t": "اشتباهی کوچک باعث بحران شد.",
+    "read": "eshtebāhi kuchak bā'ese bohrān shod.",
+    "ko": "그 사건이 논란을 낳았어요.",
+    "en": "The incident gave rise to controversy."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "لُبِّ مَطلَب",
+   "pos": "noun",
+   "read": "lobbe matlab",
+   "ko": "핵심",
+   "en": "crux",
+   "ex": {
+    "t": "لب مطلب اعتماد است.",
+    "read": "lobbe matlab e'temād ast.",
+    "ko": "문제의 핵심은 신뢰예요.",
+    "en": "The crux of the matter is trust."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "چیزی جُز ~ نیست",
+   "pos": "phrase",
+   "read": "chizi joz ~ nist",
+   "ko": "~에 불과하다",
+   "en": "amount to nothing more than",
+   "ex": {
+    "t": "چیزی جز یک بهانه نیست.",
+    "read": "chizi joz yek bahāne nist.",
+    "ko": "그건 변명에 불과해요.",
+    "en": "That amounts to nothing more than an excuse."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "دَقیقاً",
+   "pos": "adv",
+   "read": "daqiqan",
+   "ko": "정확히",
+   "en": "precisely",
+   "ex": {
+    "t": "دقیقا همین را گفتم.",
+    "read": "daqiqan hamin rā goftam.",
+    "ko": "정확히 그 점이 문제예요.",
+    "en": "That is precisely the problem."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "قَصد داشتَن",
+   "pos": "verb",
+   "read": "qasd dāshtan",
+   "ko": "의도하다",
+   "en": "intend",
+   "ex": {
+    "t": "قصدم توهین نبود.",
+    "read": "qasdam tuhin nebud.",
+    "ko": "나는 상처를 줄 의도는 없었어요.",
+    "en": "I never intended to hurt anyone."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "سوءتَفاهُم",
+   "pos": "noun",
+   "read": "su'tafāhom",
+   "ko": "오해",
+   "en": "misunderstanding",
+   "ex": {
+    "t": "یک سوءتفاهم بود.",
+    "read": "yek su'tafāhom bud.",
+    "ko": "그건 단순한 오해였어요.",
+    "en": "It was merely a misunderstanding."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "بی‌تَردید",
+   "pos": "adv",
+   "read": "bi-tardid",
+   "ko": "명백히",
+   "en": "unmistakably",
+   "ex": {
+    "t": "بی‌تردید مهم است.",
+    "read": "bi-tardid mohem ast.",
+    "ko": "그의 의도는 명백히 드러났어요.",
+    "en": "His intention was unmistakably clear."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "هَمان",
+   "pos": "phrase",
+   "read": "hamān",
+   "ko": "바로 그",
+   "en": "the very",
+   "ex": {
+    "t": "همان مرد را دیدم.",
+    "read": "hamān mard rā didam.",
+    "ko": "바로 그 사람이 나를 도왔어요.",
+    "en": "It was the very person who helped me."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "분열문: آنچه ~ است ~ · این ~ بود که ~ · تنها کاری که کردم ~ · دلیل ~ این است که ~",
+   "en": "Cleft: آنچه ~ است ~ · این ~ بود که ~ · تنها کاری که کردم ~ · دلیل ~ این است که ~"
+  },
+  "explain": {
+   "ko": "분열문은 정보를 문두로 모아 초점을 줍니다. 'آنچه ~ است ~ است'(What ~ is ~). 'اِین ~ بود کِه ~'(It was ~ that ~). '~ فقط ~ کردم'(All I did was). 'دلیل ~ اِین است کِه ~'. 어휘: تعیین‌کننده · لب مطلب · چیزی جز ~ نیست · دقیقاً · سوءتفاهم. 강조를 과용하지 않습니다.",
+   "en": "Clefts front information for focus. آنچه ~ است ~ است (What ~ is ~). اِین ~ بود کِه ~ (It was ~ that ~). ~ فقط ~ کردم (All I did was). دلیل ~ اِین است کِه ~. Words: تعیین‌کننده · لب مطلب · چیزی جز ~ نیست · دقیقاً · سوءتفاهم. Do not overuse emphasis."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "آنچه ~ است ~",
+     "~인 것은 ~이다",
+     "آنچه می‌خواهم صداقت است."
+    ],
+    [
+     "این ~ بود که ~",
+     "~한 것은 ~였다",
+     "این علی بود که آمد."
+    ],
+    [
+     "تنها کاری که کردم ~",
+     "내가 한 일은 ~뿐",
+     "تنها کاری که کردم کمک بود."
+    ],
+    [
+     "دلیل ~ این است که ~",
+     "~의 이유는 ~",
+     "دلیلش این است که نمی‌داند."
+    ],
+    [
+     "چیزی جز ~ نیست",
+     "~에 불과하다",
+     "چیزی جز بهانه نیست."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'آنچه'는 선행사 없는 관계사입니다.",
+    "en": "آنچه is a free relative."
+   },
+   {
+    "ko": "'این ~ بود که'로 초점을 둡니다.",
+    "en": "این ~ بود که focuses."
+   },
+   {
+    "ko": "오해를 풀 때 자주 씁니다.",
+    "en": "Common for clearing misunderstandings."
+   }
+  ],
+  "examples": [
+   {
+    "t": "آنچه می‌خواهم صداقت است.",
+    "read": "ānche mi-khāham sadāqat ast.",
+    "ko": "나를 놀라게 한 것은 그의 침착함이었어요.",
+    "en": "What surprised me was his calm."
+   },
+   {
+    "t": "این علی بود که آمد.",
+    "read": "in ali bud ke āmad.",
+    "ko": "우리를 구한 것은 바로 그녀의 빠른 판단이었어요.",
+    "en": "It was her quick judgement that saved us."
+   },
+   {
+    "t": "تنها کاری که کردم کمک بود.",
+    "read": "tanhā kāri ke kardam komak bud.",
+    "ko": "내가 한 일은 질문 하나뿐이었어요.",
+    "en": "All I did was ask one question."
+   },
+   {
+    "t": "دلیلش این است که نمی‌داند.",
+    "read": "dalilash in ast ke nemi-dānad.",
+    "ko": "그가 떠난 이유는 돈이 아니라 존중 때문이었어요.",
+    "en": "The reason he left was not money but respect."
+   },
+   {
+    "t": "چیزی جز یک بهانه نیست.",
+    "read": "chizi joz yek bahāne nist.",
+    "ko": "내가 정말 원하는 것은 평화와 고요예요.",
+    "en": "What I really want is peace and quiet."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "آنچه می‌خواهم ___ است.",
+    "options": [
+     "صداقت",
+     "صادق",
+     "صدا"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "این علی بود ___ آمد.",
+    "options": [
+     "که",
+     "تا",
+     "اگر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "دلیلش ___ است که نمی‌داند.",
+    "options": [
+     "این",
+     "آن",
+     "چنین"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "چیزی ___ یک بهانه نیست.",
+    "options": [
+     "جز",
+     "از",
+     "به"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه چیزی را می‌خواهید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 프로젝트가 성공한 결정적 요인은 무엇이었나요?",
+     "en": "(Question) What was the decisive factor in the project's success?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "آنچه می‌خواهم صداقت است.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه کسی آمد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 왜 사임했나요?",
+     "en": "(Question) Why did he resign?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "این علی بود که آمد.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "قصدم توهین نبود."
+      },
+      {
+       "s": "B",
+       "t": "پس چه بود؟"
+      },
+      {
+       "s": "A",
+       "t": "تنها کاری که کردم کمک بود."
+      },
+      {
+       "s": "B",
+       "t": "سوءتفاهم بود."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 위기를 구한 사람이 누구야?\nB: 바로 신입 직원이었어. 그녀의 빠른 판단이 우리를 구했어.\nA: 그럼 너는 뭘 했어?\nB: 나는 그냥 팀에 알린 것뿐이야.",
+     "en": "A: Who saved us in this crisis?\nB: It was the new employee. Her quick judgement is what saved us.\nA: And what did you do?\nB: All I did was let the team know."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "A چه کرد؟",
+      "options": [
+       "کمک",
+       "توهین",
+       "فرار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "آنچه مهم است اعتماد است. این علی بود که تصمیم گرفت و نقشش تعیین‌کننده بود. دلیل شکست این است که کسی تأکید نکرد. آنچه گفتم سوءتفاهم شد، چون قصدم توهین نبود."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영어는 분열문으로 강조하고 싶은 부분에 청중의 주의를 집중시킵니다. It was ... that은 특정 요소를, What ... is는 핵심을 강조합니다. 이런 구문은 연설과 에세이에서 특히 효과적이지만 너무 자주 쓰면 문체가 무거워집니다.",
+     "en": "English uses cleft sentences to focus attention on the part you want to stress. It was ... that stresses a particular element, and What ... is stresses the core. These structures are especially effective in speeches and essays, but overuse makes the style heavy."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نقش علی چگونه بود؟",
+      "options": [
+       "تعیین‌کننده",
+       "کوچک",
+       "منفی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "دلیلش چه بود؟"
+      },
+      {
+       "s": "B",
+       "t": "اعتماد."
+      },
+      {
+       "s": "A",
+       "t": "کی تصمیم گرفت؟"
+      },
+      {
+       "s": "B",
+       "t": "علی."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "면접관: 회사를 떠난 이유가 무엇인가요?\n지원자: 돈 때문이 아니라 성장의 기회 때문이었어요.\n면접관: 그 점을 좀 더 말해 주시겠어요?\n지원자: 제가 정말 원한 것은 새로운 도전이었어요.",
+     "en": "Interviewer: What was the reason you left the company?\nCandidate: It was not money but a chance to grow.\nInterviewer: Could you say more about that?\nCandidate: What I really wanted was a new challenge."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "کارمند: ______",
+      "answers": [
+       "اعتماد"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "کارمند: ______",
+      "answers": [
+       "علی"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) آنچه می‌خواهم ___ است.\n2) این علی بود ___ آمد.\n3) چیزی ___ یک بهانه نیست.",
+    "trans": {
+     "ko": "1) 나를 놀라게 한 것은 그의 침착함이었어요. 2) 우리를 구한 것은 그녀의 판단이었어요. 3) 내가 한 일은 질문 하나뿐이에요.",
+     "en": "1) What surprised me was his calm. 2) It was her judgement that saved us. 3) All I did was ask one question."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "آنچه می‌خواهم ___ است.",
+      "options": [
+       "صداقت",
+       "صادق",
+       "صدا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "این علی بود ___ آمد.",
+      "options": [
+       "که",
+       "تا",
+       "اگر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چیزی ___ یک بهانه نیست.",
+      "options": [
+       "جز",
+       "از",
+       "به"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "آنچه مهم است (1) است. نقش علی (2) بود. این یک (3) بود.",
+    "trans": {
+     "ko": "논란을 낳은 것은 정책 자체가 아니라 그 발표 방식이었다. 시민들이 분노한 것은 사전 설명이 전혀 없었다는 점이다. 정부가 이제 해야 할 일은 신뢰를 회복하는 것뿐이다.",
+     "en": "What gave rise to controversy was not the policy itself but the way it was announced. What angered citizens was that there had been no prior explanation. All the government has to do now is restore trust."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "اعتماد",
+       "اعتبار",
+       "اعتقاد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "تعیین‌کننده",
+       "تعیین",
+       "کننده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "سوءتفاهم",
+       "سوءظن",
+       "سوءقصد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقاله\nآنچه این گزارش نشان می‌دهد نبود شفافیت است. این مدیران بودند که تصمیم گرفتند، نه کارکنان. لب مطلب اعتماد است و دلیل شکست این است که به هشدارها توجه نشد.",
+    "trans": {
+     "ko": "사설\n신뢰의 문제\n이 사태의 핵심은 정보 부족이 아니라 신뢰의 붕괴다. 시민들이 요구하는 것은 사과가 아니라 책임 있는 행동이다. 바로 그 점을 정부는 깨달아야 한다.",
+     "en": "EDITORIAL\nA question of trust\nThe crux of this affair is not a lack of information but a collapse of trust. What citizens demand is not an apology but responsible action. That is precisely what the government must realise."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "گزارش چه چیزی را نشان می‌دهد؟",
+      "options": [
+       "نبود شفافیت",
+       "رشد سود",
+       "کمبود پول"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "دلیل شکست چه بود؟",
+      "options": [
+       "بی‌توجهی به هشدارها",
+       "قیمت بالا",
+       "رقابت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی گفت قصدش توهین نبود. تنها کاری که کرد کمک بود. مینا پذیرفت که سوءتفاهم بود.",
+    "trans": {
+     "ko": "사설은 사태의 핵심이 신뢰의 붕괴라고 본다. 사설은 시민들이 사과를 가장 원한다고 본다. 사설은 정부가 이 점을 깨달아야 한다고 본다.",
+     "en": "The editorial sees a collapse of trust as the crux. The editorial thinks citizens mainly want an apology. The editorial thinks the government must realise this."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی قصد توهین داشت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا سوءتفاهم را پذیرفت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی پزشک است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "آنچه می‌خواهم صداقت است.",
+    "read": "ānche mi-khāham sadāqat ast.",
+    "ko": "우리를 가장 놀라게 한 것은 그의 태도였습니다.",
+    "en": "What surprised us most was his attitude.",
+    "situation": {
+     "ko": "의사분열문으로 초점을 둘 때",
+     "en": "Focusing with a pseudo-cleft"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "این علی بود که آمد.",
+    "read": "in ali bud ke āmad.",
+    "ko": "계획을 구한 것은 바로 마지막 순간의 결정이었습니다.",
+    "en": "It was a last-minute decision that saved the plan.",
+    "situation": {
+     "ko": "분열문으로 주어를 강조할 때",
+     "en": "Cleft focus on the subject"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "تنها کاری که کردم کمک بود.",
+    "read": "tanhā kāri ke kardam komak bud.",
+    "ko": "그가 사임한 것은 바로 지난주였어요.",
+    "en": "It was only last week that he resigned.",
+    "situation": {
+     "ko": "시간을 강조할 때",
+     "en": "Focusing time"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "دلیلش این است که نمی‌داند.",
+    "read": "dalilash in ast ke nemi-dānad.",
+    "ko": "내가 한 일이라고는 사실을 말한 것뿐이에요.",
+    "en": "All I did was tell the truth.",
+    "situation": {
+     "ko": "행동을 축소해서 말할 때",
+     "en": "Minimising an action"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "چیزی جز یک بهانه نیست.",
+    "read": "chizi joz yek bahāne nist.",
+    "ko": "우리가 실패한 이유는 준비 부족 때문입니다.",
+    "en": "The reason we failed is that we were poorly prepared.",
+    "situation": {
+     "ko": "이유를 강조할 때",
+     "en": "Highlighting a reason"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "لب مطلب اعتماد است.",
+    "read": "lobbe matlab e'temād ast.",
+    "ko": "정말 필요한 것은 더 많은 시간이 아니라 더 나은 계획입니다.",
+    "en": "What we really need is not more time but a better plan.",
+    "situation": {
+     "ko": "대조로 초점을 둘 때",
+     "en": "Contrastive focus"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "یک سوءتفاهم بود.",
+    "read": "yek su'tafāhom bud.",
+    "ko": "누구인지가 중요한 것이 아니라 무엇을 했느냐가 중요합니다.",
+    "en": "It is not who you are but what you do that matters.",
+    "situation": {
+     "ko": "기준을 바꿔 말할 때",
+     "en": "Redefining the criterion"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "قصدم توهین نبود.",
+    "read": "qasdam tuhin nebud.",
+    "ko": "바로 그 점이 우리가 다시 생각해야 할 부분입니다.",
+    "en": "That is precisely what we need to rethink.",
+    "situation": {
+     "ko": "핵심을 짚을 때",
+     "en": "Pinpointing the crux"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "آنچه ~ است ~ است.",
+    "read": "ānche ~ ast ~ ast.",
+    "ko": "~한 것은 …이다.",
+    "en": "What ... is ..."
+   },
+   {
+    "id": "w2",
+    "t": "این ~ بود که ~.",
+    "read": "in ~ bud ke ~.",
+    "ko": "…한 것은 바로 ~이다.",
+    "en": "It was ... that ..."
+   },
+   {
+    "id": "w3",
+    "t": "تنها کاری که کردم ~ بود.",
+    "read": "tanhā kāri ke kardam ~ bud.",
+    "ko": "내가 한 일은 ~뿐이다.",
+    "en": "All I did was (to) ..."
+   },
+   {
+    "id": "w4",
+    "t": "دلیل ~ این است که ~.",
+    "read": "dalile ~ in ast ke ~.",
+    "ko": "~한 이유는 …이다.",
+    "en": "The reason ... is that ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "분열문과 의사분열문을 사용해 어떤 사건에서 가장 중요했던 것을 4문장으로 써 보세요.",
+    "en": "Write four sentences about what mattered most in an event, using cleft and pseudo-cleft sentences."
+   },
+   "must_include": [
+    {
+     "label": "آنچه",
+     "match": [
+      "آنچه"
+     ]
+    },
+    {
+     "label": "این ~ بود که",
+     "match": [
+      "بود که"
+     ]
+    },
+    {
+     "label": "دلیل",
+     "match": [
+      "دلیل"
+     ]
+    }
+   ],
+   "model": "آنچه می‌خواهم صداقت است. این علی بود که آمد. تنها کاری که کردم کمک بود. دلیلش این است که نمی‌داند.",
+   "model_trans": {
+    "ko": "그날 가장 인상 깊었던 것은 팀원들의 침착함이었어요. 상황을 바꾼 것은 한 동료의 짧은 제안이었어요. 내가 한 일이라고는 그 제안을 지지한 것뿐이에요. 우리가 성공한 이유는 서로를 믿었기 때문이에요.",
+    "en": "What impressed me most that day was the team's calm. It was a colleague's short suggestion that changed the situation. All I did was back that suggestion. The reason we succeeded is that we trusted one another."
+   }
+  }
+ }
+}

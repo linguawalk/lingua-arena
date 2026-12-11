@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u28",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 28,
+  "concept": "C2.U28",
+  "status": "live",
+  "title": {
+   "target": "صدای روایی و گفتار غیرمستقیم آزاد",
+   "ko": "서술 시점과 자유간접화법",
+   "en": "Narrative voice and free indirect discourse"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "راوی",
+   "pos": "noun",
+   "read": "rāvy",
+   "ko": "서술자",
+   "en": "narrator",
+   "ex": {
+    "t": "راوی داستان را می‌گوید.",
+    "read": "rāvy dāstān rā mi-guyd.",
+    "ko": "서술자는 사건을 회상해요.",
+    "en": "The narrator recalls the events."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "زاویِه‌یِ دید",
+   "pos": "phrase",
+   "read": "zāvye-ye did",
+   "ko": "시점",
+   "en": "point of view",
+   "ex": {
+    "t": "زاویه‌ی دید داستان عوض شد.",
+    "read": "zāvye-ye dide dāstān owz shod.",
+    "ko": "이 소설은 1인칭 시점이에요.",
+    "en": "The novel is in the first-person point of view."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "دانایِ کُل",
+   "pos": "adj",
+   "read": "dānāye kol",
+   "ko": "전지적인",
+   "en": "omniscient",
+   "ex": {
+    "t": "راوی دانای کل همه‌چیز می‌داند.",
+    "read": "rāvye dānāye kol hame-chiz mi-dānad.",
+    "ko": "전지적 서술자는 모든 인물의 속마음을 알아요.",
+    "en": "An omniscient narrator knows every character's mind."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "راویِ ناموثِّق",
+   "pos": "phrase",
+   "read": "rāvye nāmusseq",
+   "ko": "신뢰할 수 없는 서술자",
+   "en": "unreliable narrator",
+   "ex": {
+    "t": "راوی ناموثق خواننده را گمراه کرد.",
+    "read": "rāvye nāmusseq khānnde rā gomrāh kard.",
+    "ko": "그는 신뢰할 수 없는 서술자예요.",
+    "en": "He is an unreliable narrator."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "گُفتارِ غِیرمُستَقیمِ آزاد",
+   "pos": "phrase",
+   "read": "goftāre ghirmostaqime āzād",
+   "ko": "자유간접화법",
+   "en": "free indirect discourse",
+   "ex": {
+    "t": "گفتار غیرمستقیم آزاد صدای دو نفر را می‌آمیزد.",
+    "read": "goftāre ghirmostaqime āzād sadāye du nafar rā mi-āmizad.",
+    "ko": "작가는 자유간접화법을 즐겨 써요.",
+    "en": "The author favours free indirect discourse."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "تَک‌گوییِ دُرونی",
+   "pos": "phrase",
+   "read": "tak-guyye doruni",
+   "ko": "내적 독백",
+   "en": "interior monologue",
+   "ex": {
+    "t": "تک‌گویی درونی او طولانی بود.",
+    "read": "tak-guyye dorunye āv tulāni bud.",
+    "ko": "그 장면은 내적 독백으로 이루어져 있어요.",
+    "en": "The scene is made of interior monologue."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "شَخصیَّتِ کانونی",
+   "pos": "noun",
+   "read": "shakhsyyate kānuni",
+   "ko": "초점 인물",
+   "en": "focaliser",
+   "ex": {
+    "t": "شخصیت کانونی مریم است.",
+    "read": "shakhsyyate kānuni maryam ast.",
+    "ko": "초점 인물은 장면을 해석해요.",
+    "en": "The focaliser interprets the scene."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "فاصِله گِرِفتَن",
+   "pos": "verb",
+   "read": "fāsele gereftan",
+   "ko": "거리를 두다",
+   "en": "distance",
+   "ex": {
+    "t": "راوی از او فاصله گرفت.",
+    "read": "rāvy az āv fāsele gereft.",
+    "ko": "서술자는 인물과 거리를 두고 있어요.",
+    "en": "The narrator keeps a distance from the character."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "آشکار کَردَن",
+   "pos": "verb",
+   "read": "āshkār kardan",
+   "ko": "은연중에 드러나다",
+   "en": "betray",
+   "ex": {
+    "t": "لحنش ترسش را آشکار کرد.",
+    "read": "lahnash tarsash rā āshkār kard.",
+    "ko": "그의 말은 불안을 은연중에 드러냈어요.",
+    "en": "His words betrayed anxiety."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "صَدایِ دُوگانِه",
+   "pos": "phrase",
+   "read": "sadāye dugāne",
+   "ko": "이중적 목소리",
+   "en": "double voice",
+   "ex": {
+    "t": "صدای دوگانه در متن هست.",
+    "read": "sadāye dugāne dar matn hast.",
+    "ko": "이 문장에는 이중적 목소리가 있어요.",
+    "en": "This sentence has a double voice."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "서술 시점: از دید ~ · صدای راوی و شخصیت را درآمیختن · خواننده را گمراه کردن · از ~ فاصله گرفتن",
+   "en": "Narrative voice: از دید ~ · صدای راوی و شخصیت را درآمیختن · خواننده را گمراه کردن · از ~ فاصله گرفتن"
+  },
+  "explain": {
+   "ko": "서술은 누가 보고 말하는지에 달렸습니다. 'راوی'(서술자), 'زاویه‌یِ دید'(시점), 'دانای کل'(전지적), 'راوی ناموثق'(신뢰할 수 없는 서술자). '자유간접화법'은 'گفتار غیرمستقیم آزاد'로, 서술자와 인물의 목소리를 섞습니다. 'تک‌گویی درونی'(내적 독백), 'شخصیت کانونی'(초점 인물), 'فاصله گرفتن'(거리를 두다), 'صدای دوگانه'(이중적 목소리). '~ را آشکار کردن'(은연중에 드러내다).",
+   "en": "Narration depends on who sees and speaks. راوی (narrator), زاویه‌یِ دید (point of view), دانای کل (omniscient), راوی ناموثق (unreliable). Free indirect discourse = گفتار غیرمستقیم آزاد, mixing narrator and character voices. Also تک‌گویی درونی (interior monologue), شخصیت کانونی (focaliser), فاصله گرفتن (distance), صدای دوگانه (double voice). ~ را آشکار کردن = betray."
+  },
+  "table": {
+   "head": [
+    "용어 / اصطلاح",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "راوی",
+     "서술자",
+     "راوی داستان را می‌گوید."
+    ],
+    [
+     "زاویه‌یِ دید",
+     "시점",
+     "زاویه‌یِ دید عوض شد."
+    ],
+    [
+     "دانای کل",
+     "전지적",
+     "راوی دانای کل."
+    ],
+    [
+     "راوی ناموثق",
+     "신뢰할 수 없는 서술자",
+     "خواننده را گمراه کرد."
+    ],
+    [
+     "تک‌گویی درونی",
+     "내적 독백",
+     "تک‌گویی درونی او."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'از دید ~'로 시점을 말합니다.",
+    "en": "از دید ~ names the viewpoint."
+   },
+   {
+    "ko": "자유간접화법은 따옴표가 없습니다.",
+    "en": "Free indirect speech has no quotes."
+   },
+   {
+    "ko": "서술자의 신뢰도를 따져 봅니다.",
+    "en": "Judge the narrator's reliability."
+   }
+  ],
+  "examples": [
+   {
+    "t": "راوی داستان را می‌گوید.",
+    "read": "rāvy dāstān rā mi-guyd.",
+    "ko": "서술자는 사건을 회상해요.",
+    "en": "The narrator recalls the events."
+   },
+   {
+    "t": "زاویه‌ی دید داستان عوض شد.",
+    "read": "zāvye-ye dide dāstān owz shod.",
+    "ko": "이 소설은 1인칭 시점이에요.",
+    "en": "The novel is in the first-person point of view."
+   },
+   {
+    "t": "راوی ناموثق خواننده را گمراه کرد.",
+    "read": "rāvye nāmusseq khānnde rā gomrāh kard.",
+    "ko": "그는 신뢰할 수 없는 서술자예요.",
+    "en": "He is an unreliable narrator."
+   },
+   {
+    "t": "راوی از او فاصله گرفت.",
+    "read": "rāvy az āv fāsele gereft.",
+    "ko": "작가는 자유간접화법을 즐겨 써요.",
+    "en": "The author favours free indirect discourse."
+   },
+   {
+    "t": "صدای دوگانه در متن هست.",
+    "read": "sadāye dugāne dar matn hast.",
+    "ko": "서술자는 인물과 거리를 두고 있어요.",
+    "en": "The narrator keeps a distance from the character."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ داستان را می‌گوید.",
+    "options": [
+     "راوی",
+     "روایت",
+     "راه"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "زاویه‌یِ ___ داستان عوض شد.",
+    "options": [
+     "دید",
+     "دیدار",
+     "دیدن"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "راوی ناموثق خواننده را ___ کرد.",
+    "options": [
+     "گمراه",
+     "گم",
+     "راه"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "راوی از او ___ گرفت.",
+    "options": [
+     "فاصله",
+     "فاصله‌یِ",
+     "فاصله‌ای"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "داستان را چِه کسی می‌گوید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 신뢰할 수 없는 서술자란 무엇인가요?",
+     "en": "(Question) What is an unreliable narrator?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "راوی دانای کل.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "زاویه‌یِ دید چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 자유간접화법이란 무엇인가요?",
+     "en": "(Question) What is free indirect discourse?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "از دید مریم.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "راوی دانای کل است."
+      },
+      {
+       "s": "B",
+       "t": "اما ناموثق نیست؟"
+      },
+      {
+       "s": "A",
+       "t": "خواننده را گمراه می‌کند."
+      },
+      {
+       "s": "B",
+       "t": "صدای دوگانه دارد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 소설은 누구의 시점이야?\nB: 1인칭 서술자야.\nA: 그가 믿을 만해?\nB: 아니, 신뢰할 수 없는 서술자여서 독자를 오도해.",
+     "en": "A: Whose point of view is this novel?\nB: A first-person narrator.\nA: Is he reliable?\nB: No, he is an unreliable narrator who misleads the reader."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "راوی چه می‌کند؟",
+      "options": [
+       "خواننده را گمراه می‌کند",
+       "حقیقت می‌گوید",
+       "ساکت است"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "راوی داستان را از دید مریم می‌گوید. تک‌گویی درونی او با گفتار غیرمستقیم آزاد می‌آمیزد. راوی ناموثق خواننده را گمراه می‌کند و از شخصیت فاصله می‌گیرد. لحن راوی ترس او را آشکار کرد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "서술의 시점은 독자의 이해를 좌우합니다. 1인칭은 친밀하지만 제한적이고, 전지적 시점은 모든 것을 알지만 거리가 있습니다. 자유간접화법은 서술자와 인물의 목소리를 섞어 인물의 생각을 직접 따옴표 없이 전달합니다.",
+     "en": "The choice of narrative viewpoint shapes the reader's understanding. First person is intimate but limited, and the omniscient viewpoint knows everything but is distant. Free indirect discourse blends the voices of narrator and character, conveying a character's thoughts directly without quotation marks."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "لحن راوی چه چیزی را آشکار کرد؟",
+      "options": [
+       "ترس او",
+       "شادی او",
+       "خشم او"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "راوی کیست؟"
+      },
+      {
+       "s": "B",
+       "t": "مریم."
+      },
+      {
+       "s": "A",
+       "t": "زاویه؟"
+      },
+      {
+       "s": "B",
+       "t": "دید او."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 이 문장은 누구의 목소리인가요?\n학생: 서술자와 인물의 목소리가 섞여 있습니다.\n교수: 그렇죠. 무엇이라고 부르나요?\n학생: 자유간접화법입니다.",
+     "en": "Professor: Whose voice is this sentence?\nStudent: The narrator's and character's voices are blended.\nProfessor: Right. What is it called?\nStudent: Free indirect discourse."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دانشجو: ______",
+      "answers": [
+       "مریم"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "دانشجو: ______ او",
+      "answers": [
+       "دید"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ داستان را می‌گوید.\n2) زاویه‌یِ ___ داستان عوض شد.\n3) راوی ناموثق خواننده را ___ کرد.",
+    "trans": {
+     "ko": "1) 서술자는 사건을 회상해요. 2) 이 소설은 1인칭 시점이에요. 3) 그는 신뢰할 수 없는 서술자예요.",
+     "en": "1) The narrator recalls the events. 2) The novel is in the first-person point of view. 3) He is an unreliable narrator."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ داستان را می‌گوید.",
+      "options": [
+       "راوی",
+       "روایت",
+       "راه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "زاویه‌یِ ___ داستان عوض شد.",
+      "options": [
+       "دید",
+       "دیدار",
+       "دیدن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "راوی ناموثق خواننده را ___ کرد.",
+      "options": [
+       "گمراه",
+       "گم",
+       "راه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "راوی از شخصیت (1) گرفت. صدای (2) در متن هست. تک‌گویی (3) او طولانی بود.",
+    "trans": {
+     "ko": "그녀는 편지를 열어 보았다. 이게 정말 가능한 일인가? 이 문장에는 서술자와 인물의 이중적 목소리가 있다. 독자는 그녀의 생각을 직접 따라간다.",
+     "en": "She opened the letter. Could this really be possible? This sentence has the double voice of narrator and character. The reader follows her thoughts directly."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "فاصله",
+       "فاصله‌ای",
+       "فاصله‌یِ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "دوگانه",
+       "دو",
+       "گانه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "درونی",
+       "درون",
+       "درونه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نقد\nنویسنده با گفتار غیرمستقیم آزاد صدای راوی و شخصیت را درمی‌آمیزد. خواننده نمی‌داند کجا راوی تمام می‌شود و ذهن مریم آغاز می‌شود. راوی ناموثق گاه او را گمراه می‌کند.",
+    "trans": {
+     "ko": "문학 칼럼\n누구의 목소리인가\n자유간접화법은 서술자와 인물의 경계를 흐린다. 따옴표 없이 인물의 생각이 서술에 스며들기 때문이다. 그래서 독자는 누구의 판단인지 끊임없이 질문하게 된다.",
+     "en": "LITERARY COLUMN\nWhose voice is it?\nFree indirect discourse blurs the boundary between narrator and character. A character's thoughts seep into the narration without quotation marks. So readers keep asking whose judgement it is."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نویسنده چه چیزی را درمی‌آمیزد؟",
+      "options": [
+       "صدای راوی و شخصیت",
+       "زمان و مکان",
+       "شعر و نثر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "راوی ناموثق چه می‌کند؟",
+      "options": [
+       "گاه خواننده را گمراه می‌کند",
+       "همیشه راست می‌گوید",
+       "ساکت است"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی داستانی خواند. راوی از دید مریم حرف می‌زد. اما لحنش نشان داد او دروغ می‌گوید.",
+    "trans": {
+     "ko": "칼럼은 자유간접화법이 서술자와 인물의 경계를 흐린다고 본다. 칼럼은 자유간접화법이 따옴표를 반드시 쓴다고 한다. 칼럼은 독자가 누구의 판단인지 질문하게 된다고 본다.",
+     "en": "The column says free indirect discourse blurs the boundary between narrator and character. The column says free indirect discourse always uses quotation marks. The column says readers ask whose judgement it is."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "راوی از دید علی حرف می‌زد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "لحن راوی راز او را فاش کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی نویسنده است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "راوی داستان را می‌گوید.",
+    "read": "rāvy dāstān rā mi-guyd.",
+    "ko": "이 소설은 1인칭 서술자의 시점으로 전개됩니다.",
+    "en": "The novel unfolds from the point of view of a first-person narrator.",
+    "situation": {
+     "ko": "시점을 설명할 때",
+     "en": "Explaining point of view"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "زاویه‌ی دید داستان عوض شد.",
+    "read": "zāvye-ye dide dāstān owz shod.",
+    "ko": "전지적 서술자는 모든 인물의 속마음을 압니다.",
+    "en": "An omniscient narrator knows the inner thoughts of every character.",
+    "situation": {
+     "ko": "전지적 시점",
+     "en": "Omniscient narration"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "راوی ناموثق خواننده را گمراه کرد.",
+    "read": "rāvye nāmusseq khānnde rā gomrāh kard.",
+    "ko": "신뢰할 수 없는 서술자는 독자를 오도합니다.",
+    "en": "An unreliable narrator misleads the reader.",
+    "situation": {
+     "ko": "서술자의 한계",
+     "en": "Limits of the narrator"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "راوی از او فاصله گرفت.",
+    "read": "rāvy az āv fāsele gereft.",
+    "ko": "자유간접화법은 서술자와 인물의 목소리를 섞습니다.",
+    "en": "Free indirect discourse blends the narrator's and character's voices.",
+    "situation": {
+     "ko": "자유간접화법 설명",
+     "en": "Explaining free indirect discourse"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "صدای دوگانه در متن هست.",
+    "read": "sadāye dugāne dar matn hast.",
+    "ko": "그녀는 이제 어떻게 해야 하나? 이런 곤란한 처지에 빠지다니.",
+    "en": "What was she to do now? What a predicament to find herself in.",
+    "situation": {
+     "ko": "자유간접화법 예",
+     "en": "Example of free indirect discourse"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "تک‌گویی درونی او طولانی بود.",
+    "read": "tak-guyye dorunye āv tulāni bud.",
+    "ko": "서술자는 인물과 거리를 두며 아이러니를 만들어 냅니다.",
+    "en": "The narrator keeps a distance from the character and creates irony.",
+    "situation": {
+     "ko": "거리와 아이러니",
+     "en": "Distance and irony"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لحنش ترسش را آشکار کرد.",
+    "read": "lahnash tarsash rā āshkār kard.",
+    "ko": "그의 변명은 오히려 불안을 은연중에 드러냈습니다.",
+    "en": "His excuses rather betrayed his anxiety.",
+    "situation": {
+     "ko": "서술을 분석할 때",
+     "en": "Analysing narration"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "راوی دانای کل همه‌چیز می‌داند.",
+    "read": "rāvye dānāye kol hame-chiz mi-dānad.",
+    "ko": "시점의 선택은 독자의 이해를 좌우합니다.",
+    "en": "The choice of viewpoint shapes the reader's understanding.",
+    "situation": {
+     "ko": "핵심을 말할 때",
+     "en": "Stating the point"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "از دید ~.",
+    "read": "az dide ~.",
+    "ko": "~의 시점에서.",
+    "en": "from the point of view of ..."
+   },
+   {
+    "id": "w2",
+    "t": "صدای راوی و شخصیت را می‌آمیزد.",
+    "read": "sadāye rāvy o shakhsyyat rā mi-āmizad.",
+    "ko": "서술자와 인물의 목소리를 섞다.",
+    "en": "blend the narrator's and character's voices"
+   },
+   {
+    "id": "w3",
+    "t": "خواننده را گمراه کرد.",
+    "read": "khānnde rā gomrāh kard.",
+    "ko": "독자를 오도하다.",
+    "en": "mislead the reader"
+   },
+   {
+    "id": "w4",
+    "t": "از ~ فاصله گرفت.",
+    "read": "az ~ fāsele gereft.",
+    "ko": "거리를 두다.",
+    "en": "keep a distance from ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "같은 장면을 1인칭, 3인칭, 자유간접화법으로 나누어 3문장 + 설명 1문장으로 써 보세요.",
+    "en": "Write the same scene in first person, third person and free indirect discourse (three sentences plus one explanatory sentence)."
+   },
+   "must_include": [
+    {
+     "label": "از دید",
+     "match": [
+      "دید"
+     ]
+    },
+    {
+     "label": "صدای راوی",
+     "match": [
+      "صدای"
+     ]
+    },
+    {
+     "label": "فاصله",
+     "match": [
+      "فاصله"
+     ]
+    }
+   ],
+   "model": "از دید مریم روایت می‌شود. صدای راوی و شخصیت را می‌آمیزد. خواننده را گمراه کرد. راوی از او فاصله گرفت.",
+   "model_trans": {
+    "ko": "1인칭: 나는 편지를 열어 보고 숨을 멈췄다. 3인칭: 그녀는 편지를 열어 보고 숨을 멈췄다. 자유간접화법: 그녀는 편지를 열어 보았다. 이게 정말 가능한 일인가? 서술자와 인물의 목소리가 섞이는 방식이다.",
+    "en": "First person: I opened the letter and held my breath. Third person: She opened the letter and held her breath. Free indirect discourse: She opened the letter. Could this really be possible? The narrator's and character's voices blend."
+   }
+  }
+ }
+}

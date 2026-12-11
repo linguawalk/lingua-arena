@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u35",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 35,
+  "concept": "C2.U35",
+  "status": "live",
+  "title": {
+   "target": "خلاصه‌نویسی و بازنویسی متن‌های پیچیده",
+   "ko": "복잡한 글 요약과 바꿔 쓰기",
+   "en": "Summarising and paraphrasing complex texts"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "چَکیدِه",
+   "pos": "noun",
+   "read": "chakide",
+   "ko": "요지",
+   "en": "gist",
+   "ex": {
+    "t": "چکیده‌ی مطلب را نوشتم.",
+    "read": "chakide-ye matlab rā neveshtam.",
+    "ko": "그 글의 요지를 파악했어요.",
+    "en": "I grasped the gist of the text."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "دَر اَصل",
+   "pos": "phrase",
+   "read": "dar asl",
+   "ko": "본질적으로",
+   "en": "in essence",
+   "ex": {
+    "t": "در اصل موافق بود.",
+    "read": "dar asl movāfeq bud.",
+    "ko": "본질적으로 이 글은 변화를 주장해요.",
+    "en": "In essence, the text argues for change."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بازگُفتَن",
+   "pos": "verb",
+   "read": "bāzgoftan",
+   "ko": "다시 말하다",
+   "en": "restate",
+   "ex": {
+    "t": "نظرش را بازگفتم.",
+    "read": "nazarash rā bāzgoftam.",
+    "ko": "요점을 다시 말해 주세요.",
+    "en": "Please restate the main point."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "فِشُرده کَردَن",
+   "pos": "verb",
+   "read": "feshorde kardan",
+   "ko": "압축하다",
+   "en": "condense",
+   "ex": {
+    "t": "متن را فشرده کردم.",
+    "read": "matn rā feshorde kardam.",
+    "ko": "긴 글을 세 문장으로 압축했어요.",
+    "en": "I condensed the long text into three sentences."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "عُصارِه گِرِفتَن",
+   "pos": "verb",
+   "read": "osāre gereftan",
+   "ko": "핵심을 추출하다",
+   "en": "distil",
+   "ex": {
+    "t": "از متن عصاره گرفتم.",
+    "read": "az matn osāre gereftam.",
+    "ko": "그는 논문에서 핵심을 추출했어요.",
+    "en": "He distilled the essence from the paper."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بازنِویسی",
+   "pos": "verb",
+   "read": "bāzneuysi",
+   "ko": "바꿔 쓰다",
+   "en": "paraphrase",
+   "ex": {
+    "t": "متن را بازنویسی کردم.",
+    "read": "matn rā bāzneuysi kardam.",
+    "ko": "원문을 자신의 말로 바꿔 쓰세요.",
+    "en": "Paraphrase the original in your own words."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "سَرِقَتِ اَدَبی",
+   "pos": "noun",
+   "read": "sareqate adabi",
+   "ko": "표절",
+   "en": "plagiarism",
+   "ex": {
+    "t": "سرقت ادبی ناپسند است.",
+    "read": "sareqate adabi nāpasand ast.",
+    "ko": "표절은 심각한 문제예요.",
+    "en": "Plagiarism is a serious problem."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "خُلاصِه",
+   "pos": "noun",
+   "read": "kholāse",
+   "ko": "요약",
+   "en": "summary",
+   "ex": {
+    "t": "خلاصه‌ای کوتاه نوشتم.",
+    "read": "kholāse-āy kutāh neveshtam.",
+    "ko": "요약은 원문보다 짧아야 해요.",
+    "en": "A summary must be shorter than the original."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اِستِدلالِ مِحوَری",
+   "pos": "phrase",
+   "read": "estedlāle mehvari",
+   "ko": "핵심 논지",
+   "en": "central argument",
+   "ex": {
+    "t": "استدلال محوری را پیدا کردم.",
+    "read": "estedlāle mehvari rā pidā kardam.",
+    "ko": "필자의 핵심 논지를 찾으세요.",
+    "en": "Find the writer's central argument."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "جُزئیات",
+   "pos": "noun",
+   "read": "joz'iyāt",
+   "ko": "세부 사항",
+   "en": "detail",
+   "ex": {
+    "t": "جزئیات را حذف کردم.",
+    "read": "joz'iyāt rā hazf kardam.",
+    "ko": "세부 사항은 생략하세요.",
+    "en": "Leave out the details."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "요약·바꿔 쓰기: در اصل ~ · با زبان خود بازنویسی کردن · جزئیات را حذف کردن · دقیق و موجز",
+   "en": "Summarising: در اصل ~ · با زبان خود بازنویسی کردن · جزئیات را حذف کردن · دقیق و موجز"
+  },
+  "explain": {
+   "ko": "요약은 핵심을 압축합니다. 'چکیده'(요지), 'در اصل'(본질적으로), 'بازگفتن'(다시 말하다), 'فشرده کردن'(압축), 'عصاره گرفتن'(핵심 추출), 'بازنویسی'(바꿔 쓰기), 'سرقت ادبی'(표절), 'استدلال محوری'(핵심 논지), 'جزئیات'(세부). '~ را با زبان خود بازنویسی کردن', '~ دقیق و موجز'. 원문 표현을 그대로 베끼지 않습니다.",
+   "en": "Summaries compress the essentials. چکیده (gist), در اصل (in essence), بازگفتن (restate), فشرده کردن (condense), عصاره گرفتن (distil), بازنویسی (paraphrase), سرقت ادبی (plagiarism), استدلال محوری (central argument), جزئیات (details). ~ را با زبان خود بازنویسی کردن; دقیق و موجز. Do not copy wording."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "چکیده",
+     "요지",
+     "چکیده‌یِ مطلب."
+    ],
+    [
+     "دَر اصل",
+     "본질적으로",
+     "دَر اصل موافق بود."
+    ],
+    [
+     "بازنویسی",
+     "바꿔 쓰기",
+     "متن را بازنویسی کردم."
+    ],
+    [
+     "جزئیات را حذف کردن",
+     "세부를 생략하다",
+     "جزئیات را حذف کردم."
+    ],
+    [
+     "سرقت ادبی",
+     "표절",
+     "سرقت ادبی ناپسند است."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'بازنویسی'는 자기 말로 바꾸는 것입니다.",
+    "en": "بازنویسی = rewrite in own words."
+   },
+   {
+    "ko": "'سرقت ادبی'를 피합니다.",
+    "en": "Avoid plagiarism."
+   },
+   {
+    "ko": "핵심 논지를 먼저 찾습니다.",
+    "en": "Find the central argument first."
+   }
+  ],
+  "examples": [
+   {
+    "t": "چکیده‌ی مطلب را نوشتم.",
+    "read": "chakide-ye matlab rā neveshtam.",
+    "ko": "그 글의 요지를 파악했어요.",
+    "en": "I grasped the gist of the text."
+   },
+   {
+    "t": "در اصل موافق بود.",
+    "read": "dar asl movāfeq bud.",
+    "ko": "긴 글을 세 문장으로 압축했어요.",
+    "en": "I condensed the long text into three sentences."
+   },
+   {
+    "t": "متن را بازنویسی کردم.",
+    "read": "matn rā bāzneuysi kardam.",
+    "ko": "원문을 자신의 말로 바꿔 쓰세요.",
+    "en": "Paraphrase the original in your own words."
+   },
+   {
+    "t": "جزئیات را حذف کردم.",
+    "read": "joz'iyāt rā hazf kardam.",
+    "ko": "필자의 핵심 논지를 찾으세요.",
+    "en": "Find the writer's central argument."
+   },
+   {
+    "t": "سرقت ادبی ناپسند است.",
+    "read": "sareqate adabi nāpasand ast.",
+    "ko": "표절은 심각한 문제예요.",
+    "en": "Plagiarism is a serious problem."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ مطلب را نوشتم.",
+    "options": [
+     "چکیده‌یِ",
+     "چکش",
+     "چکامه"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "متن را ___ کردم.",
+    "options": [
+     "بازنویسی",
+     "بازی",
+     "بازار"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ را حذف کردم.",
+    "options": [
+     "جزئیات",
+     "جزء",
+     "جزئی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ ادبی ناپسند است.",
+    "options": [
+     "سرقت",
+     "سرقتی",
+     "سارق"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "خلاصه‌تان چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 요약과 바꿔 쓰기의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between summarising and paraphrasing?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "چکیده را نوشتم.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه کردید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 좋은 요약의 기준은 무엇인가요?",
+     "en": "(Question) What are the criteria of a good summary?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "متن را بازنویسی کردم.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متن را بازنویسی کردم."
+      },
+      {
+       "s": "B",
+       "t": "جزئیات را حذف کردی؟"
+      },
+      {
+       "s": "A",
+       "t": "بله، چکیده ماند."
+      },
+      {
+       "s": "B",
+       "t": "عالی."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 논문을 세 문장으로 요약해 줄래?\nB: 본질적으로 기술이 교육을 바꾼다는 주장이야.\nA: 근거는?\nB: 학습 데이터가 크게 늘었다는 점이야.",
+     "en": "A: Could you summarise this paper in three sentences?\nB: In essence, it argues that technology is changing education.\nA: And the evidence?\nB: The big growth in learning data."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی ماند؟",
+      "options": [
+       "چکیده",
+       "جزئیات",
+       "مثال"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "برای خلاصه‌نویسی باید استدلال محوری را پیدا کرد و جزئیات را حذف کرد. متن را فشرده کردم و در اصل نظر او را بازگفتم. سرقت ادبی ناپسند است، پس عبارت‌ها را با زبان خود بازنویسی کردم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "요약은 원문의 핵심 논지와 근거를 짧게 줄이는 것이고, 바꿔 쓰기는 원문의 의미를 자신의 말로 다시 표현하는 것입니다. 둘 다 원문의 의미를 정확히 이해해야 가능하며, 출처를 밝히지 않으면 표절이 됩니다.",
+     "en": "Summarising shortens the central argument and evidence of the original, while paraphrasing restates the meaning of the original in your own words. Both require an accurate understanding of the original, and without acknowledging the source they become plagiarism."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چرا بازنویسی کردم؟",
+      "options": [
+       "سرقت ادبی ناپسند است",
+       "وقت داشتم",
+       "دوست داشتم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "خلاصه؟"
+      },
+      {
+       "s": "B",
+       "t": "کوتاه."
+      },
+      {
+       "s": "A",
+       "t": "دقیق؟"
+      },
+      {
+       "s": "B",
+       "t": "بله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 이 단락을 바꿔 쓸 수 있나요?\n학생: 어휘와 구조를 바꿔 보겠습니다.\n교수: 출처도 밝혀야 합니다.\n학생: 알겠습니다. 인용 표시를 하겠습니다.",
+     "en": "Professor: Can you paraphrase this paragraph?\nStudent: I will change the vocabulary and structure.\nProfessor: You must acknowledge the source too.\nStudent: Understood. I will add a citation."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دانشجو: ______",
+      "answers": [
+       "کوتاه"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "دانشجو: ______",
+      "answers": [
+       "بله"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ مطلب را نوشتم.\n2) متن را ___ کردم.\n3) ___ ادبی ناپسند است.",
+    "trans": {
+     "ko": "1) 그 글의 요지를 파악했어요. 2) 긴 글을 세 문장으로 압축했어요. 3) 원문을 자신의 말로 바꿔 쓰세요.",
+     "en": "1) I grasped the gist of the text. 2) I condensed the long text into three sentences. 3) Paraphrase the original in your own words."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ مطلب را نوشتم.",
+      "options": [
+       "چکیده‌یِ",
+       "چکش",
+       "چکامه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "متن را ___ کردم.",
+      "options": [
+       "بازنویسی",
+       "بازی",
+       "بازار"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ ادبی ناپسند است.",
+      "options": [
+       "سرقت",
+       "سرقتی",
+       "سارق"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "باید استدلال (1) را پیدا کرد. (2) را حذف کرد. متن را (3) کردم.",
+    "trans": {
+     "ko": "본질적으로 이 글은 교육 개혁을 주장한다. 필자는 기술의 발달로 학습 데이터가 크게 늘었다고 말한다. 따라서 교사의 역할이 다시 정의되어야 한다고 결론짓는다.",
+     "en": "In essence, this text argues for educational reform. The writer says that learning data has grown greatly as technology has advanced. He therefore concludes that the teacher's role must be redefined."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "محوری",
+       "حاشیه‌ای",
+       "فرعی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "جزئیات",
+       "جزء",
+       "جزئی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "فشرده",
+       "طولانی",
+       "پراکنده"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "راهنما\nبرای خلاصه‌نویسی نخست استدلال محوری را پیدا کنید. جزئیات را حذف کنید و متن را با زبان خود بازنویسی کنید. خلاصه باید دقیق و موجز باشد و از سرقت ادبی دور بماند.",
+    "trans": {
+     "ko": "학습 가이드\n요약하는 방법\n먼저 글을 정독하고 핵심 논지를 찾으세요. 세부 사항과 예시는 생략하고 근거만 남기세요. 마지막으로 자신의 말로 다시 쓰고 원문과 비교해 의미가 바뀌지 않았는지 확인하세요.",
+     "en": "STUDY GUIDE\nHow to summarise\nFirst read the text closely and find the central argument. Omit details and examples and keep only the evidence. Finally, rewrite it in your own words and compare it with the original to check that the meaning has not changed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نخست چه باید کرد؟",
+      "options": [
+       "استدلال محوری را پیدا کرد",
+       "همه را کپی کرد",
+       "رفت"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "خلاصه چگونه باشد؟",
+      "options": [
+       "دقیق و موجز",
+       "طولانی",
+       "مبهم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا مقاله‌ای را خلاصه کرد. او جزئیات را حذف کرد. استاد خلاصه را دقیق یافت.",
+    "trans": {
+     "ko": "가이드는 먼저 정독해 핵심 논지를 찾으라고 한다. 가이드는 세부 사항을 모두 포함하라고 한다. 가이드는 마지막에 의미가 바뀌지 않았는지 확인하라고 한다.",
+     "en": "The guide says to read closely and find the central argument first. The guide says to include all details. The guide says to check at the end that the meaning has not changed."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا مقاله را کپی کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "استاد خلاصه را دقیق یافت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا خلبان است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "چکیده‌ی مطلب را نوشتم.",
+    "read": "chakide-ye matlab rā neveshtam.",
+    "ko": "본질적으로 이 글은 교육 제도의 개혁을 주장합니다.",
+    "en": "In essence, the text argues for reform of the education system.",
+    "situation": {
+     "ko": "요지를 말할 때",
+     "en": "Stating the gist"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "در اصل موافق بود.",
+    "read": "dar asl movāfeq bud.",
+    "ko": "필자의 핵심 논지는 기술이 교육을 바꾼다는 것입니다.",
+    "en": "The writer's central argument is that technology is changing education.",
+    "situation": {
+     "ko": "핵심 논지 파악",
+     "en": "Identifying the central argument"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "متن را بازنویسی کردم.",
+    "read": "matn rā bāzneuysi kardam.",
+    "ko": "저는 세 쪽 분량의 논문을 세 문장으로 압축했습니다.",
+    "en": "I condensed a three-page paper into three sentences.",
+    "situation": {
+     "ko": "요약을 말할 때",
+     "en": "Describing a summary"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "جزئیات را حذف کردم.",
+    "read": "joz'iyāt rā hazf kardam.",
+    "ko": "요약에서는 세부 사항과 예시를 생략합니다.",
+    "en": "In a summary, details and examples are omitted.",
+    "situation": {
+     "ko": "요약 원칙",
+     "en": "Summary principle"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "سرقت ادبی ناپسند است.",
+    "read": "sareqate adabi nāpasand ast.",
+    "ko": "바꿔 쓸 때는 어휘와 구조를 모두 바꿔야 합니다.",
+    "en": "When paraphrasing, both vocabulary and structure must change.",
+    "situation": {
+     "ko": "바꿔 쓰기 원칙",
+     "en": "Paraphrase principle"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "خلاصه‌ای کوتاه نوشتم.",
+    "read": "kholāse-āy kutāh neveshtam.",
+    "ko": "원문을 거의 그대로 옮기는 것은 표절입니다.",
+    "en": "Copying the original almost word for word is plagiarism.",
+    "situation": {
+     "ko": "표절을 경고할 때",
+     "en": "Warning of plagiarism"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "متن را فشرده کردم.",
+    "read": "matn rā feshorde kardam.",
+    "ko": "원문의 의미는 바꾸지 않고 자신의 말로 다시 표현하세요.",
+    "en": "Restate it in your own words without changing the original meaning.",
+    "situation": {
+     "ko": "지시할 때",
+     "en": "Instructing"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "استدلال محوری را پیدا کردم.",
+    "read": "estedlāle mehvari rā pidā kardam.",
+    "ko": "좋은 요약은 핵심 논지와 근거를 정확하고 간결하게 담습니다.",
+    "en": "A good summary captures the central argument and evidence accurately and concisely.",
+    "situation": {
+     "ko": "기준을 말할 때",
+     "en": "Stating the standard"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "در اصل ~.",
+    "read": "dar asl ~.",
+    "ko": "본질적으로.",
+    "en": "in essence"
+   },
+   {
+    "id": "w2",
+    "t": "~ را با زبان خود بازنویسی کردم.",
+    "read": "~ rā bā zabāne khud bāzneuysi kardam.",
+    "ko": "자신의 말로 바꿔 쓰다.",
+    "en": "paraphrase in one's own words"
+   },
+   {
+    "id": "w3",
+    "t": "جزئیات را حذف کردم.",
+    "read": "joz'iyāt rā hazf kardam.",
+    "ko": "세부 사항을 생략하다.",
+    "en": "omit details"
+   },
+   {
+    "id": "w4",
+    "t": "دقیق و موجز.",
+    "read": "daqiq o mujaz.",
+    "ko": "정확하고 간결하게.",
+    "en": "accurately and concisely"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 논문을 세 문장으로 요약하고, 한 문장은 바꿔 쓰기로 다시 써 보세요.",
+    "en": "Summarise an imaginary paper in three sentences, then paraphrase one sentence."
+   },
+   "must_include": [
+    {
+     "label": "در اصل",
+     "match": [
+      "اصل"
+     ]
+    },
+    {
+     "label": "بازنویسی",
+     "match": [
+      "بازنویسی"
+     ]
+    },
+    {
+     "label": "جزئیات",
+     "match": [
+      "جزئیات"
+     ]
+    }
+   ],
+   "model": "در اصل موافق بود. متن را با زبان خود بازنویسی کردم. جزئیات را حذف کردم. خلاصه دقیق و موجز بود.",
+   "model_trans": {
+    "ko": "본질적으로 이 논문은 기술이 교육을 바꾼다고 주장해요. 핵심 근거는 학습 데이터의 증가예요. 그러므로 필자는 교사의 역할 재정립을 요구해요. 바꿔 쓰면, 필자는 교사의 역할이 다시 정의되어야 한다고 말해요.",
+    "en": "In essence, this paper argues that technology is changing education. The key evidence is the growth in learning data. The writer therefore calls for the role of teachers to be redefined. Paraphrased, the writer says the teacher's role must be defined anew."
+   }
+  }
+ }
+}

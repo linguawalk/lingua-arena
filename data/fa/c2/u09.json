@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u09",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 9,
+  "concept": "C2.U09",
+  "status": "live",
+  "title": {
+   "target": "ساختار اطلاعات و توازن پایانی",
+   "ko": "정보 구조와 문장 균형",
+   "en": "Information structure and end-weight"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِطِّلاعاتِ مَعلوم",
+   "pos": "noun",
+   "read": "ettelā'āte ma'lum",
+   "ko": "이미 알려진 정보",
+   "en": "given information",
+   "ex": {
+    "t": "اطلاعات معلوم اول می‌آید.",
+    "read": "ettelā'āte ma'lum avval mi-āyad.",
+    "ko": "문장은 보통 이미 알려진 정보로 시작해요.",
+    "en": "A sentence usually starts with given information."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اِطِّلاعاتِ تازِه",
+   "pos": "noun",
+   "read": "ettelā'āte tāze",
+   "ko": "새 정보",
+   "en": "new information",
+   "ex": {
+    "t": "اطلاعات تازه آخر می‌آید.",
+    "read": "ettelā'āte tāze ākher mi-āyad.",
+    "ko": "새 정보는 문장 끝에 오는 경향이 있어요.",
+    "en": "New information tends to come at the end."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "سِنگینیِ پایانی",
+   "pos": "noun",
+   "read": "senginye pāyāni",
+   "ko": "문미 중점",
+   "en": "end-weight",
+   "ex": {
+    "t": "سنگینی پایانی جمله را متوازن می‌کند.",
+    "read": "senginye pāyāni jomle rā motavāzen mi-konad.",
+    "ko": "긴 구는 문미 중점 원칙에 따라 뒤로 가요.",
+    "en": "Long phrases move to the end by end-weight."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "بِه اِنتِها بُردَن",
+   "pos": "verb",
+   "read": "be entehā bordan",
+   "ko": "후치하다",
+   "en": "extrapose",
+   "ex": {
+    "t": "فاعل بلند را به انتها بردم.",
+    "read": "fā'ele boland rā be entehā bordam.",
+    "ko": "긴 주어를 뒤로 보내면 읽기 쉬워져요.",
+    "en": "Extraposing a long subject makes it easier to read."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مُنَظَّم",
+   "pos": "adj",
+   "read": "monazzam",
+   "ko": "정돈된",
+   "en": "well-ordered",
+   "ex": {
+    "t": "ساختاری منظم داشت.",
+    "read": "sākhtāri monazzam dāsht.",
+    "ko": "잘 정돈된 글은 읽기 쉬워요.",
+    "en": "A well-ordered text is easy to read."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "کانون",
+   "pos": "noun",
+   "read": "kānun",
+   "ko": "강조점",
+   "en": "focal point",
+   "ex": {
+    "t": "کانون جمله آخر است.",
+    "read": "kānune jomle ākher ast.",
+    "ko": "문장의 강조점은 끝에 있어요.",
+    "en": "The focal point of a sentence lies at the end."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "پیش‌گُفتِه",
+   "pos": "adj",
+   "read": "pish-gofte",
+   "ko": "앞서 말한",
+   "en": "aforementioned",
+   "ex": {
+    "t": "نظر پیش‌گفته درست است.",
+    "read": "nazare pish-gofte dorost ast.",
+    "ko": "앞서 말한 문제를 다시 보죠.",
+    "en": "Let us revisit the aforementioned problem."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "زَمینه‌چینی کَردَن",
+   "pos": "phrase",
+   "read": "zamine-chini kardan",
+   "ko": "유도하다",
+   "en": "lead into",
+   "ex": {
+    "t": "مقدمه زمینه‌چینی کرد.",
+    "read": "moqaddeme zamine-chini kard.",
+    "ko": "서론은 본론으로 이끌어요.",
+    "en": "The introduction leads into the main body."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "گُذار",
+   "pos": "noun",
+   "read": "gozār",
+   "ko": "전환",
+   "en": "transition",
+   "ex": {
+    "t": "گذار بین بندها مهم است.",
+    "read": "gozār bine bandhā mohem ast.",
+    "ko": "단락 사이의 전환이 매끄러워요.",
+    "en": "The transition between paragraphs is smooth."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "جَهِش",
+   "pos": "noun",
+   "read": "jahesh",
+   "ko": "비약",
+   "en": "leap",
+   "ex": {
+    "t": "جهشی نابجا در استدلال بود.",
+    "read": "jaheshi nābejā dar estedlāl bud.",
+    "ko": "논리에 비약이 있어요.",
+    "en": "There is a leap in the logic."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "정보 구조: این ~ است که ~ · ~ وجود دارد · قوت ~ در ~ نهفته است · ~ی پیش‌گفته",
+   "en": "Information structure: این ~ است که ~ · ~ وجود دارد · قوت ~ در ~ نهفته است · ~ی پیش‌گفته"
+  },
+  "explain": {
+   "ko": "정보는 '구정보→신정보' 순서로 배열하고, 긴 성분은 끝에 둡니다. 초점: 'این ~ است که ~'. 존재: '~ وجود دارد'. 강점: 'قوت ~ در ~ نهفته است'. 지칭: '~ی پیش‌گفته'(앞서 말한). 어휘: اطلاعات معلوم · اطلاعات تازه · سنگینی پایانی · کانون · گذار · جهش. 문장 끝이 가장 강조됩니다.",
+   "en": "Order information old→new and put long parts last. Focus: این ~ است که ~. Existence: ~ وجود دارد. Strength: قوت ~ در ~ نهفته است. Reference: ~ی پیش‌گفته. Words: اطلاعات معلوم · اطلاعات تازه · سنگینی پایانی · کانون · گذار · جهش. The sentence end carries most emphasis."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "این ~ است که ~",
+     "~인 것은 ~이다",
+     "این نکته است که مهم است."
+    ],
+    [
+     "~ وجود دارد",
+     "~가 있다",
+     "مشکلی وجود دارد."
+    ],
+    [
+     "قوت ~ در ~ است",
+     "강점은 ~에 있다",
+     "قوت طرح در سادگی است."
+    ],
+    [
+     "~ی پیش‌گفته",
+     "앞서 말한 ~",
+     "نظر پیش‌گفته."
+    ],
+    [
+     "گذار",
+     "전환",
+     "گذار میان بندها."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'پیش‌گفته'는 격식 지시어입니다.",
+    "en": "پیش‌گفته is a formal reference."
+   },
+   {
+    "ko": "새 정보는 문장 끝에 둡니다.",
+    "en": "New information goes last."
+   },
+   {
+    "ko": "'جهش'는 논리 비약을 말합니다.",
+    "en": "جهش = a logical leap."
+   }
+  ],
+  "examples": [
+   {
+    "t": "اطلاعات معلوم اول می‌آید.",
+    "read": "ettelā'āte ma'lum avval mi-āyad.",
+    "ko": "그가 돌아오지 않았다는 사실은 놀라웠어요.",
+    "en": "It was surprising that he had not returned."
+   },
+   {
+    "t": "قوت طرح در سادگی است.",
+    "read": "qovvate tarh dar sādegi ast.",
+    "ko": "그 정책이 실패한 이유는 여러 가지가 있어요.",
+    "en": "There are several reasons why the policy failed."
+   },
+   {
+    "t": "مشکلی وجود دارد.",
+    "read": "moshkeli vojud dārad.",
+    "ko": "선생님이 학생들에게 흥미로운 책 한 권을 추천했어요.",
+    "en": "The teacher recommended to the students an interesting book on linguistics."
+   },
+   {
+    "t": "نظر پیش‌گفته درست است.",
+    "read": "nazare pish-gofte dorost ast.",
+    "ko": "그들이 모든 서류를 제출할 필요가 있다는 점은 분명해요.",
+    "en": "It is clear that they need to submit all the documents."
+   },
+   {
+    "t": "گذار بین بندها مهم است.",
+    "read": "gozār bine bandhā mohem ast.",
+    "ko": "이 논문의 장점은 그 방법론의 정교함에 있어요.",
+    "en": "The strength of this paper lies in the sophistication of its methodology."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "اطلاعات ___ اول می‌آید.",
+    "options": [
+     "معلوم",
+     "معلول",
+     "معلم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "قوت طرح در ___ است.",
+    "options": [
+     "سادگی",
+     "ساده",
+     "سادگان"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "مشکلی ___ دارد.",
+    "options": [
+     "وجود",
+     "موجود",
+     "وجودی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "نظر ___ درست است.",
+    "options": [
+     "پیش‌گفته",
+     "پیش",
+     "گفته"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مشکل چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 계획의 문제는 무엇인가요?",
+     "en": "(Question) What is the problem with this plan?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "مشکلی وجود دارد.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "قوت طرح چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 논문의 장점은 무엇인가요?",
+     "en": "(Question) What is the strength of this paper?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "در سادگی.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مشکلی وجود دارد."
+      },
+      {
+       "s": "B",
+       "t": "قوت طرح در سادگی است."
+      },
+      {
+       "s": "A",
+       "t": "اطلاعات تازه آخر می‌آید."
+      },
+      {
+       "s": "B",
+       "t": "بله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 글을 읽기 어려워. 왜 그럴까?\nB: 주어가 너무 길어서 그래. 긴 부분은 뒤로 보내 봐.\nA: 예를 들면?\nB: 'That he left surprised us' 대신 'It surprised us that he left'처럼.",
+     "en": "A: This text is hard to read. Why?\nB: The subject is too long. Try moving the long part to the end.\nA: For example?\nB: Like 'It surprised us that he left' instead of 'That he left surprised us'."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی آخر می‌آید؟",
+      "options": [
+       "اطلاعات تازه",
+       "اطلاعات معلوم",
+       "ضمیر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "دَر یک جمله‌یِ منظم، اطلاعات معلوم اول می‌آید و اطلاعات تازه دَر انتها. سنگینی پایانی جمله را متوازن می‌کند. نظر پیش‌گفته درست است. گذار میان بندها مهم است و جهش نابجا ضعف است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영어 문장은 대체로 이미 아는 정보에서 새 정보로 흐릅니다. 긴 구는 문장 뒤로 옮기는 문미 중점 원칙을 따릅니다. 존재문 there is나 후치 It is ... that은 새로운 정보를 효과적으로 도입합니다.",
+     "en": "English sentences generally flow from known to new information. Long phrases move to the end by the end-weight principle. Existential there is and extraposed It is ... that introduce new information effectively."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی ضعف است؟",
+      "options": [
+       "جهش نابجا",
+       "گذار",
+       "سنگینی پایانی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "کانون جمله کجاست؟"
+      },
+      {
+       "s": "B",
+       "t": "آخر."
+      },
+      {
+       "s": "A",
+       "t": "چرا؟"
+      },
+      {
+       "s": "B",
+       "t": "تازه."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 논문의 구조를 설명해 주세요.\n학생: 서론은 문제를 소개하고 본론으로 이끕니다.\n교수: 전환은 매끄럽습니까?\n학생: 네, 각 단락은 앞선 정보에서 새로운 정보로 이어집니다.",
+     "en": "Professor: Please explain the structure of your paper.\nStudent: The introduction presents the problem and leads into the main body.\nProfessor: Are the transitions smooth?\nStudent: Yes, each paragraph moves from given to new information."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دانشجو: ______",
+      "answers": [
+       "آخر"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "علت: ______",
+      "answers": [
+       "تازه"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) اطلاعات ___ اول می‌آید.\n2) قوت طرح در ___ است.\n3) مشکلی ___ دارد.",
+    "trans": {
+     "ko": "1) 그가 돌아오지 않았다는 건 놀라웠어요. 2) 그 정책이 실패한 이유는 여러 가지예요. 3) 이 논문의 장점은 방법론의 정교함에 있어요.",
+     "en": "1) It was surprising that he had not returned. 2) There are several reasons why the policy failed. 3) The strength of this paper lies in the sophistication of its methodology."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "اطلاعات ___ اول می‌آید.",
+      "options": [
+       "معلوم",
+       "معلول",
+       "معلم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "قوت طرح در ___ است.",
+      "options": [
+       "سادگی",
+       "ساده",
+       "سادگان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "مشکلی ___ دارد.",
+      "options": [
+       "وجود",
+       "موجود",
+       "وجودی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) پایانی جمله را متوازن می‌کند. (2) میان بندها مهم است. نظر (3) درست است.",
+    "trans": {
+     "ko": "이 보고서에는 몇 가지 문제가 있다. 가장 큰 문제는 자료의 출처가 불분명하다는 점이다. 앞서 말한 문제는 결론의 신뢰성을 해칠 수 있다. 따라서 자료를 다시 확인하는 것이 필요하다.",
+     "en": "There are several problems in this report. The biggest lies in the unclear source of the data. The aforementioned problem may undermine the reliability of the conclusion. It is therefore necessary to recheck the data."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "سنگینی",
+       "سنگین",
+       "سنگ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "گذار",
+       "گذر",
+       "گذشته"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "پیش‌گفته",
+       "پیش",
+       "گفته"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نکته\nدر نثر منظم، اطلاعات معلوم در آغاز و اطلاعات تازه در پایان جمله می‌آید. فاعل بلند را بهتر است به انتها برد تا جمله متوازن شود. کانون جمله در پایان آن است.",
+    "trans": {
+     "ko": "글쓰기 팁\n읽기 쉬운 문장\n독자는 이미 아는 정보에서 새로운 정보로 흐르는 글을 쉽게 읽습니다. 긴 주어는 뒤로 보내고, 핵심은 문장 끝에 두세요. 이렇게 하면 문장이 균형 잡히고 명확해집니다.",
+     "en": "WRITING TIP\nSentences that read easily\nReaders find it easy to follow text that moves from given to new information. Move long subjects to the end and place the key point last. This makes sentences balanced and clear."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "اطلاعات تازه کجا می‌آید؟",
+      "options": [
+       "پایان جمله",
+       "آغاز جمله",
+       "هیچ‌جا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "فاعل بلند را کجا ببریم؟",
+      "options": [
+       "به انتها",
+       "به آغاز",
+       "حذف"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی مقاله‌اش را بازنویسی کرد. او اطلاعات تازه را به آخر برد. گذار بین بندها روان‌تر شد.",
+    "trans": {
+     "ko": "글은 독자가 이미 아는 정보에서 새 정보로 흐르는 글을 읽기 쉽다고 말한다. 글은 긴 주어를 앞에 두라고 권한다. 글은 핵심을 문장 끝에 두라고 권한다.",
+     "en": "The text says readers find given-to-new text easy to follow. The text advises keeping long subjects at the start. The text advises placing the key point at the end."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی چیزی تغییر نداد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "گذار روان‌تر شد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی مهندس است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "اطلاعات معلوم اول می‌آید.",
+    "read": "ettelā'āte ma'lum avval mi-āyad.",
+    "ko": "그가 제안을 거절했다는 사실은 놀라웠습니다.",
+    "en": "It was surprising that he turned down the proposal.",
+    "situation": {
+     "ko": "긴 주어를 후치할 때",
+     "en": "Extraposing a long subject"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "قوت طرح در سادگی است.",
+    "read": "qovvate tarh dar sādegi ast.",
+    "ko": "이 문제에는 여러 가지 원인이 있습니다.",
+    "en": "There are several causes of this problem.",
+    "situation": {
+     "ko": "존재문으로 새 정보를 도입할 때",
+     "en": "Introducing new information with 'there'"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "مشکلی وجود دارد.",
+    "read": "moshkeli vojud dārad.",
+    "ko": "이 연구의 가치는 새로운 데이터를 제시했다는 점에 있습니다.",
+    "en": "The value of this study lies in the new data it presents.",
+    "situation": {
+     "ko": "문미에 핵심을 둘 때",
+     "en": "Placing the key point last"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "نظر پیش‌گفته درست است.",
+    "read": "nazare pish-gofte dorost ast.",
+    "ko": "그는 팀 전체에 매우 중요한 정보를 전달했습니다.",
+    "en": "He passed on to the whole team some information of great importance.",
+    "situation": {
+     "ko": "긴 목적어를 뒤로 보낼 때",
+     "en": "Moving a long object to the end"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "گذار بین بندها مهم است.",
+    "read": "gozār bine bandhā mohem ast.",
+    "ko": "앞서 언급한 문제로 돌아가 보겠습니다.",
+    "en": "Let us return to the aforementioned problem.",
+    "situation": {
+     "ko": "앞선 정보를 가리킬 때",
+     "en": "Referring back to given information"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "سنگینی پایانی جمله را متوازن می‌کند.",
+    "read": "senginye pāyāni jomle rā motavāzen mi-konad.",
+    "ko": "이 접근법에는 한 가지 심각한 결점이 있습니다.",
+    "en": "There is one serious flaw in this approach.",
+    "situation": {
+     "ko": "새 정보를 도입할 때",
+     "en": "Introducing a new point"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "کانون جمله آخر است.",
+    "read": "kānune jomle ākher ast.",
+    "ko": "그 문제를 해결한 것은 바로 이 새로운 방법이었습니다.",
+    "en": "It was this new method that solved the problem.",
+    "situation": {
+     "ko": "분열문으로 초점을 줄 때",
+     "en": "Using a cleft for focus"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "ساختاری منظم داشت.",
+    "read": "sākhtāri monazzam dāsht.",
+    "ko": "이 글의 목적은 두 가지 접근을 비교하는 것입니다.",
+    "en": "The aim of this essay is to compare the two approaches.",
+    "situation": {
+     "ko": "문미에 중요한 정보를 두는 구조",
+     "en": "A balanced, end-focused structure"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "این ~ است که ~.",
+    "read": "in ~ ast ke ~.",
+    "ko": "~라는 것은 …이다 (후치).",
+    "en": "It is ... that ..."
+   },
+   {
+    "id": "w2",
+    "t": "~ وجود دارد.",
+    "read": "~ vojud dārad.",
+    "ko": "~이(가) 있다 (존재).",
+    "en": "There is/are ..."
+   },
+   {
+    "id": "w3",
+    "t": "قوت ~ در ~ است.",
+    "read": "qovvate ~ dar ~ ast.",
+    "ko": "가치/문제는 ~에 있다.",
+    "en": "The strength/problem lies in ..."
+   },
+   {
+    "id": "w4",
+    "t": "~ی پیش‌گفته.",
+    "read": "~y pish-gofte.",
+    "ko": "앞서 말한 ~.",
+    "en": "the aforementioned ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "정보 구조(문미 중점, 후치, there is)를 사용해 문제를 분석하는 4문장을 써 보세요.",
+    "en": "Write four sentences analysing a problem, using information structure (end-weight, extraposition, there is)."
+   },
+   "must_include": [
+    {
+     "label": "وجود دارد",
+     "match": [
+      "وجود"
+     ]
+    },
+    {
+     "label": "قوت",
+     "match": [
+      "قوت"
+     ]
+    },
+    {
+     "label": "پیش‌گفته",
+     "match": [
+      "پیش‌گفته"
+     ]
+    }
+   ],
+   "model": "مشکلی وجود دارد. قوت طرح در سادگی است. این نکته است که مهم است. نظر پیش‌گفته درست است.",
+   "model_trans": {
+    "ko": "이 계획에는 한 가지 심각한 결점이 있어요. 비용이 예상보다 훨씬 높아질 수 있다는 점은 분명해요. 문제의 핵심은 일정이 지나치게 빡빡하다는 데 있어요. 앞서 말한 위험을 줄이려면 단계별로 진행하는 것이 바람직해요.",
+    "en": "There is one serious flaw in this plan. It is clear that costs could rise far above expectation. The crux of the problem lies in the schedule being too tight. To reduce the aforementioned risk, it is advisable to proceed in stages."
+   }
+  }
+ }
+}

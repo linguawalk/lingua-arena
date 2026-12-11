@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u41",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 41,
+  "concept": "C2.U41",
+  "status": "live",
+  "title": {
+   "target": "مذاکره و ظرافت دیپلماتیک",
+   "ko": "협상과 외교적 완곡함",
+   "en": "Negotiation and diplomatic tact"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "وَجهِ اِشتِراک",
+   "pos": "phrase",
+   "read": "vajhe eshterāk",
+   "ko": "공통점",
+   "en": "common ground",
+   "ex": {
+    "t": "وجه اشتراکی پیدا کردیم.",
+    "read": "vajhe eshterāki pidā kardim.",
+    "ko": "우리는 공통점을 찾았어요.",
+    "en": "We found common ground."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بِه نیمِه‌راه رَسیدَن",
+   "pos": "phrase",
+   "read": "be nime-rāh rasidan",
+   "ko": "중간에서 만나다",
+   "en": "meet halfway",
+   "ex": {
+    "t": "به نیمه‌راه رسیدیم.",
+    "read": "be nime-rāh rasidim.",
+    "ko": "양쪽이 중간에서 만나야 해요.",
+    "en": "Both sides must meet halfway."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "خَطِّ قِرمِز",
+   "pos": "phrase",
+   "read": "khatte qermez",
+   "ko": "넘어서는 안 되는 선",
+   "en": "red line",
+   "ex": {
+    "t": "این خط قرمز ماست.",
+    "read": "in khatte qermeze māst.",
+    "ko": "이것은 우리의 넘어서는 안 될 선이에요.",
+    "en": "This is our red line."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِمتیاز دادَن",
+   "pos": "noun",
+   "read": "emtiyāz dādan",
+   "ko": "양보",
+   "en": "concession",
+   "ex": {
+    "t": "امتیازی دادیم.",
+    "read": "emtiyāzi dādim.",
+    "ko": "그들은 큰 양보를 했어요.",
+    "en": "They made a major concession."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "دیپلُماتیک",
+   "pos": "adj",
+   "read": "diplomātik",
+   "ko": "외교적인",
+   "en": "diplomatic",
+   "ex": {
+    "t": "پاسخی دیپلماتیک داد.",
+    "read": "pāsokhi diplomātik dād.",
+    "ko": "그는 외교적으로 대답했어요.",
+    "en": "He answered diplomatically."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بُن‌بَست",
+   "pos": "noun",
+   "read": "bon-bast",
+   "ko": "교착 상태",
+   "en": "deadlock",
+   "ex": {
+    "t": "مذاکره به بن‌بست رسید.",
+    "read": "mozākere be bon-bast rasid.",
+    "ko": "협상은 교착 상태에 빠졌어요.",
+    "en": "The negotiation reached a deadlock."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "سازِش",
+   "pos": "noun",
+   "read": "sāzesh",
+   "ko": "타협",
+   "en": "compromise",
+   "ex": {
+    "t": "سازشی منصفانه کردیم.",
+    "read": "sāzeshi monsefāne kardim.",
+    "ko": "타협이 필요해요.",
+    "en": "A compromise is necessary."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مَطرَح کَردَن",
+   "pos": "phrase",
+   "read": "matrah kardan",
+   "ko": "제안하다",
+   "en": "put forward",
+   "ex": {
+    "t": "پیشنهادی مطرح کرد.",
+    "read": "pishnehādi matrah kard.",
+    "ko": "새 제안을 내놓았어요.",
+    "en": "We put forward a new proposal."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "نِگَرانی",
+   "pos": "noun",
+   "read": "negarāni",
+   "ko": "우려",
+   "en": "reservation",
+   "ex": {
+    "t": "نگرانی‌ای دارم.",
+    "read": "negarāni-āy dāram.",
+    "ko": "저는 약간의 우려가 있어요.",
+    "en": "I have some reservations."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بِه تَوافُق رَسیدَن",
+   "pos": "phrase",
+   "read": "be tavāfoq rasidan",
+   "ko": "합의에 이르다",
+   "en": "reach an agreement",
+   "ex": {
+    "t": "سرانجام به توافق رسیدیم.",
+    "read": "sarānjām be tavāfoq rasidim.",
+    "ko": "마침내 합의에 이르렀어요.",
+    "en": "We finally reached an agreement."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "협상: با احترام ، ~ · نمی‌دانم آیا ~ · امتیاز دادن · به توافق رسیدن",
+   "en": "Negotiation: با احترام ، ~ · نمی‌دانم آیا ~ · امتیاز دادن · به توافق رسیدن"
+  },
+  "explain": {
+   "ko": "외교적 완곡함은 직설을 피합니다. 정중한 이의: 'با احترام، ~'. 조심스러운 의문: 'نمی‌دانم آیا ~'. 양보: 'امتیاز دادن · سازش'. 중간 합의: 'به نیمه‌راه رسیدن', '공통점'은 'وجه اشتراک'. 한계선: 'خط قرمز', 교착: 'بن‌بست'. 결과: 'به توافق رسیدن'. 어휘: دیپلماتیک · مطرح کردن · نگرانی. 상대의 체면을 지킵니다.",
+   "en": "Diplomatic tact avoids bluntness. Polite objection: با احترام، ~. Tentative: نمی‌دانم آیا ~. Concession: امتیاز دادن · سازش. Halfway: به نیمه‌راه رسیدن; common ground: وجه اشتراک. Red line: خط قرمز; deadlock: بن‌بست. Outcome: به توافق رسیدن. Words: دیپلماتیک · مطرح کردن · نگرانی. Protect the other side's face."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "با احترام، ~",
+     "실례지만 ~",
+     "با احترام، مخالفم."
+    ],
+    [
+     "نمی‌دانم آیا ~",
+     "~일지 모르겠다",
+     "نمی‌دانم آیا ممکن است."
+    ],
+    [
+     "امتیاز دادن",
+     "양보하다",
+     "امتیازی دادیم."
+    ],
+    [
+     "به نیمه‌راه رسیدن",
+     "중간에서 만나다",
+     "به نیمه‌راه رسیدیم."
+    ],
+    [
+     "خط قرمز",
+     "넘지 말아야 할 선",
+     "این خط قرمز ماست."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'با احترام'는 이의의 완충입니다.",
+    "en": "با احترام cushions an objection."
+   },
+   {
+    "ko": "'نمی‌دانم آیا'는 간접 제안입니다.",
+    "en": "نمی‌دانم آیا is an indirect proposal."
+   },
+   {
+    "ko": "한계선은 명확히 밝힙니다.",
+    "en": "State red lines clearly."
+   }
+  ],
+  "examples": [
+   {
+    "t": "با احترام، مخالفم.",
+    "read": "bā ehterām, mokhālefam.",
+    "ko": "우리는 공통점을 찾았어요.",
+    "en": "We found common ground."
+   },
+   {
+    "t": "نمی‌دانم آیا ممکن است.",
+    "read": "nemi-dānam āyā momken ast.",
+    "ko": "양쪽이 중간에서 만나야 해요.",
+    "en": "Both sides must meet halfway."
+   },
+   {
+    "t": "امتیازی دادیم.",
+    "read": "emtiyāzi dādim.",
+    "ko": "이것은 우리의 넘어서는 안 될 선이에요.",
+    "en": "This is our red line."
+   },
+   {
+    "t": "به نیمه‌راه رسیدیم.",
+    "read": "be nime-rāh rasidim.",
+    "ko": "협상은 교착 상태에 빠졌어요.",
+    "en": "The negotiation reached a deadlock."
+   },
+   {
+    "t": "سرانجام به توافق رسیدیم.",
+    "read": "sarānjām be tavāfoq rasidim.",
+    "ko": "마침내 합의에 이르렀어요.",
+    "en": "We finally reached an agreement."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "با ___ ، مخالفم.",
+    "options": [
+     "احترام",
+     "احتراز",
+     "احتمال"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "نمی‌دانم ___ ممکن است.",
+    "options": [
+     "آیا",
+     "که",
+     "چون"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "امتیازی ___ .",
+    "options": [
+     "دادیم",
+     "دادن",
+     "داده"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "به ___ رسیدیم.",
+    "options": [
+     "توافق",
+     "تفاوت",
+     "تفسیر"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نظرتان چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 정중하게 이견을 말하려면 어떻게 하나요?",
+     "en": "(Question) How do you disagree politely?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "با احترام، مخالفم.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "به نتیجه رسیدید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 'red line'은 무엇인가요?",
+     "en": "(Question) What is a 'red line'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، به توافق رسیدیم.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "با احترام، مخالفم."
+      },
+      {
+       "s": "B",
+       "t": "نمی‌دانم آیا ممکن است."
+      },
+      {
+       "s": "A",
+       "t": "امتیازی می‌دهیم."
+      },
+      {
+       "s": "B",
+       "t": "به نیمه‌راه می‌رسیم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 조건은 받아들이기 어렵습니다.\nB: 이해합니다. 그러나 중간에서 만날 수 있을지 궁금합니다.\nA: 한 가지 양보는 가능합니다.\nB: 좋습니다. 그러면 합의에 이를 수 있을 것 같습니다.",
+     "en": "A: This condition is hard for us to accept.\nB: I understand. But I wonder whether we could meet halfway.\nA: One concession is possible.\nB: Good. Then I think we can reach an agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "به چه می‌رسند؟",
+      "options": [
+       "نیمه‌راه",
+       "بن‌بست",
+       "خط قرمز"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مذاکره به بن‌بست رسید، اما وجه اشتراکی پیدا کردیم. این خط قرمز ماست و امتیازی نمی‌دهیم. سازشی منصفانه کردیم و پیشنهادی مطرح شد. با پاسخی دیپلماتیک سرانجام به توافق رسیدیم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "외교적 협상에서는 직접적인 거절 대신 완곡한 표현을 씁니다. With respect, I wonder whether 같은 표현은 이견을 정중하게 전달합니다. 공통점을 먼저 확인하고, 넘어서는 안 되는 선을 분명히 한 뒤, 서로 양보할 부분을 찾는 것이 일반적인 순서입니다.",
+     "en": "In diplomatic negotiation, tactful expressions are used instead of direct refusal. Expressions such as With respect and I wonder whether convey disagreement politely. The usual order is to confirm common ground first, make clear the red lines, and then look for areas where each side can make concessions."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی خط قرمز است؟",
+      "options": [
+       "این موضوع",
+       "همه چیز",
+       "هیچ چیز"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مذاکره‌کننده: بن‌بست؟"
+      },
+      {
+       "s": "B",
+       "t": "بله."
+      },
+      {
+       "s": "A",
+       "t": "مذاکره‌کننده: خط قرمز؟"
+      },
+      {
+       "s": "B",
+       "t": "این."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "대표: 이 조항에는 우려가 있습니다.\n상대: 어떤 점이 걱정이십니까?\n대표: 위험이 너무 크다고 생각합니다.\n상대: 그렇다면 조항을 수정하겠습니다.",
+     "en": "Representative: We have some reservations about this clause.\nCounterpart: What concerns you?\nRepresentative: I think the risk is too great.\nCounterpart: Then we will amend the clause."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "من: ______",
+      "answers": [
+       "بله"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "من: ______",
+      "answers": [
+       "این"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) با ___ ، مخالفم.\n2) نمی‌دانم ___ ممکن است.\n3) به ___ رسیدیم.",
+    "trans": {
+     "ko": "1) 우리는 공통점을 찾았어요. 2) 양쪽이 중간에서 만나야 해요. 3) 마침내 합의에 이르렀어요.",
+     "en": "1) We found common ground. 2) Both sides must meet halfway. 3) We finally reached an agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "با ___ ، مخالفم.",
+      "options": [
+       "احترام",
+       "احتراز",
+       "احتمال"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "نمی‌دانم ___ ممکن است.",
+      "options": [
+       "آیا",
+       "که",
+       "چون"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "به ___ رسیدیم.",
+      "options": [
+       "توافق",
+       "تفاوت",
+       "تفسیر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "مذاکره به (1) رسید. وجه (2) پیدا کردیم. سازشی (3) کردیم.",
+    "trans": {
+     "ko": "협상은 교착 상태에 빠졌다. 그러나 한쪽이 양보를 제안했다. 양쪽은 마침내 중간에서 만나 합의에 이르렀다.",
+     "en": "The negotiation reached a deadlock. But one side proposed a concession. The two sides finally met halfway and reached an agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بن‌بست",
+       "بنیاد",
+       "بنده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "اشتراک",
+       "اشتباه",
+       "اشتغال"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "منصفانه",
+       "ناعادلانه",
+       "خصمانه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "گزارش\nدو طرف پس از هفته‌ها مذاکره به بن‌بست رسیدند. سخنگو گفت کِه با احترام به نظر مقابل، خط قرمز خود را حفظ می‌کنند. با اِین حال آماده‌یِ سازش بَرای وجه اشتراک هستند.",
+    "trans": {
+     "ko": "외교 가이드\n협상의 기술\n협상에서는 먼저 공통점을 찾고, 넘어서는 안 되는 선을 분명히 하세요. 그리고 직접적인 거절 대신 '존경을 담아' 같은 표현으로 이견을 전하세요. 서로 이익이 되는 합의를 찾는 것이 목표입니다.",
+     "en": "DIPLOMATIC GUIDE\nThe art of negotiation\nIn negotiation, first find common ground and make your red lines clear. And convey disagreement with phrases such as 'with respect' instead of direct refusal. The aim is to find an agreement that benefits both sides."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مذاکره به کجا رسید؟",
+      "options": [
+       "بن‌بست",
+       "توافق",
+       "پایان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "سخنگو چه گفت؟",
+      "options": [
+       "خط قرمز را حفظ می‌کنیم",
+       "همه چیز را می‌پذیریم",
+       "مذاکره تمام شد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی امتیازی داد. مینا هم مطرح کرد که به نیمه‌راه برسند. سرانجام توافق شد.",
+    "trans": {
+     "ko": "가이드는 먼저 공통점을 찾으라고 한다. 가이드는 직접적인 거절이 가장 좋다고 한다. 가이드는 서로 이익이 되는 합의가 목표라고 본다.",
+     "en": "The guide says to find common ground first. The guide says direct refusal is best. The guide says the aim is an agreement that benefits both sides."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "توافق نشد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علی امتیازی داد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی دیپلمات است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "با احترام، مخالفم.",
+    "read": "bā ehterām, mokhālefam.",
+    "ko": "존경을 담아 말씀드리지만, 저는 다른 견해를 가지고 있습니다.",
+    "en": "With respect, I take a different view.",
+    "situation": {
+     "ko": "정중히 이견을 말할 때",
+     "en": "Politely disagreeing"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "نمی‌دانم آیا ممکن است.",
+    "read": "nemi-dānam āyā momken ast.",
+    "ko": "제안을 조금 수정하는 것은 어떨까 합니다.",
+    "en": "I wonder whether we might modify the proposal slightly.",
+    "situation": {
+     "ko": "완곡하게 제안할 때",
+     "en": "Suggesting tactfully"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "امتیازی دادیم.",
+    "read": "emtiyāzi dādim.",
+    "ko": "우리는 먼저 공통점을 찾아야 합니다.",
+    "en": "We should first look for common ground.",
+    "situation": {
+     "ko": "접점을 찾을 때",
+     "en": "Seeking common ground"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "به نیمه‌راه رسیدیم.",
+    "read": "be nime-rāh rasidim.",
+    "ko": "양쪽이 중간에서 만나야 합니다.",
+    "en": "Both sides must meet halfway.",
+    "situation": {
+     "ko": "타협을 요청할 때",
+     "en": "Asking for compromise"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "سرانجام به توافق رسیدیم.",
+    "read": "sarānjām be tavāfoq rasidim.",
+    "ko": "이 조건은 우리에게 넘어서는 안 될 선입니다.",
+    "en": "This condition is a red line for us.",
+    "situation": {
+     "ko": "한계를 밝힐 때",
+     "en": "Stating a limit"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "مذاکره به بن‌بست رسید.",
+    "read": "mozākere be bon-bast rasid.",
+    "ko": "우리는 이 점에서 한 가지 양보를 할 수 있습니다.",
+    "en": "We can make one concession on this point.",
+    "situation": {
+     "ko": "양보할 때",
+     "en": "Making a concession"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "این خط قرمز ماست.",
+    "read": "in khatte qermeze māst.",
+    "ko": "저는 몇 가지 우려가 있음을 말씀드리고 싶습니다.",
+    "en": "I should like to say that I have some reservations.",
+    "situation": {
+     "ko": "우려를 표명할 때",
+     "en": "Expressing reservations"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "پاسخی دیپلماتیک داد.",
+    "read": "pāsokhi diplomātik dād.",
+    "ko": "협상은 이기는 것이 아니라 서로에게 이익이 되는 합의를 찾는 일입니다.",
+    "en": "Negotiation is not about winning but about finding a mutually beneficial agreement.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "با احترام، ~.",
+    "read": "bā ehterām, ~.",
+    "ko": "존경을 담아, ~.",
+    "en": "With respect, ..."
+   },
+   {
+    "id": "w2",
+    "t": "نمی‌دانم آیا ~.",
+    "read": "nemi-dānam āyā ~.",
+    "ko": "~일지 궁금합니다.",
+    "en": "I wonder whether ..."
+   },
+   {
+    "id": "w3",
+    "t": "امتیاز دادن.",
+    "read": "emtiyāz dādan.",
+    "ko": "양보를 하다.",
+    "en": "make a concession"
+   },
+   {
+    "id": "w4",
+    "t": "به توافق رسیدن.",
+    "read": "be tavāfoq rasidan.",
+    "ko": "합의에 이르다.",
+    "en": "reach an agreement"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "정중한 이견, 공통점, 양보, 합의를 포함해 협상 발언 4문장을 써 보세요.",
+    "en": "Write four sentences of negotiation speech including polite disagreement, common ground, a concession and agreement."
+   },
+   "must_include": [
+    {
+     "label": "با احترام",
+     "match": [
+      "احترام"
+     ]
+    },
+    {
+     "label": "نمی‌دانم آیا",
+     "match": [
+      "آیا"
+     ]
+    },
+    {
+     "label": "توافق",
+     "match": [
+      "توافق"
+     ]
+    }
+   ],
+   "model": "با احترام، مخالفم. نمی‌دانم آیا ممکن است. امتیاز دادیم. به توافق رسیدیم.",
+   "model_trans": {
+    "ko": "존경을 담아 말씀드리지만, 저는 약간 다른 견해를 가지고 있습니다. 그러나 우리는 중요한 공통점을 공유하고 있습니다. 우리는 이 점에서 한 가지 양보를 할 용의가 있습니다. 이렇게 하면 합의에 이를 수 있을 것입니다.",
+    "en": "With respect, I take a slightly different view. However, we share important common ground. We are prepared to make one concession on this point. In this way, we should be able to reach an agreement."
+   }
+  }
+ }
+}

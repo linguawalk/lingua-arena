@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u36",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 36,
+  "concept": "C2.U36",
+  "status": "live",
+  "title": {
+   "target": "نگارش دانشگاهی: مرور پیشینه",
+   "ko": "학술 글쓰기: 문헌 검토",
+   "en": "Academic writing: literature review"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مَروری بَر پیشینِه",
+   "pos": "phrase",
+   "read": "maruri bar pishine",
+   "ko": "문헌 검토",
+   "en": "literature review",
+   "ex": {
+    "t": "مروری بر پیشینه نوشتم.",
+    "read": "maruri bar pishine neveshtam.",
+    "ko": "논문은 문헌 검토로 시작해요.",
+    "en": "The paper begins with a literature review."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "پَژوهِش‌هایِ پیشین",
+   "pos": "phrase",
+   "read": "pazhuhesh-hāye pishin",
+   "ko": "선행 연구",
+   "en": "previous studies",
+   "ex": {
+    "t": "پژوهش‌های پیشین را خواندم.",
+    "read": "pazhuhesh-hāye pishin rā khānadam.",
+    "ko": "선행 연구는 이 문제를 간과했어요.",
+    "en": "Previous studies have overlooked this problem."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "خَلَأ پَژوهِشی",
+   "pos": "phrase",
+   "read": "khalā pazhuheshi",
+   "ko": "연구의 공백",
+   "en": "gap in the literature",
+   "ex": {
+    "t": "خلأ پژوهشی را نشان داد.",
+    "read": "khalā pazhuheshi rā neshān dād.",
+    "ko": "이 연구는 문헌의 공백을 메워요.",
+    "en": "This study fills a gap in the literature."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "بَر ~ اِستِوار بودَن",
+   "pos": "phrase",
+   "read": "bar ~ estevār budan",
+   "ko": "~을 토대로 하다",
+   "en": "build on",
+   "ex": {
+    "t": "بر یافته‌های پیشین استوار است.",
+    "read": "bar yāfte-hāye pishin estevār ast.",
+    "ko": "저는 그의 연구를 토대로 했어요.",
+    "en": "I built on his research."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "پیشگام",
+   "pos": "adj",
+   "read": "pishgām",
+   "ko": "획기적인",
+   "en": "seminal",
+   "ex": {
+    "t": "پژوهشی پیشگام انجام داد.",
+    "read": "pazhuheshi pishgām anjām dād.",
+    "ko": "그것은 획기적인 연구예요.",
+    "en": "It is a seminal study."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اِستِدلال کَرده‌اَند",
+   "pos": "phrase",
+   "read": "estedlāl karde-and",
+   "ko": "주장해 왔다",
+   "en": "have argued",
+   "ex": {
+    "t": "استدلال کرده‌اند که درست است.",
+    "read": "estedlāl karde-and ke dorost ast.",
+    "ko": "학자들은 오랫동안 주장해 왔어요.",
+    "en": "Scholars have long argued."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَرکیب کَردَن",
+   "pos": "verb",
+   "read": "tarkib kardan",
+   "ko": "종합하다",
+   "en": "synthesise",
+   "ex": {
+    "t": "یافته‌ها را ترکیب کردم.",
+    "read": "yāfte-hā rā tarkib kardam.",
+    "ko": "여러 연구를 종합했어요.",
+    "en": "I synthesised several studies."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "هَم‌گِرا بودَن",
+   "pos": "verb",
+   "read": "ham-gerā budan",
+   "ko": "일치하다",
+   "en": "converge",
+   "ex": {
+    "t": "نتایج هم‌گرایند.",
+    "read": "natāyej ham-gerāyand.",
+    "ko": "연구 결과들이 일치해요.",
+    "en": "The findings converge."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مُناقِشه‌بَرانگیز",
+   "pos": "adj",
+   "read": "monāqeshe-barāngiz",
+   "ko": "논쟁 중인",
+   "en": "contested",
+   "ex": {
+    "t": "موضوعی مناقشه‌برانگیز است.",
+    "read": "mowzu'i monāqeshe-barāngiz ast.",
+    "ko": "그 개념은 논쟁 중이에요.",
+    "en": "The concept is contested."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "چارچوبِ نَظَری",
+   "pos": "phrase",
+   "read": "chārchube nazari",
+   "ko": "이론적 틀",
+   "en": "theoretical framework",
+   "ex": {
+    "t": "چارچوب نظری را برگزیدم.",
+    "read": "chārchube nazari rā bargozidam.",
+    "ko": "이 연구는 구성주의 틀을 사용해요.",
+    "en": "This study uses a constructivist framework."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "문헌 검토: بر ~ استوار بودن · خلأ ~ را پر کردن · استدلال کرده‌اند که ~ · ترکیب، نه فهرست",
+   "en": "Literature review: بر ~ استوار بودن · خلأ ~ را پر کردن · استدلال کرده‌اند که ~ · ترکیب، نه فهرست"
+  },
+  "explain": {
+   "ko": "문헌 검토는 기존 연구를 종합합니다. '선행 연구'는 'پژوهش‌های پیشین', '공백'은 'خلأ پژوهشی'. 근거: 'بر ~ استوار بودن'(~를 토대로 하다). 'استدلال کرده‌اند که ~'(주장해 왔다). 'ترکیب کردن'(종합), 'هم‌گرا بودن'(일치하다), 'مناقشه‌برانگیز'(논쟁 중인), 'چارچوب نظری'(이론적 틀). 나열이 아니라 종합이 목표입니다.",
+   "en": "A literature review synthesises earlier work. Previous studies: پژوهش‌های پیشین; gap: خلأ پژوهشی. Build on: بر ~ استوار بودن. Argued: استدلال کرده‌اند که ~. ترکیب کردن (synthesise), هم‌گرا بودن (converge), مناقشه‌برانگیز (contested), چارچوب نظری (theoretical framework). Aim for synthesis, not a list."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "پژوهش‌های پیشین",
+     "선행 연구",
+     "پژوهش‌های پیشین را خواندم."
+    ],
+    [
+     "خلأ پژوهشی",
+     "연구의 공백",
+     "خلأ پژوهشی را نشان داد."
+    ],
+    [
+     "بر ~ استوار بودن",
+     "~를 토대로 하다",
+     "بر یافته‌ها استوار است."
+    ],
+    [
+     "استدلال کرده‌اند که ~",
+     "~라고 주장해 왔다",
+     "استدلال کرده‌اند که ..."
+    ],
+    [
+     "چارچوب نظری",
+     "이론적 틀",
+     "چارچوب نظری برگزیدم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'استوار بودن' 뒤에 'بر'를 씁니다.",
+    "en": "استوار بودن takes بر."
+   },
+   {
+    "ko": "'خلأ'는 연구 질문의 출발점입니다.",
+    "en": "خلأ is the starting point of a research question."
+   },
+   {
+    "ko": "출처를 비교하고 종합합니다.",
+    "en": "Compare and synthesise sources."
+   }
+  ],
+  "examples": [
+   {
+    "t": "مروری بر پیشینه نوشتم.",
+    "read": "maruri bar pishine neveshtam.",
+    "ko": "논문은 문헌 검토로 시작해요.",
+    "en": "The paper begins with a literature review."
+   },
+   {
+    "t": "خلأ پژوهشی را نشان داد.",
+    "read": "khalā pazhuheshi rā neshān dād.",
+    "ko": "이 연구는 문헌의 공백을 메워요.",
+    "en": "This study fills a gap in the literature."
+   },
+   {
+    "t": "بر یافته‌های پیشین استوار است.",
+    "read": "bar yāfte-hāye pishin estevār ast.",
+    "ko": "그것은 획기적인 연구예요.",
+    "en": "It is a seminal study."
+   },
+   {
+    "t": "استدلال کرده‌اند که درست است.",
+    "read": "estedlāl karde-and ke dorost ast.",
+    "ko": "연구 결과들이 일치해요.",
+    "en": "The findings converge."
+   },
+   {
+    "t": "چارچوب نظری را برگزیدم.",
+    "read": "chārchube nazari rā bargozidam.",
+    "ko": "그 개념은 논쟁 중이에요.",
+    "en": "The concept is contested."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ پژوهشی را نشان داد.",
+    "options": [
+     "خلأ",
+     "خلق",
+     "خلاف"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "بر یافته‌های پیشین ___ است.",
+    "options": [
+     "استوار",
+     "استاد",
+     "استخوان"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ کرده‌اند که درست است.",
+    "options": [
+     "استدلال",
+     "استدلالی",
+     "دلیل"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ نظری را برگزیدم.",
+    "options": [
+     "چارچوب",
+     "چارپا",
+     "چاره"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه نوشتید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 문헌 검토의 목적은 무엇인가요?",
+     "en": "(Question) What is the purpose of a literature review?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "مروری بر پیشینه.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "خلأ پژوهشی چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) '문헌의 공백'이란 무엇인가요?",
+     "en": "(Question) What is a 'gap in the literature'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "کمبود داده.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مروری بر پیشینه نوشتم."
+      },
+      {
+       "s": "B",
+       "t": "خلأ پژوهشی را نشان دادی؟"
+      },
+      {
+       "s": "A",
+       "t": "بله، بر یافته‌های پیشین استوار است."
+      },
+      {
+       "s": "B",
+       "t": "عالی."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 논문 서론을 어떻게 시작해야 할까?\nB: 선행 연구를 검토하고 문헌의 공백을 짚어.\nA: 그다음엔?\nB: 본 연구가 그 공백을 어떻게 메우는지 밝혀.",
+     "en": "A: How should I begin the introduction to my paper?\nB: Review previous studies and point out a gap in the literature.\nA: And then?\nB: State how your study fills that gap."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بر چه چیزی استوار است؟",
+      "options": [
+       "یافته‌های پیشین",
+       "حدس",
+       "قانون"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "پژوهش‌های پیشین درباره‌یِ اِین موضوع مناقشه‌برانگیز است. برخی استدلال کرده‌اند کِه درست است، اما نتایج هَم‌گرا نیستند. من یافته‌ها را ترکیب کردم و خلأ پژوهشی را نشان دادم. چارچوب نظری را بر پژوهشی پیشگام استوار کردم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "문헌 검토는 선행 연구를 단순히 나열하는 것이 아니라 비교하고 종합하여 연구의 필요를 보여 주는 작업입니다. 학계의 논쟁과 일치점을 정리하고, 공백이 어디에 있는지 밝히면 본 연구의 위치가 분명해집니다.",
+     "en": "A literature review does not simply list previous studies but compares and synthesises them to show the need for research. By organising scholarly debates and points of convergence and revealing where the gap lies, you make the position of your own study clear."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نتایج چگونه‌اند؟",
+      "options": [
+       "هم‌گرا نیستند",
+       "هم‌گرا هستند",
+       "ندارند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "خلأ؟"
+      },
+      {
+       "s": "B",
+       "t": "کمبود داده."
+      },
+      {
+       "s": "A",
+       "t": "چارچوب؟"
+      },
+      {
+       "s": "B",
+       "t": "نظری."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지도교수: 이 연구는 어떤 이론에 토대를 두나요?\n학생: 구성주의 틀을 사용합니다.\n지도교수: 문헌의 공백은 무엇인가요?\n학생: 장기적 영향에 관한 연구가 부족합니다.",
+     "en": "Supervisor: What theory does this study build on?\nStudent: It uses a constructivist framework.\nSupervisor: What is the gap in the literature?\nStudent: There is a lack of research on long-term impact."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "دانشجو: ______ داده",
+      "answers": [
+       "کمبود"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "دانشجو: ______",
+      "answers": [
+       "نظری"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ پژوهشی را نشان داد.\n2) بر یافته‌های پیشین ___ است.\n3) ___ نظری را برگزیدم.",
+    "trans": {
+     "ko": "1) 논문은 문헌 검토로 시작해요. 2) 이 연구는 문헌의 공백을 메워요. 3) 연구 결과들이 일치해요.",
+     "en": "1) The paper begins with a literature review. 2) This study fills a gap in the literature. 3) The findings converge."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ پژوهشی را نشان داد.",
+      "options": [
+       "خلأ",
+       "خلق",
+       "خلاف"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بر یافته‌های پیشین ___ است.",
+      "options": [
+       "استوار",
+       "استاد",
+       "استخوان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ نظری را برگزیدم.",
+      "options": [
+       "چارچوب",
+       "چارپا",
+       "چاره"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "پژوهشی (1) انجام داد. موضوع (2) است. یافته‌ها را (3) کردم.",
+    "trans": {
+     "ko": "선행 연구는 이 문제를 간과했다. 학자들은 그 개념이 논쟁 중이라고 주장해 왔다. 본 연구는 그의 획기적인 연구를 토대로 한다.",
+     "en": "Previous studies have overlooked this problem. Scholars have argued that the concept is contested. This study builds on his seminal research."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "پیشگام",
+       "پیشکار",
+       "پیشین"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "مناقشه‌برانگیز",
+       "مناقشه",
+       "برانگیز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ترکیب",
+       "تحریک",
+       "ترتیب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "فصل دوم\nپژوهش‌های پیشین درباره‌یِ آموزش زبان بر چند چارچوب نظری استوارند. برخی استدلال کرده‌اند کِه تعامل مهم‌ترین عامل است. اما خلأ پژوهشی دَر بررسی بزرگسالان هنوز هست.",
+    "trans": {
+     "ko": "학술 글쓰기 가이드\n문헌 검토 쓰기\n문헌 검토는 나열이 아니라 종합입니다. 연구들을 주제별로 묶고, 일치점과 차이점을 비교한 뒤 문헌의 공백을 밝히세요. 마지막에 본 연구가 그 공백을 어떻게 메우는지 설명하세요.",
+     "en": "ACADEMIC WRITING GUIDE\nWriting a literature review\nA literature review is a synthesis, not a list. Group studies by theme, compare similarities and differences, then reveal the gap in the literature. Finally, explain how your study fills that gap."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پژوهش‌ها بر چه چیزی استوارند؟",
+      "options": [
+       "چند چارچوب نظری",
+       "حدس",
+       "اتفاق"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "خلأ پژوهشی کجاست؟",
+      "options": [
+       "بررسی بزرگسالان",
+       "بررسی کودکان",
+       "هیچ‌جا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا مرور پیشینه نوشت. او پژوهش‌ها را ترکیب کرد. استادش آن را فهرستی خشک نیافت.",
+    "trans": {
+     "ko": "가이드는 문헌 검토가 나열이 아니라 종합이라고 본다. 가이드는 연구를 연도순으로만 배열하라고 한다. 가이드는 마지막에 본 연구의 기여를 설명하라고 한다.",
+     "en": "The guide says a literature review is a synthesis, not a list. The guide says to arrange studies by year only. The guide says to explain your study's contribution at the end."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا فقط فهرستی خشک نوشت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا پژوهش‌ها را ترکیب کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا مهندس است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "مروری بر پیشینه نوشتم.",
+    "read": "maruri bar pishine neveshtam.",
+    "ko": "선행 연구는 이 문제를 충분히 다루지 못했습니다.",
+    "en": "Previous studies have not adequately addressed this problem.",
+    "situation": {
+     "ko": "연구의 필요를 말할 때",
+     "en": "Stating research need"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "خلأ پژوهشی را نشان داد.",
+    "read": "khalā pazhuheshi rā neshān dād.",
+    "ko": "본 연구는 문헌의 공백을 메우고자 합니다.",
+    "en": "This study aims to fill a gap in the literature.",
+    "situation": {
+     "ko": "연구 목적",
+     "en": "Research aim"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "بر یافته‌های پیشین استوار است.",
+    "read": "bar yāfte-hāye pishin estevār ast.",
+    "ko": "그의 획기적인 연구는 이 분야의 토대가 되었습니다.",
+    "en": "His seminal study laid the foundation for this field.",
+    "situation": {
+     "ko": "핵심 문헌을 언급할 때",
+     "en": "Citing key literature"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "استدلال کرده‌اند که درست است.",
+    "read": "estedlāl karde-and ke dorost ast.",
+    "ko": "학자들은 오랫동안 이 개념이 모호하다고 주장해 왔습니다.",
+    "en": "Scholars have long argued that the concept is vague.",
+    "situation": {
+     "ko": "학계 입장을 말할 때",
+     "en": "Reporting scholarly views"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "چارچوب نظری را برگزیدم.",
+    "read": "chārchube nazari rā bargozidam.",
+    "ko": "여러 연구의 결과가 같은 방향으로 모입니다.",
+    "en": "The findings of several studies converge in the same direction.",
+    "situation": {
+     "ko": "일치를 말할 때",
+     "en": "Noting convergence"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "پژوهش‌های پیشین را خواندم.",
+    "read": "pazhuhesh-hāye pishin rā khānadam.",
+    "ko": "그 개념은 학계에서 논쟁 중입니다.",
+    "en": "The concept remains contested among scholars.",
+    "situation": {
+     "ko": "논쟁을 말할 때",
+     "en": "Noting controversy"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "نتایج هم‌گرایند.",
+    "read": "natāyej ham-gerāyand.",
+    "ko": "본 연구는 구성주의 틀을 토대로 합니다.",
+    "en": "This study builds on a constructivist framework.",
+    "situation": {
+     "ko": "틀을 말할 때",
+     "en": "Stating a framework"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "موضوعی مناقشه‌برانگیز است.",
+    "read": "mowzu'i monāqeshe-barāngiz ast.",
+    "ko": "문헌 검토는 단순한 나열이 아니라 종합이어야 합니다.",
+    "en": "A literature review must be a synthesis, not a mere list.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "بر ~ استوار است.",
+    "read": "bar ~ estevār ast.",
+    "ko": "~을 토대로 하다.",
+    "en": "build on ..."
+   },
+   {
+    "id": "w2",
+    "t": "خلأ ~ را پر کرد.",
+    "read": "khalā ~ rā por kard.",
+    "ko": "~의 공백을 메우다.",
+    "en": "fill a gap in ..."
+   },
+   {
+    "id": "w3",
+    "t": "استدلال کرده‌اند که ~.",
+    "read": "estedlāl karde-and ke ~.",
+    "ko": "~라고 주장해 왔다.",
+    "en": "have argued that ..."
+   },
+   {
+    "id": "w4",
+    "t": "ترکیب، نه فهرست.",
+    "read": "tarkib, na fehrest.",
+    "ko": "종합이지 나열이 아니다.",
+    "en": "a synthesis, not a list"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 연구 주제에 대해 문헌 검토 단락을 4문장으로 써 보세요.",
+    "en": "Write a four-sentence literature review paragraph on an imaginary research topic."
+   },
+   "must_include": [
+    {
+     "label": "استوار",
+     "match": [
+      "استوار"
+     ]
+    },
+    {
+     "label": "خلأ",
+     "match": [
+      "خلأ"
+     ]
+    },
+    {
+     "label": "استدلال",
+     "match": [
+      "استدلال"
+     ]
+    }
+   ],
+   "model": "بر پژوهش‌های پیشین استوار است. خلأ را پر کرد. استدلال کرده‌اند که درست است. ترکیب، نه فهرست.",
+   "model_trans": {
+    "ko": "선행 연구는 온라인 학습의 효과를 널리 다뤄 왔습니다. 학자들은 그 효과가 학습자의 동기에 달려 있다고 주장해 왔습니다. 그러나 장기적 영향에 관한 문헌의 공백이 남아 있습니다. 본 연구는 이 공백을 메우고자 합니다.",
+    "en": "Previous studies have widely addressed the effects of online learning. Scholars have argued that the effect depends on learners' motivation. However, a gap in the literature remains on long-term impact. This study aims to fill that gap."
+   }
+  }
+ }
+}

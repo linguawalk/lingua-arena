@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u47",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 47,
+  "concept": "C2.U47",
+  "status": "live",
+  "title": {
+   "target": "ترجمه و ظرایف ناترجمه‌پذیر",
+   "ko": "번역과 번역 불가능한 뉘앙스",
+   "en": "Translation and untranslatable nuance"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مُعادِل",
+   "pos": "noun",
+   "read": "mo'ādel",
+   "ko": "대응어",
+   "en": "equivalent",
+   "ex": {
+    "t": "معادلی دقیق ندارد.",
+    "read": "mo'ādeli daqiq nadārad.",
+    "ko": "한 단어로 된 대응어가 없어요.",
+    "en": "There is no one-word equivalent."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "دَر تَرجُمه گُم شُدَن",
+   "pos": "phrase",
+   "read": "dar tarjome gom shodan",
+   "ko": "번역 중 사라지다",
+   "en": "lost in translation",
+   "ex": {
+    "t": "ظرافتش در ترجمه گم شد.",
+    "read": "zarāfatash dar tarjome gom shod.",
+    "ko": "뉘앙스가 번역 중 사라졌어요.",
+    "en": "The nuance was lost in translation."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بارِ مَعنایی",
+   "pos": "noun",
+   "read": "bāre ma'nāyi",
+   "ko": "함축 의미",
+   "en": "connotation",
+   "ex": {
+    "t": "واژه بار معنایی دارد.",
+    "read": "vāzhe bāre ma'nāyi dārad.",
+    "ko": "그 단어는 부정적 함축이 있어요.",
+    "en": "That word has negative connotations."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "ظَرافَت",
+   "pos": "noun",
+   "read": "zarāfat",
+   "ko": "뉘앙스",
+   "en": "nuance",
+   "ex": {
+    "t": "ظرافت متن را حفظ کردم.",
+    "read": "zarāfate matn rā hefz kardam.",
+    "ko": "미묘한 뉘앙스를 놓쳤어요.",
+    "en": "I missed the subtle nuance."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بَرگَرداندَن",
+   "pos": "verb",
+   "read": "bargardāndan",
+   "ko": "옮기다",
+   "en": "render",
+   "ex": {
+    "t": "متن را به فارسی برگرداندم.",
+    "read": "matn rā be fārsi bargardāndam.",
+    "ko": "그는 시를 영어로 옮겼어요.",
+    "en": "He rendered the poem into English."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اَمین",
+   "pos": "adj",
+   "read": "amin",
+   "ko": "원문에 충실한",
+   "en": "faithful",
+   "ex": {
+    "t": "ترجمه‌ای امین بود.",
+    "read": "tarjome-āy amin bud.",
+    "ko": "번역은 원문에 충실해요.",
+    "en": "The translation is faithful to the original."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَرجُمه‌یِ تَحتُ‌اللَّفظی",
+   "pos": "phrase",
+   "read": "tarjome-ye tahto-ālllafzi",
+   "ko": "직역",
+   "en": "literal translation",
+   "ex": {
+    "t": "ترجمه‌ی تحت‌اللفظی ناهموار بود.",
+    "read": "tarjome-ye tahto-ālllafzi nāhamuvār bud.",
+    "ko": "직역은 어색하게 들려요.",
+    "en": "A literal translation sounds awkward."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "تَرجُمه‌یِ آزاد",
+   "pos": "phrase",
+   "read": "tarjome-ye āzād",
+   "ko": "의역",
+   "en": "free translation",
+   "ex": {
+    "t": "ترجمه‌ی آزاد روان‌تر بود.",
+    "read": "tarjome-ye āzād ruvān-tar bud.",
+    "ko": "의역이 더 자연스러워요.",
+    "en": "A free translation is more natural."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ناتَرجُمه‌پَذیر",
+   "pos": "adj",
+   "read": "nātarjome-pazir",
+   "ko": "번역 불가능한",
+   "en": "untranslatable",
+   "ex": {
+    "t": "واژه‌ای ناترجمه‌پذیر است.",
+    "read": "vāzhe-āy nātarjome-pazir ast.",
+    "ko": "그 단어는 번역 불가능해요.",
+    "en": "That word is untranslatable."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "بافتِ فَرَهَنگی",
+   "pos": "phrase",
+   "read": "bāfte farahangi",
+   "ko": "문화적 맥락",
+   "en": "cultural context",
+   "ex": {
+    "t": "بافت فرهنگی را بدانید.",
+    "read": "bāfte farahangi rā bedānid.",
+    "ko": "문화적 맥락을 고려하세요.",
+    "en": "Consider the cultural context."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "번역: در ~ معادلی ندارد · به ~ وفادار بودن · در ترجمه گم شدن · بافت فرهنگی",
+   "en": "Translation: در ~ معادلی ندارد · به ~ وفادار بودن · در ترجمه گم شدن · بافت فرهنگی"
+  },
+  "explain": {
+   "ko": "번역은 의미와 뉘앙스의 선택입니다. '대응어'는 'معادل', '번역 중 사라지다'는 'دَر ترجمه گم شدن', '함축 의미'는 'بار معنایی', '뉘앙스'는 'ظرافت', '옮기다'는 'برگرداندن', '원문에 충실한'은 'امین · وفادار', '직역'은 'ترجمه‌یِ تحت‌اللفظی', '의역'은 'ترجمه‌یِ آزاد', '번역 불가능한'은 'ناترجمه‌پذیر', '문화적 맥락'은 'بافت فرهنگی'. '~ دَر ~ معادلی ندارد'.",
+   "en": "Translation chooses between meaning and nuance. Equivalent: معادل; lost in translation: دَر ترجمه گم شدن; connotation: بار معنایی; nuance: ظرافت; render: برگرداندن; faithful: امین · وفادار; literal: ترجمه‌یِ تحت‌اللفظی; free: ترجمه‌یِ آزاد; untranslatable: ناترجمه‌پذیر; cultural context: بافت فرهنگی. ~ دَر ~ معادلی ندارد."
+  },
+  "table": {
+   "head": [
+    "용어 / اصطلاح",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "معادل",
+     "대응어",
+     "معادلی دقیق ندارد."
+    ],
+    [
+     "دَر ترجمه گم شدن",
+     "번역에서 사라지다",
+     "ظرافتش گم شد."
+    ],
+    [
+     "بار معنایی",
+     "함축 의미",
+     "واژه بار معنایی دارد."
+    ],
+    [
+     "ترجمه‌یِ تحت‌اللفظی",
+     "직역",
+     "ناهموار بود."
+    ],
+    [
+     "بافت فرهنگی",
+     "문화적 맥락",
+     "بافت فرهنگی را بدانید."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'تحت‌اللفظی'는 직역입니다.",
+    "en": "تحت‌اللفظی = literal."
+   },
+   {
+    "ko": "'امین'은 원문에 충실합니다.",
+    "en": "امین = faithful."
+   },
+   {
+    "ko": "문화적 맥락을 먼저 확인합니다.",
+    "en": "Check cultural context first."
+   }
+  ],
+  "examples": [
+   {
+    "t": "معادلی دقیق ندارد.",
+    "read": "mo'ādeli daqiq nadārad.",
+    "ko": "한 단어로 된 대응어가 없어요.",
+    "en": "There is no one-word equivalent."
+   },
+   {
+    "t": "ظرافتش در ترجمه گم شد.",
+    "read": "zarāfatash dar tarjome gom shod.",
+    "ko": "뉘앙스가 번역 중 사라졌어요.",
+    "en": "The nuance was lost in translation."
+   },
+   {
+    "t": "ترجمه‌ای امین بود.",
+    "read": "tarjome-āy amin bud.",
+    "ko": "그 단어는 부정적 함축이 있어요.",
+    "en": "That word has negative connotations."
+   },
+   {
+    "t": "ترجمه‌ی آزاد روان‌تر بود.",
+    "read": "tarjome-ye āzād ruvān-tar bud.",
+    "ko": "직역은 어색하게 들려요.",
+    "en": "A literal translation sounds awkward."
+   },
+   {
+    "t": "بافت فرهنگی را بدانید.",
+    "read": "bāfte farahangi rā bedānid.",
+    "ko": "문화적 맥락을 고려하세요.",
+    "en": "Consider the cultural context."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "معادلی ___ ندارد.",
+    "options": [
+     "دقیق",
+     "دقت",
+     "دقیقاً"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "ظرافتش دَر ترجمه ___ شد.",
+    "options": [
+     "گم",
+     "کم",
+     "گر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ترجمه‌ای ___ بود.",
+    "options": [
+     "امین",
+     "امن",
+     "امینی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "بافت ___ را بدانید.",
+    "options": [
+     "فرهنگی",
+     "فرهنگ",
+     "فرهنگستان"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این واژه معادل دارد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 번역 불가능한 단어란 무엇인가요?",
+     "en": "(Question) What is an untranslatable word?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "معادل دقیقی ندارد.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ترجمه‌تان چگونه است؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 직역과 의역의 차이는 무엇인가요?",
+     "en": "(Question) What is the difference between literal and free translation?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "امین است.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "معادل دقیقی ندارد."
+      },
+      {
+       "s": "B",
+       "t": "ظرافتش گم می‌شود."
+      },
+      {
+       "s": "A",
+       "t": "ترجمه‌یِ آزاد بهتر است."
+      },
+      {
+       "s": "B",
+       "t": "بافت فرهنگی را بدان."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 시는 번역하기 어렵지?\nB: 응, 뉘앙스가 번역 중에 사라지거든.\nA: 어떻게 옮기면 좋을까?\nB: 문화적 맥락을 고려해서 의역해야 해.",
+     "en": "A: Is this poem hard to translate?\nB: Yes, the nuance gets lost in translation.\nA: How should I render it?\nB: Consider the cultural context and use a free translation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه ترجمه‌ای بهتر است؟",
+      "options": [
+       "آزاد",
+       "تحت‌اللفظی",
+       "هیچ‌کدام"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "واژه معادل دقیقی ندارد و بار معنایی آن دَر ترجمه گم می‌شود. ترجمه‌یِ تحت‌اللفظی ناهموار است و ترجمه‌یِ آزاد روان‌تر. مترجم امین به متن وفادار می‌ماند و بافت فرهنگی را دَر نظر می‌گیرد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "번역자는 원문에 충실함과 자연스러움 사이에서 균형을 잡아야 합니다. 직역은 원문의 구조를 살리지만 어색할 수 있고, 의역은 자연스럽지만 원문에서 멀어질 수 있습니다. 번역하기 어려운 단어는 문화적 맥락을 이해해야 제대로 옮길 수 있습니다.",
+     "en": "A translator must balance fidelity to the original with naturalness. A literal translation preserves the structure of the original but may sound awkward, while a free translation is natural but may drift from the original. Hard-to-translate words can be rendered properly only by understanding the cultural context."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مترجم امین چه می‌کند؟",
+      "options": [
+       "به متن وفادار می‌ماند",
+       "متن را عوض می‌کند",
+       "ترجمه نمی‌کند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "معادل؟"
+      },
+      {
+       "s": "B",
+       "t": "ندارد."
+      },
+      {
+       "s": "A",
+       "t": "چه کنم؟"
+      },
+      {
+       "s": "B",
+       "t": "آزاد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "번역가: 이 단어는 한 단어로 옮길 수 없습니다.\n편집자: 어떻게 하실 건가요?\n번역가: 주석을 달아 설명하겠습니다.\n편집자: 좋은 생각입니다.",
+     "en": "Translator: This word cannot be rendered in a single word.\nEditor: What will you do?\nTranslator: I will explain it with a note.\nEditor: That's a good idea."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "استاد: ______",
+      "answers": [
+       "ندارد"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "استاد: ______",
+      "answers": [
+       "آزاد"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) معادلی ___ ندارد.\n2) ظرافتش در ترجمه ___ شد.\n3) بافت ___ را بدانید.",
+    "trans": {
+     "ko": "1) 한 단어로 된 대응어가 없어요. 2) 뉘앙스가 번역 중 사라졌어요. 3) 직역은 어색하게 들려요.",
+     "en": "1) There is no one-word equivalent. 2) The nuance was lost in translation. 3) A literal translation sounds awkward."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "معادلی ___ ندارد.",
+      "options": [
+       "دقیق",
+       "دقت",
+       "دقیقاً"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ظرافتش در ترجمه ___ شد.",
+      "options": [
+       "گم",
+       "کم",
+       "گر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بافت ___ را بدانید.",
+      "options": [
+       "فرهنگی",
+       "فرهنگ",
+       "فرهنگستان"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "ترجمه‌یِ (1) ناهموار است. ترجمه‌یِ (2) روان‌تر است. واژه (3) است.",
+    "trans": {
+     "ko": "그는 시를 영어로 충실하게 옮겼다. 그러나 한 단어는 대응어가 없어 주석을 달았다. 번역 불가능해 보이는 단어는 문화를 잘 보여 준다.",
+     "en": "He rendered the poem faithfully into English. But one word had no equivalent, so he added a note. Words that seem untranslatable show a culture well."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "تحت‌اللفظی",
+       "آزاد",
+       "امین"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "آزاد",
+       "تحت‌اللفظی",
+       "کوتاه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ناترجمه‌پذیر",
+       "ترجمه‌پذیر",
+       "ساده"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقاله\nبرخی واژه‌ها در زبان دیگر معادلی ندارند و ظرافتشان در ترجمه گم می‌شود. مترجم باید میان وفاداری به متن و روانی بافت فرهنگی تعادل برقرار کند.",
+    "trans": {
+     "ko": "번역 칼럼\n번역의 딜레마\n번역자는 원문에 충실함과 자연스러움 사이에서 갈등한다. 직역은 어색하고 의역은 원문에서 멀어질 수 있다. 훌륭한 번역은 문화적 맥락을 이해하는 데서 시작한다.",
+     "en": "TRANSLATION COLUMN\nThe translator's dilemma\nA translator is torn between fidelity to the original and naturalness. A literal translation is awkward and a free translation may drift from the original. A fine translation begins with understanding cultural context."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "برخی واژه‌ها چه می‌شوند؟",
+      "options": [
+       "معادلی ندارند",
+       "ساده می‌شوند",
+       "حذف می‌شوند"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "مترجم باید چه کند؟",
+      "options": [
+       "تعادل برقرار کند",
+       "فقط تحت‌اللفظی کند",
+       "ترجمه نکند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی متنی ترجمه کرد. او ترجمه‌یِ آزاد را برگزید. استادش آن را روان یافت.",
+    "trans": {
+     "ko": "칼럼은 번역자가 충실함과 자연스러움 사이에서 갈등한다고 본다. 칼럼은 직역이 언제나 자연스럽다고 한다. 칼럼은 훌륭한 번역이 문화적 맥락 이해에서 시작한다고 본다.",
+     "en": "The column says translators are torn between fidelity and naturalness. The column says literal translation is always natural. The column says a fine translation begins with understanding cultural context."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی ترجمه‌یِ تحت‌اللفظی را برگزید.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "استاد ترجمه را روان یافت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی خلبان است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "معادلی دقیق ندارد.",
+    "read": "mo'ādeli daqiq nadārad.",
+    "ko": "한국어의 '정'에는 영어에 정확한 대응어가 없습니다.",
+    "en": "The Korean word 'jeong' has no exact English equivalent.",
+    "situation": {
+     "ko": "번역의 한계",
+     "en": "A limit of translation"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ظرافتش در ترجمه گم شد.",
+    "read": "zarāfatash dar tarjome gom shod.",
+    "ko": "시의 뉘앙스는 번역 중에 쉽게 사라집니다.",
+    "en": "The nuance of a poem is easily lost in translation.",
+    "situation": {
+     "ko": "번역의 어려움",
+     "en": "Difficulty of translation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "ترجمه‌ای امین بود.",
+    "read": "tarjome-āy amin bud.",
+    "ko": "두 단어는 뜻은 같지만 함축 의미가 다릅니다.",
+    "en": "The two words mean the same but differ in connotation.",
+    "situation": {
+     "ko": "함축을 비교할 때",
+     "en": "Comparing connotation"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "ترجمه‌ی آزاد روان‌تر بود.",
+    "read": "tarjome-ye āzād ruvān-tar bud.",
+    "ko": "직역은 어색하므로 의역이 필요할 때가 있습니다.",
+    "en": "A literal translation sounds awkward, so a free translation is sometimes needed.",
+    "situation": {
+     "ko": "번역 방식",
+     "en": "Translation strategy"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "بافت فرهنگی را بدانید.",
+    "read": "bāfte farahangi rā bedānid.",
+    "ko": "번역자는 원문의 의미와 자연스러움 사이에서 균형을 잡아야 합니다.",
+    "en": "A translator must balance fidelity to the original with naturalness.",
+    "situation": {
+     "ko": "번역자의 과제",
+     "en": "The translator's task"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "واژه بار معنایی دارد.",
+    "read": "vāzhe bāre ma'nāyi dārad.",
+    "ko": "문화적 맥락을 이해하지 못하면 오역하기 쉽습니다.",
+    "en": "Without understanding the cultural context, one easily mistranslates.",
+    "situation": {
+     "ko": "맥락의 중요성",
+     "en": "Importance of context"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "ترجمه‌ی تحت‌اللفظی ناهموار بود.",
+    "read": "tarjome-ye tahto-ālllafzi nāhamuvār bud.",
+    "ko": "그는 시를 영어로 충실하게 옮겼습니다.",
+    "en": "He rendered the poem faithfully into English.",
+    "situation": {
+     "ko": "번역을 묘사할 때",
+     "en": "Describing a translation"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "واژه‌ای ناترجمه‌پذیر است.",
+    "read": "vāzhe-āy nātarjome-pazir ast.",
+    "ko": "번역 불가능해 보이는 단어일수록 문화를 잘 보여 줍니다.",
+    "en": "The more untranslatable a word seems, the better it shows a culture.",
+    "situation": {
+     "ko": "흥미로운 점을 말할 때",
+     "en": "Making an interesting point"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ در ~ معادلی ندارد.",
+    "read": "~ dar ~ mo'ādeli nadārad.",
+    "ko": "~에 대응어가 없다.",
+    "en": "have no equivalent in ..."
+   },
+   {
+    "id": "w2",
+    "t": "به ~ وفادار است.",
+    "read": "be ~ vafādār ast.",
+    "ko": "~에 충실하다.",
+    "en": "be faithful to ..."
+   },
+   {
+    "id": "w3",
+    "t": "در ترجمه گم شد.",
+    "read": "dar tarjome gom shod.",
+    "ko": "번역 중 사라지다.",
+    "en": "be lost in translation"
+   },
+   {
+    "id": "w4",
+    "t": "بافت فرهنگی.",
+    "read": "bāfte farahangi.",
+    "ko": "문화적 맥락.",
+    "en": "cultural context"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "번역하기 어려운 단어를 하나 골라 그 뉘앙스와 번역 전략을 4문장으로 설명해 보세요.",
+    "en": "Choose a hard-to-translate word and explain its nuance and a translation strategy in four sentences."
+   },
+   "must_include": [
+    {
+     "label": "معادل",
+     "match": [
+      "معادل"
+     ]
+    },
+    {
+     "label": "وفادار",
+     "match": [
+      "وفادار"
+     ]
+    },
+    {
+     "label": "گم شد",
+     "match": [
+      "گم"
+     ]
+    }
+   ],
+   "model": "این واژه در فارسی معادلی ندارد. به متن وفادار است. در ترجمه گم شد. بافت فرهنگی مهم است.",
+   "model_trans": {
+    "ko": "한국어의 '정'에는 영어에 정확한 대응어가 없습니다. 이 단어에는 애정과 유대의 함축이 담겨 있습니다. 직역하면 뉘앙스가 번역 중에 사라지므로 의역이나 주석이 필요합니다. 번역자는 문화적 맥락을 고려해야 합니다.",
+    "en": "The Korean word 'jeong' has no exact English equivalent. It carries connotations of affection and bonds. A literal translation means the nuance is lost in translation, so a free translation or a note is needed. The translator must consider the cultural context."
+   }
+  }
+ }
+}

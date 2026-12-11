@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_c2_u01",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 1,
+  "concept": "C2.U01",
+  "status": "live",
+  "title": {
+   "target": "ظرایف وجه و دیدگاه معرفتی",
+   "ko": "미묘한 양태와 인식적 태도",
+   "en": "Subtle modality and epistemic stance"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مُوَجَّه",
+   "pos": "adj",
+   "read": "movajjah",
+   "ko": "그럴 법한",
+   "en": "plausible",
+   "ex": {
+    "t": "توضیحی موجه ارائه کرد.",
+    "read": "towzihi movajjah arā'e kard.",
+    "ko": "그의 설명은 그럴 법하게 들려요.",
+    "en": "His explanation sounds plausible."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بی‌گُمان",
+   "pos": "adv",
+   "read": "bi-gomān",
+   "ko": "의심할 여지 없이",
+   "en": "undoubtedly",
+   "ex": {
+    "t": "بی‌گمان او درست می‌گوید.",
+    "read": "bi-gomān āv dorost mi-guyd.",
+    "ko": "그녀는 의심할 여지 없이 가장 유능한 후보예요.",
+    "en": "She is undoubtedly the most capable candidate."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "مُحتَمَل",
+   "pos": "adj",
+   "read": "mohtamal",
+   "ko": "개연성이 높은",
+   "en": "probable",
+   "ex": {
+    "t": "بارش باران فردا محتمل است.",
+    "read": "bāreshe bārāne fardā mohtamal ast.",
+    "ko": "합의에 이를 가능성이 높아요.",
+    "en": "An agreement is highly probable."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "حَدس زَدَن",
+   "pos": "verb",
+   "read": "hads zadan",
+   "ko": "추측하다",
+   "en": "surmise",
+   "ex": {
+    "t": "علتش را حدس زدم.",
+    "read": "allatash rā hads zadam.",
+    "ko": "나는 그가 이미 떠났다고 추측했어요.",
+    "en": "I surmised that he had already left."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "ناگُزیر",
+   "pos": "phrase",
+   "read": "nāgozir",
+   "ko": "~일 수밖에 없다",
+   "en": "be bound to",
+   "ex": {
+    "t": "او ناگزیر دیر می‌رسد.",
+    "read": "āv nāgozir dir mi-rasad.",
+    "ko": "이렇게 노력했으니 성공할 수밖에 없어요.",
+    "en": "With this much effort, she is bound to succeed."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مُحال اَست",
+   "pos": "phrase",
+   "read": "mohāl ast",
+   "ko": "~일 리가 없다",
+   "en": "can't possibly",
+   "ex": {
+    "t": "او نمی‌تواند آنجا بوده باشد.",
+    "read": "āv nemi-tavānad ānjā bude bāshad.",
+    "ko": "그가 그 사실을 알았을 리가 없어요.",
+    "en": "He can't possibly have known."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "قاطِعانِه نَتیجِه گِرِفتَن",
+   "pos": "phrase",
+   "read": "qāte'āne natije gereftan",
+   "ko": "단정하다",
+   "en": "conclude with certainty",
+   "ex": {
+    "t": "قاطعانه نتیجه گرفت.",
+    "read": "qāte'āne natije gereft.",
+    "ko": "증거만으로 단정할 수는 없어요.",
+    "en": "One cannot conclude with certainty from the evidence alone."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "چِه‌بِسا",
+   "pos": "phrase",
+   "read": "che-besā",
+   "ko": "충분히 ~할 만하다",
+   "en": "might well",
+   "ex": {
+    "t": "چه‌بسا دیر برسد.",
+    "read": "che-besā dir berasad.",
+    "ko": "그 제안은 거절당할 만도 해요.",
+    "en": "The proposal might well be rejected."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مَشکوک",
+   "pos": "adj",
+   "read": "mashkuk",
+   "ko": "미심쩍은",
+   "en": "dubious",
+   "ex": {
+    "t": "ادعایی مشکوک بود.",
+    "read": "edde'āyi mashkuk bud.",
+    "ko": "그 통계는 출처가 미심쩍어요.",
+    "en": "The statistics come from a dubious source."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِعتِقادِ راسِخ",
+   "pos": "noun",
+   "read": "e'teqāde rāsekh",
+   "ko": "단호한 확신",
+   "en": "conviction",
+   "ex": {
+    "t": "اعتقاد راسخی دارد.",
+    "read": "e'teqāde rāsekhi dārad.",
+    "ko": "그녀는 확신을 갖고 말했어요.",
+    "en": "She spoke with conviction."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "미묘한 양태: ناگزیر ~ می‌شود · نمی‌تواند ~ باشد · چه‌بسا ~ · تا اکنون باید ~ می‌بود",
+   "en": "Subtle modality: ناگزیر ~ می‌شود · نمی‌تواند ~ باشد · چه‌بسا ~ · تا اکنون باید ~ می‌بود"
+  },
+  "explain": {
+   "ko": "C2 수준의 양태는 확신의 정도를 세밀하게 구분합니다. 필연: 'ناگزیر ~ می‌شود'. 불가능한 추측: 'نمی‌تواند ~ باشد'. 가능성: 'چِه‌بسا ~'. 당연히 했어야: 'تا اکنون باید ~ می‌بود'. 어휘: موجه · بی‌گمان · محتمل · حدس زدن · مشکوک · اعتقاد راسخ. 확신이 약할수록 'چِه‌بسا · شاید', 강할수록 'بی‌گمان · قطعاً'를 씁니다.",
+   "en": "C2 modality grades certainty finely. Bound to: ناگزیر ~ می‌شود. Can't possibly: نمی‌تواند ~ باشد. Might well: چِه‌بسا ~. Ought to have by now: تا اکنون باید ~ می‌بود. Words: موجه · بی‌گمان · محتمل · حدس زدن · مشکوک · اعتقاد راسخ. Weaker certainty: چِه‌بسا · شاید; stronger: بی‌گمان · قطعاً."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "ناگزیر ~ می‌شود",
+     "~할 수밖에 없다",
+     "ناگزیر دیر می‌رسد."
+    ],
+    [
+     "نمی‌تواند ~ باشد",
+     "~일 리 없다",
+     "نمی‌تواند آنجا بوده باشد."
+    ],
+    [
+     "چه‌بسا ~",
+     "~일 법도 하다",
+     "چه‌بسا دیر برسد."
+    ],
+    [
+     "تا اکنون باید ~ می‌بود",
+     "지금쯤 ~했어야",
+     "تا اکنون باید رسیده می‌بود."
+    ],
+    [
+     "بی‌گمان",
+     "의심할 여지 없이",
+     "بی‌گمان درست است."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'نمی‌تواند ~ باشد'는 과거 추측에 '~ بوده باشد'를 씁니다.",
+    "en": "Past inference uses ~ بوده باشد."
+   },
+   {
+    "ko": "'چه‌بسا' 뒤에는 접속법을 씁니다.",
+    "en": "چه‌بسا takes the subjunctive."
+   },
+   {
+    "ko": "확신의 정도를 단계적으로 고릅니다.",
+    "en": "Pick the degree of certainty carefully."
+   }
+  ],
+  "examples": [
+   {
+    "t": "او ناگزیر دیر می‌رسد.",
+    "read": "āv nāgozir dir mi-rasad.",
+    "ko": "그녀는 지금쯤 도착했을 법해요.",
+    "en": "She ought to have arrived by now."
+   },
+   {
+    "t": "او نمی‌تواند آنجا بوده باشد.",
+    "read": "āv nemi-tavānad ānjā bude bāshad.",
+    "ko": "그가 그 일을 혼자 했을 리가 없어요.",
+    "en": "He can't possibly have done it alone."
+   },
+   {
+    "t": "چه‌بسا دیر برسد.",
+    "read": "che-besā dir berasad.",
+    "ko": "그 계획은 실패할 수밖에 없어요.",
+    "en": "The plan is bound to fail."
+   },
+   {
+    "t": "تا اکنون باید رسیده می‌بود.",
+    "read": "tā eknun bāyad raside mi-bud.",
+    "ko": "그 소문은 사실일 수도 있어요.",
+    "en": "The rumour might well be true."
+   },
+   {
+    "t": "بی‌گمان درست می‌گوید.",
+    "read": "bi-gomān dorost mi-guyd.",
+    "ko": "그들은 이미 결정을 내렸을 거예요.",
+    "en": "They will have made their decision by now."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "او ___ دیر می‌رسد.",
+    "options": [
+     "ناگزیر",
+     "ناگزیری",
+     "گزیر"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "او نمی‌تواند آنجا ___ باشد.",
+    "options": [
+     "بوده",
+     "بود",
+     "می‌بود"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ دیر برسد.",
+    "options": [
+     "چه‌بسا",
+     "چون",
+     "اگرچه"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ او درست می‌گوید.",
+    "options": [
+     "بی‌گمان",
+     "بی‌گناه",
+     "بی‌خبر"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "به نظر شما چرا دیر کرد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 왜 아직 도착하지 않았을까요?",
+     "en": "(Question) Why hasn't he arrived yet?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "چه‌بسا ترافیک بوده.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "او آنجا بود؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 소문이 사실일까요?",
+     "en": "(Question) Could the rumour be true?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "نمی‌تواند آنجا بوده باشد.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "او نمی‌تواند آنجا بوده باشد."
+      },
+      {
+       "s": "B",
+       "t": "چه‌بسا زود رفته باشد."
+      },
+      {
+       "s": "A",
+       "t": "تا اکنون باید رسیده می‌بود."
+      },
+      {
+       "s": "B",
+       "t": "بی‌گمان."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 보고서가 아직 안 왔어.\nB: 지금쯤이면 도착했어야 하는데.\nA: 메일이 스팸함에 들어갔을 수도 있어.\nB: 그럴 만도 해. 확인해 볼게.",
+     "en": "A: The report hasn't come yet.\nB: It ought to have arrived by now.\nA: It might well have gone into the spam folder.\nB: That's quite possible. I'll check."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B چه حدسی می‌زند؟",
+      "options": [
+       "زود رفته",
+       "نیامده",
+       "بیمار بوده"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "او ناگزیر دیر می‌رسد، چون جاده بسته است. تا اکنون باید رسیده می‌بود. ادعای او مشکوک است و نمی‌تواند آنجا بوده باشد. اما چه‌بسا حقیقت چیز دیگری باشد. من اعتقاد راسخی ندارم و فقط حدس می‌زنم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "확신의 정도를 구별하는 것은 정확한 영어의 핵심입니다. 확실할 때는 must나 be bound to를, 가능성을 열어 둘 때는 might well을, 불가능하다고 볼 때는 can't possibly를 씁니다. 근거가 약하다면 단정하지 말고 신중하게 표현하세요.",
+     "en": "Distinguishing degrees of certainty is central to precise English. Use must or be bound to when you are sure, might well when you leave a possibility open, and can't possibly when you rule something out. If the evidence is weak, avoid asserting and express yourself cautiously."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نویسنده چه حالتی دارد؟",
+      "options": [
+       "فقط حدس می‌زند",
+       "مطمئن است",
+       "مخالف است"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "او آنجا بود؟"
+      },
+      {
+       "s": "B",
+       "t": "مطمئن نیستم."
+      },
+      {
+       "s": "A",
+       "t": "حدستان؟"
+      },
+      {
+       "s": "B",
+       "t": "چه‌بسا."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 이번 합의가 실현될까요?\n전문가: 협상 분위기를 보면 곧 발표될 가능성이 높습니다.\n기자: 반대 의견은 없나요?\n전문가: 일부 반발은 있을 수 있지만 막을 수는 없을 겁니다.",
+     "en": "Reporter: Will this agreement actually happen?\nExpert: Judging by the mood of the talks, an announcement is highly probable.\nReporter: Is there no opposition?\nExpert: Some resistance is possible, but it cannot stop it."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "شاهد: مطمئن ______",
+      "answers": [
+       "نیستم"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "حدس: ______",
+      "answers": [
+       "چه‌بسا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) او ___ دیر می‌رسد.\n2) او نمی‌تواند آنجا ___ باشد.\n3) ___ دیر برسد.",
+    "trans": {
+     "ko": "1) 그녀는 지금쯤 도착했을 법해요. 2) 그가 혼자 했을 리가 없어요. 3) 그 계획은 실패할 수밖에 없어요.",
+     "en": "1) She ought to have arrived by now. 2) He can't possibly have done it alone. 3) The plan is bound to fail."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "او ___ دیر می‌رسد.",
+      "options": [
+       "ناگزیر",
+       "ناگزیری",
+       "گزیر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "او نمی‌تواند آنجا ___ باشد.",
+      "options": [
+       "بوده",
+       "بود",
+       "می‌بود"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ دیر برسد.",
+      "options": [
+       "چه‌بسا",
+       "چون",
+       "اگرچه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "او (1) دیر می‌رسد. ادعای او (2) است. اما (3) حقیقت چیز دیگری باشد.",
+    "trans": {
+     "ko": "그 연구자는 새 이론이 의심할 여지 없이 기존 가설보다 설득력 있다고 주장했다. 그러나 동료들은 자료의 출처가 미심쩍다고 반박했다. 어느 쪽이 옳든 논쟁은 한동안 계속될 수밖에 없을 것이다.",
+     "en": "The researcher claimed that the new theory was undoubtedly more persuasive than the old hypothesis. Colleagues, however, retorted that the source of the data was dubious. Whichever side is right, the debate is bound to continue for some time."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "ناگزیر",
+       "ناگزیری",
+       "گزیر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "مشکوک",
+       "مشکل",
+       "مشهور"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "چه‌بسا",
+       "چون",
+       "اگرچه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "تحلیل\nنتیجه بسیار محتمل است، اما نمی‌توان با قاطعیت آن را اعلام کرد. شواهد موجه‌اند ولی ناقص. چه‌بسا داده‌های تازه تصویر را عوض کنند.",
+    "trans": {
+     "ko": "분석 기사\n합의의 가능성\n협상이 막바지에 접어들면서 최종 합의의 가능성이 높아지고 있다. 일부 의원들이 반대할 수는 있으나 과반을 막기는 어려울 것이다. 다만 세부 조항이 바뀔 수도 있어 단정은 이르다.",
+     "en": "ANALYSIS\nThe prospects for agreement\nAs the talks enter their final stage, the likelihood of a final agreement is rising. Some legislators may object, but blocking a majority will be difficult. Even so, details may still change, so it is too early to be certain."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نتیجه چگونه است؟",
+      "options": [
+       "بسیار محتمل",
+       "قطعی",
+       "ناممکن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "داده‌های تازه چِه می‌کنند؟",
+      "options": [
+       "شاید تصویر را عوض کنند",
+       "حتماً تأیید می‌کنند",
+       "بی‌اثرند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی مطمئن نبود. او فقط حدس می‌زد. اما مینا اعتقاد راسخ داشت.",
+    "trans": {
+     "ko": "기사는 최종 합의 가능성이 높아지고 있다고 본다. 기사는 합의가 이미 서명되었다고 말한다. 기사는 세부 조항이 바뀔 수 있다고 본다.",
+     "en": "The article thinks a final agreement is becoming more likely. The article says the agreement has already been signed. The article thinks details may still change."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی کاملاً مطمئن بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا اعتقاد راسخ داشت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا دانشجو بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "او ناگزیر دیر می‌رسد.",
+    "read": "āv nāgozir dir mi-rasad.",
+    "ko": "그 합의는 곧 발표될 것으로 보입니다.",
+    "en": "The agreement is likely to be announced shortly.",
+    "situation": {
+     "ko": "가능성이 높다고 말할 때",
+     "en": "Saying something is likely"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "او نمی‌تواند آنجا بوده باشد.",
+    "read": "āv nemi-tavānad ānjā bude bāshad.",
+    "ko": "그가 그런 실수를 했을 리가 없어요.",
+    "en": "He can't possibly have made such a mistake.",
+    "situation": {
+     "ko": "강한 부정 추론을 할 때",
+     "en": "Strong negative deduction"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "چه‌بسا دیر برسد.",
+    "read": "che-besā dir berasad.",
+    "ko": "이 정도 준비라면 그들은 성공할 수밖에 없어요.",
+    "en": "With this much preparation, they are bound to succeed.",
+    "situation": {
+     "ko": "필연적 결과를 말할 때",
+     "en": "Stating an inevitable result"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "تا اکنون باید رسیده می‌بود.",
+    "read": "tā eknun bāyad raside mi-bud.",
+    "ko": "그 제안은 충분히 거절당할 만합니다.",
+    "en": "The proposal might well be rejected.",
+    "situation": {
+     "ko": "가능성을 인정하되 단정하지 않을 때",
+     "en": "Allowing a possibility without asserting"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "بی‌گمان درست می‌گوید.",
+    "read": "bi-gomān dorost mi-guyd.",
+    "ko": "지금쯤이면 소식이 왔어야 하는데요.",
+    "en": "We ought to have heard something by now.",
+    "situation": {
+     "ko": "기대에 비추어 추론할 때",
+     "en": "Reasoning from expectation"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ادعایی مشکوک بود.",
+    "read": "edde'āyi mashkuk bud.",
+    "ko": "증거만으로 단정하기는 어렵습니다.",
+    "en": "It is difficult to be certain on the evidence alone.",
+    "situation": {
+     "ko": "신중하게 판단을 유보할 때",
+     "en": "Withholding judgement"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "علتش را حدس زدم.",
+    "read": "allatash rā hads zadam.",
+    "ko": "그것은 단순한 우연이 아니었을지도 모릅니다.",
+    "en": "It may not have been mere coincidence.",
+    "situation": {
+     "ko": "과거에 대한 가능성을 제시할 때",
+     "en": "Suggesting a past possibility"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "اعتقاد راسخی دارد.",
+    "read": "e'teqāde rāsekhi dārad.",
+    "ko": "그의 말이 사실이라면 상황은 훨씬 심각합니다.",
+    "en": "If what he says is true, the situation is far graver.",
+    "situation": {
+     "ko": "조건으로 확신을 조정할 때",
+     "en": "Adjusting certainty with a condition"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ ناگزیر ~ می‌شود.",
+    "read": "~ nāgozir ~ mi-shavad.",
+    "ko": "~일 수밖에 없다.",
+    "en": "... is bound to ..."
+   },
+   {
+    "id": "w2",
+    "t": "~ نمی‌تواند ~ بوده باشد.",
+    "read": "~ nemi-tavānad ~ bude bāshad.",
+    "ko": "~했을 리가 없다.",
+    "en": "... can't possibly have ..."
+   },
+   {
+    "id": "w3",
+    "t": "چه‌بسا ~.",
+    "read": "che-besā ~.",
+    "ko": "~일 만도 하다.",
+    "en": "... might well ..."
+   },
+   {
+    "id": "w4",
+    "t": "تا اکنون باید ~ می‌بود.",
+    "read": "tā eknun bāyad ~ mi-bud.",
+    "ko": "지금쯤 ~했어야 한다.",
+    "en": "... ought to have ... by now."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "확신의 정도를 달리하는 조동사를 사용해 어떤 사건의 원인에 대한 추론을 4문장으로 써 보세요.",
+    "en": "Write four sentences reasoning about the cause of an event, using modals of different degrees of certainty."
+   },
+   "must_include": [
+    {
+     "label": "ناگزیر",
+     "match": [
+      "ناگزیر"
+     ]
+    },
+    {
+     "label": "نمی‌تواند",
+     "match": [
+      "نمی‌تواند"
+     ]
+    },
+    {
+     "label": "چه‌بسا",
+     "match": [
+      "چه‌بسا"
+     ]
+    }
+   ],
+   "model": "او ناگزیر دیر می‌رسد. او نمی‌تواند آنجا بوده باشد. چه‌بسا دیر برسد. تا اکنون باید رسیده می‌بود.",
+   "model_trans": {
+    "ko": "서버가 갑자기 멈췄어요. 업데이트가 원인일 수도 있어요. 하지만 개발팀이 테스트를 건너뛰었을 리는 없어요. 로그를 확인하면 곧 원인이 드러날 수밖에 없어요. 지금쯤 담당자가 알고 있어야 하는데요.",
+    "en": "The server stopped suddenly. The update might well be the cause. But the developers can't possibly have skipped the tests. Once we check the logs, the cause is bound to emerge. Whoever is in charge ought to know by now."
+   }
+  }
+ }
+}
