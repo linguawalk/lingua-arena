@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_b1_u26",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 26,
+  "concept": "B1.U26",
+  "status": "live",
+  "title": {
+   "target": "مجهول و «دادم ~ کنند»",
+   "ko": "조동사 수동태와 사역: have something done",
+   "en": "Modal passives and have something done"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "تَعمیر کَردَن",
+   "pos": "verb",
+   "read": "ta'mir kardan",
+   "ko": "수리하다",
+   "en": "repair",
+   "ex": {
+    "t": "ماشینم را تعمیر کردم.",
+    "read": "māshinam rā ta'mir kardam.",
+    "ko": "내 자전거는 이번 주에 수리돼야 해요.",
+    "en": "My bike has to be repaired this week."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "کوتاه کَردَن",
+   "pos": "verb",
+   "read": "kutāh kardan",
+   "ko": "자르다",
+   "en": "cut",
+   "ex": {
+    "t": "مویم را کوتاه کردم.",
+    "read": "muyam rā kutāh kardam.",
+    "ko": "나는 한 달에 한 번 머리를 잘라요.",
+    "en": "I have my hair cut once a month."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "دُرُست کَردَن",
+   "pos": "verb",
+   "read": "dorost kardan",
+   "ko": "고치다",
+   "en": "fix",
+   "ex": {
+    "t": "می‌شود این را درست کرد.",
+    "read": "mi-shavad in rā dorost kard.",
+    "ko": "그들은 지붕을 고치게 했어요.",
+    "en": "They had the roof fixed."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "بَرَرسی کَردَن",
+   "pos": "verb",
+   "read": "bararsi kardan",
+   "ko": "검사하다",
+   "en": "check",
+   "ex": {
+    "t": "باید ماشین را بررسی کنند.",
+    "read": "bāyd māshin rā bararsi konand.",
+    "ko": "차는 매년 검사받아야 해요.",
+    "en": "Cars must be checked every year."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "تَحویل دادَن",
+   "pos": "verb",
+   "read": "tahuyl dādan",
+   "ko": "배달하다",
+   "en": "deliver",
+   "ex": {
+    "t": "بسته باید تحویل داده شود.",
+    "read": "baste bāyd tahuyl dāde shavad.",
+    "ko": "음식은 30분 안에 배달될 수 있어요.",
+    "en": "The food can be delivered within thirty minutes."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مَمنوع کَردَن",
+   "pos": "verb",
+   "read": "mamnu' kardan",
+   "ko": "금지하다",
+   "en": "ban",
+   "ex": {
+    "t": "سیگار کشیدن ممنوع شده است.",
+    "read": "sigār keshidan mamnu' shode ast.",
+    "ko": "이곳에서는 흡연이 금지돼 있어요.",
+    "en": "Smoking is banned here."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِجازه دادَن",
+   "pos": "verb",
+   "read": "ejāze dādan",
+   "ko": "허락하다",
+   "en": "allow",
+   "ex": {
+    "t": "اینجا اجازه نمی‌دهند.",
+    "read": "āynjā ejāze nemi-dahand.",
+    "ko": "사진은 허용되지 않아요.",
+    "en": "Photos are not allowed."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "آرایِشگاه",
+   "pos": "noun",
+   "read": "ārāyeshgāh",
+   "ko": "미용실",
+   "en": "hairdresser's",
+   "ex": {
+    "t": "به آرایشگاه رفتم.",
+    "read": "be ārāyeshgāh raftam.",
+    "ko": "나는 미용실에서 머리를 했어요.",
+    "en": "I had my hair done at the hairdresser's."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَعمیرگاه",
+   "pos": "noun",
+   "read": "ta'mirgāh",
+   "ko": "정비소",
+   "en": "garage",
+   "ex": {
+    "t": "ماشینم در تعمیرگاه است.",
+    "read": "māshinam dar ta'mirgāh ast.",
+    "ko": "차를 정비소에서 점검받았어요.",
+    "en": "I had the car checked at the garage."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "هَزینِه‌یِ تَعمیر",
+   "pos": "noun",
+   "read": "hazine-ye ta'mir",
+   "ko": "수리비",
+   "en": "repair bill",
+   "ex": {
+    "t": "هزینه‌ی تعمیر گران بود.",
+    "read": "hazine-ye ta'mir gerān bud.",
+    "ko": "수리비는 월말에 지불될 수 있어요.",
+    "en": "The repair bill can be paid at the end of the month."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "가능·의무 수동과 사역: قابل ~ است · باید ~ شود · دادم ~ کنند · ~ را ~ کردیم",
+   "en": "Modal passive and causative: قابل ~ است · باید ~ شود · دادم ~ کنند"
+  },
+  "explain": {
+   "ko": "영어의 'can be + p.p.'는 '~ می‌شود ~ کرد' 또는 'قابل ~ است'(~할 수 있다)로 말합니다: این را می‌شود تعمیر کرد · این قابل تعمیر است. 'must be + p.p.'는 'باید + 수동(~ه شود)': باید تحویل داده شود. 'have something done'(남에게 시키다)은 'دادم + 목적어 + 접속법 복수 3인칭'로 표현합니다: دادم ماشینم را تعمیر کنند(차를 수리시켰다). 단순히 이미 한 일은 'ماشینم را تعمیر کردم'. 금지는 'ممنوع شده است', 허가는 'اجازه می‌دهند'. 장소는 'آرایشگاه · تعمیرگاه'.",
+   "en": "'Can be + p.p.' is می‌شود ~ کرد or قابل ~ است: این را می‌شود تعمیر کرد · این قابل تعمیر است. 'Must be + p.p.' is باید + passive subjunctive (~ه شود): باید تحویل داده شود. 'Have something done' uses دادم + object + 3rd-person plural subjunctive: دادم ماشینم را تعمیر کنند ('I had my car repaired'). Doing it yourself is ماشینم را تعمیر کردم. Prohibition: ممنوع شده است; permission: اجازه می‌دهند. Places: آرایشگاه · تعمیرگاه."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "می‌شود ~ کرد",
+     "~할 수 있다",
+     "این را می‌شود تعمیر کرد."
+    ],
+    [
+     "باید ~ شود",
+     "~되어야 한다",
+     "باید تحویل داده شود."
+    ],
+    [
+     "دادم ~ کنند",
+     "~을 시켰다",
+     "دادم ماشینم را تعمیر کنند."
+    ],
+    [
+     "ممنوع شده است",
+     "금지되었다",
+     "سیگار ممنوع شده است."
+    ],
+    [
+     "اجازه می‌دهند",
+     "허용한다",
+     "اینجا اجازه می‌دهند."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'دادم ~ کنند'는 남이 대신 했음을 나타냅니다.",
+    "en": "دادم ~ کنند = someone else did it."
+   },
+   {
+    "ko": "'قابل ~'은 가능성을 나타냅니다.",
+    "en": "قابل ~ = capable of being."
+   },
+   {
+    "ko": "'باید ~ شود'은 수동 의무입니다.",
+    "en": "باید ~ شود = passive obligation."
+   }
+  ],
+  "examples": [
+   {
+    "t": "این را می‌شود تعمیر کرد.",
+    "read": "in rā mi-shavad ta'mir kard.",
+    "ko": "내 자전거는 이번 주에 수리돼야 해요.",
+    "en": "My bike has to be repaired this week."
+   },
+   {
+    "t": "باید بسته تحویل داده شود.",
+    "read": "bāyad baste tahuyl dāde shavad.",
+    "ko": "차는 매년 검사받아야 해요.",
+    "en": "Cars must be checked every year."
+   },
+   {
+    "t": "دادم ماشینم را تعمیر کنند.",
+    "read": "dādam māshinam rā ta'mir konand.",
+    "ko": "음식은 30분 안에 배달될 수 있어요.",
+    "en": "The food can be delivered within thirty minutes."
+   },
+   {
+    "t": "مویم را در آرایشگاه کوتاه کردم.",
+    "read": "muyam rā dar ārāyeshgāh kutāh kardam.",
+    "ko": "나는 한 달에 한 번 머리를 잘라요.",
+    "en": "I have my hair cut once a month."
+   },
+   {
+    "t": "سیگار کشیدن ممنوع شده است.",
+    "read": "sigār keshidan mamnu' shode ast.",
+    "ko": "그들은 지붕을 고치게 했어요.",
+    "en": "They had the roof fixed."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "این را می‌شود ___ کرد. (repair)",
+    "options": [
+     "تعمیر",
+     "تعمیری",
+     "تعمیرها"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "باید بسته تحویل داده ___.",
+    "options": [
+     "شود",
+     "می‌شود",
+     "شد"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "دادم ماشینم را تعمیر ___. (had repaired)",
+    "options": [
+     "کنند",
+     "می‌کنند",
+     "کردند"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "مویم را در ___ کوتاه کردم.",
+    "options": [
+     "آرایشگاه",
+     "تعمیرگاه",
+     "بیمارستان"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماشینتان کجاست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이건 언제 수리될 수 있어요?",
+     "en": "(Question) When can it be repaired?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "در تعمیرگاه.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "موهایتان را کجا کوتاه کردید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 머리는 얼마나 자주 잘라요?",
+     "en": "(Question) How often do you have your hair cut?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "در آرایشگاه.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماشینت چِه شد؟"
+      },
+      {
+       "s": "B",
+       "t": "دادم تعمیرش کنند."
+      },
+      {
+       "s": "A",
+       "t": "هزینه‌یِ تعمیر چقدر شد؟"
+      },
+      {
+       "s": "B",
+       "t": "خیلی گران."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 내 노트북이 고장 났어. 이번 주에 수리돼야 해.\nB: 정비소에 맡기는 게 좋겠어.\nA: 응. 내일 오후까지는 고쳐질 수 있을까?\nB: 전화해서 물어봐. 수리비는 월말에 낼 수도 있어.",
+     "en": "A: My laptop is broken. It has to be repaired this week.\nB: You'd better have it fixed at the shop.\nA: Yes. Can it be fixed by tomorrow afternoon?\nB: Phone and ask. The repair bill might be paid at the end of the month."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B چه کرد؟",
+      "options": [
+       "ماشین را تعمیر داد",
+       "ماشین فروخت",
+       "ماشین خرید"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ماشین من دَر تعمیرگاه است. باید آن را بررسی کنند و قطعه‌ای عوض شود. هزینه‌یِ تعمیر گران است، اما بدون ماشین نمی‌شود کار کرد. فردا تحویل داده می‌شود."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 집은 낡았어요. 올해 지붕을 고치게 할 예정이에요. 창문도 교체되어야 해요. 일은 한 달 안에 끝날 수 있어요. 전문가들이 와서 모든 걸 점검할 거예요.",
+     "en": "Our house is old. We're going to have the roof fixed this year. The windows also have to be replaced. The work can be finished within a month. Experts will come and check everything."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ماشین کی تحویل داده می‌شود؟",
+      "options": [
+       "فردا",
+       "امروز",
+       "هفته‌یِ بعد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این را می‌شود تعمیر کرد؟"
+      },
+      {
+       "s": "B",
+       "t": "بله، قابل تعمیر است."
+      },
+      {
+       "s": "A",
+       "t": "کی آماده می‌شود؟"
+      },
+      {
+       "s": "B",
+       "t": "فردا تحویل داده می‌شود."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 정비소입니다.\n손님: 차를 점검받고 싶어요. 브레이크가 이상해요.\n직원: 내일 오전까지 점검될 수 있어요.\n손님: 비용은 얼마예요?",
+     "en": "Agent: Car garage.\nGuest: I'd like to have my car checked. The brakes are strange.\nAgent: It can be checked by tomorrow morning.\nGuest: How much will it cost?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "تعمیر: ______ تعمیر است",
+      "answers": [
+       "قابل"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "زمان: ______ تحویل داده می‌شود",
+      "answers": [
+       "فردا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) این را می‌شود ___ کرد. (repair)\n2) باید بسته تحویل داده ___.\n3) دادم ماشینم را تعمیر ___. (had repaired)",
+    "trans": {
+     "ko": "1) 내 자전거는 이번 주에 수리돼야 해요. 2) 차는 매년 검사받아야 해요. 3) 나는 한 달에 한 번 머리를 잘라요.",
+     "en": "1) My bike has to be repaired this week. 2) Cars must be checked every year. 3) I have my hair cut once a month."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "این را می‌شود ___ کرد. (repair)",
+      "options": [
+       "تعمیر",
+       "تعمیری",
+       "تعمیرها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "باید بسته تحویل داده ___.",
+      "options": [
+       "شود",
+       "می‌شود",
+       "شد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "دادم ماشینم را تعمیر ___. (had repaired)",
+      "options": [
+       "کنند",
+       "می‌کنند",
+       "کردند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "ماشینم دَر (1) است. باید آن را (2) کنند. هزینه‌یِ (3) گران است.",
+    "trans": {
+     "ko": "우리 집은 낡았어요. 올해 지붕을 고치게 할 예정이에요. 창문도 교체되어야 해요. 일은 한 달 안에 끝날 수 있고 비용은 두 번에 나누어 지불될 수 있어요.",
+     "en": "Our house is old. We're going to have the roof fixed this year. The windows also have to be replaced. The work can be finished within a month, and the cost can be paid in two parts."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "تعمیرگاه",
+       "آرایشگاه",
+       "مدرسه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "بررسی",
+       "بررسی‌ای",
+       "بررسیها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "تعمیر",
+       "تعمیری",
+       "تعمیرها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "آگهی\nدر آرایشگاه ما می‌توانید موهایتان را کوتاه یا رنگ کنید. نوبت از قبل گرفته می‌شود. هزینه پس از خدمت پرداخت می‌شود. سیگار کشیدن ممنوع است.",
+    "trans": {
+     "ko": "안내문\n이곳에서는 사진 촬영이 허용되지 않습니다. 가방은 입구에서 검사받아야 합니다. 어린이는 어른과 함께 입장해야 합니다.",
+     "en": "NOTICE\nPhotos are not allowed here. Bags must be checked at the entrance. Children must be accompanied by an adult."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چِه چیزی ممنوع است؟",
+      "options": [
+       "سیگار کشیدن",
+       "نوبت گرفتن",
+       "رنگ کردن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هزینه کی پرداخت می‌شود؟",
+      "options": [
+       "پس از خدمت",
+       "قبل از آن",
+       "هفته‌یِ بعد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی ماشینش را به تعمیرگاه برد. دادند ماشین را بررسی کنند. هزینه‌یِ تعمیر گران بود.",
+    "trans": {
+     "ko": "수는 어제 미용실에서 머리를 잘랐어요. 그녀는 새 스타일이 마음에 들었어요. 다음에는 염색도 하게 하고 싶다고 말했어요.",
+     "en": "Sue had her hair cut at the hairdresser's yesterday. She liked the new style. She said she'd like to have it dyed next time."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ماشین علی تعمیر نشد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علی ماشین را به تعمیرگاه برد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی ماشین تازه خرید.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "این را می‌شود تعمیر کرد.",
+    "read": "in rā mi-shavad ta'mir kard.",
+    "ko": "이건 언제 수리될 수 있어요?",
+    "en": "When can it be repaired?",
+    "situation": {
+     "ko": "수리 시기를 물을 때",
+     "en": "Asking when something can be repaired"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "باید بسته تحویل داده شود.",
+    "read": "bāyad baste tahuyl dāde shavad.",
+    "ko": "내일까지는 수리될 수 있어요.",
+    "en": "It can be repaired by tomorrow.",
+    "situation": {
+     "ko": "가능성을 말할 때",
+     "en": "Saying what is possible"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "دادم ماشینم را تعمیر کنند.",
+    "read": "dādam māshinam rā ta'mir konand.",
+    "ko": "차는 매년 검사받아야 해요.",
+    "en": "Cars must be checked every year.",
+    "situation": {
+     "ko": "의무를 말할 때",
+     "en": "Saying what is required"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "مویم را در آرایشگاه کوتاه کردم.",
+    "read": "muyam rā dar ārāyeshgāh kutāh kardam.",
+    "ko": "이곳에서는 사진이 허용되지 않아요.",
+    "en": "Photos are not allowed here.",
+    "situation": {
+     "ko": "규칙을 말할 때",
+     "en": "Stating a rule"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "سیگار کشیدن ممنوع شده است.",
+    "read": "sigār keshidan mamnu' shode ast.",
+    "ko": "머리를 자르러 왔어요.",
+    "en": "I'd like to have my hair cut.",
+    "situation": {
+     "ko": "서비스를 요청할 때",
+     "en": "Asking for a service"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ماشینم در تعمیرگاه است.",
+    "read": "māshinam dar ta'mirgāh ast.",
+    "ko": "지붕을 고치게 했어요.",
+    "en": "We had the roof fixed.",
+    "situation": {
+     "ko": "남에게 시킨 일을 말할 때",
+     "en": "Saying you paid someone to do it"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "هزینه‌ی تعمیر گران بود.",
+    "read": "hazine-ye ta'mir gerān bud.",
+    "ko": "얼마나 걸려요?",
+    "en": "How long will it take?",
+    "situation": {
+     "ko": "소요 시간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "اینجا اجازه نمی‌دهند.",
+    "read": "āynjā ejāze nemi-dahand.",
+    "ko": "수리비는 얼마예요?",
+    "en": "How much will the repair cost?",
+    "situation": {
+     "ko": "비용을 물을 때",
+     "en": "Asking about the cost"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ را می‌شود ~ کرد.",
+    "read": "~ rā mi-shavad ~ kard.",
+    "ko": "~는 ~될 수 있어요.",
+    "en": "~ can be + p.p."
+   },
+   {
+    "id": "w2",
+    "t": "باید ~ شود.",
+    "read": "bāyad ~ shavad.",
+    "ko": "~는 ~돼야 해요.",
+    "en": "~ must / has to be + p.p."
+   },
+   {
+    "id": "w3",
+    "t": "دادم ~ را ~ کنند.",
+    "read": "dādam ~ rā ~ konand.",
+    "ko": "나는 ~를 ~하게 해요.",
+    "en": "I have my ~ + p.p."
+   },
+   {
+    "id": "w4",
+    "t": "~ را ~ کردیم.",
+    "read": "~ rā ~ kardim.",
+    "ko": "우리는 ~를 ~하게 했어요.",
+    "en": "We had the ~ + p.p."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "집이나 자전거 등을 수리할 때 필요한 일을 조동사 수동태와 have something done을 사용해 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about getting something repaired, using modal passives and have something done."
+   },
+   "must_include": [
+    {
+     "label": "می‌شود ~ کرد",
+     "match": [
+      "می‌شود"
+     ]
+    },
+    {
+     "label": "باید ~ شود",
+     "match": [
+      "باید"
+     ]
+    },
+    {
+     "label": "دادم ~ کنند",
+     "match": [
+      "دادم"
+     ]
+    }
+   ],
+   "model": "این را می‌شود تعمیر کرد. باید بسته تحویل داده شود. دادم ماشینم را تعمیر کنند.",
+   "model_trans": {
+    "ko": "내 자전거는 이번 주에 수리돼야 해요. 나는 정비소에서 그것을 고치게 할 거예요. 수리는 내일까지 끝날 수 있어요. 수리비는 월말에 지불될 수 있어요.",
+    "en": "My bike has to be repaired this week. I'm going to have it fixed at the garage. The repair can be finished by tomorrow. The repair bill can be paid at the end of the month."
+   }
+  }
+ }
+}

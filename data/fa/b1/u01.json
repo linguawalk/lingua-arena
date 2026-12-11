@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "fa_b1_u01",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 1,
+  "concept": "B1.U01",
+  "status": "live",
+  "title": {
+   "target": "زندگی تا امروز",
+   "ko": "지금까지의 삶",
+   "en": "Life so far"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "قَبلاً",
+   "pos": "adv",
+   "read": "qablan",
+   "ko": "이미 · 벌써",
+   "en": "already",
+   "ex": {
+    "t": "قبلا اینجا بوده‌ام.",
+    "read": "qablan āynjā bude-ām.",
+    "ko": "저는 숙제를 이미 끝냈어요.",
+    "en": "I've already finished my homework."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "هَنوز",
+   "pos": "adv",
+   "read": "hanuz",
+   "ko": "아직 (의문문·부정문)",
+   "en": "yet",
+   "ex": {
+    "t": "هنوز کارم را تمام نکرده‌ام.",
+    "read": "hanuz kāram rā tamām nakarde-ām.",
+    "ko": "새 영화를 벌써 봤어요?",
+    "en": "Have you seen the new film yet?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "هَمین اَلان",
+   "pos": "adv",
+   "read": "hamin alān",
+   "ko": "방금",
+   "en": "just",
+   "ex": {
+    "t": "همین الان رسیدم.",
+    "read": "hamin alān rasidam.",
+    "ko": "그녀는 방금 역에 도착했어요.",
+    "en": "She has just arrived at the station."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اَز (نُقطِه‌یِ شُروع)",
+   "pos": "prep",
+   "read": "az (noqte-ye shoru')",
+   "ko": "~ 이후로 (시점)",
+   "en": "since",
+   "ex": {
+    "t": "از سال ۲۰۱۸ اینجا زندگی می‌کنم.",
+    "read": "az sāle ۲۰۱۸ āynjā zendegi mi-konam.",
+    "ko": "저는 2019년부터 여기 살고 있어요.",
+    "en": "I've lived here since 2019."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بِه مُدَّتِ",
+   "pos": "prep",
+   "read": "be moddate",
+   "ko": "~ 동안 (기간)",
+   "en": "for",
+   "ex": {
+    "t": "به مدت پنج سال در این شرکت کار کردم.",
+    "read": "be moddate panj sāl dar in sharekat kār kardam.",
+    "ko": "우리는 십 년 동안 서로 알고 지냈어요.",
+    "en": "We've known each other for ten years."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "اَخیراً",
+   "pos": "adv",
+   "read": "akhiran",
+   "ko": "최근에",
+   "en": "recently",
+   "ex": {
+    "t": "اخیرا خیلی مشغول بوده‌ام.",
+    "read": "akhiran khili mashghul budah-ām.",
+    "ko": "저는 최근에 매우 바빴어요.",
+    "en": "I've been very busy recently."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تا کُنون",
+   "pos": "phrase",
+   "read": "tā konun",
+   "ko": "지금까지",
+   "en": "so far",
+   "ex": {
+    "t": "تا کنون پنج کشور دیده‌ام.",
+    "read": "tā konun panj keshvar dide-ām.",
+    "ko": "지금까지 저는 다섯 나라를 방문했어요.",
+    "en": "So far, I've visited five countries."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "تا بِه حال",
+   "pos": "adv",
+   "read": "tā be hāl",
+   "ko": "지금까지 (한 번이라도)",
+   "en": "ever",
+   "ex": {
+    "t": "تا به حال غذای کره‌ای خورده‌ای؟",
+    "read": "tā be hāl ghezāy kore-āy khurde-āy?",
+    "ko": "한국 음식을 먹어 본 적 있어요?",
+    "en": "Have you ever tried Korean food?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "هَرگِز",
+   "pos": "adv",
+   "read": "hargez",
+   "ko": "한 번도 ~ 않다",
+   "en": "never",
+   "ex": {
+    "t": "او هرگز دیر نیامده است.",
+    "read": "āv hargez dir neyāmade ast.",
+    "ko": "그는 직장에 한 번도 늦은 적이 없어요.",
+    "en": "He has never been late for work."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "اِین اَواخِر",
+   "pos": "adv",
+   "read": "in avākher",
+   "ko": "요즘 · 최근",
+   "en": "lately",
+   "ex": {
+    "t": "این اواخر خوب نخوابیده‌ام.",
+    "read": "in avākher khub nakhābide-ām.",
+    "ko": "저는 요즘 잠을 잘 못 자요.",
+    "en": "I haven't slept well lately."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "현재완료와 과거: ~ه‌ام · از + 시점 · به مدت + 기간 · هنوز ~ نه · تا به حال",
+   "en": "Perfect vs past: ~ه‌ام · از + point · به مدت + duration · هنوز ~ نه · تا به حال"
+  },
+  "explain": {
+   "ko": "페르시아어의 현재완료(ماضی نقلی)는 '과거분사(어간+ـه) + 인칭 어미(ـام·ـای·ـ است…)'입니다: رفته‌ام · دیده‌ای · نوشته است. 지금과 이어진 상황은 현재형 + 'از + 시점'(از سال ۲۰۱۸ اینجا زندگی می‌کنم), 'سال است که'(پنج سال است که اینجا کار می‌کنم)로도 말합니다. 끝난 시간 표현(دیروز · سال گذشته)에는 단순 과거만 씁니다. '아직 ~않았다'는 'هنوز ~ نکرده‌ام', '방금'은 'همین الان + 과거', '한 번도'는 'هرگز + 부정 완료'입니다. 경험을 물을 때 'تا به حال ~ ه‌ای؟'.",
+   "en": "Persian's present perfect (ماضی نقلی) is the past participle (stem + ـه) + a personal ending: رفته‌ام · دیده‌ای · نوشته است. A situation that continues to now takes the present with از + point in time (از سال ۲۰۱۸ اینجا زندگی می‌کنم) or … سال است که …. A finished time (دیروز · سال گذشته) takes the plain past. 'Not yet' is هنوز ~ نکرده‌ام; 'just' is همین الان + past; 'never' is هرگز + negative perfect; ask about experience with تا به حال ~ه‌ای؟"
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "از + 시점 + 현재형",
+     "~부터 지금까지",
+     "از ۲۰۱۸ اینجا زندگی می‌کنم."
+    ],
+    [
+     "~ سال است که ~",
+     "~년째",
+     "پنج سال است که کار می‌کنم."
+    ],
+    [
+     "هنوز ~ نکرده‌ام",
+     "아직 ~않았다",
+     "هنوز تمام نکرده‌ام."
+    ],
+    [
+     "تا به حال ~ه‌ای؟",
+     "~한 적이 있니?",
+     "تا به حال رفته‌ای؟"
+    ],
+    [
+     "هرگز ~ نکرده‌ام",
+     "한 번도 ~않았다",
+     "هرگز نرفته‌ام."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "끝난 때(دیروز, پارسال)에는 단순 과거를 씁니다.",
+    "en": "A finished time takes the simple past."
+   },
+   {
+    "ko": "'از'은 시작점, 'به مدت'은 기간입니다.",
+    "en": "از marks the start, به مدت the duration."
+   },
+   {
+    "ko": "'هنوز'는 부정문에서 '아직'입니다.",
+    "en": "هنوز + negative = not yet."
+   }
+  ],
+  "examples": [
+   {
+    "t": "از سال ۲۰۱۸ اینجا زندگی می‌کنم.",
+    "read": "az sāle ۲۰۱۸ āynjā zendegi mi-konam.",
+    "ko": "저는 2018년부터 이 도시에 살고 있어요.",
+    "en": "I've lived in this city since 2018."
+   },
+   {
+    "t": "پنج سال است که در این شرکت کار می‌کنم.",
+    "read": "panj sāl ast ke dar in sharekat kār mi-konam.",
+    "ko": "그녀는 열쇠를 잃어버려서 들어갈 수 없어요.",
+    "en": "She has lost her keys, so she can't get in."
+   },
+   {
+    "t": "هنوز کارم را تمام نکرده‌ام.",
+    "read": "hanuz kāram rā tamām nakarde-ām.",
+    "ko": "우리는 작년 여름에 로마에 갔어요.",
+    "en": "We went to Rome last summer."
+   },
+   {
+    "t": "دو بار به ژاپن رفته‌ام.",
+    "read": "du bār be zhāpon rafte-ām.",
+    "ko": "보고서를 벌써 다 썼어요?",
+    "en": "Have you finished your report yet?"
+   },
+   {
+    "t": "سال گذشته به رم رفتیم.",
+    "read": "sāle gozashte be rom raftim.",
+    "ko": "저는 이 회사에서 5년째 일하고 있어요.",
+    "en": "I've worked for this company for five years."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "اینجا ___ سال ۲۰۱۸ زندگی می‌کنم.",
+    "options": [
+     "از",
+     "به",
+     "در"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "هنوز گزارشم را تمام ___.",
+    "options": [
+     "نکرده‌ام",
+     "نکردم",
+     "نمی‌کنم"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "تا به حال به ژاپن ___؟",
+    "options": [
+     "رفته‌ای",
+     "رفتی",
+     "می‌روی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "سال گذشته به رم ___.",
+    "options": [
+     "رفتیم",
+     "رفته‌ایم",
+     "می‌رویم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "از کی اینجا کار می‌کنید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여기서 일한 지 얼마나 됐어요?",
+     "en": "(Question) How long have you worked here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "از پنج سال پیش.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "تا به حال آپارتمان جدید تام را دیده‌اید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 톰의 새 아파트를 벌써 가 봤어요?",
+     "en": "(Question) Have you seen Tom's new apartment yet?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "هنوز نه.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هتل را رزرو کرده‌ای؟"
+      },
+      {
+       "s": "B",
+       "t": "هنوز نه. چند تا دیده‌ام اما همه گران‌اند."
+      },
+      {
+       "s": "A",
+       "t": "یک هتل خوب نزدیک ایستگاه هست. پارسال آنجا ماندم."
+      },
+      {
+       "s": "B",
+       "t": "عالی است، نگاهش می‌کنم. صبحانه هم دارد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 호텔은 벌써 예약했어?\nB: 아직. 몇 군데 봤는데 다 비싸.\nA: 역 근처에 좋은 곳이 있어. 작년에 거기 묵었거든.\nB: 좋아, 알아볼게. 아침 식사는 포함이야?",
+     "en": "A: Have you booked the hotel yet?\nB: Not yet. I've looked at a few, but they're all expensive.\nA: There's a good one near the station. I stayed there last year.\nB: Great, I'll check it out. Is breakfast included?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B درباره‌یِ هتل چِه می‌پرسد؟",
+      "options": [
+       "صبحانه دارد یا نَه",
+       "قیمتش چقدر است",
+       "کجاست"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "به موزه‌یِ شهر خوش آمدید. ما همین چند روز پیش یک نمایشگاه تازه درباره‌یِ تاریخ محلی باز کردیم. از سال ۱۹۹۵ کِه موزه باز شد، بیش از دو میلیون نفر به اینجا آمده‌اند و تا کنون دَر همین ماه بیش از ده هزار مهمان داشته‌ایم. بلیت بَرای دانشجویان تا جمعه نصف قیمت است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "시립 박물관에 오신 것을 환영합니다. 저희는 방금 지역 역사 전시를 새로 열었습니다. 1995년 개관 이후 이백만 명이 넘는 분이 다녀가셨고, 이번 달만 해도 만 명이 넘는 분이 오셨습니다. 학생은 금요일까지 입장권이 반값입니다.",
+     "en": "Welcome to the city museum. We've just opened a new exhibition on local history. Since the museum opened in 1995, more than two million people have visited, and so far this month we've welcomed over ten thousand guests. Tickets are half price for students until Friday."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چند نفر از موزه دیدن کرده‌اند؟",
+      "options": [
+       "بیش از دو میلیون",
+       "ده هزار",
+       "دو هزار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "سلام، بخش عضویت. چِه کمکی از من برمی‌آید؟"
+      },
+      {
+       "s": "B",
+       "t": "می‌خواهم عضو کتابخانه شوم."
+      },
+      {
+       "s": "A",
+       "t": "بَله. مدت زیادی است کِه دَر اِین شهر زندگی می‌کنید؟"
+      },
+      {
+       "s": "B",
+       "t": "از ماه مارس اینجا زندگی می‌کنم. نشانی‌ام خیابان پارک، شماره‌یِ دوازده است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 안녕하세요, 회원 등록 창구입니다. 무엇을 도와드릴까요?\n손님: 도서관 회원으로 가입하고 싶어요.\n직원: 네. 이 도시에 오래 사셨나요?\n손님: 3월부터 살고 있어요. 주소는 파크 로드 12번지예요.",
+     "en": "Clerk: Hello, membership desk. How can I help?\nCustomer: I'd like to join the library.\nClerk: Of course. Have you lived in the city long?\nCustomer: I've lived here since March. My address is 12 Park Road."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "از ماه ______ اینجا زندگی می‌کند",
+      "answers": [
+       "مارس"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "خیابان ______",
+      "answers": [
+       "پارک"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) برادرم پنج سال است کِه دَر اِین شرکت ___.\n2) دیروز گوشی‌ام را دَر اتوبوس ___.\n3) او از هفته‌یِ پیش به من زنگ ___.",
+    "trans": {
+     "ko": "1) 제 형은 이 회사에서 5년째 일하고 있어요. 2) 저는 어제 버스에서 휴대폰을 잃어버렸어요. 3) 그녀는 지난주 이후로 저에게 전화하지 않았어요.",
+     "en": "1) My brother has worked for this company for five years. 2) I lost my phone on the bus yesterday. 3) She hasn't called me since last week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "برادرم پنج سال است کِه دَر اِین شرکت ___.",
+      "options": [
+       "کار می‌کند",
+       "کار کرد",
+       "کار کرده بود"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "دیروز گوشی‌ام را دَر اتوبوس ___.",
+      "options": [
+       "گم کردم",
+       "گم کرده‌ام",
+       "گم می‌کنم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "او از هفته‌یِ پیش به من زنگ ___.",
+      "options": [
+       "نزده است",
+       "نزد",
+       "نمی‌زند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام میا! از ماه سپتامبر در لیسبون زندگی می‌کنم و خیلی دوستش دارم. تا کنون سه موزه دیده‌ام، اما هنوز قلعه را ندیده‌ام. بیا به دیدنم!",
+    "trans": {
+     "ko": "안녕, 미아! 나는 9월부터 리스본에 살고 있는데 정말 좋아. 지금까지 박물관 세 곳을 가 봤지만 성은 아직 못 봤어. 놀러 와!",
+     "en": "Hi Mia! I've lived in Lisbon since September, and I love it. So far I've visited three museums, but I haven't seen the castle yet. Come and visit!"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "از ماه سپتامبر",
+       "بَرای ماه سپتامبر",
+       "دَر ماه سپتامبر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "سه موزه",
+       "سه قلعه",
+       "سه خیابان"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "هنوز",
+       "همیشه",
+       "قبلاً"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "اطلاعیه‌یِ کتابخانه\nکتابخانه از دوشنبه به دلیل نشت آب بسته است. هنوز دوباره باز نشده است. کارکنان بیشتر کتاب‌ها را به طبقه‌یِ دوم برده‌اند. تا اطلاع بعدی اعضا می‌توانند کتاب‌ها را از ساختمان شهرداری امانت بگیرند.",
+    "trans": {
+     "ko": "도서관 공지\n도서관은 누수 때문에 월요일부터 문을 닫았습니다. 아직 다시 열지 않았습니다. 직원들이 대부분의 책을 이미 2층으로 옮겼습니다. 회원은 추후 공지 때까지 시청에서 책을 빌릴 수 있습니다.",
+     "en": "LIBRARY NOTICE\nThe library has been closed since Monday because of a water leak. It has not reopened yet. Staff have already moved most of the books to the second floor. Members can borrow books at the town hall until further notice."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چرا کتابخانه بسته شده است؟",
+      "options": [
+       "به دلیل نشت آب",
+       "به دلیل تعطیلات",
+       "به دلیل ساختمان جدید"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "اعضا کتاب را از کجا امانت می‌گیرند؟",
+      "options": [
+       "از ساختمان شهرداری",
+       "از طبقه‌یِ دوم",
+       "از مدرسه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "دانیال سه سال است که در سئول زندگی می‌کند. بعد از فارغ‌التحصیلی به آنجا رفت و از آن موقع در یک شرکت نرم‌افزاری کار می‌کند. او بیشتر کاخ‌های مشهور را دیده است، اما هنوز به جیجو نرفته است.",
+    "trans": {
+     "ko": "대니얼은 서울에서 3년째 살고 있어요. 대학을 졸업한 뒤 이사했고, 그때부터 소프트웨어 회사에서 일하고 있어요. 유명한 궁궐은 이미 대부분 가 봤지만 제주도에는 아직 가 보지 못했어요.",
+     "en": "Daniel has lived in Seoul for three years. He moved there after finishing university, and he has worked for a software company since then. He has already visited most of the famous palaces, but he hasn't been to Jeju yet."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "دانیال از فارغ‌التحصیلی در سئول زندگی می‌کند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "دانیال به جیجو رفته است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "شرکت دانیال در گانگنام است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "از کی اینجا زندگی می‌کنی؟",
+    "read": "az ki āynjā zendegi mi-koni?",
+    "ko": "이 도시에 산 지 얼마나 됐어요?",
+    "en": "How long have you lived in this city?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "از سال ۲۰۱۸ اینجا زندگی می‌کنم.",
+    "read": "az sāle ۲۰۱۸ āynjā zendegi mi-konam.",
+    "ko": "저는 2018년부터 여기 살고 있어요.",
+    "en": "I've lived here since 2018.",
+    "situation": {
+     "ko": "시작 시점을 말할 때",
+     "en": "Giving a starting point"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "دو بار به ژاپن رفته‌ام.",
+    "read": "du bār be zhāpon rafte-ām.",
+    "ko": "저는 일본에 두 번 가 봤어요.",
+    "en": "I've been to Japan twice.",
+    "situation": {
+     "ko": "경험을 말할 때",
+     "en": "Talking about experience"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "گزارش را تمام کرده‌ای؟",
+    "read": "gozāresh rā tamām karde-āy?",
+    "ko": "보고서를 벌써 끝냈어요?",
+    "en": "Have you finished the report yet?",
+    "situation": {
+     "ko": "완료 여부를 물을 때",
+     "en": "Asking if something is done"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "نه، هنوز تمام نکرده‌ام.",
+    "read": "na, hanuz tamām nakarde-ām.",
+    "ko": "아직 못 했어요, 하지만 곧 할 거예요.",
+    "en": "Not yet, but I will soon.",
+    "situation": {
+     "ko": "아직 안 했다고 답할 때",
+     "en": "Saying something isn't done yet"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "هنوز در همان شرکت کار می‌کنم.",
+    "read": "hanuz dar hamān sharekat kār mi-konam.",
+    "ko": "방금 도착했어요.",
+    "en": "I've just arrived.",
+    "situation": {
+     "ko": "방금 일어난 일을 말할 때",
+     "en": "Saying something just happened"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "دو سال پیش به اینجا آمدیم.",
+    "read": "du sāl pish be āynjā āmadim.",
+    "ko": "저는 작년에 파리를 방문했어요.",
+    "en": "I visited Paris last year.",
+    "situation": {
+     "ko": "끝난 과거 시점을 말할 때",
+     "en": "Giving a finished past time"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "تا کنون شش کشور دیده‌ام.",
+    "read": "tā konun shesh keshvar dide-ām.",
+    "ko": "최근에 어떻게 지냈어요?",
+    "en": "How have you been recently?",
+    "situation": {
+     "ko": "근황을 물을 때",
+     "en": "Asking for news"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "از ~ اینجا زندگی می‌کنم.",
+    "read": "az ~ āynjā zendegi mi-konam.",
+    "ko": "저는 ~에 ~ 동안 / ~부터 살았어요.",
+    "en": "I've lived in ~ for / since ~."
+   },
+   {
+    "id": "w2",
+    "t": "به ~ رفته‌ام.",
+    "read": "be ~ rafte-ām.",
+    "ko": "저는 ~에 가 본 적이 있어요.",
+    "en": "I've been to ~."
+   },
+   {
+    "id": "w3",
+    "t": "هنوز ~ نکرده‌ام.",
+    "read": "hanuz ~ nakarde-ām.",
+    "ko": "저는 아직 ~하지 않았어요.",
+    "en": "I haven't ~ yet."
+   },
+   {
+    "id": "w4",
+    "t": "در سال ~ ~ کردم.",
+    "read": "dar sāle ~ ~ kardam.",
+    "ko": "저는 ~년에 ~했어요.",
+    "en": "I ~ in ~ (year)."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "자신의 경험을 3문장으로 써 보세요: 가 본 곳, 얼마나 오래 살았거나 일했는지, 아직 못 해 본 일.",
+    "en": "Write 3 sentences about your life so far: a place you have been to, how long you have lived or worked somewhere, and something you haven't done yet."
+   },
+   "must_include": [
+    {
+     "label": "هنوز ~ نکرده‌ام",
+     "match": [
+      "هنوز"
+     ]
+    },
+    {
+     "label": "از / به مدت",
+     "match": [
+      "از",
+      "به مدت"
+     ]
+    },
+    {
+     "label": "تا به حال",
+     "match": [
+      "تا به حال"
+     ]
+    }
+   ],
+   "model": "از سال ۲۰۱۸ در این شهر زندگی می‌کنم. تا به حال دو بار به ژاپن رفته‌ام. پنج سال به مدت کار کردم. هنوز گزارشم را تمام نکرده‌ام.",
+   "model_trans": {
+    "ko": "저는 일본에 두 번 가 봤어요. 이 도시에서 5년째 살고 있어요. 아직 제주도에는 가 보지 못했어요.",
+    "en": "I've been to Japan twice. I've lived in this city for five years. I haven't visited Jeju yet."
+   }
+  }
+ }
+}

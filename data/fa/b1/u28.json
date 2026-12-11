@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_b1_u28",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 28,
+  "concept": "B1.U28",
+  "status": "live",
+  "title": {
+   "target": "کمیت‌نماها",
+   "ko": "수량 표현: some · any · much · many · each · every",
+   "en": "Quantifiers: some, any, much, many, each, every"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "کافی",
+   "pos": "adj",
+   "read": "kāfi",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "پول کافی دارم.",
+    "read": "pule kāfi dāram.",
+    "ko": "우리는 충분한 시간이 없어요.",
+    "en": "We don't have enough time."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "هیچ",
+   "pos": "det",
+   "read": "hich",
+   "ko": "조금도",
+   "en": "any",
+   "ex": {
+    "t": "هیچ پولی ندارم.",
+    "read": "hich puli nadāram.",
+    "ko": "냉장고에 우유가 조금도 없어요.",
+    "en": "There isn't any milk in the fridge."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بِسیاری اَز",
+   "pos": "det",
+   "read": "besiyāri az",
+   "ko": "많은(셀 수 있는)",
+   "en": "many",
+   "ex": {
+    "t": "بسیاری از دانش‌آموزان آمدند.",
+    "read": "besiyāri az dānesh-āmuzān āmadand.",
+    "ko": "이 도시에는 공원이 많지 않아요.",
+    "en": "There aren't many parks in this city."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "مِقدارِ زیادی",
+   "pos": "det",
+   "read": "meqdāre ziyādi",
+   "ko": "많은(셀 수 없는)",
+   "en": "much",
+   "ex": {
+    "t": "مقدار زیادی آب لازم است.",
+    "read": "meqdāre ziyādi āb lāzem ast.",
+    "ko": "나는 돈이 많지 않아요.",
+    "en": "I don't have much money."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "چَند",
+   "pos": "det",
+   "read": "chand",
+   "ko": "몇몇의",
+   "en": "a few",
+   "ex": {
+    "t": "چند نفر آمدند.",
+    "read": "chand nafar āmadand.",
+    "ko": "나는 영국에 친구가 몇 명 있어요.",
+    "en": "I have a few friends in England."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "کِمی",
+   "pos": "det",
+   "read": "kemi",
+   "ko": "약간의",
+   "en": "a little",
+   "ex": {
+    "t": "کمی شیر دارم.",
+    "read": "kemi shir dāram.",
+    "ko": "수프에 소금을 조금 넣으세요.",
+    "en": "Add a little salt to the soup."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "هَر کَدام",
+   "pos": "det",
+   "read": "har kadām",
+   "ko": "각각",
+   "en": "each",
+   "ex": {
+    "t": "هر کدام کتابی دارند.",
+    "read": "har kadām ketābi dārand.",
+    "ko": "각 학생은 책을 한 권씩 가져야 해요.",
+    "en": "Each student must bring a book."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "هَر",
+   "pos": "det",
+   "read": "har",
+   "ko": "모든",
+   "en": "every",
+   "ex": {
+    "t": "هر دانش‌آموز باید بیاید.",
+    "read": "har dānesh-āmuz bāyad biyāyad.",
+    "ko": "나는 매일 아침 운동을 해요.",
+    "en": "I exercise every morning."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "بیشتَر",
+   "pos": "det",
+   "read": "bishtar",
+   "ko": "대부분",
+   "en": "most",
+   "ex": {
+    "t": "بیشتر مردم آنجا بودند.",
+    "read": "bishtare mardom ānjā budand.",
+    "ko": "대부분의 사람들이 그 의견에 동의해요.",
+    "en": "Most people agree with that opinion."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "هیچ‌کَس",
+   "pos": "pron",
+   "read": "hich-kas",
+   "ko": "아무도 ~않다",
+   "en": "no one",
+   "ex": {
+    "t": "هیچ‌کس نیامد.",
+    "read": "hich-kas neyāmad.",
+    "ko": "아무도 그 문제에 답하지 못했어요.",
+    "en": "No one could answer the question."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "수량: کافی · هیچ · بسیاری · چند · کمی · هر · بیشتر · هیچ‌کس",
+   "en": "Quantifiers: کافی · هیچ · بسیاری · چند · کمی · هر · بیشتر · هیچ‌کس"
+  },
+  "explain": {
+   "ko": "수량 표현은 셀 수 있는 명사와 없는 명사에 따라 다릅니다. 셀 수 있는 명사: 'چند ~'(몇몇) · 'بسیاری از ~'(많은) · 'هر ~'(각각의): چند نفر آمدند · هر دانش‌آموز باید بیاید. 셀 수 없는 명사: 'کمی ~'(조금) · 'مقدار زیادی ~'(많은): کمی شیر دارم. 부정은 'هیچ ~ + 부정 동사': هیچ پولی ندارم · هیچ‌کس نیامد. 'بیشتر'(대부분): بیشتر مردم آنجا بودند. '충분한'은 'کافی'. 'کم · زیاد'로 정도를 조절합니다.",
+   "en": "Quantifiers depend on countability. Countable: چند ~ ('a few') · بسیاری از ~ ('many') · هر ~ ('each / every'): چند نفر آمدند · هر دانش‌آموز باید بیاید. Uncountable: کمی ~ ('a little') · مقدار زیادی ~ ('much'): کمی شیر دارم. Negation: هیچ ~ + negative verb: هیچ پولی ندارم · هیچ‌کس نیامد. بیشتر ('most'): بیشتر مردم آنجا بودند. 'Enough' is کافی. Adjust with کم · زیاد."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "대상 / نوع",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "چند ~",
+     "가산",
+     "چند نفر آمدند."
+    ],
+    [
+     "کمی ~",
+     "불가산",
+     "کمی شیر دارم."
+    ],
+    [
+     "هر ~",
+     "단수",
+     "هر دانش‌آموز باید بیاید."
+    ],
+    [
+     "هیچ ~ + 부정",
+     "없음",
+     "هیچ پولی ندارم."
+    ],
+    [
+     "بیشتر ~",
+     "대부분",
+     "بیشتر مردم آمدند."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'هیچ'는 부정 동사와 함께 씁니다.",
+    "en": "هیچ takes a negative verb."
+   },
+   {
+    "ko": "'هر' 뒤의 명사는 단수입니다.",
+    "en": "After هر the noun is singular."
+   },
+   {
+    "ko": "'بسیاری از' 뒤는 복수입니다.",
+    "en": "After بسیاری از use the plural."
+   }
+  ],
+  "examples": [
+   {
+    "t": "چند نفر آمدند.",
+    "read": "chand nafar āmadand.",
+    "ko": "우리는 충분한 시간이 없어요.",
+    "en": "We don't have enough time."
+   },
+   {
+    "t": "کمی شیر دارم.",
+    "read": "kemi shir dāram.",
+    "ko": "이 도시에는 공원이 많지 않아요.",
+    "en": "There aren't many parks in this city."
+   },
+   {
+    "t": "هر دانش‌آموز باید بیاید.",
+    "read": "har dānesh-āmuz bāyad biyāyad.",
+    "ko": "나는 돈이 많지 않아요.",
+    "en": "I don't have much money."
+   },
+   {
+    "t": "هیچ پولی ندارم.",
+    "read": "hich puli nadāram.",
+    "ko": "각 학생은 책을 한 권씩 가져야 해요.",
+    "en": "Each student must bring a book."
+   },
+   {
+    "t": "بیشتر مردم آنجا بودند.",
+    "read": "bishtare mardom ānjā budand.",
+    "ko": "나는 매일 아침 운동을 해요.",
+    "en": "I exercise every morning."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ نفر آمدند. (a few)",
+    "options": [
+     "چند",
+     "کمی",
+     "هیچ"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ شیر دارم. (a little)",
+    "options": [
+     "کمی",
+     "چند",
+     "هر"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ دانش‌آموز باید بیاید. (every)",
+    "options": [
+     "هر",
+     "چند",
+     "کمی"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ پولی ندارم. (any)",
+    "options": [
+     "هیچ",
+     "چند",
+     "هر"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چند نفر آمدند؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 냉장고에 우유가 있어요?",
+     "en": "(Question) Is there any milk in the fridge?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "چند نفر.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چقدر شیر دارید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 돈이 얼마나 있어요?",
+     "en": "(Question) How much money do you have?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "کمی.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "در یخچال غذا هست؟"
+      },
+      {
+       "s": "B",
+       "t": "چند تا سیب و کمی شیر هست."
+      },
+      {
+       "s": "A",
+       "t": "هیچ نانی نیست؟"
+      },
+      {
+       "s": "B",
+       "t": "نه، نان کافی نداریم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 파티에 사람이 몇 명 올까?\nB: 친구 몇 명이 올 거야. 많지는 않아.\nA: 음식이 충분할까?\nB: 응. 케이크도 조금 있고 과일도 많아.",
+     "en": "A: How many people are coming to the party?\nB: A few friends. Not many.\nA: Will there be enough food?\nB: Yes. There's a little cake and plenty of fruit."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی کافی نیست؟",
+      "options": [
+       "نان",
+       "شیر",
+       "سیب"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "در شهر ما بیشتر مردم دوچرخه دارند. هر دانش‌آموز باید به‌موقع به مدرسه برسد. چند نفر هم با اتوبوس می‌آیند. هیچ‌کس دیر نمی‌آید."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 대부분의 이웃들은 친절하고 모두 서로를 알아요. 매일 아침 나는 공원에서 걸으며 하루를 시작해요.",
+     "en": "There aren't many parks in my neighbourhood, but there are a few cafés. Most of my neighbours are friendly and each one knows the others. Every morning I start the day with a walk in the park."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه کسی دیر نمی‌آید؟",
+      "options": [
+       "هیچ‌کس",
+       "بیشتر",
+       "چند نفر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چند تا می‌خواهید؟"
+      },
+      {
+       "s": "B",
+       "t": "چند تا، اما پول کافی ندارم."
+      },
+      {
+       "s": "A",
+       "t": "مقدار کمی تخفیف می‌دهم."
+      },
+      {
+       "s": "B",
+       "t": "ممنون."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 슈퍼마켓입니다.\n손님: 유제품 코너에 우유가 있나요?\n직원: 조금 남아 있지만 많지는 않습니다.\n손님: 그럼 두 병만 주세요.",
+     "en": "Assistant: Supermarket.\nGuest: Is there any milk in the dairy section?\nAssistant: There's a little left, but not much.\nGuest: Then I'll take two bottles."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "خرید: ______ تا",
+      "answers": [
+       "چند"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "مشکل: پول ______ ندارم",
+      "answers": [
+       "کافی"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ نفر آمدند. (a few)\n2) ___ شیر دارم. (a little)\n3) ___ دانش‌آموز باید بیاید. (every)",
+    "trans": {
+     "ko": "1) 우리는 충분한 시간이 없어요. 2) 이 도시에는 공원이 많지 않아요. 3) 나는 돈이 많지 않아요.",
+     "en": "1) We don't have enough time. 2) There aren't many parks in this city. 3) I don't have much money."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ نفر آمدند. (a few)",
+      "options": [
+       "چند",
+       "کمی",
+       "هیچ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ شیر دارم. (a little)",
+      "options": [
+       "کمی",
+       "چند",
+       "هر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ دانش‌آموز باید بیاید. (every)",
+      "options": [
+       "هر",
+       "چند",
+       "کمی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "در یخچال (1) تا سیب و کمی شیر هست. نان (2) نداریم. هیچ (3) نیست.",
+    "trans": {
+     "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 대부분의 이웃들은 친절하고 모두 서로를 알아요. 매일 아침 나는 공원에서 걸으며 하루를 시작해요.",
+     "en": "There aren't many parks in my neighbourhood, but there are a few cafés. Most of my neighbours are friendly and each one knows the others. Every morning I start the day with a walk in the park."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "چند",
+       "کمی",
+       "هیچ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "کافی",
+       "زیاد",
+       "هیچ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "پنیری",
+       "پنیر",
+       "پنیرها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نظرسنجی\nبیشتر شرکت‌کنندگان از غذا راضی بودند. چند نفر شکایت کردند. هیچ‌کس شکایت جدی نداشت. هر شرکت‌کننده یک هدیه گرفت.",
+    "trans": {
+     "ko": "공지\n각 학생은 다음 주 월요일까지 책 한 권을 가져와야 합니다. 소수의 학생만 이미 가져왔습니다. 도서관에는 책이 많이 없으니 미리 준비하세요.",
+     "en": "NOTICE\nEach student must bring a book by next Monday. Only a few students have brought one already. There aren't many books in the library, so prepare in advance."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بیشتر افراد چطور بودند؟",
+      "options": [
+       "راضی",
+       "ناراضی",
+       "عصبانی"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "هر نفر چه گرفت؟",
+      "options": [
+       "یک هدیه",
+       "پول",
+       "بلیت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی چند تا سیب دارد. او کمی شیر دارد. او هیچ نانی ندارد.",
+    "trans": {
+     "ko": "메이는 파티에 필요한 음식을 샀어요. 케이크는 충분하지만 음료수는 조금밖에 없어요. 그녀는 내일 더 사기로 했어요.",
+     "en": "May bought food for the party. There is enough cake, but there are only a few drinks. She decided to buy more tomorrow."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی نان دارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علی کمی شیر دارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی پنیر دارد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "چند نفر آمدند.",
+    "read": "chand nafar āmadand.",
+    "ko": "돈이 얼마나 있어요?",
+    "en": "How much money do you have?",
+    "situation": {
+     "ko": "셀 수 없는 수량을 물을 때",
+     "en": "Asking about an uncountable amount"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "کمی شیر دارم.",
+    "read": "kemi shir dāram.",
+    "ko": "친구가 몇 명이에요?",
+    "en": "How many friends do you have?",
+    "situation": {
+     "ko": "셀 수 있는 수량을 물을 때",
+     "en": "Asking about a countable number"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "هر دانش‌آموز باید بیاید.",
+    "read": "har dānesh-āmuz bāyad biyāyad.",
+    "ko": "우유가 조금도 없어요.",
+    "en": "There isn't any milk.",
+    "situation": {
+     "ko": "부정문에서",
+     "en": "In negative sentences"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "هیچ پولی ندارم.",
+    "read": "hich puli nadāram.",
+    "ko": "영국에 친구가 몇 명 있어요.",
+    "en": "I have a few friends in England.",
+    "situation": {
+     "ko": "조금 있음을 말할 때",
+     "en": "Saying there are some"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "بیشتر مردم آنجا بودند.",
+    "read": "bishtare mardom ānjā budand.",
+    "ko": "수프에 소금을 조금 넣으세요.",
+    "en": "Add a little salt to the soup.",
+    "situation": {
+     "ko": "소량을 말할 때",
+     "en": "Saying a small amount"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "پول کافی دارم.",
+    "read": "pule kāfi dāram.",
+    "ko": "각 학생은 책을 가져와야 해요.",
+    "en": "Each student must bring a book.",
+    "situation": {
+     "ko": "하나씩 말할 때",
+     "en": "Talking about one by one"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "بسیاری از دانش‌آموزان آمدند.",
+    "read": "besiyāri az dānesh-āmuzān āmadand.",
+    "ko": "대부분의 사람들이 동의해요.",
+    "en": "Most people agree.",
+    "situation": {
+     "ko": "대다수를 말할 때",
+     "en": "Talking about the majority"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "هیچ‌کس نیامد.",
+    "read": "hich-kas neyāmad.",
+    "ko": "시간이 충분하지 않아요.",
+    "en": "We don't have enough time.",
+    "situation": {
+     "ko": "부족함을 말할 때",
+     "en": "Saying something is not enough"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "چند ~ هست.",
+    "read": "chand ~ hast.",
+    "ko": "~가 ~개 있어요.",
+    "en": "There are a few ~."
+   },
+   {
+    "id": "w2",
+    "t": "کمی ~ هست.",
+    "read": "kemi ~ hast.",
+    "ko": "~가 약간 있어요.",
+    "en": "There is a little ~."
+   },
+   {
+    "id": "w3",
+    "t": "هیچ ~ نیست.",
+    "read": "hich ~ nist.",
+    "ko": "~가 많지 않아요.",
+    "en": "There aren't many / much ~."
+   },
+   {
+    "id": "w4",
+    "t": "هر ~ باید ~.",
+    "read": "har ~ bāyad ~.",
+    "ko": "각 ~는 ~해야 해요.",
+    "en": "Each / Every ~ must ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "우리 동네나 집에 있는 것과 없는 것을 수량 표현을 사용해 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about what there is and isn't in your neighbourhood or home, using quantifiers."
+   },
+   "must_include": [
+    {
+     "label": "چند ~",
+     "match": [
+      "چند"
+     ]
+    },
+    {
+     "label": "کمی ~",
+     "match": [
+      "کمی"
+     ]
+    },
+    {
+     "label": "هر ~",
+     "match": [
+      "هر"
+     ]
+    }
+   ],
+   "model": "چند نفر آمدند. کمی شیر دارم. هر دانش‌آموز باید بیاید. هیچ پولی ندارم.",
+   "model_trans": {
+    "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 나는 집에 시간이 많지 않아서 매일 아침 일찍 일어나요. 대부분의 이웃들은 친절하고 모두 서로를 알아요.",
+    "en": "There aren't many parks in my neighbourhood. But there are a few cafés. I don't have much time at home, so I get up early every morning. Most of my neighbours are friendly and each one knows the others."
+   }
+  }
+ }
+}

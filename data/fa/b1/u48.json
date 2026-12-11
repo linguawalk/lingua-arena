@@ -1,0 +1,828 @@
+{
+ "meta": {
+  "id": "fa_b1_u48",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 48,
+  "concept": "B1.U48",
+  "status": "live",
+  "title": {
+   "target": "پیشنهاد دادن و متقاعد کردن",
+   "ko": "제안하고 설득하기",
+   "en": "Making suggestions and persuading"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "پیشنهاد",
+   "pos": "noun",
+   "read": "pishnhād",
+   "ko": "제안",
+   "en": "suggestion",
+   "ex": {
+    "t": "پیشنهاد خوبی است.",
+    "read": "pishnhāde khubi ast.",
+    "ko": "좋은 제안이에요.",
+    "en": "That's a good suggestion."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "مُتَقاعِد کَردَن",
+   "pos": "verb",
+   "read": "motaqā'ed kardan",
+   "ko": "설득하다",
+   "en": "persuade",
+   "ex": {
+    "t": "او را متقاعد کردم.",
+    "read": "āv rā motaqā'ed kardam.",
+    "ko": "그녀는 나를 설득해 여행에 함께 가게 했어요.",
+    "en": "She persuaded me to go on the trip."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "چِطور اَست ~؟",
+   "pos": "phrase",
+   "read": "chetur ast ~?",
+   "ko": "~하는 게 어때요",
+   "en": "how about",
+   "ex": {
+    "t": "چطور است برویم؟",
+    "read": "chetur ast berowym?",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "چِرا ~ نَکُنیم؟",
+   "pos": "phrase",
+   "read": "cherā ~ nakonim?",
+   "ko": "~하지 않을래요",
+   "en": "why don't we",
+   "ex": {
+    "t": "چرا نرویم؟",
+    "read": "cherā narowym?",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "بیا",
+   "pos": "phrase",
+   "read": "biyā",
+   "ko": "~하자",
+   "en": "let's",
+   "ex": {
+    "t": "بیا برویم.",
+    "read": "biyā berowym.",
+    "ko": "영화를 보러 가자.",
+    "en": "Let's go to the cinema."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "مُوافِق بودَن",
+   "pos": "phrase",
+   "read": "movāfeq budan",
+   "ko": "찬성하다",
+   "en": "be in favour of",
+   "ex": {
+    "t": "با این پیشنهاد موافقم.",
+    "read": "bā in pishnhād movāfeqam.",
+    "ko": "나는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "مُخالِف بودَن",
+   "pos": "verb",
+   "read": "mokhālef budan",
+   "ko": "반대하다",
+   "en": "object to",
+   "ex": {
+    "t": "با آن مخالفم.",
+    "read": "bā ān mokhālefam.",
+    "ko": "일부 주민들은 새 도로에 반대해요.",
+    "en": "Some residents object to the new road."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُطمَئِن بودَن",
+   "pos": "phrase",
+   "read": "motma'en budan",
+   "ko": "확신하다",
+   "en": "be sure",
+   "ex": {
+    "t": "مطمئنم که خوب است.",
+    "read": "motma'enam ke khub ast.",
+    "ko": "나는 이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مَزیَّت",
+   "pos": "noun",
+   "read": "mazyyat",
+   "ko": "장점",
+   "en": "benefit",
+   "ex": {
+    "t": "مزیتش ارزانی است.",
+    "read": "mazyyatash arzāni ast.",
+    "ko": "운동의 장점은 건강이에요.",
+    "en": "A benefit of exercise is good health."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "سازِش کَردَن",
+   "pos": "verb",
+   "read": "sāzesh kardan",
+   "ko": "타협하다",
+   "en": "compromise",
+   "ex": {
+    "t": "باید سازش کنیم.",
+    "read": "bāyad sāzesh konim.",
+    "ko": "우리는 가운데에서 타협했어요.",
+    "en": "We compromised and met in the middle."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "제안·설득: بیا ~ · چطور است ~ ؟ · چرا ~ نکنیم؟ · فکر می‌کنم باید ~",
+   "en": "Suggestions: بیا ~ · چطور است ~ ؟ · چرا ~ نکنیم؟ · فکر می‌کنم باید ~"
+  },
+  "explain": {
+   "ko": "제안과 설득 표현. 'بیا ~'(~하자): بیا برویم. 'چطور است ~؟'(~는 어때?): چطور است به سینما برویم؟ 'چرا ~ نکنیم؟'(~하지 않을래?): چرا نرویم؟ 의견: 'فکر می‌کنم باید ~'(~해야 한다고 생각해). 찬성: 'با ~ موافقم', 반대: 'با ~ مخالفم'. 확신: 'مطمئنم که ~'. 이점: 'مزیت ~ ... است'. 타협: 'باید سازش کنیم'. 정중하게 설득하려면 'اگر ~ بهتر نیست؟'로 묻습니다.",
+   "en": "Suggesting and persuading. بیا ~ (let's): بیا برویم. چطور است ~؟ (how about): چطور است به سینما برویم؟ چرا ~ نکنیم؟ (why don't we): چرا نرویم؟ Opinion: فکر می‌کنم باید ~ (I think we should). Agree: با ~ موافقم; disagree: با ~ مخالفم. Sure: مطمئنم که ~. Benefit: مزیت ~ ... است. Compromise: باید سازش کنیم. To persuade politely: اگر ~ بهتر نیست؟"
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "بیا ~",
+     "~하자",
+     "بیا برویم."
+    ],
+    [
+     "چطور است ~؟",
+     "~는 어때?",
+     "چطور است برویم؟"
+    ],
+    [
+     "چرا ~ نکنیم؟",
+     "~하지 않을래?",
+     "چرا نرویم؟"
+    ],
+    [
+     "فکر می‌کنم باید ~",
+     "~해야 한다고 생각해",
+     "باید برویم."
+    ],
+    [
+     "موافقم · مخالفم",
+     "찬성 · 반대",
+     "با آن موافقم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'بیا' 뒤는 접속법입니다.",
+    "en": "After بیا use the subjunctive."
+   },
+   {
+    "ko": "'چرا ~ نکنیم؟'는 부정형 제안입니다.",
+    "en": "چرا ~ نکنیم؟ is a negative-form suggestion."
+   },
+   {
+    "ko": "'مخالف'는 'موافق'의 반대입니다.",
+    "en": "مخالف is the opposite of موافق."
+   }
+  ],
+  "examples": [
+   {
+    "t": "بیا برویم.",
+    "read": "biyā berowym.",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?"
+   },
+   {
+    "t": "چطور است به سینما برویم؟",
+    "read": "chetur ast be sinemā berowym?",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?"
+   },
+   {
+    "t": "چرا نرویم؟",
+    "read": "cherā narowym?",
+    "ko": "나는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan."
+   },
+   {
+    "t": "فکر می‌کنم باید برویم.",
+    "read": "fekr mi-konam bāyad berowym.",
+    "ko": "나는 이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method."
+   },
+   {
+    "t": "با این پیشنهاد موافقم.",
+    "read": "bā in pishnhād movāfeqam.",
+    "ko": "우리는 가운데에서 타협했어요.",
+    "en": "We compromised and met in the middle."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ برویم. (let's)",
+    "options": [
+     "بیا",
+     "نرو",
+     "رفتیم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ است به سینما برویم؟",
+    "options": [
+     "چطور",
+     "چرا",
+     "کجا"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "چرا ___؟ (shall we go)",
+    "options": [
+     "نرویم",
+     "نمی‌روند",
+     "رفتم"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "فکر می‌کنم ___ برویم.",
+    "options": [
+     "باید",
+     "نباید؟",
+     "می‌شود؟"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "پیشنهاد شما چیست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떻게 하면 좋을까요?",
+     "en": "(Question) What shall we do?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بیا برویم.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "با من موافقید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 제안을 어떻게 생각해요?",
+     "en": "(Question) What do you think of that suggestion?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، موافقم.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چطور است به سینما برویم؟"
+      },
+      {
+       "s": "B",
+       "t": "نه، فکر می‌کنم باید در خانه بمانیم."
+      },
+      {
+       "s": "A",
+       "t": "چرا نرویم؟"
+      },
+      {
+       "s": "B",
+       "t": "خسته‌ام."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 주말에 뭐 할까?\nB: 등산하는 게 어때? 날씨도 좋잖아.\nA: 좋은 생각이야. 하지만 나는 일찍 일어나기 힘들어.\nB: 그럼 10시에 출발하는 걸로 타협하자.",
+     "en": "A: What shall we do this weekend?\nB: How about going hiking? The weather is good.\nA: Good idea. But it's hard for me to get up early.\nB: Then let's compromise and leave at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B چه می‌گوید؟",
+      "options": [
+       "باید در خانه بمانیم",
+       "برویم سینما",
+       "برویم کوه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "فکر می‌کنم باید با هم سازش کنیم. پیشنهاد من این است که فردا برویم. مزیتش این است که ارزان است. مطمئنم که همه موافقند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 회사에 새로운 제안을 하고 싶습니다. 직원들이 한 달에 한 번 재택근무를 하는 것은 어떨까요? 출퇴근 시간이 줄고 업무 효율이 높아질 것이라고 확신합니다. 일부 직원이 반대하더라도 일단 3개월 동안 시도해 보면 좋겠습니다.",
+     "en": "I would like to make a new suggestion to the company. How about letting staff work from home once a month? I'm sure it will reduce commuting time and improve efficiency. Even if some staff object, I think we should try it for three months."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مزیت پیشنهاد چیست؟",
+      "options": [
+       "ارزان است",
+       "گران است",
+       "دور است"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "بیا برویم کوه."
+      },
+      {
+       "s": "B",
+       "t": "با تو موافقم."
+      },
+      {
+       "s": "A",
+       "t": "ساعت شش؟"
+      },
+      {
+       "s": "B",
+       "t": "باشد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 동아리 모집 센터입니다.\n학생: 등산 동아리에 들어갈까 고민 중이에요.\n직원: 가입해 보세요. 건강에도 좋고 친구도 사귈 수 있어요.\n학생: 좋아요. 한번 해 볼게요.",
+     "en": "Staff: Club recruitment centre.\nStudent: I'm thinking about joining the hiking club.\nStaff: Why don't you join? It's good for your health and you can make friends.\nStudent: OK. I'll give it a try."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "پیشنهاد: بیا برویم ______",
+      "answers": [
+       "کوه"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "ساعت: ______",
+      "answers": [
+       "شش"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ برویم. (let's)\n2) ___ است به سینما برویم? (how about)\n3) چرا ___؟ (why don't we go)",
+    "trans": {
+     "ko": "1) 주말에 등산하는 게 어때요? 2) 함께 저녁을 먹지 않을래요? 3) 나는 그 계획에 찬성해요.",
+     "en": "1) How about going hiking at the weekend? 2) Why don't we have dinner together? 3) I'm in favour of that plan."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ برویم. (let's)",
+      "options": [
+       "بیا",
+       "نرو",
+       "رفتیم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ است به سینما برویم? (how about)",
+      "options": [
+       "چطور",
+       "چرا",
+       "کجا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چرا ___؟ (why don't we go)",
+      "options": [
+       "نرویم",
+       "نمی‌روند",
+       "رفتم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "فکر می‌کنم باید (1) کنیم. من با پیشنهاد او (2).",
+    "trans": {
+     "ko": "저는 회사에 새로운 제안을 하고 싶습니다. 직원들이 한 달에 한 번 재택근무를 하는 것은 어떨까요? 출퇴근 시간이 줄고 업무 효율이 높아질 것이라고 확신합니다. 일부 직원이 반대하더라도 일단 3개월 동안 시도해 보면 좋겠습니다.",
+     "en": "I would like to make a new suggestion to the company. How about letting staff work from home once a month? I'm sure it will reduce commuting time and improve efficiency. Even if some staff object, I think we should try it for three months."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "سازش",
+       "قهر",
+       "دعوا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "موافقم",
+       "مخالفم",
+       "نمی‌دانم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نامه\nدوست عزیز، پیشنهاد می‌کنم آخر هفته به شمال برویم. هوا خوب است و ارزان است. مطمئنم که خوش می‌گذرد. نظر تو چیست؟",
+    "trans": {
+     "ko": "게시판\n동네 공원 청소 모임\n이번 토요일 오전 10시, 공원 입구\n함께하면 공원이 더 깨끗해져요! 장갑과 쓰레기봉투는 준비되어 있어요. 이웃들과 함께 참여해 보지 않으실래요?",
+     "en": "NOTICE BOARD\nPark clean-up\nThis Saturday, 10 a.m., at the park entrance\nTogether we can make the park cleaner! Gloves and bags are provided. Why don't you join in with your neighbours?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پیشنهاد چیست؟",
+      "options": [
+       "رفتن به شمال",
+       "ماندن",
+       "سینما"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چرا خوب است؟",
+      "options": [
+       "ارزان و هوا خوب",
+       "گران",
+       "دور"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی می‌خواست برود. مینا مخالف بود. بعد آنها سازش کردند و فردا رفتند.",
+    "trans": {
+     "ko": "톰은 친구 메이에게 새 식당에 가 보자고 제안했어요. 처음에 메이는 너무 비싸다고 반대했지만 톰이 메뉴를 보여 주자 마음을 바꿨어요. 결국 둘은 함께 가기로 했어요.",
+     "en": "Tom suggested to his friend May that they try a new restaurant. At first May objected that it was too expensive, but when Tom showed her the menu she changed her mind. In the end they decided to go together."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "آنها هرگز نرفتند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "آنها سازش کردند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "آنها به شمال رفتند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "بیا برویم.",
+    "read": "biyā berowym.",
+    "ko": "어떻게 하면 좋을까요?",
+    "en": "What shall we do?",
+    "situation": {
+     "ko": "의견을 구할 때",
+     "en": "Asking for ideas"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "چطور است به سینما برویم؟",
+    "read": "chetur ast be sinemā berowym?",
+    "ko": "영화를 보러 가자.",
+    "en": "Let's go to the cinema.",
+    "situation": {
+     "ko": "가볍게 제안할 때",
+     "en": "Making a casual suggestion"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "چرا نرویم؟",
+    "read": "cherā narowym?",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?",
+    "situation": {
+     "ko": "제안할 때",
+     "en": "Suggesting an activity"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "فکر می‌کنم باید برویم.",
+    "read": "fekr mi-konam bāyad berowym.",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?",
+    "situation": {
+     "ko": "제안할 때",
+     "en": "Inviting someone"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "با این پیشنهاد موافقم.",
+    "read": "bā in pishnhād movāfeqam.",
+    "ko": "저는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan.",
+    "situation": {
+     "ko": "동의할 때",
+     "en": "Agreeing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "با آن مخالفم.",
+    "read": "bā ān mokhālefam.",
+    "ko": "저는 그 점에는 동의하지 않아요.",
+    "en": "I'm afraid I don't agree.",
+    "situation": {
+     "ko": "반대할 때",
+     "en": "Disagreeing politely"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "مطمئنم که خوب است.",
+    "read": "motma'enam ke khub ast.",
+    "ko": "가운데에서 타협하면 어떨까요?",
+    "en": "Why don't we compromise?",
+    "situation": {
+     "ko": "타협을 제안할 때",
+     "en": "Suggesting a compromise"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "باید سازش کنیم.",
+    "read": "bāyad sāzesh konim.",
+    "ko": "이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method.",
+    "situation": {
+     "ko": "설득할 때",
+     "en": "Persuading"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "بیا ~.",
+    "read": "biyā ~.",
+    "ko": "~하자.",
+    "en": "Let's ~."
+   },
+   {
+    "id": "w2",
+    "t": "چطور است ~ ؟",
+    "read": "chetur ast ~ ?",
+    "ko": "~하는 게 어때요?",
+    "en": "How about + -ing?"
+   },
+   {
+    "id": "w3",
+    "t": "چرا ~ نکنیم؟",
+    "read": "cherā ~ nakonim?",
+    "ko": "~하지 않을래요?",
+    "en": "Why don't we ~?"
+   },
+   {
+    "id": "w4",
+    "t": "فکر می‌کنم باید ~.",
+    "read": "fekr mi-konam bāyad ~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "I think we should ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 주말 계획을 제안하고 설득하는 말을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences suggesting weekend plans to a friend and persuading them."
+   },
+   "must_include": [
+    {
+     "label": "بیا ~",
+     "match": [
+      "بیا"
+     ]
+    },
+    {
+     "label": "چطور است ~",
+     "match": [
+      "چطور است"
+     ]
+    },
+    {
+     "label": "باید ~",
+     "match": [
+      "باید"
+     ]
+    }
+   ],
+   "model": "بیا برویم. چطور است به سینما برویم؟ چرا نرویم؟ فکر می‌کنم باید برویم.",
+   "model_trans": {
+    "ko": "주말에 등산하는 게 어때요? 날씨도 좋고 건강에도 좋아요. 일찍 출발하지 않을래요? 저는 그러는 게 좋다고 생각해요. 함께 가면 분명히 즐거울 거예요.",
+    "en": "How about going hiking at the weekend? The weather is good and it's good for your health. Why don't we leave early? I think we should. I'm sure we'll enjoy it if we go together."
+   }
+  }
+ }
+}
