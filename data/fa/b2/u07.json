@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_b2_u07",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 7,
+  "concept": "B2.U07",
+  "status": "live",
+  "title": {
+   "target": "جمله‌های تأکیدی",
+   "ko": "강조 구문 (분열문)",
+   "en": "Cleft sentences"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "عِلَّت",
+   "pos": "noun",
+   "read": "ellat",
+   "ko": "원인",
+   "en": "cause",
+   "ex": {
+    "t": "علت اصلی چیست؟",
+    "read": "ellate āsli chist?",
+    "ko": "문제의 원인을 찾아야 해요.",
+    "en": "We need to find the cause of the problem."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "دَلیل",
+   "pos": "noun",
+   "read": "dalil",
+   "ko": "이유",
+   "en": "reason",
+   "ex": {
+    "t": "دلیلش این بود.",
+    "read": "dalilash in bud.",
+    "ko": "그가 떠난 이유는 아무도 몰라요.",
+    "en": "Nobody knows the reason why he left."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نیاز داشتَن",
+   "pos": "verb",
+   "read": "niyāz dāshtan",
+   "ko": "필요로 하다",
+   "en": "require",
+   "ex": {
+    "t": "به تغییر نیاز دارم.",
+    "read": "be taghiir niyāz dāram.",
+    "ko": "이 일은 많은 인내를 필요로 해요.",
+    "en": "This job requires a lot of patience."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "تَمَرکُز",
+   "pos": "noun",
+   "read": "tamarkoz",
+   "ko": "초점",
+   "en": "focus",
+   "ex": {
+    "t": "تمرکزم بر کار است.",
+    "read": "tamarkozam bar kār ast.",
+    "ko": "회의의 초점은 비용 절감이에요.",
+    "en": "The focus of the meeting is cost reduction."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "روشَن کَردَن",
+   "pos": "phrase",
+   "read": "rushan kardan",
+   "ko": "분명히 하다",
+   "en": "make clear",
+   "ex": {
+    "t": "موضوع را روشن کردم.",
+    "read": "mowzu' rā rushan kardam.",
+    "ko": "제 입장을 분명히 하고 싶어요.",
+    "en": "I'd like to make my position clear."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "واقعاً",
+   "pos": "adv",
+   "read": "vāq'an",
+   "ko": "정말로",
+   "en": "genuinely",
+   "ex": {
+    "t": "واقعا می‌خواهم بروم.",
+    "read": "vāq'an mi-khāham bervam.",
+    "ko": "저는 그 일을 정말로 좋아해요.",
+    "en": "I genuinely enjoy that work."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "اِنتِقاد کَردَن",
+   "pos": "verb",
+   "read": "enteqād kardan",
+   "ko": "비판하다",
+   "en": "criticise",
+   "ex": {
+    "t": "از مدیر انتقاد کردم.",
+    "read": "az modir enteqād kardam.",
+    "ko": "그는 정부의 정책을 비판했어요.",
+    "en": "He criticised the government's policy."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اَولَویَّت",
+   "pos": "noun",
+   "read": "owlowyyat",
+   "ko": "우선순위",
+   "en": "priority",
+   "ex": {
+    "t": "اولویتم یادگیری است.",
+    "read": "owlowyyatam yādgiri ast.",
+    "ko": "건강이 가장 중요한 우선순위예요.",
+    "en": "Health is the top priority."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "فَهمیدَن",
+   "pos": "verb",
+   "read": "fahmidan",
+   "ko": "깨닫다",
+   "en": "realise",
+   "ex": {
+    "t": "فهمیدم که اشتباه بود.",
+    "read": "fahmidam ke eshtebāh bud.",
+    "ko": "나는 그제야 내 잘못을 깨달았어요.",
+    "en": "Only then did I realise my mistake."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَأکید",
+   "pos": "noun",
+   "read": "tākid",
+   "ko": "강조",
+   "en": "emphasis",
+   "ex": {
+    "t": "تأکیدم بر کیفیت است.",
+    "read": "tākidam bar kifyyat ast.",
+    "ko": "그 보고서는 안전에 강조를 두었어요.",
+    "en": "The report put emphasis on safety."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "강조 구문: آنچه ~ این است که ~ · این ~ بود که ~ · این ~ بود که ~ · دلیلش این است که ~",
+   "en": "Cleft sentences: آنچه ~ این است که ~ · این ~ بود که ~ · دلیلش این است که ~"
+  },
+  "explain": {
+   "ko": "강조 구문은 문장의 한 요소를 'اِین ... بود کِه'로 감쌉니다. 목적어 강조: 'آنچه ~ اِین است کِه ~'(~가 원하는 것은 ~이다): آنچه می‌خواستم یک چالش جدید بود. 주어·사람: 'اِین ~ بود کِه ~'(~가 ~한 것이다): اِین علی بود کِه تصمیم گرفت. 장소·시간: 'اِین دَر ~ بود کِه ~': اِین دَر پاریس بود کِه او را دیدم. 이유: 'دلیلش اِین است کِه ~'(그 이유는 ~이다): دلیل رفتنم حقوق نبود. 'واقعاً'과 'اولویت'로 초점을 둡니다.",
+   "en": "A cleft wraps one element in اِین ... بود کِه. Object focus: آنچه ~ اِین است کِه ~: آنچه می‌خواستم یک چالش جدید بود. Person / subject: اِین ~ بود کِه ~: اِین علی بود کِه تصمیم گرفت. Place / time: اِین دَر ~ بود کِه ~: اِین دَر پاریس بود کِه او را دیدم. Reason: دلیلش اِین است کِه ~: دلیل رفتنم حقوق نبود. Use واقعاً and اولویت to stress focus."
+  },
+  "table": {
+   "head": [
+    "강조 / تأکید",
+    "구조 / ساختار",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "what",
+     "آنچه ~ ... است",
+     "آنچه می‌خواستم چالش بود."
+    ],
+    [
+     "who",
+     "این ~ بود که ~",
+     "این علی بود که رفت."
+    ],
+    [
+     "where",
+     "این در ~ بود که ~",
+     "این در پاریس بود که دیدمش."
+    ],
+    [
+     "when",
+     "این ~ بود که ~",
+     "این سال گذشته بود که ..."
+    ],
+    [
+     "reason",
+     "دلیلش این است که ~",
+     "دلیلش این بود که خسته بودم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'این ... بود که'는 초점을 둘러쌉니다.",
+    "en": "این ... بود که frames the focus."
+   },
+   {
+    "ko": "'آنچه'는 '~하는 것'입니다.",
+    "en": "آنچه = what."
+   },
+   {
+    "ko": "이유는 'دلیلش این است که ~'로 씁니다.",
+    "en": "Reasons use دلیلش این است که ~."
+   }
+  ],
+  "examples": [
+   {
+    "t": "آنچه می‌خواستم یک چالش جدید بود.",
+    "read": "ānche mi-khāstam yek chāleshe jadid bud.",
+    "ko": "내가 필요한 것은 충분한 휴식이에요.",
+    "en": "What I need is enough rest."
+   },
+   {
+    "t": "این علی بود که تصمیم گرفت.",
+    "read": "in ali bud ke tasmim gereft.",
+    "ko": "그 문제를 해결한 사람은 바로 김 선생님이에요.",
+    "en": "It was Mr Kim who solved the problem."
+   },
+   {
+    "t": "این در پاریس بود که او را دیدم.",
+    "read": "in dar pāris bud ke āv rā didam.",
+    "ko": "내가 가장 걱정하는 것은 비용이에요.",
+    "en": "What worries me most is the cost."
+   },
+   {
+    "t": "دلیلش این بود که خسته بودم.",
+    "read": "dalilash in bud ke khaste budam.",
+    "ko": "우리가 만난 곳은 바로 이 카페였어요.",
+    "en": "It was in this café that we met."
+   },
+   {
+    "t": "واقعا می‌خواهم بروم.",
+    "read": "vāq'an mi-khāham bervam.",
+    "ko": "그가 떠난 이유는 급여 때문이에요.",
+    "en": "The reason why he left was the pay."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ می‌خواستم یک چالش جدید بود. (what)",
+    "options": [
+     "آنچه",
+     "هرکه",
+     "آنجا"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "این علی ___ که تصمیم گرفت.",
+    "options": [
+     "بود",
+     "است؟",
+     "شد؟"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "این در پاریس بود ___ او را دیدم.",
+    "options": [
+     "که",
+     "تا",
+     "یا"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "دلیلش این ___ که خسته بودم.",
+    "options": [
+     "بود",
+     "نبود",
+     "می‌شود"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چرا شغلتان را عوض کردید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 가장 필요한 게 뭐예요?",
+     "en": "(Question) What do you need most?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "دلیلش حقوق نبود.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه چیزی مهم است؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 그 직장을 그만뒀어요?",
+     "en": "(Question) Why did you leave that job?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "اولویتم یادگیری است.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چرا رفتی؟"
+      },
+      {
+       "s": "B",
+       "t": "دلیلش حقوق نبود."
+      },
+      {
+       "s": "A",
+       "t": "پس چه بود؟"
+      },
+      {
+       "s": "B",
+       "t": "آنچه می‌خواستم یک چالش جدید بود."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 회의에서 가장 중요한 건 뭐야?\nB: 내가 걱정하는 것은 비용이야. 회사가 정말 필요로 하는 건 절감 계획이지.\nA: 그 계획을 짠 사람은 누구야?\nB: 바로 김 부장님이야. 그분이 문제의 원인을 찾았어.",
+     "en": "A: What's the most important thing in this meeting?\nB: What worries me is the cost. What the company really needs is a savings plan.\nA: Who made the plan?\nB: It was Mr Kim who made it. He found the cause of the problem."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B چه می‌خواست؟",
+      "options": [
+       "چالش جدید",
+       "حقوق بیشتر",
+       "مرخصی"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "دلیل رفتنم از آن شرکت حقوق نبود. آنچه واقعاً می‌خواستم یک چالش جدید بود. سفر کاری سال گذشته بود کِه مرا به اِین تصمیم رساند. حالا اولویتم یادگیری است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제가 이 회사를 그만둔 이유는 급여 때문이 아니에요. 제가 정말 원했던 것은 새로운 도전이었어요. 저에게 이 결심을 하게 만든 것은 바로 지난해의 해외 출장이었어요. 이제 제 우선순위는 배움이에요.",
+     "en": "The reason why I left this company wasn't the pay. What I really wanted was a new challenge. It was last year's business trip abroad that made me decide. Now my priority is learning."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی به او تصمیم داد؟",
+      "options": [
+       "سفر کاری",
+       "حقوق",
+       "دوست"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چه چیزی شما را عوض کرد؟"
+      },
+      {
+       "s": "B",
+       "t": "این در پاریس بود که فهمیدم."
+      },
+      {
+       "s": "A",
+       "t": "چه فهمیدید؟"
+      },
+      {
+       "s": "B",
+       "t": "آنچه لازم دارم تنوع است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "상담사: 직업 상담입니다.\n손님: 제가 정말 원하는 것은 안정된 일이에요.\n상담사: 지금 가장 걱정되는 게 무엇인가요?\n손님: 급여예요. 이유는 가족을 지켜야 하기 때문이에요.",
+     "en": "Adviser: Career advice.\nGuest: What I really want is a stable job.\nAdviser: What worries you most at the moment?\nGuest: The pay. The reason is that I must support my family."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "این در ______ بود که فهمیدم",
+      "answers": [
+       "پاریس"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نیاز: ______",
+      "answers": [
+       "تنوع"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ می‌خواستم یک چالش جدید بود. (what)\n2) این علی ___ که تصمیم گرفت.\n3) این در پاریس بود ___ او را دیدم.",
+    "trans": {
+     "ko": "1) 내가 필요한 것은 충분한 휴식이에요. 2) 그 문제를 해결한 사람은 바로 김 선생님이에요. 3) 우리가 만난 곳은 바로 이 카페였어요.",
+     "en": "1) What I need is enough rest. 2) It was Mr Kim who solved the problem. 3) It was in this café that we met."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ می‌خواستم یک چالش جدید بود. (what)",
+      "options": [
+       "آنچه",
+       "هرکه",
+       "آنجا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "این علی ___ که تصمیم گرفت.",
+      "options": [
+       "بود",
+       "است",
+       "شد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "این در پاریس بود ___ او را دیدم.",
+      "options": [
+       "که",
+       "تا",
+       "یا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "دلیل رفتنم از شرکت (1) نبود. آنچه می‌خواستم یک (2) جدید بود. اولویتم (3) است.",
+    "trans": {
+     "ko": "제가 이 회사를 그만둔 이유는 급여 때문이 아니에요. 제가 정말 원했던 것은 새로운 도전이었어요. 저에게 이 결심을 하게 만든 것은 바로 지난해의 해외 출장이었어요. 이제 제 우선순위는 배움이에요.",
+     "en": "The reason why I left this company wasn't the pay. What I really wanted was a new challenge. It was last year's business trip abroad that made me decide. Now my priority is learning."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "حقوق",
+       "دوست",
+       "شهر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "چالش",
+       "چالشی",
+       "چالشها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "یادگیری",
+       "خواب",
+       "سفر"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "مقاله\nآنچه شرکت‌ها امروز لازم دارند انعطاف است. این کارمندان بودند که اول به دورکاری علاقه نشان دادند. دلیلش این است که وقت را بهتر می‌شود تقسیم کرد.",
+    "trans": {
+     "ko": "신문 칼럼\n많은 사람이 도시의 문제는 교통이라고 말한다. 그러나 내가 보기에 더 큰 문제는 주택이다. 시민들이 정말 필요로 하는 것은 값싼 집이다. 시가 우선순위로 삼아야 하는 것도 바로 이 문제다.",
+     "en": "NEWSPAPER COLUMN\nMany people say that the city's problem is traffic. But in my view the bigger problem is housing. What citizens really need is affordable homes. And it is this issue that the city should make its priority."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "شرکت‌ها چه لازم دارند؟",
+      "options": [
+       "انعطاف",
+       "ساختمان",
+       "پول"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چه کسانی اول علاقه نشان دادند؟",
+      "options": [
+       "کارمندان",
+       "مدیران",
+       "مشتریان"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "جیمین از شغل جدیدش راضی نبود. آنچه می‌خواست ساعت کاری انعطاف‌پذیر بود. پس تصمیم گرفت فریلنسر شود.",
+    "trans": {
+     "ko": "지민은 새 직장에 만족하지 않았어요. 그녀가 정말 원한 것은 자유로운 근무 시간이었어요. 그래서 프리랜서로 일하기로 했어요.",
+     "en": "Jimin was not satisfied with her new job. What she really wanted was flexible working hours. So she decided to work as a freelancer."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "جیمین از شغلش راضی بود.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "او فریلنسر شد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "او ازدواج کرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "آنچه می‌خواستم یک چالش جدید بود.",
+    "read": "ānche mi-khāstam yek chāleshe jadid bud.",
+    "ko": "가장 필요한 게 뭐예요?",
+    "en": "What do you need most?",
+    "situation": {
+     "ko": "필요한 것을 물을 때",
+     "en": "Asking what is needed"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "این علی بود که تصمیم گرفت.",
+    "read": "in ali bud ke tasmim gereft.",
+    "ko": "내가 필요한 것은 충분한 휴식이에요.",
+    "en": "What I need is enough rest.",
+    "situation": {
+     "ko": "필요를 강조할 때",
+     "en": "Emphasising what you need"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "این در پاریس بود که او را دیدم.",
+    "read": "in dar pāris bud ke āv rā didam.",
+    "ko": "그 문제를 해결한 사람은 바로 김 선생님이에요.",
+    "en": "It was Mr Kim who solved the problem.",
+    "situation": {
+     "ko": "사람을 강조할 때",
+     "en": "Emphasising a person"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "دلیلش این بود که خسته بودم.",
+    "read": "dalilash in bud ke khaste budam.",
+    "ko": "우리가 만난 곳은 바로 이 카페였어요.",
+    "en": "It was in this café that we met.",
+    "situation": {
+     "ko": "장소를 강조할 때",
+     "en": "Emphasising a place"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "واقعا می‌خواهم بروم.",
+    "read": "vāq'an mi-khāham bervam.",
+    "ko": "그가 떠난 이유는 급여 때문이에요.",
+    "en": "The reason why he left was the pay.",
+    "situation": {
+     "ko": "이유를 강조할 때",
+     "en": "Emphasising a reason"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "اولویتم یادگیری است.",
+    "read": "owlowyyatam yādgiri ast.",
+    "ko": "내가 정말 싫어하는 것은 거짓말이에요.",
+    "en": "What I really dislike is lying.",
+    "situation": {
+     "ko": "감정을 강조할 때",
+     "en": "Emphasising a feeling"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "موضوع را روشن کردم.",
+    "read": "mowzu' rā rushan kardam.",
+    "ko": "회의에서 중요한 것은 시간 관리예요.",
+    "en": "What matters in a meeting is time management.",
+    "situation": {
+     "ko": "핵심을 짚을 때",
+     "en": "Pointing to the key issue"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "از مدیر انتقاد کردم.",
+    "read": "az modir enteqād kardam.",
+    "ko": "제 입장을 분명히 하고 싶어요.",
+    "en": "I'd like to make my position clear.",
+    "situation": {
+     "ko": "의견을 마무리할 때",
+     "en": "Clarifying your view"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "آنچه ~ ~ است.",
+    "read": "ānche ~ ~ ast.",
+    "ko": "~하는 것은 ~이다.",
+    "en": "What + subject + verb + is …"
+   },
+   {
+    "id": "w2",
+    "t": "این ~ بود که ~.",
+    "read": "in ~ bud ke ~.",
+    "ko": "~한 사람은 바로 ~이다.",
+    "en": "It was + person + who …"
+   },
+   {
+    "id": "w3",
+    "t": "این در ~ بود که ~.",
+    "read": "in dar ~ bud ke ~.",
+    "ko": "~한 곳은 바로 ~이다.",
+    "en": "It was + place + that …"
+   },
+   {
+    "id": "w4",
+    "t": "دلیلش این است که ~.",
+    "read": "dalilash in ast ke ~.",
+    "ko": "~한 이유는 ~이다.",
+    "en": "The reason why … is …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "분열문을 사용해 자신의 가치관을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about your values, using cleft sentences."
+   },
+   "must_include": [
+    {
+     "label": "آنچه ~",
+     "match": [
+      "آنچه"
+     ]
+    },
+    {
+     "label": "این ~ بود که ~",
+     "match": [
+      "این"
+     ]
+    },
+    {
+     "label": "دلیلش این است ~",
+     "match": [
+      "دلیلش"
+     ]
+    }
+   ],
+   "model": "آنچه می‌خواستم چالش بود. این علی بود که تصمیم گرفت. این در پاریس بود که دیدمش. دلیلش این بود که خسته بودم.",
+   "model_trans": {
+    "ko": "제가 가장 중요하게 생각하는 것은 건강이에요. 이 생각을 하게 만든 것은 바로 지난해의 큰 병이었어요. 제가 지금 일하는 이유는 가족을 지키기 위해서예요. 그래서 제가 정말 필요로 하는 것은 안정된 직장이에요.",
+    "en": "What I value most is health. It was last year's serious illness that made me think this way. The reason why I work now is to support my family. So what I really need is a stable job."
+   }
+  }
+ }
+}

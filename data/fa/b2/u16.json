@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_b2_u16",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 16,
+  "concept": "B2.U16",
+  "status": "live",
+  "title": {
+   "target": "علت و معلول",
+   "ko": "원인과 결과의 연결어",
+   "en": "Cause and result"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "عِلَّت",
+   "pos": "noun",
+   "read": "ellat",
+   "ko": "원인",
+   "en": "cause",
+   "ex": {
+    "t": "علت حادثه چیست؟",
+    "read": "ellate hādese chist?",
+    "ko": "사고의 원인은 아직 몰라요.",
+    "en": "The cause of the accident is still unknown."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "نَتیجِه",
+   "pos": "noun",
+   "read": "natije",
+   "ko": "결과",
+   "en": "result",
+   "ex": {
+    "t": "نتیجه خوب بود.",
+    "read": "natije khub bud.",
+    "ko": "그 결과 매출이 늘었어요.",
+    "en": "As a result, sales increased."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بِه دَلیلِ",
+   "pos": "prep",
+   "read": "be dalile",
+   "ko": "~ 때문에",
+   "en": "owing to",
+   "ex": {
+    "t": "به دلیل باران دیر شد.",
+    "read": "be dalile bārān dir shod.",
+    "ko": "악천후 때문에 비행기가 지연됐어요.",
+    "en": "Owing to bad weather, the flight was delayed."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "دَر نَتیجِه",
+   "pos": "adv",
+   "read": "dar natije",
+   "ko": "따라서",
+   "en": "consequently",
+   "ex": {
+    "t": "باران آمد، در نتیجه ماندیم.",
+    "read": "bārān āmad, dar natije māndim.",
+    "ko": "따라서 우리는 계획을 바꿨어요.",
+    "en": "Consequently, we changed the plan."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مُنجَر شُدَن بِه",
+   "pos": "phrase",
+   "read": "monjar shodan be",
+   "ko": "~로 이어지다",
+   "en": "lead to",
+   "ex": {
+    "t": "این کار به موفقیت منجر شد.",
+    "read": "in kār be movaffaqyyat monjar shod.",
+    "ko": "스트레스는 건강 문제로 이어질 수 있어요.",
+    "en": "Stress can lead to health problems."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "باعِث شُدَن",
+   "pos": "phrase",
+   "read": "bā'es shodan",
+   "ko": "초래하다",
+   "en": "result in",
+   "ex": {
+    "t": "برف باعث تأخیر شد.",
+    "read": "barf bā'ese tākhir shod.",
+    "ko": "그 실수는 큰 손실을 초래했어요.",
+    "en": "The mistake resulted in a big loss."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "ناشی اَز ~ بودَن",
+   "pos": "phrase",
+   "read": "nāshi az ~ budan",
+   "ko": "~ 때문이다",
+   "en": "be due to",
+   "ex": {
+    "t": "این مشکل ناشی از بی‌دقتی است.",
+    "read": "in moshkel nāshi az bi-deqqati ast.",
+    "ko": "지연은 파업 때문이에요.",
+    "en": "The delay is due to a strike."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "بِنابَراین",
+   "pos": "adv",
+   "read": "benābarāyn",
+   "ko": "그래서",
+   "en": "therefore",
+   "ex": {
+    "t": "بنابراین رفتم.",
+    "read": "benābarāyn raftam.",
+    "ko": "그래서 우리는 일찍 출발했어요.",
+    "en": "Therefore we left early."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "تَأثیر",
+   "pos": "noun",
+   "read": "tāsir",
+   "ko": "영향",
+   "en": "effect",
+   "ex": {
+    "t": "تأثیر آن زیاد بود.",
+    "read": "tāsire ān ziyād bud.",
+    "ko": "약의 부작용이 있어요.",
+    "en": "The medicine has side effects."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "آن‌قَدَر ~ کِه",
+   "pos": "phrase",
+   "read": "ān-qadar ~ ke",
+   "ko": "매우 ~해서 …하다",
+   "en": "so … that",
+   "ex": {
+    "t": "آن‌قدر خسته بودم که خوابیدم.",
+    "read": "ān-qadar khaste budam ke khābidam.",
+    "ko": "너무 피곤해서 바로 잠들었어요.",
+    "en": "I was so tired that I fell asleep at once."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "원인과 결과: به دلیل ~ · چون ~ · در نتیجه ~ · آن‌قدر ~ که ~",
+   "en": "Cause and result: به دلیل ~ · چون ~ · در نتیجه ~ · آن‌قدر ~ که ~"
+  },
+  "explain": {
+   "ko": "원인은 명사형과 절로 나눕니다. 명사: 'به دلیل ~ · به علت ~ · بر اثر ~'(~ 때문에): به دلیل باران دیر شد. 절: 'چون / زیرا / از آنجا که + 절': چون باران آمد، ماندیم. 결과: 'در نتیجه ~ · بنابراین ~ · از این رو ~'. 연결 동사: 'منجر شدن به ~ · باعث ~ شدن · ناشی از ~ بودن'. 정도: 'آن‌قدر ~ که ~'(너무 ~해서 ~하다): آن‌قدر خسته بودم که خوابیدم. 'چنان ~ که'도 같습니다.",
+   "en": "Cause splits into noun and clause forms. Noun: به دلیل ~ · به علت ~ · بر اثر ~: به دلیل باران دیر شد. Clause: چون / زیرا / از آنجا که + clause: چون باران آمد، ماندیم. Result: در نتیجه ~ · بنابراین ~ · از این رو ~. Linking verbs: منجر شدن به ~ · باعث ~ شدن · ناشی از ~ بودن. Degree: آن‌قدر ~ که ~ (so ~ that ~): آن‌قدر خسته بودم که خوابیدم."
+  },
+  "table": {
+   "head": [
+    "구조 / ساختار",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "به دلیل ~",
+     "~ 때문에 (명사)",
+     "به دلیل باران دیر شد."
+    ],
+    [
+     "چون ~",
+     "~ 때문에 (절)",
+     "چون آمد، ماندیم."
+    ],
+    [
+     "در نتیجه ~",
+     "그 결과",
+     "در نتیجه ماندیم."
+    ],
+    [
+     "منجر شدن به ~",
+     "~로 이어지다",
+     "به موفقیت منجر شد."
+    ],
+    [
+     "آن‌قدر ~ که ~",
+     "너무 ~해서",
+     "آن‌قدر خسته بودم که خوابیدم."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'به دلیل' 뒤는 명사입니다.",
+    "en": "After به دلیل use a noun."
+   },
+   {
+    "ko": "'چون' 뒤는 절입니다.",
+    "en": "After چون use a clause."
+   },
+   {
+    "ko": "'باعث شدن'은 '야기하다'입니다.",
+    "en": "باعث شدن = cause."
+   }
+  ],
+  "examples": [
+   {
+    "t": "به دلیل باران دیر شد.",
+    "read": "be dalile bārān dir shod.",
+    "ko": "악천후 때문에 비행기가 지연됐어요.",
+    "en": "Owing to bad weather, the flight was delayed."
+   },
+   {
+    "t": "چون باران آمد، ماندیم.",
+    "read": "chun bārān āmad, māndim.",
+    "ko": "지연은 파업 때문이에요.",
+    "en": "The delay is due to a strike."
+   },
+   {
+    "t": "باران آمد، در نتیجه ماندیم.",
+    "read": "bārān āmad, dar natije māndim.",
+    "ko": "너무 피곤해서 바로 잠들었어요.",
+    "en": "I was so tired that I fell asleep at once."
+   },
+   {
+    "t": "این کار به موفقیت منجر شد.",
+    "read": "in kār be movaffaqyyat monjar shod.",
+    "ko": "그 결과 매출이 늘었어요.",
+    "en": "As a result, sales increased."
+   },
+   {
+    "t": "آن‌قدر خسته بودم که خوابیدم.",
+    "read": "ān-qadar khaste budam ke khābidam.",
+    "ko": "스트레스는 건강 문제로 이어질 수 있어요.",
+    "en": "Stress can lead to health problems."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "به ___ باران دیر شد. (because of)",
+    "options": [
+     "دلیل",
+     "شرط",
+     "هدف"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ باران آمد، ماندیم.",
+    "options": [
+     "چون",
+     "اگرچه",
+     "تا"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "باران آمد، در ___ ماندیم.",
+    "options": [
+     "نتیجه",
+     "حالی",
+     "واقع"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "آن‌قدر خسته بودم ___ خوابیدم.",
+    "options": [
+     "که",
+     "تا",
+     "یا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چرا دیر کردید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 비행기가 지연됐어요?",
+     "en": "(Question) Why was the flight delayed?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "به دلیل برف.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نتیجه چه شد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 사고의 결과는 어땠어요?",
+     "en": "(Question) What was the result of the accident?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "تأخیر شد.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چرا دیر آمدی؟"
+      },
+      {
+       "s": "B",
+       "t": "به دلیل برف."
+      },
+      {
+       "s": "A",
+       "t": "برف باعث تأخیر شد؟"
+      },
+      {
+       "s": "B",
+       "t": "بله، در نتیجه قطار نیامد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 왜 이렇게 늦었어?\nB: 폭설 때문에 버스가 지연됐어. 눈이 너무 많이 와서 길이 막혔어.\nA: 그래서 회의에 못 왔구나.\nB: 응. 그 결과 중요한 발표를 놓쳤어.",
+     "en": "A: Why are you so late?\nB: The bus was delayed owing to heavy snow. It snowed so much that the roads were blocked.\nA: So that's why you missed the meeting.\nB: Yes. As a result, I missed the important presentation."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "علت تأخیر چه بود؟",
+      "options": [
+       "برف",
+       "باران",
+       "ترافیک"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "این مشکل ناشی از بی‌دقتی بود. به دلیل آن، پروژه به تأخیر افتاد و در نتیجه مشتری ناراضی شد. آن‌قدر خسته بودم که دیر وقت خوابیدم. اما آن تجربه به یادگیری منجر شد."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "어제 공항은 폭설 때문에 문을 닫았습니다. 그 결과 많은 항공편이 취소되었고 수천 명의 승객이 공항에서 밤을 보냈습니다. 따라서 항공사는 오늘 추가 편을 마련했습니다.",
+     "en": "The airport closed yesterday owing to heavy snow. As a result, many flights were cancelled and thousands of passengers spent the night there. Consequently, the airline has arranged extra flights today."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "مشکل ناشی از چه بود؟",
+      "options": [
+       "بی‌دقتی",
+       "پول",
+       "هوا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "علت حادثه چه بود؟"
+      },
+      {
+       "s": "B",
+       "t": "بی‌دقتی."
+      },
+      {
+       "s": "A",
+       "t": "پیامدش؟"
+      },
+      {
+       "s": "B",
+       "t": "تأخیر بزرگ."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 항공사 고객 센터입니다.\n손님: 제 비행기가 왜 취소됐나요?\n직원: 폭설 때문에 공항이 문을 닫았습니다.\n손님: 그럼 내일 비행기로 바꿔 주세요.",
+     "en": "Staff: Airline customer centre.\nGuest: Why was my flight cancelled?\nStaff: The airport closed owing to heavy snow.\nGuest: Then please change me to tomorrow's flight."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "علت: ______",
+      "answers": [
+       "بی‌دقتی"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "پیامد: ______ بزرگ",
+      "answers": [
+       "تأخیر"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) به ___ باران دیر شد. (because of)\n2) ___ باران آمد، ماندیم.\n3) آن‌قدر خسته بودم ___ خوابیدم.",
+    "trans": {
+     "ko": "1) 악천후 때문에 비행기가 지연됐어요. 2) 지연은 파업 때문이에요. 3) 너무 피곤해서 바로 잠들었어요.",
+     "en": "1) Owing to bad weather, the flight was delayed. 2) The delay is due to a strike. 3) I was so tired that I fell asleep at once."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "به ___ باران دیر شد. (because of)",
+      "options": [
+       "دلیل",
+       "شرط",
+       "هدف"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ باران آمد، ماندیم.",
+      "options": [
+       "چون",
+       "اگرچه",
+       "تا"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "آن‌قدر خسته بودم ___ خوابیدم.",
+      "options": [
+       "که",
+       "تا",
+       "یا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "این مشکل (1) از بی‌دقتی بود. به دلیل آن، پروژه (2) افتاد. در (3) مشتری ناراضی شد.",
+    "trans": {
+     "ko": "어제 공항은 폭설 때문에 문을 닫았습니다. 그 결과 많은 항공편이 취소되었고 수천 명의 승객이 공항에서 밤을 보냈습니다. 따라서 항공사는 오늘 추가 편을 마련했습니다.",
+     "en": "The airport closed yesterday owing to heavy snow. As a result, many flights were cancelled and thousands of passengers spent the night there. Consequently, the airline has arranged extra flights today."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "ناشی",
+       "ناشیانه",
+       "ناشی‌ها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "تأخیر",
+       "تأخیری",
+       "تأخیرها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "نتیجه",
+       "حالی",
+       "واقع"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "گزارش\nافزایش قیمت‌ها ناشی از کمبود مواد اولیه است. این کمبود باعث کاهش تولید شد و در نتیجه قیمت‌ها بالا رفت. آن‌قدر کمبود شدید بود که کارخانه‌ها تعطیل شدند.",
+    "trans": {
+     "ko": "기사\n지난해 도시의 대기 오염이 심해지면서 호흡기 질환 환자가 늘었다. 전문가들은 이것이 자동차 증가 때문이라고 말한다. 그 결과 시는 도심 운행 제한을 도입했고, 따라서 올해 오염 수치는 크게 낮아졌다.",
+     "en": "ARTICLE\nLast year air pollution worsened in the city and the number of patients with breathing problems rose. Experts say this is due to the increase in cars. As a result, the city introduced restrictions in the centre, and consequently pollution levels have fallen sharply this year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "قیمت‌ها چرا بالا رفت؟",
+      "options": [
+       "کمبود مواد",
+       "جنگ",
+       "مالیات"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چه چیزی تعطیل شد؟",
+      "options": [
+       "کارخانه‌ها",
+       "مدارس",
+       "بانک‌ها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "به دلیل برف، قطار علی دیر رسید. او آن‌قدر خسته بود که در ایستگاه خوابید. در نتیجه جلسه را از دست داد.",
+    "trans": {
+     "ko": "지은은 너무 긴장해서 시험에서 실수를 했어요. 그 결과 성적이 낮았어요. 따라서 다음에는 충분히 쉬고 가기로 했어요.",
+     "en": "Jieun was so nervous that she made mistakes in the exam. As a result her grade was low. Therefore she decided to rest well before the next one."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی جلسه را از دست نداد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "قطار دیر رسید.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "علی غذا خورد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "به دلیل باران دیر شد.",
+    "read": "be dalile bārān dir shod.",
+    "ko": "왜 비행기가 지연됐어요?",
+    "en": "Why was the flight delayed?",
+    "situation": {
+     "ko": "원인을 물을 때",
+     "en": "Asking for a cause"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "چون باران آمد، ماندیم.",
+    "read": "chun bārān āmad, māndim.",
+    "ko": "악천후 때문에 지연됐어요.",
+    "en": "It was delayed owing to bad weather.",
+    "situation": {
+     "ko": "원인을 밝힐 때",
+     "en": "Giving a cause"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "باران آمد، در نتیجه ماندیم.",
+    "read": "bārān āmad, dar natije māndim.",
+    "ko": "지연은 파업 때문이에요.",
+    "en": "The delay is due to a strike.",
+    "situation": {
+     "ko": "공식적으로 원인을 말할 때",
+     "en": "A formal cause"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "این کار به موفقیت منجر شد.",
+    "read": "in kār be movaffaqyyat monjar shod.",
+    "ko": "너무 피곤해서 바로 잠들었어요.",
+    "en": "I was so tired that I fell asleep at once.",
+    "situation": {
+     "ko": "정도와 결과를 말할 때",
+     "en": "Degree and result"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "آن‌قدر خسته بودم که خوابیدم.",
+    "read": "ān-qadar khaste budam ke khābidam.",
+    "ko": "그 결과 매출이 늘었어요.",
+    "en": "As a result, sales increased.",
+    "situation": {
+     "ko": "결과를 말할 때",
+     "en": "Stating a result"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "برف باعث تأخیر شد.",
+    "read": "barf bā'ese tākhir shod.",
+    "ko": "따라서 우리는 계획을 바꿨어요.",
+    "en": "Consequently, we changed the plan.",
+    "situation": {
+     "ko": "격식 있는 결론",
+     "en": "A formal consequence"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "این مشکل ناشی از بی‌دقتی است.",
+    "read": "in moshkel nāshi az bi-deqqati ast.",
+    "ko": "스트레스는 건강 문제로 이어질 수 있어요.",
+    "en": "Stress can lead to health problems.",
+    "situation": {
+     "ko": "일반적 인과를 말할 때",
+     "en": "A general link"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "بنابراین رفتم.",
+    "read": "benābarāyn raftam.",
+    "ko": "그래서 일찍 출발하기로 했어요.",
+    "en": "That's why we decided to leave early.",
+    "situation": {
+     "ko": "결과를 마무리할 때",
+     "en": "Wrapping up"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "به دلیل ~ ~.",
+    "read": "be dalile ~ ~.",
+    "ko": "~ 때문에 (명사)",
+    "en": "because of / due to / owing to + noun."
+   },
+   {
+    "id": "w2",
+    "t": "چون ~ ، ~.",
+    "read": "chun ~ , ~.",
+    "ko": "~ 때문에 (절)",
+    "en": "because / since / as + clause."
+   },
+   {
+    "id": "w3",
+    "t": "~ ، در نتیجه ~.",
+    "read": "~ , dar natije ~.",
+    "ko": "그 결과",
+    "en": "As a result, / Consequently, / Therefore, + clause."
+   },
+   {
+    "id": "w4",
+    "t": "آن‌قدر ~ که ~.",
+    "read": "ān-qadar ~ ke ~.",
+    "ko": "너무 ~해서 …",
+    "en": "so + adj + that / such + noun + that."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "원인과 결과를 연결하는 표현을 써서 어떤 사건을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about an event, linking causes and results."
+   },
+   "must_include": [
+    {
+     "label": "به دلیل ~",
+     "match": [
+      "به دلیل"
+     ]
+    },
+    {
+     "label": "در نتیجه ~",
+     "match": [
+      "در نتیجه"
+     ]
+    },
+    {
+     "label": "آن‌قدر ~ که ~",
+     "match": [
+      "آن‌قدر"
+     ]
+    }
+   ],
+   "model": "به دلیل باران دیر شد. باران آمد در نتیجه ماندیم. آن‌قدر خسته بودم که خوابیدم.",
+   "model_trans": {
+    "ko": "폭설 때문에 어제 많은 항공편이 취소되었습니다. 눈이 너무 많이 와서 공항이 문을 닫았습니다. 그 결과 수천 명의 승객이 공항에서 밤을 보냈습니다. 따라서 항공사는 오늘 추가 편을 마련했습니다.",
+    "en": "Owing to heavy snow, many flights were cancelled yesterday. It snowed so much that the airport closed. As a result, thousands of passengers spent the night at the airport. Consequently, the airline has arranged extra flights today."
+   }
+  }
+ }
+}

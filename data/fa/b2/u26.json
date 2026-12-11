@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_b2_u26",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 26,
+  "concept": "B2.U26",
+  "status": "live",
+  "title": {
+   "target": "خلاصه‌نویسی و بازنویسی",
+   "ko": "요약과 바꿔 쓰기",
+   "en": "Summarising and paraphrasing"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "خُلاصِه کَردَن",
+   "pos": "verb",
+   "read": "kholāse kardan",
+   "ko": "요약하다",
+   "en": "summarise",
+   "ex": {
+    "t": "متن را خلاصه کردم.",
+    "read": "matn rā kholāse kardam.",
+    "ko": "기사를 세 문장으로 요약하세요.",
+    "en": "Summarise the article in three sentences."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بازنِویسی کَردَن",
+   "pos": "verb",
+   "read": "bāzneuysi kardan",
+   "ko": "바꿔 쓰다",
+   "en": "paraphrase",
+   "ex": {
+    "t": "جمله را بازنویسی کردم.",
+    "read": "jomle rā bāzneuysi kardam.",
+    "ko": "문장을 자신의 말로 바꿔 쓰세요.",
+    "en": "Paraphrase the sentence in your own words."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نُکتِه‌یِ اصلی",
+   "pos": "noun",
+   "read": "nokte-ye āsli",
+   "ko": "핵심",
+   "en": "main idea",
+   "ex": {
+    "t": "نکته‌ی اصلی روشن است.",
+    "read": "nokte-ye āsli rushan ast.",
+    "ko": "각 단락의 핵심을 찾으세요.",
+    "en": "Find the main idea of each paragraph."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "جُزئیات",
+   "pos": "noun",
+   "read": "joz'iyāt",
+   "ko": "세부 사항",
+   "en": "detail",
+   "ex": {
+    "t": "جزئیات را حذف کردم.",
+    "read": "joz'iyāt rā hazf kardam.",
+    "ko": "불필요한 세부 사항은 빼세요.",
+    "en": "Leave out unnecessary details."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "مُتَرادِف",
+   "pos": "noun",
+   "read": "motarādef",
+   "ko": "동의어",
+   "en": "synonym",
+   "ex": {
+    "t": "مترادف این کلمه چیست؟",
+    "read": "motarādefe in kaleme chist?",
+    "ko": "동의어를 사용하면 문장을 바꿀 수 있어요.",
+    "en": "Using synonyms lets you change the sentence."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بیان کَردَن",
+   "pos": "verb",
+   "read": "biyān kardan",
+   "ko": "~라고 말하다",
+   "en": "state",
+   "ex": {
+    "t": "نویسنده بیان می‌کند.",
+    "read": "neuysande biyān mi-konad.",
+    "ko": "저자는 비용이 문제라고 말해요.",
+    "en": "The author states that cost is the problem."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "تَأکید کَردَن",
+   "pos": "verb",
+   "read": "tākid kardan",
+   "ko": "강조하다",
+   "en": "stress",
+   "ex": {
+    "t": "او بر این نکته تأکید کرد.",
+    "read": "āv bar in nokte tākid kard.",
+    "ko": "그는 안전을 강조해요.",
+    "en": "He stresses safety."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "چَکیدِه",
+   "pos": "noun",
+   "read": "chakide",
+   "ko": "요점",
+   "en": "gist",
+   "ex": {
+    "t": "چکیده‌ی مقاله را خواندم.",
+    "read": "chakide-ye maqāle rā khānadam.",
+    "ko": "먼저 요점을 파악하세요.",
+    "en": "First get the gist."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "سَرِقَتِ اَدَبی",
+   "pos": "noun",
+   "read": "sareqate adabi",
+   "ko": "표절",
+   "en": "plagiarism",
+   "ex": {
+    "t": "از سرقت ادبی پرهیز کن.",
+    "read": "az sareqate adabi parhiz kon.",
+    "ko": "표절은 엄격히 금지돼요.",
+    "en": "Plagiarism is strictly forbidden."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "مُختَصَر",
+   "pos": "adv",
+   "read": "mokhtasar",
+   "ko": "간결하게",
+   "en": "concisely",
+   "ex": {
+    "t": "مختصر بنویس.",
+    "read": "mokhtasar benuys.",
+    "ko": "간결하게 쓰세요.",
+    "en": "Write concisely."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "요약·바꿔 쓰기: نویسنده بیان می‌کند که ~ · طبق متن ~ · به عبارت دیگر ~ · به‌طور خلاصه ~",
+   "en": "Summarising: نویسنده بیان می‌کند که ~ · طبق متن ~ · به عبارت دیگر ~ · به‌طور خلاصه ~"
+  },
+  "explain": {
+   "ko": "요약은 핵심만 짧게 자기 말로 씁니다. 저자 인용: 'نویسنده بیان می‌کند / استدلال می‌کند / اشاره می‌کند کِه ~'(저자는 ~라고 말한다). 출처: 'طبق متن ~ · بر اساس متن ~'. 바꿔 말하기: 'به عبارت دیگر ~ · یعنی ~'. 결론: 'به‌طور خلاصه ~ · دَر یک کلام ~'. 표절을 피하려면 동의어·구조를 바꿉니다('سرقت ادبی'). 세부 사항은 'جزئیات', 핵심은 'نکته‌یِ اصلی'.",
+   "en": "Summarise the essentials in your own words. Attribution: نویسنده بیان می‌کند / استدلال می‌کند / اشاره می‌کند کِه ~. Source: طبق متن ~ · بر اساس متن ~. Rephrase: به عبارت دیگر ~ · یعنی ~. Close: به‌طور خلاصه ~ · دَر یک کلام ~. Avoid plagiarism (سرقت ادبی) by changing synonyms and structure. Details = جزئیات; main idea = نکته‌یِ اصلی."
+  },
+  "table": {
+   "head": [
+    "기능 / کارکرد",
+    "표현 / تعبیر",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "저자",
+     "نویسنده بیان می‌کند کِه ~",
+     "نویسنده بیان می‌کند کِه ..."
+    ],
+    [
+     "출처",
+     "طبق متن ~",
+     "طبق متن، ورزش مفید است."
+    ],
+    [
+     "바꿔 말하기",
+     "به عبارت دیگر ~",
+     "به عبارت دیگر، مهم است."
+    ],
+    [
+     "요약",
+     "به‌طور خلاصه ~",
+     "به‌طور خلاصه، مفید است."
+    ],
+    [
+     "핵심",
+     "نکته‌یِ اصلی",
+     "نکته‌یِ اصلی روشن است."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "자기 말로 바꿔 씁니다.",
+    "en": "Use your own words."
+   },
+   {
+    "ko": "세부 사항은 뺍니다.",
+    "en": "Drop minor details."
+   },
+   {
+    "ko": "출처를 밝힙니다.",
+    "en": "Credit the source."
+   }
+  ],
+  "examples": [
+   {
+    "t": "نویسنده بیان می‌کند که ورزش مفید است.",
+    "read": "neuysande biyān mi-konad ke varzesh mofid ast.",
+    "ko": "기사를 세 문장으로 요약하세요.",
+    "en": "Summarise the article in three sentences."
+   },
+   {
+    "t": "طبق متن، خواب مهم است.",
+    "read": "tebqe matn, khāb mohem ast.",
+    "ko": "저자는 비용이 문제라고 말해요.",
+    "en": "The author states that cost is the problem."
+   },
+   {
+    "t": "به عبارت دیگر، زود بلند شو.",
+    "read": "be ebārate digar, zud boland show.",
+    "ko": "불필요한 세부 사항은 빼세요.",
+    "en": "Leave out unnecessary details."
+   },
+   {
+    "t": "به‌طور خلاصه، تلاش لازم است.",
+    "read": "be-ture kholāse, talāsh lāzem ast.",
+    "ko": "동의어를 사용하면 문장을 바꿀 수 있어요.",
+    "en": "Using synonyms lets you change the sentence."
+   },
+   {
+    "t": "متن را مختصر خلاصه کردم.",
+    "read": "matn rā mokhtasar kholāse kardam.",
+    "ko": "표절은 엄격히 금지돼요.",
+    "en": "Plagiarism is strictly forbidden."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "نویسنده ___ می‌کند که ورزش مفید است.",
+    "options": [
+     "بیان",
+     "خرید",
+     "رد"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ متن، خواب مهم است.",
+    "options": [
+     "طبق",
+     "بی",
+     "مثل"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "به ___ دیگر، زود بلند شو.",
+    "options": [
+     "عبارت",
+     "نظر",
+     "دلیل"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "به‌طور ___، تلاش لازم است.",
+    "options": [
+     "خلاصه",
+     "مفصل",
+     "کامل"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نویسنده چه می‌گوید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 글의 요점이 뭐예요?",
+     "en": "(Question) What is the gist of this text?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "می‌گوید خواب مهم است.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چگونه خلاصه می‌کنید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 문장을 어떻게 바꿔 쓸 수 있어요?",
+     "en": "(Question) How can I paraphrase a sentence?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "نکته‌یِ اصلی را می‌نویسم.",
+       "ساعت نَه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "متن را خلاصه کردی؟"
+      },
+      {
+       "s": "B",
+       "t": "بَله، نکته‌یِ اصلی را نوشتم."
+      },
+      {
+       "s": "A",
+       "t": "جزئیات را حذف کردی؟"
+      },
+      {
+       "s": "B",
+       "t": "بَله، مختصر نوشتم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 기사를 요약해야 해.\nB: 먼저 각 단락의 핵심을 찾아. 불필요한 세부 사항은 빼.\nA: 문장은 어떻게 바꿔?\nB: 동의어를 쓰고 문장 구조도 바꿔. 마지막에 출처를 밝혀.",
+     "en": "A: I have to summarise this article.\nB: First find the main idea of each paragraph. Leave out unnecessary details.\nA: How do I change the sentences?\nB: Use synonyms and change the structure. Acknowledge the source at the end."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "B چِه نوشت؟",
+      "options": [
+       "نکته‌یِ اصلی",
+       "همه‌یِ جزئیات",
+       "هیچ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "نویسنده بیان می‌کند که خواب کافی مهم است. طبق متن، کم‌خوابی تمرکز را کم می‌کند. به عبارت دیگر، باید زود بخوابیم. به‌طور خلاصه، خواب سلامتی را تضمین می‌کند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "요약은 원문의 약 3분의 1 길이가 좋습니다. 핵심만 간결하게 쓰고 자신의 의견은 넣지 않습니다. 바꿔 쓸 때는 원문의 단어를 그대로 쓰지 않고 동의어와 다른 구조를 사용합니다. 마지막으로 출처를 밝힙니다.",
+     "en": "A summary is best about a third of the original's length. Write only the main points concisely and add no opinion of your own. When paraphrasing, don't copy the original words; use synonyms and a different structure. Finally, acknowledge the source."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "کم‌خوابی چه می‌کند؟",
+      "options": [
+       "تمرکز را کم می‌کند",
+       "تمرکز را زیاد می‌کند",
+       "وزن را کم می‌کند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "از سرقت ادبی پرهیز کنید."
+      },
+      {
+       "s": "B",
+       "t": "چطور؟"
+      },
+      {
+       "s": "A",
+       "t": "جمله را بازنویسی کنید."
+      },
+      {
+       "s": "B",
+       "t": "چشم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "선생님: 작문 수업입니다.\n학생: 기사를 요약해야 하는데 어디서 시작해야 하나요?\n선생님: 먼저 핵심 문장을 찾으세요.\n학생: 표절하지 않으려면요?\n선생님: 자신의 말로 쓰고 출처를 밝히세요.",
+     "en": "Teacher: Writing class.\nStudent: I have to summarise an article. Where do I start?\nTeacher: First find the key sentences.\nStudent: How do I avoid plagiarism?\nTeacher: Use your own words and acknowledge the source."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "استاد: از ______ ادبی پرهیز کنید",
+      "answers": [
+       "سرقت"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "جمله را ______ کنید",
+      "answers": [
+       "بازنویسی"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) نویسنده ___ می‌کند که ورزش مفید است.\n2) ___ متن، خواب مهم است.\n3) به ___ دیگر، زود بلند شو.",
+    "trans": {
+     "ko": "1) 기사를 세 문장으로 요약하세요. 2) 저자는 비용이 문제라고 말해요. 3) 불필요한 세부 사항은 빼세요.",
+     "en": "1) Summarise the article in three sentences. 2) The author states that cost is the problem. 3) Leave out unnecessary details."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "نویسنده ___ می‌کند که ورزش مفید است.",
+      "options": [
+       "بیان",
+       "خرید",
+       "رد"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ متن، خواب مهم است.",
+      "options": [
+       "طبق",
+       "بی",
+       "مثل"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "به ___ دیگر، زود بلند شو.",
+      "options": [
+       "عبارت",
+       "نظر",
+       "دلیل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "نکته‌یِ (1) متن اِین است کِه خواب مهم است. جزئیات را (2) کردم. به‌طور (3) تلاش لازم است.",
+    "trans": {
+     "ko": "요약은 원문의 약 3분의 1 길이가 좋습니다. 핵심만 간결하게 쓰고 자신의 의견은 넣지 않습니다. 바꿔 쓸 때는 원문의 단어를 그대로 쓰지 않고 동의어와 다른 구조를 사용합니다. 마지막으로 출처를 밝힙니다.",
+     "en": "A summary is best about a third of the original's length. Write only the main points concisely and add no opinion of your own. When paraphrasing, don't copy the original words; use synonyms and a different structure. Finally, acknowledge the source."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "اصلی",
+       "اصل",
+       "اصلها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "حذف",
+       "حذفی",
+       "حذفها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "خلاصه",
+       "مفصل",
+       "کامل"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "درس\nخلاصه‌نویسی یعنی نکته‌یِ اصلی را کوتاه و با کلمات خود نوشتن. از کپی کردن پرهیز کنید، زیرا سرقت ادبی است. به‌جای آن مترادف به کار ببرید.",
+    "trans": {
+     "ko": "원문\n연구에 따르면 매일 30분씩 걷는 사람은 그렇지 않은 사람보다 심장병에 걸릴 확률이 낮다.\n바꿔 쓴 문장\n하루 30분씩 걷는 습관은 심장 질환의 위험을 줄여 준다고 한다.\n요약\n걷기는 심장 건강에 좋다.",
+     "en": "ORIGINAL\nAccording to research, people who walk for thirty minutes a day are less likely to develop heart disease than people who don't.\nPARAPHRASE\nA habit of walking half an hour daily is said to reduce the risk of heart disease.\nSUMMARY\nWalking is good for the heart."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "خلاصه‌نویسی یعنی چِه؟",
+      "options": [
+       "نوشتن نکته‌یِ اصلی با کلمات خود",
+       "کپی کردن",
+       "حذف همه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "به‌جای کپی چِه کنیم؟",
+      "options": [
+       "مترادف به کار ببریم",
+       "ننویسیم",
+       "بلند بخوانیم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا متن را مختصر خلاصه کرد. او جزئیات را حذف کرد و نکته‌یِ اصلی را نگه داشت. معلم از کارش راضی بود.",
+    "trans": {
+     "ko": "민수는 기사를 읽고 핵심을 세 가지로 정리했어요. 그다음 자신의 말로 한 문단으로 요약했어요. 마지막에 기사 출처를 적어 두었어요.",
+     "en": "Minsu read the article and noted three main points. Then he summarised it in one paragraph in his own words. At the end he wrote down the source of the article."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا همه‌یِ جزئیات را نگه داشت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا نکته‌یِ اصلی را نگه داشت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "مینا جایزه گرفت.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "نویسنده بیان می‌کند که ورزش مفید است.",
+    "read": "neuysande biyān mi-konad ke varzesh mofid ast.",
+    "ko": "이 글의 요점이 뭐예요?",
+    "en": "What is the gist of this text?",
+    "situation": {
+     "ko": "요점을 물을 때",
+     "en": "Asking for the gist"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "طبق متن، خواب مهم است.",
+    "read": "tebqe matn, khāb mohem ast.",
+    "ko": "저자는 비용이 문제라고 말해요.",
+    "en": "The author states that cost is the problem.",
+    "situation": {
+     "ko": "저자의 의견을 전할 때",
+     "en": "Reporting the author's view"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "به عبارت دیگر، زود بلند شو.",
+    "read": "be ebārate digar, zud boland show.",
+    "ko": "기사를 세 문장으로 요약하세요.",
+    "en": "Summarise the article in three sentences.",
+    "situation": {
+     "ko": "과제를 줄 때",
+     "en": "Setting a task"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "به‌طور خلاصه، تلاش لازم است.",
+    "read": "be-ture kholāse, talāsh lāzem ast.",
+    "ko": "불필요한 세부 사항은 빼세요.",
+    "en": "Leave out unnecessary details.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "متن را مختصر خلاصه کردم.",
+    "read": "matn rā mokhtasar kholāse kardam.",
+    "ko": "동의어를 사용하면 문장을 바꿀 수 있어요.",
+    "en": "Using synonyms lets you change the sentence.",
+    "situation": {
+     "ko": "바꿔 쓰는 방법",
+     "en": "How to paraphrase"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "نکته‌ی اصلی روشن است.",
+    "read": "nokte-ye āsli rushan ast.",
+    "ko": "저는 이 문장을 이렇게 바꿔 쓰겠어요.",
+    "en": "I would paraphrase this sentence like this.",
+    "situation": {
+     "ko": "예를 보여 줄 때",
+     "en": "Showing an example"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "جمله را بازنویسی کردم.",
+    "read": "jomle rā bāzneuysi kardam.",
+    "ko": "표절은 엄격히 금지돼요.",
+    "en": "Plagiarism is strictly forbidden.",
+    "situation": {
+     "ko": "규칙을 말할 때",
+     "en": "Stating a rule"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "از سرقت ادبی پرهیز کن.",
+    "read": "az sareqate adabi parhiz kon.",
+    "ko": "출처를 반드시 밝히세요.",
+    "en": "Always acknowledge your source.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Ending"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "نویسنده بیان می‌کند که ~.",
+    "read": "neuysande biyān mi-konad ke ~.",
+    "ko": "저자는 ~라고 말한다.",
+    "en": "The author states / argues / points out that …"
+   },
+   {
+    "id": "w2",
+    "t": "طبق متن ~.",
+    "read": "tebqe matn ~.",
+    "ko": "~에 따르면",
+    "en": "According to the text, …"
+   },
+   {
+    "id": "w3",
+    "t": "به عبارت دیگر ~.",
+    "read": "be ebārate digar ~.",
+    "ko": "다른 말로 하면",
+    "en": "In other words, … / That is to say, …"
+   },
+   {
+    "id": "w4",
+    "t": "به‌طور خلاصه ~.",
+    "read": "be-ture kholāse ~.",
+    "ko": "요약하면",
+    "en": "In short, / In summary, …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "아래 문장을 바꿔 쓰고 한 문장으로 요약해 보세요. ‘Many people believe that exercise helps them sleep better.’",
+    "en": "Paraphrase and summarise the sentence: 'Many people believe that exercise helps them sleep better.'"
+   },
+   "must_include": [
+    {
+     "label": "نویسنده بیان می‌کند ~",
+     "match": [
+      "بیان"
+     ]
+    },
+    {
+     "label": "طبق متن ~",
+     "match": [
+      "طبق"
+     ]
+    },
+    {
+     "label": "به عبارت دیگر ~",
+     "match": [
+      "به عبارت دیگر"
+     ]
+    }
+   ],
+   "model": "نویسنده بیان می‌کند که ورزش مفید است. طبق متن خواب مهم است. به عبارت دیگر زود بلند شو. به‌طور خلاصه تلاش لازم است.",
+   "model_trans": {
+    "ko": "바꿔 쓰기: 많은 사람이 운동이 수면의 질을 높인다고 생각합니다. 요약하면, 운동은 잠을 더 잘 자게 해 줍니다. 저자는 이를 뒷받침할 근거도 제시합니다. 그러므로 표절을 피하려면 출처를 밝혀야 합니다.",
+    "en": "Paraphrase: Many people think that exercise improves the quality of their sleep. In summary, exercise helps you sleep better. The author also provides evidence for this. Therefore, to avoid plagiarism you should acknowledge the source."
+   }
+  }
+ }
+}

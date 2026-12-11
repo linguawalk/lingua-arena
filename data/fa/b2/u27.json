@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "fa_b2_u27",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 27,
+  "concept": "B2.U27",
+  "status": "live",
+  "title": {
+   "target": "توصیف نمودار و روند",
+   "ko": "그래프와 추세 설명",
+   "en": "Describing graphs and trends"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اِفزایِش یافتَن",
+   "pos": "verb",
+   "read": "efzāyesh yāftan",
+   "ko": "증가하다",
+   "en": "rise",
+   "ex": {
+    "t": "قیمت افزایش یافت.",
+    "read": "qimat efzāyesh yāft.",
+    "ko": "판매량이 꾸준히 증가했어요.",
+    "en": "Sales rose steadily."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "کاهِش یافتَن",
+   "pos": "verb",
+   "read": "kāhesh yāftan",
+   "ko": "감소하다",
+   "en": "fall",
+   "ex": {
+    "t": "تعداد کاهش یافت.",
+    "read": "ta'dād kāhesh yāft.",
+    "ko": "가격이 급격히 하락했어요.",
+    "en": "Prices fell sharply."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بِه‌شِدَّت",
+   "pos": "adv",
+   "read": "be-sheddat",
+   "ko": "급격히",
+   "en": "sharply",
+   "ex": {
+    "t": "قیمت به‌شدت بالا رفت.",
+    "read": "qimat be-sheddat bālā raft.",
+    "ko": "수치가 급격히 올랐어요.",
+    "en": "The figure went up sharply."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "بِه‌طورِ پیوسته",
+   "pos": "adv",
+   "read": "be-ture pivste",
+   "ko": "꾸준히",
+   "en": "steadily",
+   "ex": {
+    "t": "به‌طور پیوسته رشد کرد.",
+    "read": "be-ture pivste roshd kard.",
+    "ko": "인구는 꾸준히 늘고 있어요.",
+    "en": "The population is growing steadily."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "ثابِت ماندَن",
+   "pos": "phrase",
+   "read": "sābet māndan",
+   "ko": "안정적으로 유지되다",
+   "en": "remain stable",
+   "ex": {
+    "t": "قیمت ثابت ماند.",
+    "read": "qimat sābet mānd.",
+    "ko": "실업률은 안정적으로 유지됐어요.",
+    "en": "The unemployment rate remained stable."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "بِه اوج رَسیدَن",
+   "pos": "verb",
+   "read": "be āvj rasidan",
+   "ko": "정점에 이르다",
+   "en": "peak",
+   "ex": {
+    "t": "فروش به اوج رسید.",
+    "read": "farush be āvj rasid.",
+    "ko": "관광객 수는 8월에 정점에 이르렀어요.",
+    "en": "The number of tourists peaked in August."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "نوسان داشتَن",
+   "pos": "verb",
+   "read": "nusān dāshtan",
+   "ko": "변동하다",
+   "en": "fluctuate",
+   "ex": {
+    "t": "قیمت نوسان داشت.",
+    "read": "qimat nusān dāsht.",
+    "ko": "환율은 하루 동안 변동했어요.",
+    "en": "The exchange rate fluctuated during the day."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "اَندکی",
+   "pos": "adv",
+   "read": "andki",
+   "ko": "약간",
+   "en": "slightly",
+   "ex": {
+    "t": "اندکی کاهش یافت.",
+    "read": "andki kāhesh yāft.",
+    "ko": "기온이 약간 올랐어요.",
+    "en": "The temperature rose slightly."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "اَز ~ بِه ~",
+   "pos": "phrase",
+   "read": "az ~ be ~",
+   "ko": "~에서 ~으로",
+   "en": "from … to …",
+   "ex": {
+    "t": "از ده به بیست رسید.",
+    "read": "az de be bist rasid.",
+    "ko": "30%에서 45%로 늘었어요.",
+    "en": "It rose from 30% to 45%."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "رُوَند",
+   "pos": "noun",
+   "read": "rovand",
+   "ko": "추세",
+   "en": "trend",
+   "ex": {
+    "t": "روند فروش صعودی است.",
+    "read": "rovande farush so'udi ast.",
+    "ko": "전반적인 추세는 상승이에요.",
+    "en": "The overall trend is upward."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "그래프 설명: از ~ به ~ افزایش یافت · ~ درصد کاهش یافت · به اوج ~ رسید · ثابت ماند",
+   "en": "Graphs and trends: از ~ به ~ افزایش یافت · ~ درصد کاهش یافت · به اوج ~ رسید · ثابت ماند"
+  },
+  "explain": {
+   "ko": "그래프는 변화 방향·크기·시점으로 설명합니다. 증가: 'از ~ به ~ افزایش یافت / رسید'(~에서 ~로 증가했다). 감소: '~ درصد کاهش یافت'. 정점: 'به اوج ~ رسید'. 안정: 'ثابت ماند'. 변동: 'نوسان داشت'. 속도: 'به‌شدت · به‌طور پیوسته · اندکی'. 과거형으로 쓰며 'روند'(추세)와 'سال ~'(연도)를 함께 씁니다. 예: از سال ۲۰۱۰ تا ۲۰۲۰ قیمت از ده به بیست رسید.",
+   "en": "Describe a graph by direction, size and time. Rise: از ~ به ~ افزایش یافت / رسید. Fall: ~ درصد کاهش یافت. Peak: به اوج ~ رسید. Stable: ثابت ماند. Fluctuate: نوسان داشت. Manner: به‌شدت · به‌طور پیوسته · اندکی. Use the past with روند (trend) and years: از سال ۲۰۱۰ تا ۲۰۲۰ قیمت از ده به بیست رسید."
+  },
+  "table": {
+   "head": [
+    "변화 / تغییر",
+    "표현 / تعبیر",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "증가",
+     "افزایش یافت · از ~ به ~ رسید",
+     "از ده به بیست رسید."
+    ],
+    [
+     "감소",
+     "کاهش یافت",
+     "پنج درصد کاهش یافت."
+    ],
+    [
+     "정점",
+     "به اوج رسید",
+     "فروش به اوج رسید."
+    ],
+    [
+     "유지",
+     "ثابت ماند",
+     "قیمت ثابت ماند."
+    ],
+    [
+     "변동",
+     "نوسان داشت",
+     "قیمت نوسان داشت."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "과거형으로 씁니다.",
+    "en": "Use the past tense."
+   },
+   {
+    "ko": "'از ~ به ~'로 범위를 나타냅니다.",
+    "en": "از ~ به ~ gives the range."
+   },
+   {
+    "ko": "'درصد'를 붙여 크기를 말합니다.",
+    "en": "Add درصد for size."
+   }
+  ],
+  "examples": [
+   {
+    "t": "قیمت از ده به بیست رسید.",
+    "read": "qimat az de be bist rasid.",
+    "ko": "판매량이 꾸준히 증가했어요.",
+    "en": "Sales rose steadily."
+   },
+   {
+    "t": "تعداد پنج درصد کاهش یافت.",
+    "read": "ta'dād panj darsad kāhesh yāft.",
+    "ko": "가격이 급격히 하락했어요.",
+    "en": "Prices fell sharply."
+   },
+   {
+    "t": "فروش به اوج رسید.",
+    "read": "farush be āvj rasid.",
+    "ko": "30%에서 45%로 늘었어요.",
+    "en": "It rose from 30% to 45%."
+   },
+   {
+    "t": "قیمت ثابت ماند.",
+    "read": "qimat sābet mānd.",
+    "ko": "관광객 수는 8월에 정점에 이르렀어요.",
+    "en": "The number of tourists peaked in August."
+   },
+   {
+    "t": "قیمت نوسان داشت.",
+    "read": "qimat nusān dāsht.",
+    "ko": "실업률은 안정적으로 유지됐어요.",
+    "en": "The unemployment rate remained stable."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "قیمت از ده ___ بیست رسید.",
+    "options": [
+     "به",
+     "از",
+     "با"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "تعداد پنج درصد ___ یافت.",
+    "options": [
+     "کاهش",
+     "افزایش",
+     "اوج"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "فروش به ___ رسید. (peak)",
+    "options": [
+     "اوج",
+     "نوسان",
+     "ثبات؟"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "قیمت ___ ماند. (remained stable)",
+    "options": [
+     "ثابت",
+     "اوج",
+     "بالا"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "قیمت چه شد؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그래프는 무엇을 보여 줘요?",
+     "en": "(Question) What does the graph show?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "از ده به بیست رسید.",
+       "ده سال دارم.",
+       "یک ماشین."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "روند فروش چگونه بود؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 전체적인 추세는 어땠어요?",
+     "en": "(Question) What was the overall trend?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "به‌طور پیوسته افزایش یافت.",
+       "ساعت نه است.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "قیمت چه شد؟"
+      },
+      {
+       "s": "B",
+       "t": "از ده به بیست رسید."
+      },
+      {
+       "s": "A",
+       "t": "بعد؟"
+      },
+      {
+       "s": "B",
+       "t": "ثابت ماند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그래프를 설명해 봐.\nB: 관광객 수가 처음 5년 동안 꾸준히 늘어 2020년에 정점에 이르렀어.\nA: 그다음은?\nB: 급격히 감소했고 마지막 두 해에는 안정적으로 유지됐어.",
+     "en": "A: Describe the graph.\nB: The number of tourists rose steadily for the first five years and peaked in 2020.\nA: And then?\nB: It fell sharply and remained stable in the last two years."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بعد از رسیدن به بیست چه شد؟",
+      "options": [
+       "ثابت ماند",
+       "کم شد",
+       "زیاد شد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "طبق نمودار، فروش از سال ۲۰۱۰ تا ۲۰۲۰ به‌طور پیوسته افزایش یافت. در سال ۲۰۲۰ به اوج رسید و بعد پنج درصد کاهش یافت. قیمت‌ها نوسان داشتند اما اندکی بالا رفتند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 그래프는 한 도시의 인구 변화를 보여 줍니다. 1990년에 인구는 30만 명이었고 2020년에는 45만 명으로 증가했습니다. 증가 속도는 2000년 이후 약간 느려졌습니다. 전체적인 추세는 상승입니다.",
+     "en": "This graph shows population change in a city. In 1990 the population was three hundred thousand and by 2020 it had risen to four hundred and fifty thousand. The speed of growth slowed slightly after 2000. The overall trend is upward."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "فروش بعد از اوج چه شد؟",
+      "options": [
+       "پنج درصد کاهش یافت",
+       "دو برابر شد",
+       "ثابت ماند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "روند چگونه است؟"
+      },
+      {
+       "s": "B",
+       "t": "صعودی."
+      },
+      {
+       "s": "A",
+       "t": "به اوج رسید؟"
+      },
+      {
+       "s": "B",
+       "t": "بله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "진행자: 뉴스 해설입니다.\n전문가: 이 그래프를 보시면 실업률이 지난해 급격히 떨어졌습니다.\n진행자: 올해는 어땠나요?\n전문가: 안정적으로 유지되고 있습니다.",
+     "en": "Presenter: News analysis.\nExpert: As you can see in this graph, the unemployment rate fell sharply last year.\nPresenter: And this year?\nExpert: It is remaining stable."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "روند: ______",
+      "answers": [
+       "صعودی"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "به ______ رسید",
+      "answers": [
+       "اوج"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) قیمت از ده ___ بیست رسید.\n2) تعداد پنج درصد ___ یافت.\n3) فروش به ___ رسید. (peak)",
+    "trans": {
+     "ko": "1) 판매량이 꾸준히 증가했어요. 2) 가격이 급격히 하락했어요. 3) 관광객 수는 8월에 정점에 이르렀어요.",
+     "en": "1) Sales rose steadily. 2) Prices fell sharply. 3) The number of tourists peaked in August."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "قیمت از ده ___ بیست رسید.",
+      "options": [
+       "به",
+       "از",
+       "با"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "تعداد پنج درصد ___ یافت.",
+      "options": [
+       "کاهش",
+       "افزایش",
+       "اوج"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "فروش به ___ رسید. (peak)",
+      "options": [
+       "اوج",
+       "نوسان",
+       "ثبات"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "فروش از ۲۰۱۰ تا ۲۰۲۰ به‌طور (1) افزایش یافت. در ۲۰۲۰ به (2) رسید. بعد پنج درصد (3) یافت.",
+    "trans": {
+     "ko": "이 그래프는 한 도시의 인구 변화를 보여 줍니다. 1990년에 인구는 30만 명이었고 2020년에는 45만 명으로 증가했습니다. 증가 속도는 2000년 이후 약간 느려졌습니다. 전체적인 추세는 상승입니다.",
+     "en": "This graph shows population change in a city. In 1990 the population was three hundred thousand and by 2020 it had risen to four hundred and fifty thousand. The speed of growth slowed slightly after 2000. The overall trend is upward."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "پیوسته",
+       "پیوسته‌ای",
+       "پیوستن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "اوج",
+       "نوسان",
+       "صفر"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "کاهش",
+       "افزایش",
+       "اوج"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "گزارش\nقیمت نفت در سال اول از ۵۰ به ۷۰ دلار رسید. سپس نوسان داشت و در پایان سال ثابت ماند. پیش‌بینی می‌شود در سال بعد اندکی افزایش یابد.",
+    "trans": {
+     "ko": "보고서\n전기차 판매는 2015년 2%에서 2023년 20%로 증가했다. 2018년까지는 완만하게 늘었으나 이후 급격히 상승했다. 반대로 경유차 판매는 같은 기간에 40%에서 15%로 감소했다.",
+     "en": "REPORT\nElectric car sales rose from 2% in 2015 to 20% in 2023. They grew gradually until 2018 and then rose sharply. By contrast, diesel car sales fell from 40% to 15% over the same period."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "قیمت اول سال چقدر بود؟",
+      "options": [
+       "پنجاه دلار",
+       "هفتاد دلار",
+       "صد دلار"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "در پایان سال چه شد؟",
+      "options": [
+       "ثابت ماند",
+       "اوج گرفت",
+       "صفر شد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "تعداد دانشجویان از دو هزار به سه هزار رسید. بعد از آن دیگر تغییر نکرد. پیش‌بینی می‌شود افزایش ادامه یابد.",
+    "trans": {
+     "ko": "은지는 지난 1년간의 체중 변화를 그래프로 그렸어요. 처음 6개월은 꾸준히 줄었고 이후에는 안정적이었어요.",
+     "en": "Eunji drew a graph of her weight over the last year. It fell steadily for the first six months and was then stable."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "تعداد دانشجویان کم شد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "تعداد به سه هزار رسید.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "دانشگاه جدید ساخته شد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "قیمت از ده به بیست رسید.",
+    "read": "qimat az de be bist rasid.",
+    "ko": "그래프는 무엇을 보여 줘요?",
+    "en": "What does the graph show?",
+    "situation": {
+     "ko": "그래프를 설명할 때",
+     "en": "Introducing a graph"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "تعداد پنج درصد کاهش یافت.",
+    "read": "ta'dād panj darsad kāhesh yāft.",
+    "ko": "판매량이 꾸준히 증가했어요.",
+    "en": "Sales rose steadily.",
+    "situation": {
+     "ko": "증가를 말할 때",
+     "en": "Describing an increase"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "فروش به اوج رسید.",
+    "read": "farush be āvj rasid.",
+    "ko": "가격이 급격히 하락했어요.",
+    "en": "Prices fell sharply.",
+    "situation": {
+     "ko": "감소를 말할 때",
+     "en": "Describing a decrease"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "قیمت ثابت ماند.",
+    "read": "qimat sābet mānd.",
+    "ko": "30%에서 45%로 늘었어요.",
+    "en": "It rose from 30% to 45%.",
+    "situation": {
+     "ko": "수치 변화를 말할 때",
+     "en": "Giving figures"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "قیمت نوسان داشت.",
+    "read": "qimat nusān dāsht.",
+    "ko": "관광객 수는 8월에 정점에 이르렀어요.",
+    "en": "The number of tourists peaked in August.",
+    "situation": {
+     "ko": "최고점을 말할 때",
+     "en": "Describing a peak"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "روند فروش صعودی است.",
+    "read": "rovande farush so'udi ast.",
+    "ko": "실업률은 안정적으로 유지됐어요.",
+    "en": "The unemployment rate remained stable.",
+    "situation": {
+     "ko": "변화 없음을 말할 때",
+     "en": "Describing stability"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "به‌طور پیوسته رشد کرد.",
+    "read": "be-ture pivste roshd kard.",
+    "ko": "전반적인 추세는 상승이에요.",
+    "en": "The overall trend is upward.",
+    "situation": {
+     "ko": "전체를 요약할 때",
+     "en": "Summarising the trend"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "اندکی کاهش یافت.",
+    "read": "andki kāhesh yāft.",
+    "ko": "앞으로도 이 추세가 계속될 것으로 보여요.",
+    "en": "This trend is expected to continue.",
+    "situation": {
+     "ko": "전망을 말할 때",
+     "en": "Making a forecast"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ از ~ به ~ رسید.",
+    "read": "~ az ~ be ~ rasid.",
+    "ko": "~에서 ~으로 올랐다.",
+    "en": "rose / increased from … to …"
+   },
+   {
+    "id": "w2",
+    "t": "~ درصد کاهش یافت.",
+    "read": "~ darsad kāhesh yāft.",
+    "ko": "~만큼 하락했다.",
+    "en": "fell / dropped by …"
+   },
+   {
+    "id": "w3",
+    "t": "به اوج ~ رسید.",
+    "read": "be āvje ~ rasid.",
+    "ko": "~에 이르렀다.",
+    "en": "reached a peak of … / peaked at …"
+   },
+   {
+    "id": "w4",
+    "t": "~ ثابت ماند.",
+    "read": "~ sābet mānd.",
+    "ko": "거의 변하지 않았다.",
+    "en": "remained stable / levelled off."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 그래프를 설명하는 4문장을 써 보세요. 증가, 감소, 정점, 유지를 하나씩 쓰세요.",
+    "en": "Write 4 sentences describing an imaginary graph, including a rise, a fall, a peak and a period of stability."
+   },
+   "must_include": [
+    {
+     "label": "از ~ به ~",
+     "match": [
+      "به"
+     ]
+    },
+    {
+     "label": "کاهش یافت",
+     "match": [
+      "کاهش"
+     ]
+    },
+    {
+     "label": "ثابت ماند",
+     "match": [
+      "ثابت"
+     ]
+    }
+   ],
+   "model": "قیمت از ده به بیست رسید. تعداد پنج درصد کاهش یافت. فروش به اوج رسید. قیمت ثابت ماند.",
+   "model_trans": {
+    "ko": "그래프는 지난 10년간 관광객 수를 보여 줍니다. 처음 5년 동안 수는 꾸준히 증가하여 2020년에 정점에 이르렀습니다. 그 후 급격히 감소했습니다. 마지막 두 해에는 안정적으로 유지되었습니다.",
+    "en": "The graph shows the number of tourists over the last ten years. In the first five years the number rose steadily and peaked in 2020. After that it fell sharply. In the last two years it remained stable."
+   }
+  }
+ }
+}
