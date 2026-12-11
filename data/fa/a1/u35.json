@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "fa_a1_u35",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 35,
+  "concept": "A1.U35",
+  "status": "live",
+  "title": {
+   "target": "بلیت و ایستگاه",
+   "ko": "표와 역",
+   "en": "Tickets and stations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بِلیت",
+   "pos": "noun",
+   "read": "belit",
+   "ko": "표",
+   "en": "ticket",
+   "ex": {
+    "t": "یک بلیت تهران، لطفا.",
+    "read": "yek belite tehrān, lotfan.",
+    "ko": "표를 한 장 사고 싶어요.",
+    "en": "I want to buy a ticket."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "یِک‌طَرفِه",
+   "pos": "noun",
+   "read": "yek-tarfe",
+   "ko": "편도",
+   "en": "single",
+   "ex": {
+    "t": "یک بلیت یک‌طرفه می‌خواهم.",
+    "read": "yek belite yek-tarfe mi-khāham.",
+    "ko": "편도 한 장 주세요.",
+    "en": "A single ticket, please."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "رِفت و بِرگَشت",
+   "pos": "noun",
+   "read": "reft o bergasht",
+   "ko": "왕복",
+   "en": "return",
+   "ex": {
+    "t": "یک بلیت رفت و برگشت می‌خواهم.",
+    "read": "yek belite reft o bergasht mi-khāham.",
+    "ko": "왕복표 한 장 주세요.",
+    "en": "A return ticket, please."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "قِطار",
+   "pos": "noun",
+   "read": "qetār",
+   "ko": "기차",
+   "en": "train",
+   "ex": {
+    "t": "قطار ساعت ده حرکت می‌کند.",
+    "read": "qetār sā'ate dah harakat mi-konad.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten o'clock."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "سَکو",
+   "pos": "noun",
+   "read": "saku",
+   "ko": "승강장",
+   "en": "platform",
+   "ex": {
+    "t": "قطار از سکوی سه حرکت می‌کند.",
+    "read": "qetār āz sakuy se harakat mi-konad.",
+    "ko": "기차는 3번 승강장에서 출발해요.",
+    "en": "The train leaves from platform three."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "حَرَکَت کَردَن",
+   "pos": "verb",
+   "read": "harakat kardan",
+   "ko": "출발하다",
+   "en": "leave",
+   "ex": {
+    "t": "قطار کی حرکت می‌کند؟",
+    "read": "qetār ki harakat mi-konad?",
+    "ko": "기차는 언제 출발해요?",
+    "en": "When does the train leave?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "رَسیدَن",
+   "pos": "verb",
+   "read": "rasidan",
+   "ko": "도착하다",
+   "en": "arrive",
+   "ex": {
+    "t": "قطار ساعت دوازده می‌رسد.",
+    "read": "qetār sā'ate duvāzde mi-rasad.",
+    "ko": "기차는 열두 시에 도착해요.",
+    "en": "The train arrives at twelve."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "چَند",
+   "pos": "adv",
+   "read": "chand",
+   "ko": "얼마",
+   "en": "how much",
+   "ex": {
+    "t": "بلیت چند است؟",
+    "read": "belit chand ast?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is a ticket?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "ایستگاه",
+   "pos": "noun",
+   "read": "āystgāh",
+   "ko": "역",
+   "en": "station",
+   "ex": {
+    "t": "ایستگاه در شهر است.",
+    "read": "āystgāh dar shahr ast.",
+    "ko": "역은 시내에 있어요.",
+    "en": "The station is in the city."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "جَدوَلِ زَمانی",
+   "pos": "noun",
+   "read": "jadvale zamāni",
+   "ko": "시간표",
+   "en": "timetable",
+   "ex": {
+    "t": "جدول زمانی را نگاه کنید.",
+    "read": "jadvale zamāni rā negāh konid.",
+    "ko": "시간표를 보세요.",
+    "en": "Look at the timetable."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "표 사기: یک بلیت ~ می‌خواهم · چند است؟ · ساعت چند حرکت می‌کند؟",
+   "en": "Tickets: یک بلیت ~ می‌خواهم · چند است؟ · ساعت چند حرکت می‌کند؟"
+  },
+  "explain": {
+   "ko": "표를 살 때는 'یک بلیت ~ می‌خواهم': یک بلیت رفت و برگشت می‌خواهم(왕복표 한 장 주세요). 편도는 یک‌طرفه, 왕복은 رفت و برگشت. 출발은 حرکت کردن, 도착은 رسیدن: قطار ساعت ده حرکت می‌کند · ساعت دوازده می‌رسد. 가격은 'بلیت چند است؟'. 승강장은 سکو: از سکوی سه. 시간표는 جدول زمانی입니다.",
+   "en": "To buy: یک بلیت ~ می‌خواهم: یک بلیت رفت و برگشت می‌خواهم. One-way is یک‌طرفه, return is رفت و برگشت. Depart = حرکت کردن, arrive = رسیدن: قطار ساعت ده حرکت می‌کند · ساعت دوازده می‌رسد. Price: بلیت چند است؟. Platform is سکو: از سکوی سه. Timetable: جدول زمانی."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "یک‌طرفه",
+     "편도",
+     "بلیت یک‌طرفه"
+    ],
+    [
+     "رفت و برگشت",
+     "왕복",
+     "بلیت رفت و برگشت"
+    ],
+    [
+     "حرکت می‌کند",
+     "출발한다",
+     "قطار حرکت می‌کند."
+    ],
+    [
+     "می‌رسد",
+     "도착한다",
+     "ساعت دوازده می‌رسد."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ساعت + 숫자'로 시각을 말합니다.",
+    "en": "Say time with ساعت + number."
+   },
+   {
+    "ko": "'سکوی سه'는 3번 승강장입니다.",
+    "en": "سکوی سه = platform three."
+   },
+   {
+    "ko": "'چند است؟'는 가격을 묻는 말입니다.",
+    "en": "چند است؟ asks the price."
+   }
+  ],
+  "examples": [
+   {
+    "t": "یک بلیت تهران، لطفا.",
+    "read": "yek belite tehrān, lotfan.",
+    "ko": "편도 한 장 주세요.",
+    "en": "A single ticket, please."
+   },
+   {
+    "t": "یک بلیت رفت و برگشت می‌خواهم.",
+    "read": "yek belite reft o bergasht mi-khāham.",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?"
+   },
+   {
+    "t": "قطار ساعت ده حرکت می‌کند.",
+    "read": "qetār sā'ate dah harakat mi-konad.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten o'clock."
+   },
+   {
+    "t": "قطار ساعت دوازده می‌رسد.",
+    "read": "qetār sā'ate duvāzde mi-rasad.",
+    "ko": "표는 얼마예요?",
+    "en": "How much is a ticket?"
+   },
+   {
+    "t": "بلیت چند است؟",
+    "read": "belit chand ast?",
+    "ko": "기차는 3번 승강장에서 출발해요.",
+    "en": "The train leaves from platform three."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "یک بلیت ___ می‌خواهم. (return)",
+    "options": [
+     "رفت و برگشت",
+     "برگشتی",
+     "رفتن"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "قطار ساعت ده ___.",
+    "options": [
+     "حرکت می‌کند",
+     "حرکت می‌کنم",
+     "می‌رسم"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "بلیت ___ است؟",
+    "options": [
+     "چند",
+     "کجا",
+     "چه"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "قطار از ___ سه حرکت می‌کند. (platform)",
+    "options": [
+     "سکوی",
+     "سکو",
+     "سکوها"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "یک بلیت تهران، لطفاً."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 편도예요, 왕복이에요?",
+     "en": "(Question) Single or return?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بفرمایید.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "قطار کی حرکت می‌کند؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 기차는 몇 시에 출발해요?",
+     "en": "(Question) What time does the train leave?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "ساعت ده.",
+       "من معلم هستم.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "سلام. یک بلیت رفت و برگشت برای تبریز می‌خواهم."
+      },
+      {
+       "s": "B",
+       "t": "بفرمایید. بیست دلار."
+      },
+      {
+       "s": "A",
+       "t": "قطار کی حرکت می‌کند؟"
+      },
+      {
+       "s": "B",
+       "t": "ساعت ده، از سکوی سه."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 서울행 표 한 장 주세요.\nB: 편도예요, 왕복이에요?\nA: 왕복이요. 얼마예요?\nB: 20달러예요.",
+     "en": "A: One ticket to Seoul, please.\nB: Single or return?\nA: Return, please. How much is it?\nB: It's twenty dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "قطار از کدام سکو حرکت می‌کند؟",
+      "options": [
+       "سه",
+       "دو",
+       "چهار"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "قطار ساعت ده حرکت می‌کند. ساعت دوازده می‌رسد. جدول زمانی را نگاه کنید."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "서울행 기차는 열 시에 출발해요. 기차는 3번 승강장에서 출발해요. 기차는 열두 시에 도착해요.",
+     "en": "The train to Seoul leaves at ten o'clock. It leaves from platform three. It arrives at twelve."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "قطار کی می‌رسد؟",
+      "options": [
+       "ساعت دوازده",
+       "ساعت ده",
+       "ساعت هشت"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "بلیت یک‌طرفه چند است؟"
+      },
+      {
+       "s": "B",
+       "t": "ده دلار."
+      },
+      {
+       "s": "A",
+       "t": "قطار کی می‌رسد؟"
+      },
+      {
+       "s": "B",
+       "t": "ساعت دوازده."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "손님: 부산행 표 한 장 주세요.\n직원: 편도예요, 왕복이에요?\n손님: 편도요.\n직원: 15달러예요.",
+     "en": "Guest: One ticket to Busan, please.\nClerk: Single or return?\nGuest: Single.\nClerk: It's fifteen dollars."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "بلیت: ______ دلار",
+      "answers": [
+       "ده"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "رسیدن: ساعت ______",
+      "answers": [
+       "دوازده"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) یک بلیت ___ می‌خواهم. (return)\n2) قطار ساعت ده ___.\n3) بلیت ___ است؟",
+    "trans": {
+     "ko": "1) 편도 한 장 주세요. 2) 기차는 몇 시에 출발해요? 3) 표는 얼마예요?",
+     "en": "1) A single ticket, please. 2) What time does the train leave? 3) How much is a ticket?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "یک بلیت ___ می‌خواهم. (return)",
+      "options": [
+       "رفت و برگشت",
+       "برگشتی",
+       "رفتن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "قطار ساعت ده ___.",
+      "options": [
+       "حرکت می‌کند",
+       "حرکت می‌کنم",
+       "می‌رسم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بلیت ___ است؟",
+      "options": [
+       "چند",
+       "کجا",
+       "چه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! یک (1) تهران می‌خواهم. قطار از (2) سه حرکت می‌کند. ساعت دوازده (3).",
+    "trans": {
+     "ko": "서울행 기차는 열 시에 출발해요. 기차는 3번 승강장에서 출발해요. 기차는 열두 시에 도착해요. 표는 20달러예요.",
+     "en": "The train to Seoul leaves at ten o'clock. It leaves from platform three. It arrives at twelve. The ticket is twenty dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بلیت",
+       "بلیتی",
+       "بلیتها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "سکوی",
+       "سکو",
+       "سکوها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "می‌رسد",
+       "می‌رسم",
+       "می‌رسند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "جدول زمانی\nقطار ۱: ۹:۰۰ — ۱۱:۰۰\nقطار ۲: ۱۰:۰۰ — ۱۲:۰۰\nقطار ۳: ۱۱:۰۰ — ۱۳:۰۰",
+    "trans": {
+     "ko": "시간표\n서울행 10:00 3번 승강장\n부산행 11:30 5번 승강장",
+     "en": "TIMETABLE\nSeoul 10:00 platform 3\nBusan 11:30 platform 5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "قطار ۲ کی حرکت می‌کند؟",
+      "options": [
+       "۱۰:۰۰",
+       "۹:۰۰",
+       "۱۱:۰۰"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "قطار ۱ کی می‌رسد؟",
+      "options": [
+       "۱۱:۰۰",
+       "۱۲:۰۰",
+       "۹:۰۰"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا یک بلیت رفت و برگشت می‌خرد. قطار ساعت ده حرکت می‌کند. او منتظر قطار است.",
+    "trans": {
+     "ko": "지나는 서울에 가요. 그녀는 왕복표를 사요. 그녀는 기차를 기다려요.",
+     "en": "Gina goes to Seoul. She buys a return ticket. She waits for the train."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا بلیت یک‌طرفه می‌خرد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "قطار ساعت ده حرکت می‌کند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "بلیت ارزان است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "یک بلیت تهران، لطفا.",
+    "read": "yek belite tehrān, lotfan.",
+    "ko": "서울행 표 한 장 주세요.",
+    "en": "One ticket to Seoul, please.",
+    "situation": {
+     "ko": "표를 살 때",
+     "en": "Buying a ticket"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "یک بلیت رفت و برگشت می‌خواهم.",
+    "read": "yek belite reft o bergasht mi-khāham.",
+    "ko": "편도예요, 왕복이에요?",
+    "en": "Single or return?",
+    "situation": {
+     "ko": "종류를 물을 때",
+     "en": "Asking the type"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "بلیت چند است؟",
+    "read": "belit chand ast?",
+    "ko": "왕복이요.",
+    "en": "Return, please.",
+    "situation": {
+     "ko": "왕복이라고 답할 때",
+     "en": "Answering return"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "قطار کی حرکت می‌کند؟",
+    "read": "qetār ki harakat mi-konad?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is the ticket?",
+    "situation": {
+     "ko": "가격을 물을 때",
+     "en": "Asking the price"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "قطار ساعت ده حرکت می‌کند.",
+    "read": "qetār sā'ate dah harakat mi-konad.",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?",
+    "situation": {
+     "ko": "출발 시간을 물을 때",
+     "en": "Asking the time"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "قطار از سکوی سه حرکت می‌کند.",
+    "read": "qetār āz sakuy se harakat mi-konad.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten.",
+    "situation": {
+     "ko": "출발 시간을 말할 때",
+     "en": "Giving the time"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "قطار ساعت دوازده می‌رسد.",
+    "read": "qetār sā'ate duvāzde mi-rasad.",
+    "ko": "몇 번 승강장이에요?",
+    "en": "Which platform is it?",
+    "situation": {
+     "ko": "승강장을 물을 때",
+     "en": "Asking the platform"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "جدول زمانی را نگاه کنید.",
+    "read": "jadvale zamāni rā negāh konid.",
+    "ko": "3번 승강장이에요.",
+    "en": "It's platform three.",
+    "situation": {
+     "ko": "승강장을 말할 때",
+     "en": "Giving the platform"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "یک بلیت ~ می‌خواهم.",
+    "read": "yek belite ~ mi-khāham.",
+    "ko": "~행 표 한 장 주세요.",
+    "en": "One ticket to ~, please."
+   },
+   {
+    "id": "w2",
+    "t": "بلیت چند است؟",
+    "read": "belit chand ast?",
+    "ko": "편도 / 왕복이요.",
+    "en": "Single / Return, please."
+   },
+   {
+    "id": "w3",
+    "t": "قطار ساعت ~ حرکت می‌کند.",
+    "read": "qetār sā'ate ~ harakat mi-konad.",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?"
+   },
+   {
+    "id": "w4",
+    "t": "از سکوی ~.",
+    "read": "āz sakuy ~.",
+    "ko": "~번 승강장이에요.",
+    "en": "It's platform ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "표를 사는 대화를 3문장으로 써 보세요.",
+    "en": "Write 3 sentences for buying a train ticket."
+   },
+   "must_include": [
+    {
+     "label": "یک بلیت ~ می‌خواهم",
+     "match": [
+      "بلیت"
+     ]
+    },
+    {
+     "label": "بلیت چند است",
+     "match": [
+      "چند"
+     ]
+    },
+    {
+     "label": "قطار ساعت ~",
+     "match": [
+      "ساعت"
+     ]
+    }
+   ],
+   "model": "یک بلیت رفت و برگشت می‌خواهم. بلیت چند است؟ قطار ساعت ده حرکت می‌کند.",
+   "model_trans": {
+    "ko": "서울행 표 한 장 주세요. 왕복이요. 기차는 몇 시에 출발해요?",
+    "en": "One ticket to Seoul, please. Return, please. What time does the train leave?"
+   }
+  }
+ }
+}

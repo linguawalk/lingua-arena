@@ -230,6 +230,7 @@ header.nav .nav-row.wrap{max-width:1280px;}
 
 /* RTL scripts (Arabic) */
 [lang="ar"]:not(html){direction:rtl;unicode-bidi:isolate;font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI","Tahoma",serif;}
-.native[lang="ar"],.hello span[lang="ar"]{direction:ltr;}
-td[lang="ar"],.passage[lang="ar"],.transcript[lang="ar"]{text-align:right;}
-textarea.write[lang="ar"],input.blank[lang="ar"]{text-align:right;}
+[lang="fa"]:not(html){direction:rtl;unicode-bidi:isolate;font-family:"Vazirmatn","Noto Naskh Arabic","Geeza Pro","Segoe UI","Tahoma",serif;}
+.native[lang="ar"],.hello span[lang="ar"],.native[lang="fa"],.hello span[lang="fa"]{direction:ltr;}
+td[lang="ar"],.passage[lang="ar"],.transcript[lang="ar"],td[lang="fa"],.passage[lang="fa"],.transcript[lang="fa"]{text-align:right;}
+textarea.write[lang="ar"],input.blank[lang="ar"],textarea.write[lang="fa"],input.blank[lang="fa"]{text-align:right;}

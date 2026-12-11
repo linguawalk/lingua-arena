@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "fa_a1_u31",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 31,
+  "concept": "A1.U31",
+  "status": "live",
+  "title": {
+   "target": "اجازه و درخواست",
+   "ko": "허락과 부탁",
+   "en": "Permission and requests"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "بازکَردَن",
+   "pos": "verb",
+   "read": "bāzkardan",
+   "ko": "열다",
+   "en": "open",
+   "ex": {
+    "t": "می‌شود پنجره را باز کنم؟",
+    "read": "mi-shavad panjare rā bāz konam?",
+    "ko": "창문을 열어도 돼요?",
+    "en": "Can I open the window?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بَستَن",
+   "pos": "verb",
+   "read": "bastan",
+   "ko": "닫다",
+   "en": "close",
+   "ex": {
+    "t": "می‌شود در را ببندید؟",
+    "read": "mi-shavad dar rā bebandid?",
+    "ko": "문을 닫아 주실래요?",
+    "en": "Can you close the door?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نِشَستَن",
+   "pos": "verb",
+   "read": "neshastan",
+   "ko": "앉다",
+   "en": "sit",
+   "ex": {
+    "t": "می‌شود اینجا بنشینم؟",
+    "read": "mi-shavad āynjā beneshinam?",
+    "ko": "여기에 앉아도 돼요?",
+    "en": "Can I sit here?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اِستِقراض کَردَن",
+   "pos": "verb",
+   "read": "esteqrāz kardan",
+   "ko": "빌리다",
+   "en": "borrow",
+   "ex": {
+    "t": "می‌شود خودکارتان را استقراض کنم؟",
+    "read": "mi-shavad khudkāratān rā esteqrāz konam?",
+    "ko": "펜을 빌려도 돼요?",
+    "en": "Can I borrow your pen?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "کُمَک کَردَن",
+   "pos": "verb",
+   "read": "komak kardan",
+   "ko": "돕다",
+   "en": "help",
+   "ex": {
+    "t": "می‌توانید به من کمک کنید؟",
+    "read": "mi-tovānid be man komak konid?",
+    "ko": "저를 도와줄 수 있어요?",
+    "en": "Can you help me?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "تَلِفُن کَردَن",
+   "pos": "verb",
+   "read": "talefon kardan",
+   "ko": "전화하다",
+   "en": "call",
+   "ex": {
+    "t": "لطفا به من تلفن کنید.",
+    "read": "lotfan be man talefon konid.",
+    "ko": "저에게 전화해 주세요.",
+    "en": "Please call me."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "البَتِّه",
+   "pos": "phr",
+   "read": "ālbatte",
+   "ko": "물론이죠",
+   "en": "of course",
+   "ex": {
+    "t": "البته، بفرمایید.",
+    "read": "ālbatte, befarmāyid.",
+    "ko": "물론이죠, 앉으세요.",
+    "en": "Of course, sit down."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "مُتَأَسِّفَم",
+   "pos": "phr",
+   "read": "motāssefam",
+   "ko": "죄송하지만",
+   "en": "sorry",
+   "ex": {
+    "t": "متأسفم، نمی‌شود.",
+    "read": "motāssefam, nemi-shavad.",
+    "ko": "죄송하지만 안 돼요.",
+    "en": "Sorry, you can't."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "یِک لَحظِه",
+   "pos": "phr",
+   "read": "yek lahze",
+   "ko": "잠깐만요",
+   "en": "wait a moment",
+   "ex": {
+    "t": "یک لحظه صبر کنید.",
+    "read": "yek lahze sabr konid.",
+    "ko": "잠깐만 기다려 주세요.",
+    "en": "Wait a moment, please."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "لُطفاً",
+   "pos": "adv",
+   "read": "lotfan",
+   "ko": "부탁합니다",
+   "en": "please",
+   "ex": {
+    "t": "لطفا کمک کنید.",
+    "read": "lotfan komak konid.",
+    "ko": "도와주세요, 부탁해요.",
+    "en": "Help me, please."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "허락·부탁: می‌توانم ~؟ · می‌شود ~؟ · لطفاً · البته",
+   "en": "Permission and requests: می‌توانم ~؟ · می‌شود ~؟ · لطفاً · البته"
+  },
+  "explain": {
+   "ko": "허락은 'می‌توانم ~؟' 또는 'می‌شود ~؟'(~해도 됩니까?)로 묻습니다: می‌شود پنجره را باز کنم؟(창문을 열어도 될까요?) 부탁은 'می‌توانید ~؟'(~해 주실 수 있나요?) 또는 'لطفاً + 명령형'입니다. 승낙: البته(물론이죠) · بفرمایید(그러세요). 거절: متأسفم، نمی‌شود(죄송하지만 안 됩니다). 'یک لحظه صبر کنید'는 '잠깐만 기다려 주세요'입니다.",
+   "en": "Ask permission with می‌توانم ~؟ or می‌شود ~؟: می‌شود پنجره را باز کنم؟ ('may I open the window?'). Ask a favour with می‌توانید ~؟ or لطفاً + imperative. Agree with البته (of course) · بفرمایید (please do). Refuse with متأسفم، نمی‌شود. یک لحظه صبر کنید = 'wait a moment'."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "می‌شود ~؟",
+     "~해도 될까요?",
+     "می‌شود بنشینم؟"
+    ],
+    [
+     "می‌توانید ~؟",
+     "~해 주실 수 있나요?",
+     "می‌توانید کمک کنید؟"
+    ],
+    [
+     "البته · بفرمایید",
+     "물론 · 그러세요",
+     "بله، البته."
+    ],
+    [
+     "متأسفم، نمی‌شود",
+     "죄송, 안 돼요",
+     "متأسفم، نمی‌شود."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'می‌شود' 뒤에는 접속법을 씁니다.",
+    "en": "می‌شود takes the subjunctive."
+   },
+   {
+    "ko": "정중한 부탁에는 لطفاً를 붙입니다.",
+    "en": "Add لطفاً to be polite."
+   },
+   {
+    "ko": "'بفرمایید'는 '드세요 · 하세요'입니다.",
+    "en": "بفرمایید = 'please go ahead'."
+   }
+  ],
+  "examples": [
+   {
+    "t": "می‌شود پنجره را باز کنم؟",
+    "read": "mi-shavad panjare rā bāz konam?",
+    "ko": "여기에 앉아도 돼요?",
+    "en": "Can I sit here?"
+   },
+   {
+    "t": "می‌شود اینجا بنشینم؟",
+    "read": "mi-shavad āynjā beneshinam?",
+    "ko": "창문을 열어도 돼요?",
+    "en": "Can I open the window?"
+   },
+   {
+    "t": "می‌توانید به من کمک کنید؟",
+    "read": "mi-tovānid be man komak konid?",
+    "ko": "문을 닫아 주실래요?",
+    "en": "Can you close the door?"
+   },
+   {
+    "t": "البته، بفرمایید.",
+    "read": "ālbatte, befarmāyid.",
+    "ko": "펜을 빌려도 돼요?",
+    "en": "Can I borrow your pen?"
+   },
+   {
+    "t": "متأسفم، نمی‌شود.",
+    "read": "motāssefam, nemi-shavad.",
+    "ko": "저를 도와줄 수 있어요?",
+    "en": "Can you help me?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "می‌شود پنجره را باز ___؟",
+    "options": [
+     "کنم",
+     "می‌کنم",
+     "کردم"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "بله، ___. (of course)",
+    "options": [
+     "البته",
+     "شاید",
+     "هرگز"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "می‌توانید به من کمک ___؟",
+    "options": [
+     "کنید",
+     "می‌کنید",
+     "کردید"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "متأسفم، ___. (not possible)",
+    "options": [
+     "نمی‌شود",
+     "می‌شود",
+     "نمی‌روم"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "می‌شود اینجا بنشینم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여기에 앉아도 돼요?",
+     "en": "(Question) Can I sit here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "البته، بفرمایید.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "می‌توانید به من کمک کنید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 창문을 열어 주실래요?",
+     "en": "(Question) Can you open the window?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، البته.",
+       "ساعت نه.",
+       "اهل سئول هستم."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ببخشید، می‌شود پنجره را باز کنم؟"
+      },
+      {
+       "s": "B",
+       "t": "البته، بفرمایید."
+      },
+      {
+       "s": "A",
+       "t": "ممنون. می‌توانید در را ببندید؟"
+      },
+      {
+       "s": "B",
+       "t": "بله."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 펜을 빌려도 돼요?\nB: 물론이죠. 여기 있어요.\nA: 감사합니다. 잠깐 후에 돌려 드릴게요.\nB: 괜찮아요.",
+     "en": "A: Can I borrow your pen?\nB: Of course. Here you are.\nA: Thank you. I'll give it back in a moment.\nB: That's OK."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "A چه می‌خواهد؟",
+      "options": [
+       "پنجره را باز کند",
+       "در را ببندد",
+       "بنشیند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "یک لحظه صبر کنید. لطفاً به من تلفن کنید. می‌توانم خودکار شما را قرض کنم؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 교실에서 창문을 열고 싶어요. 선생님께 물어요. 선생님은 괜찮다고 해요.",
+     "en": "I want to open the window in the classroom. I ask the teacher. The teacher says yes."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "گوینده چه می‌خواهد؟",
+      "options": [
+       "صبر کنند",
+       "بروند",
+       "بخوابند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "می‌شود اینجا بنشینم؟"
+      },
+      {
+       "s": "B",
+       "t": "متأسفم، نمی‌شود."
+      },
+      {
+       "s": "A",
+       "t": "چرا؟"
+      },
+      {
+       "s": "B",
+       "t": "جا نیست."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "학생: 여기에 앉아도 돼요?\n직원: 죄송하지만 안 돼요. 이 자리는 예약됐어요.\n학생: 그럼 저기는요?\n직원: 네, 저기는 괜찮아요.",
+     "en": "Student: Can I sit here?\nStaff: Sorry, you can't. This seat is reserved.\nStudent: What about there?\nStaff: Yes, that's fine."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "پاسخ: متأسفم، ______",
+      "answers": [
+       "نمی‌شود"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "دلیل: ______ نیست",
+      "answers": [
+       "جا"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) می‌شود پنجره را باز ___؟\n2) بله، ___. (of course)\n3) می‌توانید به من کمک ___؟",
+    "trans": {
+     "ko": "1) 여기에 앉아도 돼요? 2) 창문을 열어도 돼요? 3) 문을 닫아 주실래요?",
+     "en": "1) Can I sit here? 2) Can I open the window? 3) Can you close the door?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "می‌شود پنجره را باز ___؟",
+      "options": [
+       "کنم",
+       "می‌کنم",
+       "کردم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بله، ___. (of course)",
+      "options": [
+       "البته",
+       "شاید",
+       "هرگز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "می‌توانید به من کمک ___؟",
+      "options": [
+       "کنید",
+       "می‌کنید",
+       "کردید"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! می‌شود اینجا (1)؟ بَله، (2). ممنون! لطفاً یک (3) صبر کنید.",
+    "trans": {
+     "ko": "저는 교실에서 창문을 열고 싶어요. 선생님께 물어요. 선생님은 물론이라고 해요. 저는 감사하다고 말해요.",
+     "en": "I want to open the window in the classroom. I ask the teacher. The teacher says of course. I say thank you."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بنشینم",
+       "می‌نشینم",
+       "نشستم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "البته",
+       "شاید",
+       "هرگز"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "لحظه",
+       "لحظهای",
+       "لحظهها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "اطلاعیه\nپنجره را باز نکنید.\nلطفاً دَر را ببندید.\nتلفن نکنید.",
+    "trans": {
+     "ko": "도서관 안내\n책을 빌릴 수 있어요.\n전화는 할 수 없어요.",
+     "en": "LIBRARY SIGN\nYou can borrow books.\nYou can't make phone calls."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "چه چیزی ممنوع است؟",
+      "options": [
+       "باز کردن پنجره",
+       "بستن در",
+       "نشستن"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "چه چیزی لازم است؟",
+      "options": [
+       "بستن در",
+       "تلفن",
+       "غذا"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا می‌خواهد پنجره را باز کند. علی می‌گوید البته. مینا پنجره را باز می‌کند.",
+    "trans": {
+     "ko": "지나는 펜을 빌려도 되냐고 물어요. 친구는 물론이라고 해요. 지나는 펜을 금방 돌려줘요.",
+     "en": "Gina asks, Can I borrow your pen? Her friend says of course. Gina gives the pen back soon."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "علی می‌گوید نه.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا پنجره را باز می‌کند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "پنجره بزرگ است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "می‌شود اینجا بنشینم؟",
+    "read": "mi-shavad āynjā beneshinam?",
+    "ko": "여기에 앉아도 돼요?",
+    "en": "Can I sit here?",
+    "situation": {
+     "ko": "허락을 구할 때",
+     "en": "Asking for permission"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "می‌شود پنجره را باز کنم؟",
+    "read": "mi-shavad panjare rā bāz konam?",
+    "ko": "네, 물론이죠.",
+    "en": "Yes, of course.",
+    "situation": {
+     "ko": "허락할 때",
+     "en": "Giving permission"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "می‌توانید به من کمک کنید؟",
+    "read": "mi-tovānid be man komak konid?",
+    "ko": "죄송하지만 안 돼요.",
+    "en": "Sorry, you can't.",
+    "situation": {
+     "ko": "거절할 때",
+     "en": "Saying no"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "البته، بفرمایید.",
+    "read": "ālbatte, befarmāyid.",
+    "ko": "창문을 열어 주실래요?",
+    "en": "Can you open the window?",
+    "situation": {
+     "ko": "부탁할 때",
+     "en": "Asking for help"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "متأسفم، نمی‌شود.",
+    "read": "motāssefam, nemi-shavad.",
+    "ko": "펜을 빌려도 돼요?",
+    "en": "Can I borrow your pen?",
+    "situation": {
+     "ko": "빌릴 때",
+     "en": "Borrowing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "یک لحظه صبر کنید.",
+    "read": "yek lahze sabr konid.",
+    "ko": "저를 도와줄 수 있어요?",
+    "en": "Can you help me?",
+    "situation": {
+     "ko": "도움을 청할 때",
+     "en": "Asking for help"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "لطفا به من تلفن کنید.",
+    "read": "lotfan be man talefon konid.",
+    "ko": "잠깐만 기다려 주세요.",
+    "en": "Wait a moment, please.",
+    "situation": {
+     "ko": "기다리게 할 때",
+     "en": "Asking to wait"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "خیلی ممنون.",
+    "read": "khili mamnun.",
+    "ko": "제게 전화해 주세요.",
+    "en": "Please call me.",
+    "situation": {
+     "ko": "부탁할 때",
+     "en": "Making a request"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "می‌شود ~ کنم؟",
+    "read": "mi-shavad ~ konam?",
+    "ko": "~해도 돼요?",
+    "en": "Can I ~?"
+   },
+   {
+    "id": "w2",
+    "t": "می‌توانید ~ کنید؟",
+    "read": "mi-tovānid ~ konid?",
+    "ko": "~해 주실래요?",
+    "en": "Can you ~?"
+   },
+   {
+    "id": "w3",
+    "t": "البته.",
+    "read": "ālbatte.",
+    "ko": "네, 물론이죠.",
+    "en": "Yes, of course."
+   },
+   {
+    "id": "w4",
+    "t": "متأسفم، نمی‌شود.",
+    "read": "motāssefam, nemi-shavad.",
+    "ko": "죄송하지만 안 돼요.",
+    "en": "Sorry, you can't."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 허락을 구하는 문장 하나와 부탁하는 문장 하나를 써 보세요.",
+    "en": "Write one sentence asking permission and one asking a friend for help."
+   },
+   "must_include": [
+    {
+     "label": "می‌شود ~؟",
+     "match": [
+      "می‌شود"
+     ]
+    },
+    {
+     "label": "می‌توانید ~؟",
+     "match": [
+      "می‌توانید"
+     ]
+    },
+    {
+     "label": "البته",
+     "match": [
+      "البته"
+     ]
+    }
+   ],
+   "model": "می‌شود اینجا بنشینم؟ می‌توانید کمک کنید؟ البته، بفرمایید.",
+   "model_trans": {
+    "ko": "여기에 앉아도 돼요? 저를 도와줄 수 있어요? 부탁해요.",
+    "en": "Can I sit here? Can you help me? Please."
+   }
+  }
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "fa_a1_u34",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 34,
+  "concept": "A1.U34",
+  "status": "live",
+  "title": {
+   "target": "راه نشان دادن",
+   "ko": "길 안내하기",
+   "en": "Giving directions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "مُستَقیم رَفتَن",
+   "pos": "verb",
+   "read": "mostaqim raftan",
+   "ko": "직진하다",
+   "en": "go straight",
+   "ex": {
+    "t": "مستقیم بروید.",
+    "read": "mostaqim berowyd.",
+    "ko": "직진하세요.",
+    "en": "Go straight."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "بِه چَپ پیچیدَن",
+   "pos": "verb",
+   "read": "be chap pichidan",
+   "ko": "왼쪽으로 돌다",
+   "en": "turn left",
+   "ex": {
+    "t": "به چپ بپیچید.",
+    "read": "be chap bepichid.",
+    "ko": "다음 길에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next street."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "بِه راست پیچیدَن",
+   "pos": "verb",
+   "read": "be rāst pichidan",
+   "ko": "오른쪽으로 돌다",
+   "en": "turn right",
+   "ex": {
+    "t": "به راست بپیچید.",
+    "read": "be rāst bepichid.",
+    "ko": "신호등에서 오른쪽으로 도세요.",
+    "en": "Turn right at the traffic lights."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "خیابان",
+   "pos": "noun",
+   "read": "khiyābān",
+   "ko": "길",
+   "en": "street",
+   "ex": {
+    "t": "این خیابان را دنبال کنید.",
+    "read": "in khiyābān rā denbāl konid.",
+    "ko": "이 길을 따라가세요.",
+    "en": "Follow this street."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "نَبش",
+   "pos": "noun",
+   "read": "nabsh",
+   "ko": "모퉁이",
+   "en": "corner",
+   "ex": {
+    "t": "در نبش خیابان بپیچید.",
+    "read": "dar nabshe khiyābān bepichid.",
+    "ko": "모퉁이에서 오른쪽으로 도세요.",
+    "en": "Turn right at the corner."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "چَراغ راهنُمایی",
+   "pos": "noun",
+   "read": "charāgh rāhnomāyi",
+   "ko": "신호등",
+   "en": "traffic lights",
+   "ex": {
+    "t": "در چراغ راهنمایی به چپ بپیچید.",
+    "read": "dar charāgh rāhnomāyi be chap bepichid.",
+    "ko": "신호등에서 왼쪽으로 도세요.",
+    "en": "Turn left at the traffic lights."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "رَد شُدَن",
+   "pos": "verb",
+   "read": "rad shodan",
+   "ko": "건너다",
+   "en": "cross",
+   "ex": {
+    "t": "از خیابان رد شوید.",
+    "read": "āz khiyābān rad showyd.",
+    "ko": "길을 건너세요.",
+    "en": "Cross the road."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "بَعدی",
+   "pos": "adj",
+   "read": "ba'di",
+   "ko": "다음",
+   "en": "next",
+   "ex": {
+    "t": "خیابان بعدی را بگیرید.",
+    "read": "khiyābāne ba'di rā begirid.",
+    "ko": "다음 길에서 도세요.",
+    "en": "Turn at the next street."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "دور",
+   "pos": "adv",
+   "read": "dur",
+   "ko": "멀리",
+   "en": "far",
+   "ex": {
+    "t": "آیا اینجا دور است؟",
+    "read": "āyā āynjā dur ast?",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "نَزدیک",
+   "pos": "adj",
+   "read": "nazdik",
+   "ko": "가까운",
+   "en": "near",
+   "ex": {
+    "t": "ایستگاه نزدیک اینجاست.",
+    "read": "āystgāh nazdike āynjāst.",
+    "ko": "역은 여기서 가까워요.",
+    "en": "The station is near here."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "길 안내: مستقیم بروید · به چپ / راست بپیچید · از خیابان رد شوید",
+   "en": "Directions: مستقیم بروید · به چپ / راست بپیچید · از خیابان رد شوید"
+  },
+  "explain": {
+   "ko": "길 안내는 정중한 명령형(어간 + ید)으로 합니다: مستقیم بروید(직진하세요), به چپ بپیچید(왼쪽으로 도세요), به راست بپیچید(오른쪽으로 도세요), از خیابان رد شوید(길을 건너세요). 위치어: در چراغ راهنمایی(신호등에서) · در نبش(모퉁이에서) · خیابان بعدی(다음 길). 거리는 'دور است / نزدیک است': ایستگاه نزدیک اینجاست. 묻는 말: 'ایستگاه کجاست؟' 또는 'از اینجا دور است؟'.",
+   "en": "Give directions with the polite imperative (stem + ید): مستقیم بروید ('go straight'), به چپ بپیچید ('turn left'), به راست بپیچید, از خیابان رد شوید ('cross the street'). Location words: در چراغ راهنمایی (at the lights) · در نبش (at the corner) · خیابان بعدی (next street). Distance: دور است / نزدیک است: ایستگاه نزدیک اینجاست. Ask ایستگاه کجاست؟ or از اینجا دور است؟."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "مستقیم بروید",
+     "직진하세요",
+     "مستقیم بروید."
+    ],
+    [
+     "به چپ بپیچید",
+     "왼쪽으로 도세요",
+     "در چراغ به چپ بپیچید."
+    ],
+    [
+     "به راست بپیچید",
+     "오른쪽으로 도세요",
+     "در نبش به راست بپیچید."
+    ],
+    [
+     "رد شوید",
+     "건너세요",
+     "از خیابان رد شوید."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'به'는 방향을 나타냅니다.",
+    "en": "به marks the direction."
+   },
+   {
+    "ko": "'در'는 지점을 나타냅니다.",
+    "en": "در marks the point."
+   },
+   {
+    "ko": "'دور / نزدیک'은 거리입니다.",
+    "en": "دور / نزدیک = far / near."
+   }
+  ],
+  "examples": [
+   {
+    "t": "مستقیم بروید.",
+    "read": "mostaqim berowyd.",
+    "ko": "직진하세요.",
+    "en": "Go straight."
+   },
+   {
+    "t": "به چپ بپیچید.",
+    "read": "be chap bepichid.",
+    "ko": "다음 길에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next street."
+   },
+   {
+    "t": "در چراغ راهنمایی به راست بپیچید.",
+    "read": "dar charāgh rāhnomāyi be rāst bepichid.",
+    "ko": "신호등에서 오른쪽으로 도세요.",
+    "en": "Turn right at the traffic lights."
+   },
+   {
+    "t": "از خیابان رد شوید.",
+    "read": "āz khiyābān rad showyd.",
+    "ko": "길을 건너세요.",
+    "en": "Cross the road."
+   },
+   {
+    "t": "ایستگاه نزدیک اینجاست.",
+    "read": "āystgāh nazdike āynjāst.",
+    "ko": "역은 여기서 가까워요.",
+    "en": "The station is near here."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ بروید. (straight)",
+    "options": [
+     "مستقیم",
+     "چپ",
+     "راست"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "به ___ بپیچید. (left)",
+    "options": [
+     "چپ",
+     "راست؟",
+     "جلو"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "از خیابان ___ شوید. (cross)",
+    "options": [
+     "رد",
+     "رفت",
+     "آمد"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "ایستگاه ___ اینجاست. (near)",
+    "options": [
+     "نزدیک",
+     "دور",
+     "بزرگ"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ببخشید، ایستگاه کجاست؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 우체국이 어디에 있어요?",
+     "en": "(Question) Where is the post office?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "مستقیم بروید.",
+       "ده سال دارم.",
+       "ساعت نه."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "از اینجا دور است؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 여기서 멀어요?",
+     "en": "(Question) Is it far from here?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "نه، نزدیک است.",
+       "من معلم هستم.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ببخشید، بانک کجاست؟"
+      },
+      {
+       "s": "B",
+       "t": "مستقیم بروید. در چراغ به چپ بپیچید."
+      },
+      {
+       "s": "A",
+       "t": "دور است؟"
+      },
+      {
+       "s": "B",
+       "t": "نه، نزدیک است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다. 은행이 어디에 있어요?\nB: 직진하세요. 신호등에서 왼쪽으로 도세요.\nA: 먼가요?\nB: 아니요, 가까워요. 은행은 오른쪽에 있어요.",
+     "en": "A: Excuse me. Where is the bank?\nB: Go straight. Turn left at the traffic lights.\nA: Is it far?\nB: No, it's near. The bank is on the right."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "بانک کجاست؟",
+      "options": [
+       "در چراغ به چپ",
+       "در چراغ به راست",
+       "جلوی پارک"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "مستقیم بروید. در نبش به راست بپیچید. از خیابان رد شوید. ایستگاه آنجاست."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "역에서 직진하세요. 모퉁이에서 오른쪽으로 도세요. 학교는 왼쪽에 있어요. 걸어서 5분이에요.",
+     "en": "Go straight from the station. Turn right at the corner. The school is on the left. It's five minutes on foot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "ایستگاه کجاست؟",
+      "options": [
+       "آنجا",
+       "اینجا",
+       "دور"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "پارک کجاست؟"
+      },
+      {
+       "s": "B",
+       "t": "مستقیم بروید."
+      },
+      {
+       "s": "A",
+       "t": "بعد چه کنم؟"
+      },
+      {
+       "s": "B",
+       "t": "به چپ بپیچید."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "손님: 실례합니다. 호텔이 어디에 있어요?\n행인: 길을 건너세요. 그다음에 오른쪽으로 도세요.\n손님: 먼가요?\n행인: 아니요, 3분이에요.",
+     "en": "Guest: Excuse me. Where is the hotel?\nPasser-by: Cross the road. Then turn right.\nGuest: Is it far?\nPasser-by: No, it's three minutes."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "اول: ______ بروید",
+      "answers": [
+       "مستقیم"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "بعد: به ______ بپیچید",
+      "answers": [
+       "چپ"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ بروید. (straight)\n2) به ___ بپیچید. (left)\n3) از خیابان ___ شوید. (cross)",
+    "trans": {
+     "ko": "1) 직진하세요. 2) 다음 길에서 왼쪽으로 도세요. 3) 신호등에서 오른쪽으로 도세요.",
+     "en": "1) Go straight. 2) Turn left at the next street. 3) Turn right at the traffic lights."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ بروید. (straight)",
+      "options": [
+       "مستقیم",
+       "چپ",
+       "راست"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "به ___ بپیچید. (left)",
+      "options": [
+       "چپ",
+       "راست؟",
+       "جلو"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "از خیابان ___ شوید. (cross)",
+      "options": [
+       "رد",
+       "رفت",
+       "آمد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "ببخشید، (1) کجاست؟ مستقیم بروید. در (2) به چپ بپیچید. ایستگاه (3) است.",
+    "trans": {
+     "ko": "역에서 직진하세요. 모퉁이에서 오른쪽으로 도세요. 학교는 왼쪽에 있어요. 걸어서 5분이에요.",
+     "en": "Go straight from the station. Turn right at the corner. The school is on the left. It's five minutes on foot."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "بانک",
+       "بانکی",
+       "بانکها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "چراغ",
+       "چراغی",
+       "چراغها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "نزدیک",
+       "دور",
+       "بزرگ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "نقشه\nمستقیم: ۲ خیابان\nبعد: به راست\nبانک: کنار پارک",
+    "trans": {
+     "ko": "길 안내\n역 → 공원: 직진\n공원 → 학교: 왼쪽",
+     "en": "DIRECTIONS\nStation → park: straight\nPark → school: left"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "اول چه کنیم؟",
+      "options": [
+       "مستقیم برویم",
+       "به راست بپیچیم",
+       "برگردیم"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "بانک کجاست؟",
+      "options": [
+       "کنار پارک",
+       "جلوی مدرسه",
+       "پشت ایستگاه"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "علی گم شده است. او بانک را می‌خواهد. مینا می‌گوید مستقیم برود و به چپ بپیچد.",
+    "trans": {
+     "ko": "지나는 호텔을 찾고 있어요. 그녀는 행인에게 길을 물어요. 호텔은 가까워요.",
+     "en": "Gina is looking for the hotel. She asks a passer-by for the way. The hotel is near."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا می‌گوید به راست بپیچد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "علی بانک را می‌خواهد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "بانک دور است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ببخشید، ایستگاه کجاست؟",
+    "read": "bebakhshid, āystgāh kojāst?",
+    "ko": "실례합니다, 우체국이 어디에 있어요?",
+    "en": "Excuse me, where is the post office?",
+    "situation": {
+     "ko": "길을 물을 때",
+     "en": "Asking the way"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "مستقیم بروید.",
+    "read": "mostaqim berowyd.",
+    "ko": "직진하세요.",
+    "en": "Go straight.",
+    "situation": {
+     "ko": "직진을 안내할 때",
+     "en": "Telling someone to go straight"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "در چراغ راهنمایی به چپ بپیچید.",
+    "read": "dar charāgh rāhnomāyi be chap bepichid.",
+    "ko": "다음 길에서 왼쪽으로 도세요.",
+    "en": "Turn left at the next street.",
+    "situation": {
+     "ko": "왼쪽을 안내할 때",
+     "en": "Telling someone to turn left"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "در نبش به راست بپیچید.",
+    "read": "dar nabsh be rāst bepichid.",
+    "ko": "신호등에서 오른쪽으로 도세요.",
+    "en": "Turn right at the traffic lights.",
+    "situation": {
+     "ko": "오른쪽을 안내할 때",
+     "en": "Telling someone to turn right"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "از خیابان رد شوید.",
+    "read": "āz khiyābān rad showyd.",
+    "ko": "우체국은 왼쪽에 있어요.",
+    "en": "The post office is on the left.",
+    "situation": {
+     "ko": "위치를 말할 때",
+     "en": "Saying where it is"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "آیا اینجا دور است؟",
+    "read": "āyā āynjā dur ast?",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?",
+    "situation": {
+     "ko": "거리를 물을 때",
+     "en": "Asking the distance"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "نه، نزدیک است.",
+    "read": "na, nazdik ast.",
+    "ko": "아니요, 가까워요.",
+    "en": "No, it's near.",
+    "situation": {
+     "ko": "가깝다고 말할 때",
+     "en": "Saying it's near"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "خیلی ممنون.",
+    "read": "khili mamnun.",
+    "ko": "감사합니다!",
+    "en": "Thank you!",
+    "situation": {
+     "ko": "고마움을 말할 때",
+     "en": "Thanking"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ کجاست؟",
+    "read": "~ kojāst?",
+    "ko": "직진하세요.",
+    "en": "Go straight."
+   },
+   {
+    "id": "w2",
+    "t": "مستقیم بروید.",
+    "read": "mostaqim berowyd.",
+    "ko": "~에서 왼쪽으로 도세요.",
+    "en": "Turn left at ~."
+   },
+   {
+    "id": "w3",
+    "t": "به چپ بپیچید.",
+    "read": "be chap bepichid.",
+    "ko": "~은 왼쪽/오른쪽에 있어요.",
+    "en": "~ is on the left / right."
+   },
+   {
+    "id": "w4",
+    "t": "~ نزدیک اینجاست.",
+    "read": "~ nazdike āynjāst.",
+    "ko": "여기서 멀어요?",
+    "en": "Is it far from here?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "역에서 학교까지 가는 길을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences telling the way from the station to the school."
+   },
+   "must_include": [
+    {
+     "label": "~ کجاست",
+     "match": [
+      "کجاست"
+     ]
+    },
+    {
+     "label": "مستقیم",
+     "match": [
+      "مستقیم"
+     ]
+    },
+    {
+     "label": "به چپ",
+     "match": [
+      "چپ"
+     ]
+    }
+   ],
+   "model": "ایستگاه کجاست؟ مستقیم بروید. به چپ بپیچید. ایستگاه نزدیک است.",
+   "model_trans": {
+    "ko": "직진하세요. 신호등에서 오른쪽으로 도세요. 학교는 왼쪽에 있어요.",
+    "en": "Go straight. Turn right at the traffic lights. The school is on the left."
+   }
+  }
+ }
+}

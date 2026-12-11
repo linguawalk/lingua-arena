@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "fa_a1_u32",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 32,
+  "concept": "A1.U32",
+  "status": "live",
+  "title": {
+   "target": "الان چه می‌کنید؟",
+   "ko": "지금 하는 일",
+   "en": "What are you doing now?"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "اَلان",
+   "pos": "adv",
+   "read": "alān",
+   "ko": "지금",
+   "en": "now",
+   "ex": {
+    "t": "من الان درس می‌خوانم.",
+    "read": "man alān dars mi-khānam.",
+    "ko": "저는 지금 공부해요.",
+    "en": "I am studying now."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "خوانْدَن",
+   "pos": "verb",
+   "read": "khāndan",
+   "ko": "읽다",
+   "en": "read",
+   "ex": {
+    "t": "او دارد کتاب می‌خواند.",
+    "read": "u dārad ketāb mi-khānad.",
+    "ko": "그는 책을 읽고 있어요.",
+    "en": "He is reading a book."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "نِوِشتَن",
+   "pos": "verb",
+   "read": "neveshtan",
+   "ko": "쓰다",
+   "en": "write",
+   "ex": {
+    "t": "من دارم نامه می‌نویسم.",
+    "read": "man dāram nāme mi-neuysam.",
+    "ko": "저는 편지를 쓰고 있어요.",
+    "en": "I am writing a letter."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "گوش دادَن",
+   "pos": "verb",
+   "read": "gush dādan",
+   "ko": "듣다",
+   "en": "listen",
+   "ex": {
+    "t": "او دارد به موسیقی گوش می‌دهد.",
+    "read": "u dārad be musiqi gush mi-dahad.",
+    "ko": "그녀는 음악을 듣고 있어요.",
+    "en": "She is listening to music."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "تَماشا کَردَن",
+   "pos": "verb",
+   "read": "tamāshā kardan",
+   "ko": "보다",
+   "en": "watch",
+   "ex": {
+    "t": "ما داریم تلویزیون تماشا می‌کنیم.",
+    "read": "mā dāreym televizivn tamāshā mi-konim.",
+    "ko": "우리는 텔레비전을 보고 있어요.",
+    "en": "We are watching TV."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "خوردَن",
+   "pos": "verb",
+   "read": "khurdan",
+   "ko": "먹다",
+   "en": "eat",
+   "ex": {
+    "t": "آنها دارند ناهار می‌خورند.",
+    "read": "ānhā dārand nāhār mi-khurand.",
+    "ko": "그들은 점심을 먹고 있어요.",
+    "en": "They are eating lunch."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "نوشیدَن",
+   "pos": "verb",
+   "read": "nushidan",
+   "ko": "마시다",
+   "en": "drink",
+   "ex": {
+    "t": "من دارم آب می‌نوشم.",
+    "read": "man dāram āb mi-nusham.",
+    "ko": "저는 물을 마시고 있어요.",
+    "en": "I am drinking water."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "دَرس خوانْدَن",
+   "pos": "verb",
+   "read": "dars khāndan",
+   "ko": "공부하다",
+   "en": "study",
+   "ex": {
+    "t": "من دارم انگلیسی درس می‌خوانم.",
+    "read": "man dāram engelisi dars mi-khānam.",
+    "ko": "저는 영어를 공부하고 있어요.",
+    "en": "I am studying English."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "مُنتَظِر بودَن",
+   "pos": "verb",
+   "read": "montazer budan",
+   "ko": "기다리다",
+   "en": "wait",
+   "ex": {
+    "t": "من منتظر اتوبوس هستم.",
+    "read": "man montazere ātubus hastam.",
+    "ko": "저는 버스를 기다리고 있어요.",
+    "en": "I am waiting for the bus."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "هَم‌اکنون",
+   "pos": "adv",
+   "read": "ham-āknun",
+   "ko": "지금 막",
+   "en": "right now",
+   "ex": {
+    "t": "من هم‌اکنون مشغول هستم.",
+    "read": "man ham-āknun mashghul hastam.",
+    "ko": "저는 지금 바빠요.",
+    "en": "I'm busy right now."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "지금 하는 일: دارم + 현재형 · الان · هم‌اکنون",
+   "en": "Now: دارم + present · الان · هم‌اکنون"
+  },
+  "explain": {
+   "ko": "지금 진행 중인 동작은 '조동사 داشتن(현재형) + 현재형 동사'로 말합니다: دارم کتاب می‌خوانم(나는 지금 책을 읽고 있다). داشتن 변화: دارم · داری · دارد · داریم · دارید · دارند. 진행형은 보통 구어에서 쓰며, 문어에서는 단순 현재형으로도 같은 뜻을 냅니다. 시간 부사: الان(지금) · هم‌اکنون(바로 지금). 묻는 말: 'الان چه می‌کنید؟'.",
+   "en": "An action in progress uses the auxiliary داشتن (present) + present verb: دارم کتاب می‌خوانم ('I am reading a book'). داشتن: دارم · داری · دارد · داریم · دارید · دارند. The progressive is mostly spoken; written Persian can use the plain present. Time words: الان (now) · هم‌اکنون (right now). Ask الان چه می‌کنید؟."
+  },
+  "table": {
+   "head": [
+    "ضمیر",
+    "داشتن",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "من",
+     "دارم",
+     "دارم می‌خوانم."
+    ],
+    [
+     "او",
+     "دارد",
+     "دارد می‌خوانَد."
+    ],
+    [
+     "ما",
+     "داریم",
+     "داریم تماشا می‌کنیم."
+    ],
+    [
+     "آنها",
+     "دارند",
+     "دارند می‌خورند."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'دارم'은 인칭에 맞게 변합니다.",
+    "en": "دارم inflects for person."
+   },
+   {
+    "ko": "본동사는 현재형(می‌ + 어간)입니다.",
+    "en": "The main verb is present."
+   },
+   {
+    "ko": "구어체에서 흔히 씁니다.",
+    "en": "Mostly colloquial."
+   }
+  ],
+  "examples": [
+   {
+    "t": "من الان درس می‌خوانم.",
+    "read": "man alān dars mi-khānam.",
+    "ko": "저는 지금 공부하고 있어요.",
+    "en": "I am studying now."
+   },
+   {
+    "t": "او دارد کتاب می‌خواند.",
+    "read": "u dārad ketāb mi-khānad.",
+    "ko": "그는 책을 읽고 있어요.",
+    "en": "He is reading a book."
+   },
+   {
+    "t": "من دارم نامه می‌نویسم.",
+    "read": "man dāram nāme mi-neuysam.",
+    "ko": "그들은 점심을 먹고 있어요.",
+    "en": "They are eating lunch."
+   },
+   {
+    "t": "او دارد به موسیقی گوش می‌دهد.",
+    "read": "u dārad be musiqi gush mi-dahad.",
+    "ko": "당신은 무엇을 하고 있어요?",
+    "en": "What are you doing?"
+   },
+   {
+    "t": "آنها دارند ناهار می‌خورند.",
+    "read": "ānhā dārand nāhār mi-khurand.",
+    "ko": "저는 버스를 기다리고 있어요.",
+    "en": "I am waiting for the bus."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "من الان ___ می‌خوانم.",
+    "options": [
+     "درس",
+     "درسی",
+     "درسها"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "او ___ کتاب می‌خواند.",
+    "options": [
+     "دارد",
+     "دارم",
+     "دارند"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ما ___ تلویزیون تماشا می‌کنیم.",
+    "options": [
+     "داریم",
+     "دارد",
+     "دارم"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "آنها دارند ناهار ___.",
+    "options": [
+     "می‌خورند",
+     "می‌خورم",
+     "می‌خورد"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "الان چه می‌کنید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무엇을 하고 있어요?",
+     "en": "(Question) What are you doing?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "دارم درس می‌خوانم.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "او چه می‌خواند؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 당신은 공부하고 있어요?",
+     "en": "(Question) Are you studying?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "کتاب می‌خواند.",
+       "ساعت نه است.",
+       "اهل سئول است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "الان چه می‌کنی؟"
+      },
+      {
+       "s": "B",
+       "t": "دارم درس می‌خوانم. تو چه؟"
+      },
+      {
+       "s": "A",
+       "t": "دارم موسیقی گوش می‌دهم."
+      },
+      {
+       "s": "B",
+       "t": "چه خوب!"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 무엇을 하고 있어요?\nB: 저는 영어를 공부하고 있어요. 당신은요?\nA: 저는 음악을 듣고 있어요.\nB: 어떤 음악이에요?",
+     "en": "A: What are you doing?\nB: I'm studying English. And you?\nA: I'm listening to music.\nB: What music?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "A چه می‌کند؟",
+      "options": [
+       "موسیقی گوش می‌دهد",
+       "درس می‌خواند",
+       "غذا می‌خورد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "من الان دارم نامه می‌نویسم. برادرم دارد تلویزیون تماشا می‌کند. مادرم دارد آشپزی می‌کند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "지금은 일요일 오후예요. 아빠는 신문을 읽고 있어요. 엄마는 요리하고 있어요. 저는 텔레비전을 보고 있어요.",
+     "en": "It is Sunday afternoon. Dad is reading the newspaper. Mum is cooking. I am watching TV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "برادر گوینده چه می‌کند؟",
+      "options": [
+       "تلویزیون تماشا می‌کند",
+       "نامه می‌نویسد",
+       "آشپزی می‌کند"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "الان چه می‌کنی؟"
+      },
+      {
+       "s": "B",
+       "t": "دارم آب می‌نوشم."
+      },
+      {
+       "s": "A",
+       "t": "برادرت چه؟"
+      },
+      {
+       "s": "B",
+       "t": "دارد کتاب می‌خواند."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 지금 무엇을 하고 있어요?\n손님: 저는 버스를 기다리고 있어요.\n직원: 어디에 가요?\n손님: 시청에 가요.",
+     "en": "Clerk: What are you doing now?\nGuest: I'm waiting for the bus.\nClerk: Where are you going?\nGuest: I'm going to the city hall."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "مینا: دارم ______ می‌نوشم",
+      "answers": [
+       "آب"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "برادر: ______ می‌خواند",
+      "answers": [
+       "کتاب"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) من الان ___ می‌خوانم.\n2) او ___ کتاب می‌خواند.\n3) ما ___ تلویزیون تماشا می‌کنیم.",
+    "trans": {
+     "ko": "1) 저는 지금 공부하고 있어요. 2) 그는 책을 읽고 있어요. 3) 그들은 점심을 먹고 있어요.",
+     "en": "1) I am studying now. 2) He is reading a book. 3) They are eating lunch."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من الان ___ می‌خوانم.",
+      "options": [
+       "درس",
+       "درسی",
+       "درسها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "او ___ کتاب می‌خواند.",
+      "options": [
+       "دارد",
+       "دارم",
+       "دارند"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ما ___ تلویزیون تماشا می‌کنیم.",
+      "options": [
+       "داریم",
+       "دارد",
+       "دارم"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! الان دارم (1) می‌نویسم. برادرم (2) می‌کند. ما (3) مشغول هستیم.",
+    "trans": {
+     "ko": "지금은 일요일 오후예요. 아빠는 신문을 읽고 있어요. 엄마는 요리하고 있어요. 저는 텔레비전을 보고 있어요.",
+     "en": "It is Sunday afternoon. Dad is reading the newspaper. Mum is cooking. I am watching TV."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "نامه",
+       "نامهای",
+       "نامهها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "آشپزی",
+       "آشپزیم",
+       "آشپزیها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "هم‌اکنون",
+       "همیشه",
+       "هرگز"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "پیام‌ها\nعلی: الان درس می‌خوانم.\nمینا: دارم آب می‌نوشم.\nسارا: مشغولم.",
+    "trans": {
+     "ko": "문자 메시지\n지금 뭐 해? - 숙제하고 있어.\n나는 영화 보고 있어.",
+     "en": "TEXT MESSAGE\nWhat are you doing? - I'm doing my homework.\nI'm watching a film."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "علی الان چه می‌کند؟",
+      "options": [
+       "درس می‌خواند",
+       "آب می‌نوشد",
+       "مشغول است"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "مینا چه می‌کند؟",
+      "options": [
+       "آب می‌نوشد",
+       "درس می‌خواند",
+       "می‌خوابد"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "سارا الان در خانه است. او دارد نامه می‌نویسد. برادرش دارد تلویزیون تماشا می‌کند.",
+    "trans": {
+     "ko": "해나는 지금 카페에 있어요. 그녀는 커피를 마시고 있어요. 그녀는 책을 읽고 있지 않아요.",
+     "en": "Hana is in a cafe now. She is drinking coffee. She isn't reading a book."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "سارا در مدرسه است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "سارا نامه می‌نویسد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "برادر سارا غذا می‌خورد.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "من الان درس می‌خوانم.",
+    "read": "man alān dars mi-khānam.",
+    "ko": "무엇을 하고 있어요?",
+    "en": "What are you doing?",
+    "situation": {
+     "ko": "지금 하는 일을 물을 때",
+     "en": "Asking what someone is doing"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "من دارم نامه می‌نویسم.",
+    "read": "man dāram nāme mi-neuysam.",
+    "ko": "저는 공부하고 있어요.",
+    "en": "I'm studying.",
+    "situation": {
+     "ko": "내가 하는 일을 말할 때",
+     "en": "Saying what you are doing"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "او دارد کتاب می‌خواند.",
+    "read": "u dārad ketāb mi-khānad.",
+    "ko": "그는 텔레비전을 보고 있어요.",
+    "en": "He's watching TV.",
+    "situation": {
+     "ko": "다른 사람이 하는 일",
+     "en": "What someone else is doing"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "ما داریم تلویزیون تماشا می‌کنیم.",
+    "read": "mā dāreym televizivn tamāshā mi-konim.",
+    "ko": "그녀는 음악을 듣고 있어요.",
+    "en": "She's listening to music.",
+    "situation": {
+     "ko": "다른 사람이 하는 일",
+     "en": "What someone else is doing"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "آنها دارند ناهار می‌خورند.",
+    "read": "ānhā dārand nāhār mi-khurand.",
+    "ko": "우리는 점심을 먹고 있어요.",
+    "en": "We're having lunch.",
+    "situation": {
+     "ko": "함께 하는 일",
+     "en": "What we are doing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "الان چه می‌کنید؟",
+    "read": "alān che mi-konid?",
+    "ko": "저는 지금 바빠요.",
+    "en": "I'm busy right now.",
+    "situation": {
+     "ko": "지금 상태를 말할 때",
+     "en": "Saying how you are now"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "من هم‌اکنون مشغول هستم.",
+    "read": "man ham-āknun mashghul hastam.",
+    "ko": "당신은 지금 공부해요?",
+    "en": "Are you studying now?",
+    "situation": {
+     "ko": "확인할 때",
+     "en": "Checking"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "من منتظر اتوبوس هستم.",
+    "read": "man montazere ātubus hastam.",
+    "ko": "아니요, 저는 공부하지 않아요.",
+    "en": "No, I'm not studying.",
+    "situation": {
+     "ko": "아니라고 말할 때",
+     "en": "Saying no"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "من دارم ~ می‌کنم.",
+    "read": "man dāram ~ mi-konam.",
+    "ko": "저는 지금 ~하고 있어요.",
+    "en": "I am ~ing now."
+   },
+   {
+    "id": "w2",
+    "t": "او دارد ~ می‌کند.",
+    "read": "u dārad ~ mi-konad.",
+    "ko": "그는 ~하고 있어요.",
+    "en": "He is ~ing."
+   },
+   {
+    "id": "w3",
+    "t": "ما داریم ~ می‌کنیم.",
+    "read": "mā dāreym ~ mi-konim.",
+    "ko": "당신은 ~하고 있어요?",
+    "en": "Are you ~ing?"
+   },
+   {
+    "id": "w4",
+    "t": "الان چه می‌کنید؟",
+    "read": "alān che mi-konid?",
+    "ko": "저는 ~하고 있지 않아요.",
+    "en": "I am not ~ing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "지금 하고 있는 일을 3문장으로 써 보세요.",
+    "en": "Write 3 sentences about what you are doing now."
+   },
+   "must_include": [
+    {
+     "label": "دارم ~",
+     "match": [
+      "دارم"
+     ]
+    },
+    {
+     "label": "او دارد ~",
+     "match": [
+      "دارد"
+     ]
+    },
+    {
+     "label": "الان ~",
+     "match": [
+      "الان"
+     ]
+    }
+   ],
+   "model": "الان دارم درس می‌خوانم. برادرم دارد تلویزیون تماشا می‌کند. ما مشغول هستیم.",
+   "model_trans": {
+    "ko": "저는 지금 영어를 공부하고 있어요. 저는 물을 마시고 있어요. 제 친구는 음악을 듣고 있어요.",
+    "en": "I am studying English now. I am drinking water. My friend is listening to music."
+   }
+  }
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "fa_a1_u36",
+  "lang": "fa",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 36,
+  "concept": "A1.U36",
+  "status": "live",
+  "title": {
+   "target": "هتل و رزرو",
+   "ko": "호텔과 예약",
+   "en": "Hotel and booking"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "هُتِل",
+   "pos": "noun",
+   "read": "hotel",
+   "ko": "호텔",
+   "en": "hotel",
+   "ex": {
+    "t": "هتل کنار ایستگاه است.",
+    "read": "hotel kenāre āystgāh ast.",
+    "ko": "호텔은 역 옆에 있어요.",
+    "en": "The hotel is next to the station."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "اتاق",
+   "pos": "noun",
+   "read": "ātāq",
+   "ko": "방",
+   "en": "room",
+   "ex": {
+    "t": "یک اتاق می‌خواهم.",
+    "read": "yek ātāq mi-khāham.",
+    "ko": "방이 필요해요.",
+    "en": "I need a room."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "اتاقِ یِک‌نَفَره",
+   "pos": "noun",
+   "read": "ātāqe yek-nafare",
+   "ko": "1인실",
+   "en": "single room",
+   "ex": {
+    "t": "آیا اتاق یک‌نفره دارید؟",
+    "read": "āyā ātāqe yek-nafare dārid?",
+    "ko": "1인실이 있어요?",
+    "en": "Do you have a single room?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "اتاقِ دو نَفَره",
+   "pos": "noun",
+   "read": "ātāqe du nafare",
+   "ko": "2인실",
+   "en": "double room",
+   "ex": {
+    "t": "یک اتاق دو نفره رزرو می‌کنم.",
+    "read": "yek ātāqe du nafare rezeru mi-konam.",
+    "ko": "2인실을 예약하고 싶어요.",
+    "en": "I'd like to book a double room."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "رِزِرو",
+   "pos": "noun",
+   "read": "rezeru",
+   "ko": "예약",
+   "en": "reservation",
+   "ex": {
+    "t": "من رزرو دارم.",
+    "read": "man rezeru dāram.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "شَب",
+   "pos": "noun",
+   "read": "shab",
+   "ko": "박",
+   "en": "night",
+   "ex": {
+    "t": "من دو شب می‌مانم.",
+    "read": "man du shab mi-mānam.",
+    "ko": "이틀 밤 묵어요.",
+    "en": "I stay for two nights."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "کِلید",
+   "pos": "noun",
+   "read": "kelid",
+   "ko": "열쇠",
+   "en": "key",
+   "ex": {
+    "t": "این کلید شماست.",
+    "read": "in kelide shomāst.",
+    "ko": "여기 열쇠 있어요.",
+    "en": "Here is your key."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "صُبحانِه",
+   "pos": "noun",
+   "read": "sobhāne",
+   "ko": "아침 식사",
+   "en": "breakfast",
+   "ex": {
+    "t": "آیا صبحانه شامل است؟",
+    "read": "āyā sobhāne shāmel ast?",
+    "ko": "아침 식사가 포함돼요?",
+    "en": "Is breakfast included?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "پَذیرِش",
+   "pos": "verb",
+   "read": "paziresh",
+   "ko": "체크인",
+   "en": "check in",
+   "ex": {
+    "t": "پذیرش ساعت ده است.",
+    "read": "paziresh sā'ate dah ast.",
+    "ko": "체크인은 몇 시예요?",
+    "en": "What time is check-in?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "تَرک",
+   "pos": "verb",
+   "read": "tark",
+   "ko": "체크아웃",
+   "en": "check out",
+   "ex": {
+    "t": "ترک اتاق ساعت ده است.",
+    "read": "tarke ātāq sā'ate dah ast.",
+    "ko": "체크아웃은 열 시예요.",
+    "en": "Check-out is at ten."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "예약: یک اتاق می‌خواهم · رزرو دارم · چند شب؟ · صبحانه",
+   "en": "Booking: یک اتاق می‌خواهم · رزرو دارم · چند شب؟ · صبحانه"
+  },
+  "explain": {
+   "ko": "방을 요청할 때는 'یک اتاق ~ می‌خواهم': یک اتاق دو نفره می‌خواهم(2인실 하나 원해요). 예약은 رزرو: رزرو دارم · رزرو می‌کنم. 박 수는 'چند شب؟'(몇 박이요?) / 'دو شب'. 아침식사: 'صبحانه شامل است؟'(조식 포함인가요?). 체크인 · 체크아웃은 'پذیرش · ترک اتاق'이라고 합니다. 열쇠는 کلید입니다. 예의 있는 요청: می‌خواستم ~ (~하고 싶었는데요).",
+   "en": "Request a room with یک اتاق ~ می‌خواهم: یک اتاق دو نفره می‌خواهم. Reservation: رزرو دارم · رزرو می‌کنم. Nights: چند شب؟ / دو شب. Breakfast: صبحانه شامل است؟. Check-in / out relate to پذیرش (reception) and ترک اتاق. Key: کلید. A polite request: می‌خواستم ~ ('I would like')."
+  },
+  "table": {
+   "head": [
+    "표현 / تعبیر",
+    "뜻 / معنی",
+    "예 / مثال"
+   ],
+   "rows": [
+    [
+     "اتاق یک‌نفره",
+     "1인실",
+     "اتاق یک‌نفره دارید؟"
+    ],
+    [
+     "اتاق دو نفره",
+     "2인실",
+     "اتاق دو نفره می‌خواهم."
+    ],
+    [
+     "رزرو دارم",
+     "예약했어요",
+     "من رزرو دارم."
+    ],
+    [
+     "چند شب؟",
+     "몇 박?",
+     "دو شب."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'رزرو'는 '예약'입니다.",
+    "en": "رزرو = reservation."
+   },
+   {
+    "ko": "'شامل است؟'는 '포함인가요?'입니다.",
+    "en": "شامل است؟ = included?"
+   },
+   {
+    "ko": "'ترک اتاق'는 체크아웃입니다.",
+    "en": "ترک اتاق = check-out."
+   }
+  ],
+  "examples": [
+   {
+    "t": "یک اتاق می‌خواهم.",
+    "read": "yek ātāq mi-khāham.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation."
+   },
+   {
+    "t": "آیا اتاق یک‌نفره دارید؟",
+    "read": "āyā ātāqe yek-nafare dārid?",
+    "ko": "2인실을 원해요.",
+    "en": "I'd like a double room."
+   },
+   {
+    "t": "من رزرو دارم.",
+    "read": "man rezeru dāram.",
+    "ko": "이틀 밤 묵어요.",
+    "en": "I stay for two nights."
+   },
+   {
+    "t": "من دو شب می‌مانم.",
+    "read": "man du shab mi-mānam.",
+    "ko": "아침 식사가 포함돼요?",
+    "en": "Is breakfast included?"
+   },
+   {
+    "t": "آیا صبحانه شامل است؟",
+    "read": "āyā sobhāne shāmel ast?",
+    "ko": "체크아웃은 열 시예요.",
+    "en": "Check-out is at ten."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "من ___ دارم. (reservation)",
+    "options": [
+     "رزرو",
+     "رزروی",
+     "رزروها"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "یک اتاق ___ می‌خواهم. (double)",
+    "options": [
+     "دو نفره",
+     "یک‌نفره",
+     "سه"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "چند ___؟ (nights)",
+    "options": [
+     "شب",
+     "شبی",
+     "شبها"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "آیا ___ شامل است؟ (breakfast)",
+    "options": [
+     "صبحانه",
+     "شام",
+     "ناهار؟"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "رزرو دارید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 몇 박이에요?",
+     "en": "(Question) How many nights?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "بله، رزرو دارم.",
+       "ده سال دارم.",
+       "در سئول."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "چند شب می‌مانید؟"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 체크아웃은 몇 시예요?",
+     "en": "(Question) What time is check-out?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "پاسخ مناسب کدام است؟",
+      "options": [
+       "دو شب.",
+       "من معلم هستم.",
+       "دوشنبه است."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "سلام. یک اتاق دو نفره می‌خواهم."
+      },
+      {
+       "s": "B",
+       "t": "چند شب؟"
+      },
+      {
+       "s": "A",
+       "t": "دو شب. صبحانه شامل است؟"
+      },
+      {
+       "s": "B",
+       "t": "بله، شامل است."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 안녕하세요. 방이 있어요?\nB: 네, 있어요. 1인실이에요, 2인실이에요?\nA: 2인실이요. 이틀 밤이요.\nB: 알겠습니다. 아침 식사는 포함돼요.",
+     "en": "A: Hello. Do you have a room?\nB: Yes, we do. Single or double?\nA: A double room. Two nights.\nB: OK. Breakfast is included."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "صبحانه چگونه است؟",
+      "options": [
+       "شامل است",
+       "شامل نیست",
+       "گران است"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "هتل کنار ایستگاه است. من رزرو دارم. اتاق من در طبقه سوم است. این کلید شماست."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 호텔에 이틀 밤 묵어요. 저는 2인실을 예약했어요. 체크아웃은 열 시예요.",
+     "en": "I stay at the hotel for two nights. I have a double room. Check-out is at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "هتل کجاست؟",
+      "options": [
+       "کنار ایستگاه",
+       "کنار پارک",
+       "جلوی بانک"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "سلام، بفرمایید."
+      },
+      {
+       "s": "B",
+       "t": "رزرو دارم."
+      },
+      {
+       "s": "A",
+       "t": "نام شما؟"
+      },
+      {
+       "s": "B",
+       "t": "کیم."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 안녕하세요. 예약이 있으세요?\n손님: 네. 제 이름은 김이에요.\n직원: 여기 열쇠 있어요. 방은 305호예요.\n손님: 감사합니다.",
+     "en": "Clerk: Hello. Do you have a reservation?\nGuest: Yes. My name is Kim.\nClerk: Here is your key. Your room is three oh five.\nGuest: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "مهمان: ______ دارم",
+      "answers": [
+       "رزرو"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "نام: ______",
+      "answers": [
+       "کیم"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) من ___ دارم. (reservation)\n2) یک اتاق ___ می‌خواهم. (double)\n3) آیا ___ شامل است؟ (breakfast)",
+    "trans": {
+     "ko": "1) 저는 예약이 있어요. 2) 2인실을 원해요. 3) 체크아웃은 열 시예요.",
+     "en": "1) I have a reservation. 2) I'd like a double room. 3) Check-out is at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "من ___ دارم. (reservation)",
+      "options": [
+       "رزرو",
+       "رزروی",
+       "رزروها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "یک اتاق ___ می‌خواهم. (double)",
+      "options": [
+       "دو نفره",
+       "یک‌نفره",
+       "سه"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "آیا ___ شامل است؟ (breakfast)",
+      "options": [
+       "صبحانه",
+       "شام",
+       "ناهار؟"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "سلام! من یک (1) دارم. دو (2) می‌مانم. (3) شامل است.",
+    "trans": {
+     "ko": "저는 호텔에 이틀 밤 묵어요. 저는 2인실을 예약했어요. 아침 식사는 포함돼요. 체크아웃은 열 시예요.",
+     "en": "I stay at the hotel for two nights. I have a double room. Breakfast is included. Check-out is at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "رزرو",
+       "رزروی",
+       "رزروها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "شب",
+       "شبی",
+       "شبها"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "صبحانه",
+       "صبحانهای",
+       "صبحانهها"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "هتل آرام\nاتاق یک‌نفره: ۴۰ دلار\nاتاق دو نفره: ۶۰ دلار\nصبحانه: شامل",
+    "trans": {
+     "ko": "호텔 안내\n체크인: 14:00\n체크아웃: 10:00",
+     "en": "HOTEL INFORMATION\nCheck-in: 14:00\nCheck-out: 10:00"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "اتاق دو نفره چند است؟",
+      "options": [
+       "۶۰ دلار",
+       "۴۰ دلار",
+       "۵۰ دلار"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "صبحانه چگونه است؟",
+      "options": [
+       "شامل است",
+       "جدا است",
+       "نیست"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "مینا یک اتاق دو نفره رزرو می‌کند. او دو شب می‌ماند. صبحانه شامل است.",
+    "trans": {
+     "ko": "지나는 호텔에 가요. 그녀는 1인실을 예약했어요. 그녀는 사흘 밤 묵어요.",
+     "en": "Gina goes to the hotel. She has a single room. She stays for three nights."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "مینا اتاق یک‌نفره رزرو می‌کند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "مینا دو شب می‌ماند.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "هتل گران است.",
+      "options": [
+       "درست",
+       "نادرست",
+       "ذکر نشده"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "من رزرو دارم.",
+    "read": "man rezeru dāram.",
+    "ko": "방이 있어요?",
+    "en": "Do you have a room?",
+    "situation": {
+     "ko": "방을 물을 때",
+     "en": "Asking for a room"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "یک اتاق دو نفره می‌خواهم.",
+    "read": "yek ātāqe du nafare mi-khāham.",
+    "ko": "1인실을 원해요.",
+    "en": "I'd like a single room.",
+    "situation": {
+     "ko": "방을 요청할 때",
+     "en": "Requesting a room"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "من دو شب می‌مانم.",
+    "read": "man du shab mi-mānam.",
+    "ko": "몇 박이에요?",
+    "en": "How many nights?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "آیا صبحانه شامل است؟",
+    "read": "āyā sobhāne shāmel ast?",
+    "ko": "이틀 밤이요.",
+    "en": "Two nights.",
+    "situation": {
+     "ko": "기간을 말할 때",
+     "en": "Saying how long"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "این کلید شماست.",
+    "read": "in kelide shomāst.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Saying you have a booking"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ساعت چند ترک اتاق است؟",
+    "read": "sā'ate chand tarke ātāq ast?",
+    "ko": "아침 식사가 포함돼요?",
+    "en": "Is breakfast included?",
+    "situation": {
+     "ko": "식사를 물을 때",
+     "en": "Asking about breakfast"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "پذیرش کجاست؟",
+    "read": "paziresh kojāst?",
+    "ko": "체크아웃은 몇 시예요?",
+    "en": "What time is check-out?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking the time"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "خیلی ممنون.",
+    "read": "khili mamnun.",
+    "ko": "여기 열쇠 있어요.",
+    "en": "Here is your key.",
+    "situation": {
+     "ko": "열쇠를 줄 때",
+     "en": "Giving the key"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "من رزرو دارم.",
+    "read": "man rezeru dāram.",
+    "ko": "~을 원해요.",
+    "en": "I'd like ~."
+   },
+   {
+    "id": "w2",
+    "t": "یک اتاق ~ می‌خواهم.",
+    "read": "yek ātāqe ~ mi-khāham.",
+    "ko": "~박 묵어요.",
+    "en": "I stay for ~ nights."
+   },
+   {
+    "id": "w3",
+    "t": "من ~ شب می‌مانم.",
+    "read": "man ~ shab mi-mānam.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation."
+   },
+   {
+    "id": "w4",
+    "t": "آیا ~ شامل است؟",
+    "read": "āyā ~ shāmel ast?",
+    "ko": "~이 포함돼요?",
+    "en": "Is ~ included?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "호텔에서 방을 요청하는 문장을 3개 써 보세요.",
+    "en": "Write 3 sentences asking for a room at a hotel."
+   },
+   "must_include": [
+    {
+     "label": "رزرو دارم",
+     "match": [
+      "رزرو"
+     ]
+    },
+    {
+     "label": "اتاق ~ می‌خواهم",
+     "match": [
+      "اتاق"
+     ]
+    },
+    {
+     "label": "~ شب",
+     "match": [
+      "شب"
+     ]
+    }
+   ],
+   "model": "من رزرو دارم. یک اتاق دو نفره می‌خواهم. من دو شب می‌مانم.",
+   "model_trans": {
+    "ko": "2인실을 원해요. 저는 이틀 밤 묵어요. 아침 식사가 포함돼요?",
+    "en": "I'd like a double room. I stay for two nights. Is breakfast included?"
+   }
+  }
+ }
+}
