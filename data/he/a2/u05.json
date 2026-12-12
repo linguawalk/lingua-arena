@@ -1,0 +1,828 @@
+{
+ "meta": {
+  "id": "he_a2_u05",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 5,
+  "concept": "A2.U05",
+  "status": "live",
+  "title": {
+   "target": "מתכננים",
+   "ko": "계획 말하기",
+   "en": "Making plans"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "תּוֹכְנִית",
+   "pos": "noun",
+   "read": "tokhnit",
+   "ko": "계획",
+   "en": "plan",
+   "ex": {
+    "t": "יש לי תוכנית לסוף השבוע.",
+    "read": "yesh li tokhnit lesof hashavu'a.",
+    "ko": "저는 주말 계획이 있어요.",
+    "en": "I have a plan for the weekend."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "מָחָר",
+   "pos": "adv",
+   "read": "makhar",
+   "ko": "내일",
+   "en": "tomorrow",
+   "ex": {
+    "t": "מחר צפוי לרדת גשם.",
+    "read": "makhar tsafuy laredet geshem.",
+    "ko": "내일은 비가 올 거예요.",
+    "en": "It is going to rain tomorrow."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "הַלַּיְלָה",
+   "pos": "adv",
+   "read": "halayla",
+   "ko": "오늘 밤",
+   "en": "tonight",
+   "ex": {
+    "t": "הלילה אנחנו מתכננים לצפות בסרט.",
+    "read": "halayla anakhnu metakhnenim litspot beseret.",
+    "ko": "오늘 밤에 우리는 영화를 볼 거예요.",
+    "en": "We are going to watch a film tonight."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "בַּשָּׁבוּעַ הַבָּא",
+   "pos": "adv",
+   "read": "bashavu'a haba",
+   "ko": "다음 주",
+   "en": "next week",
+   "ex": {
+    "t": "בשבוע הבא אני מתכנן לבקר את סבתא.",
+    "read": "bashavu'a haba ani metakhnen levaker et savta.",
+    "ko": "다음 주에 저는 할머니를 방문할 거예요.",
+    "en": "I am going to visit my grandmother next week."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מְתַכְנֵן לְ~",
+   "pos": "phrase",
+   "read": "metakhnen le~",
+   "ko": "~할 예정이다",
+   "en": "going to",
+   "ex": {
+    "t": "אני מתכנן ללמד אנגלית.",
+    "read": "ani metakhnen lilmod anglit.",
+    "ko": "저는 영어를 공부할 거예요.",
+    "en": "I am going to study English."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לְטַיֵּל",
+   "pos": "verb",
+   "read": "letayel",
+   "ko": "여행하다",
+   "en": "travel",
+   "ex": {
+    "t": "הם מתכננים לטיל בקיץ.",
+    "read": "hem metakhnenim letayel bakayits.",
+    "ko": "그들은 여름에 여행할 거예요.",
+    "en": "They are going to travel in the summer."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "הֶחְלִיט",
+   "pos": "verb",
+   "read": "hekhlit",
+   "ko": "결정하다",
+   "en": "decide",
+   "ex": {
+    "t": "עוד לא החלטתי.",
+    "read": "od lo hekhlatti.",
+    "ko": "저는 아직 결정하지 않았어요.",
+    "en": "I haven't decided yet."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "אוּלַי",
+   "pos": "adv",
+   "read": "ulay",
+   "ko": "아마도",
+   "en": "maybe",
+   "ex": {
+    "t": "אולי אנחנו הולכים לחוף.",
+    "read": "ulay anakhnu holkhim lakhof.",
+    "ko": "아마 우리는 해변에 갈 거예요.",
+    "en": "Maybe we are going to go to the beach."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "בְּקָרוֹב",
+   "pos": "adv",
+   "read": "bekarov",
+   "ko": "곧",
+   "en": "soon",
+   "ex": {
+    "t": "עומד לרדת גשם בקרוב.",
+    "read": "omed laredet geshem bekarov.",
+    "ko": "곧 비가 올 거예요.",
+    "en": "It is going to rain soon."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "כַּרְטִיס",
+   "pos": "noun",
+   "read": "kartis",
+   "ko": "표",
+   "en": "ticket",
+   "ex": {
+    "t": "מחר אני מתכנן לקנות כרטיס.",
+    "read": "makhar ani metakhnen liknot kartis.",
+    "ko": "저는 내일 표를 살 거예요.",
+    "en": "I am going to buy a ticket tomorrow."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "계획 말하기: אני מתכנן ל~ · אנחנו הולכים ל~ · עומד ל~",
+   "en": "Making plans: אני מתכנן ל~ · אנחנו הולכים ל~ · עומד ל~"
+  },
+  "explain": {
+   "ko": "계획은 'מתכנן ל + 부정사'(~할 계획이다)로 말합니다: אני מתכנן לעבוד מחר. 말할 때는 'הולך ל + 부정사'도 자주 씁니다: אנחנו הולכים לצפות בסרט. 곧 일어날 일은 'עומד ל' 또는 'צפוי ל'을 씁니다: עומד לרדת גשם. 성·수에 맞추어 מתכנן / מתכננת / מתכננים로 바뀝니다. 부정은 לא를 앞에 둡니다: אני לא מתכנן לעבוד. 질문: מה אתה מתכנן לעשות מחר? 'עוד לא החלטתי'는 '아직 결정하지 않았어요'입니다.",
+   "en": "Plans use מתכנן ל + infinitive: אני מתכנן לעבוד מחר. In speech הולך ל + infinitive is also common: אנחנו הולכים לצפות בסרט. Things about to happen: עומד ל / צפוי ל: עומד לרדת גשם. The participle agrees: מתכנן / מתכננת / מתכננים. Negate with לא: אני לא מתכנן לעבוד. Ask: מה אתה מתכנן לעשות מחר? עוד לא החלטתי = I haven't decided yet."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "אני מתכנן ל~",
+     "나는 ~할 계획이다",
+     "אני מתכנן ללמוד."
+    ],
+    [
+     "אנחנו הולכים ל~",
+     "우리는 ~할 예정이다",
+     "אנחנו הולכים לשחות."
+    ],
+    [
+     "לא מתכנן ל~",
+     "~할 계획이 없다",
+     "אני לא מתכנן לעבוד."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "남성 מתכנן · 여성 מתכננת · 복수 מתכננים.",
+    "en": "מתכנן · מתכננת · מתכננים."
+   },
+   {
+    "ko": "'ל + 부정사': ללמוד, לעבוד, לראות.",
+    "en": "ל + infinitive: ללמוד, לעבוד."
+   },
+   {
+    "ko": "'אולי'는 '아마'입니다.",
+    "en": "אולי = maybe."
+   }
+  ],
+  "examples": [
+   {
+    "t": "מחר אני מתכנן לעבד.",
+    "read": "makhar ani metakhnen la'avod.",
+    "ko": "저는 내일 일할 거예요.",
+    "en": "I am going to work tomorrow."
+   },
+   {
+    "t": "היא מתכננת לבקר בפריז בשבוע הבא.",
+    "read": "hi metakhnenet levaker befariz bashavu'a haba.",
+    "ko": "그녀는 다음 주에 파리에 갈 거예요.",
+    "en": "She is going to visit Paris next week."
+   },
+   {
+    "t": "הלילה אנחנו מתכננים לצפות בסרט.",
+    "read": "halayla anakhnu metakhnenim litspot beseret.",
+    "ko": "우리는 오늘 밤 영화를 볼 거예요.",
+    "en": "We are going to watch a film tonight."
+   },
+   {
+    "t": "הם לא מתכננים לטיל.",
+    "read": "hem lo metakhnenim letayel.",
+    "ko": "그들은 여행하지 않을 거예요.",
+    "en": "They aren't going to travel."
+   },
+   {
+    "t": "מה אתה מתכנן לעשות מחר?",
+    "read": "ma ata metakhnen la'asot makhar?",
+    "ko": "내일 뭐 할 거예요?",
+    "en": "What are you going to do tomorrow?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "מחר אני ___ לעבוד.",
+    "options": [
+     "מתכנן",
+     "מתכננת",
+     "מתכננים"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "היא ___ לבקר בפריז.",
+    "options": [
+     "מתכננת",
+     "מתכנן",
+     "מתכננים"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הם לא ___ לטייל.",
+    "options": [
+     "מתכננים",
+     "מתכנן",
+     "מתכננת"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "מה אתה ___ לעשות מחר?",
+    "options": [
+     "מתכנן",
+     "מתכננת",
+     "מתכננים"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אתה מתכנן לעשות מחר?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 내일 뭐 할 거예요?",
+     "en": "(Question) What are you going to do tomorrow?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אני מתכנן לפגוש חבר.",
+       "אני בן עשר.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אתה מתכנן לנסוע בקיץ?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 올여름에 여행할 거예요?",
+     "en": "(Question) Are you going to travel this summer?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כן, אני מתכנן.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אתה מתכנן לעשות בסוף השבוע?"
+      },
+      {
+       "s": "B",
+       "t": "עוד לא החלטתי. אולי אנחנו הולכים לחוף."
+      },
+      {
+       "s": "A",
+       "t": "אפשר לבוא גם?"
+      },
+      {
+       "s": "B",
+       "t": "בטח! אנחנו הולכים בשבת."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 주말에 뭐 할 거야?\nB: 아직 결정 안 했어. 아마 해변에 갈 것 같아.\nA: 나도 같이 가도 돼?\nB: 물론이지! 토요일에 갈 거야.",
+     "en": "A: What are you going to do at the weekend?\nB: I haven't decided yet. Maybe we are going to go to the beach.\nA: Can I come too?\nB: Of course! We are going to go on Saturday."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מתי הם הולכים?",
+      "options": [
+       "בשבת",
+       "ביום ראשון",
+       "ביום שני"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בשבוע הבא אני יוצא לחופשה. ביום שני אני מתכנן לקנות כרטיסי רכבת. ביום שלישי אני נוסע לפריז עם המשפחה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "다음 주에 저는 휴가를 갈 거예요. 월요일에 기차표를 살 거예요. 화요일에는 가족과 파리에 갈 거예요.",
+     "en": "Next week I'm going on holiday. On Monday I'm going to buy the train tickets. On Tuesday I'm going to travel to Paris with my family."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הדובר מתכנן לעשות ביום שני?",
+      "options": [
+       "לקנות כרטיסי רכבת",
+       "לנסוע לפריז",
+       "לעבוד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מתי אתה מתכנן לנסוע?"
+      },
+      {
+       "s": "B",
+       "t": "ביום שישי הבא."
+      },
+      {
+       "s": "A",
+       "t": "כמה כרטיסים אתה צריך?"
+      },
+      {
+       "s": "B",
+       "t": "שלושה, בבקשה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 언제 여행하실 거예요?\n손님: 다음 주 금요일에요.\n직원: 표는 몇 장 필요하세요?\n손님: 세 장 주세요.",
+     "en": "Clerk: When are you going to travel?\nCustomer: Next Friday.\nClerk: How many tickets do you need?\nCustomer: Three, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "מתי: ביום שישי ______",
+      "answers": [
+       "הבא"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "כרטיסים: ______",
+      "answers": [
+       "שלושה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) מחר אני ___ לעבוד.\n2) היא ___ לבקר בפריז בשבוע הבא.\n3) הם לא ___ לטייל.",
+    "trans": {
+     "ko": "1) 저는 내일 일할 거예요. 2) 그녀는 다음 주에 파리에 갈 거예요. 3) 그들은 여행하지 않을 거예요.",
+     "en": "1) I am going to work tomorrow. 2) She is going to visit Paris next week. 3) They aren't going to travel."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מחר אני ___ לעבוד.",
+      "options": [
+       "מתכנן",
+       "מתכננת",
+       "מתכננים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "היא ___ לבקר בפריז בשבוע הבא.",
+      "options": [
+       "מתכננת",
+       "מתכנן",
+       "מתכננים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הם לא ___ לטייל.",
+      "options": [
+       "מתכננים",
+       "מתכנן",
+       "מתכננת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "היי אווה! מחר אני (1) לפגוש חבר. אנחנו (2) לצפות בסרט. את רוצה לבוא? מה את (3) לעשות?",
+    "trans": {
+     "ko": "안녕, 에바! 내일 나는 친구를 만날 거야. 우리는 영화를 볼 거야. 같이 갈래? 넌 뭐 할 거야?",
+     "en": "Hi Eva! Tomorrow I am going to meet a friend. We are going to watch a film. Do you want to come? What are you going to do?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "מתכנן",
+       "מתכננת",
+       "מתכננים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "הולכים",
+       "הולך",
+       "הולכת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "מתכננת",
+       "מתכנן",
+       "מתכננים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "תוכניות\nשבת: החוף\nראשון: המוזיאון\nשני: עבודה",
+    "trans": {
+     "ko": "일정\n토요일: 해변\n일요일: 박물관\n월요일: 일",
+     "en": "PLANS\nSaturday: the beach\nSunday: the museum\nMonday: work"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה התוכנית ליום ראשון?",
+      "options": [
+       "המוזיאון",
+       "החוף",
+       "העבודה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "איזה יום מיועד לעבודה?",
+      "options": [
+       "יום שני",
+       "שבת",
+       "יום ראשון"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "סו מתכננת לעבור דירה בחודש הבא. היא מתכננת לראות דירה חדשה. המשפחה שלה הולכת לעזור לה.",
+    "trans": {
+     "ko": "수는 다음 달에 이사할 거예요. 그녀는 새 아파트를 볼 거예요. 그녀의 가족이 이사를 도와줄 거예요.",
+     "en": "Sue is going to move house next month. She is going to look at a new flat. Her family is going to help her."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "סו מתכננת לעבור דירה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "סו עוברת דירה בשבוע הבא.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הדירה החדשה גדולה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה אתה מתכנן לעשות מחר?",
+    "read": "ma ata metakhnen la'asot makhar?",
+    "ko": "내일 뭐 할 거예요?",
+    "en": "What are you going to do tomorrow?",
+    "situation": {
+     "ko": "계획을 물을 때",
+     "en": "Asking about plans"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אני מתכנן לפגש חבר.",
+    "read": "ani metakhnen lifgosh khaver.",
+    "ko": "저는 친구를 만날 거예요.",
+    "en": "I'm going to meet a friend.",
+    "situation": {
+     "ko": "계획을 말할 때",
+     "en": "Saying your plan"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "לאן אתה מתכנן לנסע בסוף השבוע?",
+    "read": "le'an ata metakhnen linso'a besof hashavu'a?",
+    "ko": "주말에 어디 갈 거예요?",
+    "en": "Where are you going to go at the weekend?",
+    "situation": {
+     "ko": "주말 계획을 물을 때",
+     "en": "Asking about weekend plans"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אנחנו הולכים לחוף.",
+    "read": "anakhnu holkhim lakhof.",
+    "ko": "우리는 해변에 갈 예정이에요.",
+    "en": "We're going to go to the beach.",
+    "situation": {
+     "ko": "함께 할 계획을 말할 때",
+     "en": "Saying a shared plan"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "עוד לא החלטתי.",
+    "read": "od lo hekhlatti.",
+    "ko": "아직 결정하지 않았어요.",
+    "en": "I haven't decided yet.",
+    "situation": {
+     "ko": "정하지 않았다고 말할 때",
+     "en": "Saying you haven't decided"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "אני לא מתכנן לעבד.",
+    "read": "ani lo metakhnen la'avod.",
+    "ko": "저는 일하지 않을 거예요.",
+    "en": "I'm not going to work.",
+    "situation": {
+     "ko": "하지 않을 거라고 말할 때",
+     "en": "Saying what you won't do"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "עומד לרדת גשם בקרוב.",
+    "read": "omed laredet geshem bekarov.",
+    "ko": "곧 비가 올 거예요.",
+    "en": "It's going to rain soon.",
+    "situation": {
+     "ko": "곧 일어날 일을 말할 때",
+     "en": "Saying what will happen soon"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "מתי אתה מתכנן לקנות את הכרטיסים?",
+    "read": "matay ata metakhnen liknot et hakartisim?",
+    "ko": "표는 언제 살 거예요?",
+    "en": "When are you going to buy the tickets?",
+    "situation": {
+     "ko": "시기를 물을 때",
+     "en": "Asking when"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אני מתכנן ל~.",
+    "read": "ani metakhnen li~.",
+    "ko": "저는 ~할 거예요.",
+    "en": "I'm going to ~."
+   },
+   {
+    "id": "w2",
+    "t": "אנחנו הולכים ל~.",
+    "read": "anakhnu holkhim le~.",
+    "ko": "우리는 ~에 갈 거예요.",
+    "en": "We're going to go to ~."
+   },
+   {
+    "id": "w3",
+    "t": "אני לא מתכנן ל~.",
+    "read": "ani lo metakhnen li~.",
+    "ko": "저는 ~하지 않을 거예요.",
+    "en": "I'm not going to ~."
+   },
+   {
+    "id": "w4",
+    "t": "האם אתה מתכנן ל~?",
+    "read": "ha'im ata metakhnen li~?",
+    "ko": "~할 거예요?",
+    "en": "Are you going to ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "다음 주말 계획을 3문장으로 쓰세요. be going to를 쓰세요.",
+    "en": "Write 3 sentences about your plans for next weekend. Use 'be going to'."
+   },
+   "must_include": [
+    {
+     "label": "בסוף השבוע הבא אני מתכנן ל~",
+     "match": [
+      "אני מתכנן ל"
+     ]
+    },
+    {
+     "label": "אנחנו הולכים ל~",
+     "match": [
+      "אנחנו הולכים"
+     ]
+    },
+    {
+     "label": "אני לא מתכנן ל~",
+     "match": [
+      "אני לא מתכנן"
+     ]
+    }
+   ],
+   "model": "בסוף השבוע הבא אני מתכנן לפגוש חבר. אנחנו הולכים לצפות בסרט. אני לא מתכנן לעבוד.",
+   "model_trans": {
+    "ko": "다음 주말에 저는 친구를 만날 거예요. 우리는 영화를 볼 거예요. 저는 일하지 않을 거예요.",
+    "en": "Next weekend I'm going to meet a friend. We're going to watch a film. I'm not going to work."
+   }
+  }
+ }
+}

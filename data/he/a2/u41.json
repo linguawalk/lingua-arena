@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_a2_u41",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 41,
+  "concept": "A2.U41",
+  "status": "live",
+  "title": {
+   "target": "אם הייתי...",
+   "ko": "가정해 보기: 제2 조건문 (If I had...)",
+   "en": "If I had...: imaginary situations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "לוֹטוֹ",
+   "pos": "noun",
+   "read": "loto",
+   "ko": "복권",
+   "en": "lottery",
+   "ex": {
+    "t": "אם הייתי זוכה בלוטו, הייתי נוסע.",
+    "read": "im hayiti zokhe baloto, hayiti nose'a.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "עָשִׁיר",
+   "pos": "adj",
+   "read": "ashir",
+   "ko": "부자인",
+   "en": "rich",
+   "ex": {
+    "t": "אם הייתי עשיר, הייתי קונה בית גדול.",
+    "read": "im hayiti ashir, hayiti kone bayit gadol.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "יוֹתֵר זְמַן",
+   "pos": "phrase",
+   "read": "yoter zeman",
+   "ko": "시간이 더 있다면",
+   "en": "more time",
+   "ex": {
+    "t": "אם היה לי יותר זמן, הייתי מתעמל.",
+    "read": "im haya li yoter zeman, hayiti mitamel.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "קוֹנֶה",
+   "pos": "verb",
+   "read": "kone",
+   "ko": "살다",
+   "en": "buy",
+   "ex": {
+    "t": "הייתי קונה מכונית.",
+    "read": "hayiti kone mekhonit.",
+    "ko": "차를 살 거예요.",
+    "en": "I would buy a car."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מְטַיֵּל",
+   "pos": "verb",
+   "read": "metayel",
+   "ko": "여행하다",
+   "en": "travel",
+   "ex": {
+    "t": "הייתי מטיל בכל העולם.",
+    "read": "hayiti metayel bekhal ha'olam.",
+    "ko": "세계를 여행할 거예요.",
+    "en": "I would travel around the world."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "עוֹזֵר",
+   "pos": "verb",
+   "read": "ozer",
+   "ko": "도와주다",
+   "en": "help",
+   "ex": {
+    "t": "הייתי עוזר לעניים.",
+    "read": "hayiti ozer la'aniyim.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "בִּמְקוֹמְךָ",
+   "pos": "phrase",
+   "read": "bimkomkha",
+   "ko": "만약 내가 너라면",
+   "en": "if I were you",
+   "ex": {
+    "t": "אם הייתי במקומך, הייתי הולך לרופא.",
+    "read": "im hayiti bimkomkha, hayiti holekh larofe.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "חֲלוֹם",
+   "pos": "noun",
+   "read": "khalom",
+   "ko": "꿈",
+   "en": "dream",
+   "ex": {
+    "t": "החלום שלי הוא להיות סופר.",
+    "read": "hakhalom sheli hu lihyot sofer.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "מִתְפַּטֵּר",
+   "pos": "verb",
+   "read": "mitpater",
+   "ko": "그만두다",
+   "en": "quit",
+   "ex": {
+    "t": "לא הייתי מתפטר מהעבודה.",
+    "read": "lo hayiti mitpater meha'avoda.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "אוּלַי",
+   "pos": "adv",
+   "read": "ulay",
+   "ko": "아마",
+   "en": "maybe",
+   "ex": {
+    "t": "אולי הייתי נוסע לפריז.",
+    "read": "ulay hayiti nose'a lefariz.",
+    "ko": "아마 파리에 갈 거예요.",
+    "en": "Maybe I would go to Paris."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "가정법: אם הייתי + 분사, הייתי + 분사 · אם הייתי במקומך",
+   "en": "Imaginary situations: אם הייתי + participle, הייתי + participle · אם הייתי במקומך"
+  },
+  "explain": {
+   "ko": "실현 가능성이 낮은 가정은 'אם הייתי + 분사, הייתי + 분사'로 말합니다: אם הייתי זוכה בלוטו, הייתי נוסע(복권에 당첨되면 여행할 텐데). 'היה'가 두 절 모두에 들어갑니다: אם הייתי עשיר, הייתי קונה בית. '가지고 있다'는 'אם היה לי ...'입니다: אם היה לי יותר זמן, הייתי מתעמל. 충고는 'אם הייתי במקומך, הייתי ...'(내가 너라면)입니다. 부정: לא הייתי מתפטר. 질문: מה היית עושה אם היית זוכה בלוטו? 과거 형태이지만 현재의 상상을 말합니다.",
+   "en": "Unlikely or imaginary situations: אם הייתי + participle, הייתי + participle: אם הייתי זוכה בלוטו, הייתי נוסע. היה appears in both clauses: אם הייתי עשיר, הייתי קונה בית. 'Having' is אם היה לי ...: אם היה לי יותר זמן, הייתי מתעמל. Advice: אם הייתי במקומך, הייתי ... Negative: לא הייתי מתפטר. Ask: מה היית עושה אם היית זוכה בלוטו? The past form is imaginary, not past time."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "אם הייתי ~, הייתי ~",
+     "~라면 ~할 텐데",
+     "אם הייתי עשיר, הייתי קונה בית."
+    ],
+    [
+     "אם היה לי ~",
+     "~가 있다면",
+     "אם היה לי זמן, הייתי מתעמל."
+    ],
+    [
+     "אם הייתי במקומך",
+     "내가 너라면",
+     "הייתי הולך לרופא."
+    ],
+    [
+     "לא הייתי ~",
+     "~하지 않을 텐데",
+     "לא הייתי מתפטר."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "두 절 모두 'הייתי'를 씁니다.",
+    "en": "Both clauses use הייתי."
+   },
+   {
+    "ko": "'אם היה לי'는 '내게 ~가 있다면'입니다.",
+    "en": "אם היה לי = if I had."
+   },
+   {
+    "ko": "과거형이지만 현재의 가정입니다.",
+    "en": "Past form, imaginary present."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אם הייתי זוכה בלוטו, הייתי נוסע.",
+    "read": "im hayiti zokhe baloto, hayiti nose'a.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel."
+   },
+   {
+    "t": "אם הייתי עשיר, הייתי קונה בית גדול.",
+    "read": "im hayiti ashir, hayiti kone bayit gadol.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house."
+   },
+   {
+    "t": "אם היה לי יותר זמן, הייתי מתעמל.",
+    "read": "im haya li yoter zeman, hayiti mitamel.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise."
+   },
+   {
+    "t": "אם הייתי במקומך, הייתי הולך לרופא.",
+    "read": "im hayiti bimkomkha, hayiti holekh larofe.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor."
+   },
+   {
+    "t": "לא הייתי מתפטר מהעבודה.",
+    "read": "lo hayiti mitpater meha'avoda.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "אם ___ זוכה בלוטו, הייתי נוסע.",
+    "options": [
+     "הייתי",
+     "אהיה",
+     "היה"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אם הייתי עשיר, ___ קונה בית גדול.",
+    "options": [
+     "הייתי",
+     "אהיה",
+     "אקנה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "אם הייתי במקומך, ___ הולך לרופא.",
+    "options": [
+     "הייתי",
+     "אלך",
+     "הולך"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "לא ___ מתפטר.",
+    "options": [
+     "הייתי",
+     "אהיה",
+     "היה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היית עושה אם היית זוכה בלוטו?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 복권에 당첨되면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you won the lottery?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הייתי נוסע.",
+       "אני בן עשר.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היית עושה אם היה לך יותר זמן?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 시간이 더 있다면 뭘 할 거예요?",
+     "en": "(Question) What would you do if you had more time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הייתי מתעמל.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היית עושה אם היית זוכה בלוטו?"
+      },
+      {
+       "s": "B",
+       "t": "הייתי מטייל בכל העולם. ואתה?"
+      },
+      {
+       "s": "A",
+       "t": "הייתי קונה בית גדול ועוזר לעניים."
+      },
+      {
+       "s": "B",
+       "t": "זה רעיון ממש טוב."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 복권에 당첨되면 뭘 할래?\nB: 세계를 여행할 거야. 너는?\nA: 나는 큰 집을 사고 가난한 사람들을 도울 거야.\nB: 정말 좋은 생각이야.",
+     "en": "A: What would you do if you won the lottery?\nB: I would travel around the world. What about you?\nA: I would buy a big house and help poor people.\nB: That's a really good idea."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה A היה עושה?",
+      "options": [
+       "קונה בית גדול",
+       "מטייל",
+       "מתפטר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "החלום שלי הוא להיות סופרת. אם היה לי יותר זמן, הייתי כותבת כל יום. אם היה לי יותר כסף, הייתי עובדת פחות וגרה בפריז. אבל עכשיו אני חייבת ללכת לבית הספר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요. 하지만 지금은 학교에 가야 해요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris. But now I have to go to school."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איפה הדוברת הייתה גרה?",
+      "options": [
+       "בפריז",
+       "בסיאול",
+       "בלונדון"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היית עושה אם היית זוכה בלוטו?"
+      },
+      {
+       "s": "B",
+       "t": "הייתי קונה בית גדול."
+      },
+      {
+       "s": "A",
+       "t": "היית מתפטר מהעבודה?"
+      },
+      {
+       "s": "B",
+       "t": "לא, לא הייתי מתפטר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 복권에 당첨되면 뭘 하실 거예요?\n손님: 큰 집을 살 거예요.\n직원: 일은 그만두실 거예요?\n손님: 아니요, 그만두지 않을 거예요.",
+     "en": "Interviewer: What would you do if you won the lottery?\nGuest: I would buy a big house.\nInterviewer: Would you quit your job?\nGuest: No, I wouldn't quit."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "האורח היה קונה ______ גדול",
+      "answers": [
+       "בית"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "האורח לא היה ______",
+      "answers": [
+       "מתפטר"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) אם הייתי זוכה בלוטו, ___ נוסע.\n2) אם ___ עשיר, הייתי קונה בית גדול.\n3) אם הייתי במקומך, הייתי ___ לרופא.",
+    "trans": {
+     "ko": "1) 복권에 당첨되면 여행할 거예요. 2) 내가 부자라면 큰 집을 살 거예요. 3) 내가 너라면 의사에게 갈 거예요.",
+     "en": "1) If I won the lottery, I would travel. 2) If I were rich, I would buy a big house. 3) If I were you, I would see a doctor."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "אם הייתי זוכה בלוטו, ___ נוסע.",
+      "options": [
+       "הייתי",
+       "אהיה",
+       "היה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אם ___ עשיר, הייתי קונה בית גדול.",
+      "options": [
+       "הייתי",
+       "אהיה",
+       "היה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אם הייתי במקומך, הייתי ___ לרופא.",
+      "options": [
+       "הולך",
+       "הלכתי",
+       "אלך"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "החלום שלי הוא להיות סופרת. אם (1) לי יותר זמן, הייתי כותבת כל יום. אם היה לי יותר כסף, (2) עובדת פחות וגרה בפריז. אבל עכשיו אני (3) ללכת לבית הספר.",
+    "trans": {
+     "ko": "제 꿈은 작가가 되는 거예요. 시간이 더 있다면 매일 글을 쓸 거예요. 돈이 더 있다면 일을 줄이고 파리에서 살 거예요.",
+     "en": "My dream is to be a writer. If I had more time, I would write every day. If I had more money, I would work less and live in Paris."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "היה",
+       "הייתי",
+       "יהיה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "הייתי",
+       "אהיה",
+       "היה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "חייבת",
+       "חייב",
+       "חייבים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "חידון\nמה היית עושה אם היית זוכה בלוטו?\nא. לטייל\nב. לקנות בית\nג. לחסוך את הכסף",
+    "trans": {
+     "ko": "퀴즈\n복권에 당첨되면 뭘 할래요?\nA 여행하기\nB 집 사기\nC 저금하기",
+     "en": "QUIZ\nWhat would you do if you won the lottery?\nA travel\nB buy a house\nC save the money"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה השאלה?",
+      "options": [
+       "מה היית עושה אם היית זוכה בלוטו?",
+       "מה השעה?",
+       "איפה אתה גר?"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "כמה תשובות יש?",
+      "options": [
+       "שלוש",
+       "שתיים",
+       "ארבע"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "החלום של אווה הוא להיות סופרת. אם היה לה יותר זמן, היא הייתה כותבת כל יום. היא הייתה רוצה לגור בפריז.",
+    "trans": {
+     "ko": "에바의 꿈은 작가가 되는 거예요. 시간이 더 있다면 그녀는 매일 글을 쓸 거예요. 그녀는 파리에서 살고 싶어요.",
+     "en": "Eva's dream is to be a writer. If she had more time, she would write every day. She would like to live in Paris."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "אווה רוצה להיות סופרת.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "אווה גרה עכשיו בפריז.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "לאווה יש שני אחים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה היית עושה אם היית זוכה בלוטו?",
+    "read": "ma hayita ose im hayita zokhe baloto?",
+    "ko": "복권에 당첨되면 뭘 할 거예요?",
+    "en": "What would you do if you won the lottery?",
+    "situation": {
+     "ko": "가정 질문을 할 때",
+     "en": "Asking an imaginary question"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אם הייתי זוכה בלוטו, הייתי נוסע.",
+    "read": "im hayiti zokhe baloto, hayiti nose'a.",
+    "ko": "복권에 당첨되면 여행할 거예요.",
+    "en": "If I won the lottery, I would travel.",
+    "situation": {
+     "ko": "상상을 말할 때",
+     "en": "Describing an imaginary situation"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אם הייתי עשיר, הייתי קונה בית גדול.",
+    "read": "im hayiti ashir, hayiti kone bayit gadol.",
+    "ko": "내가 부자라면 큰 집을 살 거예요.",
+    "en": "If I were rich, I would buy a big house.",
+    "situation": {
+     "ko": "부자라고 가정할 때",
+     "en": "Imagining being rich"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אם היה לי יותר זמן, הייתי מתעמל.",
+    "read": "im haya li yoter zeman, hayiti mitamel.",
+    "ko": "시간이 더 있다면 운동할 거예요.",
+    "en": "If I had more time, I would exercise.",
+    "situation": {
+     "ko": "소망을 말할 때",
+     "en": "Saying what you wish"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "אם הייתי במקומך, הייתי הולך לרופא.",
+    "read": "im hayiti bimkomkha, hayiti holekh larofe.",
+    "ko": "내가 너라면 의사에게 갈 거예요.",
+    "en": "If I were you, I would see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "לא הייתי מתפטר מהעבודה.",
+    "read": "lo hayiti mitpater meha'avoda.",
+    "ko": "나라면 일을 그만두지 않을 거예요.",
+    "en": "I wouldn't quit my job.",
+    "situation": {
+     "ko": "부정 가정을 말할 때",
+     "en": "Saying what you wouldn't do"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הייתי עוזר לעניים.",
+    "read": "hayiti ozer la'aniyim.",
+    "ko": "가난한 사람들을 도와줄 거예요.",
+    "en": "I would help poor people.",
+    "situation": {
+     "ko": "좋은 계획을 말할 때",
+     "en": "Saying a kind plan"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "החלום שלי הוא להיות סופר.",
+    "read": "hakhalom sheli hu lihyot sofer.",
+    "ko": "내 꿈은 작가가 되는 거예요.",
+    "en": "My dream is to be a writer.",
+    "situation": {
+     "ko": "꿈을 말할 때",
+     "en": "Talking about a dream"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אם הייתי ~, הייתי ~.",
+    "read": "im hayiti ~, hayiti ~.",
+    "ko": "만약 ~라면 …할 거예요.",
+    "en": "If I ~ (past), I would ~."
+   },
+   {
+    "id": "w2",
+    "t": "אם היה לי ~, הייתי ~.",
+    "read": "im haya li ~, hayiti ~.",
+    "ko": "내가 너라면 ~할 거예요.",
+    "en": "If I were you, I would ~."
+   },
+   {
+    "id": "w3",
+    "t": "אם הייתי במקומך ~.",
+    "read": "im hayiti bimkomkha ~.",
+    "ko": "~하지 않을 거예요.",
+    "en": "I wouldn't ~."
+   },
+   {
+    "id": "w4",
+    "t": "לא הייתי ~.",
+    "read": "lo hayiti ~.",
+    "ko": "너라면 뭘 할래요?",
+    "en": "What would you do if ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "제2 조건문으로 상상하는 문장 3개를 써 보세요 (복권, 시간, 조언).",
+    "en": "Write 3 second-conditional sentences (lottery, time, advice)."
+   },
+   "must_include": [
+    {
+     "label": "אם הייתי ~",
+     "match": [
+      "אם הייתי"
+     ]
+    },
+    {
+     "label": "הייתי ~",
+     "match": [
+      "הייתי"
+     ]
+    },
+    {
+     "label": "אם הייתי במקומך",
+     "match": [
+      "במקומך"
+     ]
+    }
+   ],
+   "model": "אם הייתי זוכה בלוטו, הייתי טס סביב העולם. אם היה לי יותר זמן, הייתי מתעמל. אם הייתי במקומך, הייתי הולך לרופא.",
+   "model_trans": {
+    "ko": "복권에 당첨되면 세계를 여행할 거예요. 시간이 더 있다면 운동할 거예요. 내가 너라면 의사에게 갈 거예요.",
+    "en": "If I won the lottery, I would travel around the world. If I had more time, I would exercise. If I were you, I would see a doctor."
+   }
+  }
+ }
+}

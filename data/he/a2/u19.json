@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "he_a2_u19",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 19,
+  "concept": "A2.U19",
+  "status": "live",
+  "title": {
+   "target": "אם ומתי",
+   "ko": "만약 ~라면",
+   "en": "If and when"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "אִם",
+   "pos": "conj",
+   "read": "im",
+   "ko": "만약 ~라면",
+   "en": "if",
+   "ex": {
+    "t": "אם ירד גשם, אשאר בבית.",
+    "read": "im yered geshem, esha'er babayit.",
+    "ko": "비가 오면 집에 있을 거예요.",
+    "en": "If it rains, I'll stay at home."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "כְּשֶׁ",
+   "pos": "conj",
+   "read": "keshe",
+   "ko": "~할 때",
+   "en": "when",
+   "ex": {
+    "t": "אתקשר אליך כשאגיע הביתה.",
+    "read": "etkasher eleikha keshe'agi'a habayta.",
+    "ko": "집에 도착하면 전화할게요.",
+    "en": "I'll call you when I get home."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "אֶלָּא אִם כֵּן",
+   "pos": "conj",
+   "read": "ela im ken",
+   "ko": "~하지 않으면",
+   "en": "unless",
+   "ex": {
+    "t": "אלא אם כן נמהר, נאחר.",
+    "read": "ela im ken namher, ne'akher.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless we hurry, we'll be late."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "אוּלַי",
+   "pos": "modal",
+   "read": "ulay",
+   "ko": "~할지도 모른다",
+   "en": "might",
+   "ex": {
+    "t": "אולי ירד גשם.",
+    "read": "ulay yered geshem.",
+    "ko": "비가 올지도 몰라요.",
+    "en": "It might rain."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "בְּרֶגַע שֶׁ",
+   "pos": "phrase",
+   "read": "berega she",
+   "ko": "~하자마자",
+   "en": "as soon as",
+   "ex": {
+    "t": "אתקשר אליך ברגע שאגיע.",
+    "read": "etkasher eleikha berega she'agi'a.",
+    "ko": "도착하자마자 전화할게요.",
+    "en": "I'll call you as soon as I arrive."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לִפְנֵי שֶׁ",
+   "pos": "conj",
+   "read": "lifnei she",
+   "ko": "~하기 전에",
+   "en": "before",
+   "ex": {
+    "t": "נעל את הדלת לפני שתצא.",
+    "read": "ne'ol et hadelet lifnei shetetse.",
+    "ko": "나가기 전에 문을 잠가요.",
+    "en": "Lock the door before you leave."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "אַחֲרֵי שֶׁ",
+   "pos": "conj",
+   "read": "akharei she",
+   "ko": "~한 후에",
+   "en": "after",
+   "ex": {
+    "t": "אעשה שעורי בית אחרי שאכל ארוחת ערב.",
+    "read": "e'ese shi'urei bayit akharei she'okhal arukhat erev.",
+    "ko": "저녁을 먹은 후에 숙제를 할 거예요.",
+    "en": "I'll do my homework after I have dinner."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "שִׁמְשִׁי",
+   "pos": "adj",
+   "read": "shimshi",
+   "ko": "맑은",
+   "en": "sunny",
+   "ex": {
+    "t": "אם יהיה שמשי מחר, נלך לחוף.",
+    "read": "im yihye shimshi makhar, nelekh lakhof.",
+    "ko": "내일 맑으면 해변에 갈 거예요.",
+    "en": "If it's sunny tomorrow, we'll go to the beach."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "מִטְרִיָּה",
+   "pos": "noun",
+   "read": "mitriya",
+   "ko": "우산",
+   "en": "umbrella",
+   "ex": {
+    "t": "קח מטריה אם ירד גשם.",
+    "read": "kakh mitriya im yered geshem.",
+    "ko": "비가 오면 우산을 가져가세요.",
+    "en": "Take an umbrella if it rains."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "כַּרְטִיס",
+   "pos": "noun",
+   "read": "kartis",
+   "ko": "표",
+   "en": "ticket",
+   "ex": {
+    "t": "אי אפשר לכנס בלי כרטיס.",
+    "read": "i efshar likanes beli kartis.",
+    "ko": "표를 사지 않으면 들어갈 수 없어요.",
+    "en": "You can't go in unless you buy a ticket."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "가능한 미래: אם + 미래형, 미래형 · כשאגיע · ברגע ש~",
+   "en": "Real conditions: אם + future, future · כשאגיע · ברגע ש~"
+  },
+  "explain": {
+   "ko": "실현 가능한 조건은 'אם + 미래형, 미래형'입니다: אם ירד גשם, אשאר בבית(비가 오면 집에 있을 것이다). 시간절은 'כש / ברגע ש / לפני ש / אחרי ש + 미래형'으로 씁니다: אתקשר אליך כשאגיע · בוא נצא לפני שיירד גשם. 'אלא אם כן'은 '~하지 않으면'입니다: אלא אם כן נמהר, נאחר. 'אולי + 미래형'은 '~할지도 모른다'입니다: אולי ירד גשם. 두 절 모두 미래형을 쓰며, 영어와 달리 if절에도 미래형이 옵니다.",
+   "en": "A real condition is אם + future, future: אם ירד גשם, אשאר בבית. Time clauses use כש / ברגע ש / לפני ש / אחרי ש + future: אתקשר אליך כשאגיע. 'Unless' is אלא אם כן: אלא אם כן נמהר, נאחר. 'Maybe + future' means 'might': אולי ירד גשם. Unlike English, both clauses take the future."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "אם ~, ~",
+     "만약 ~하면 ~할 것이다",
+     "אם ירד גשם, אשאר."
+    ],
+    [
+     "כש~",
+     "~할 때",
+     "אתקשר כשאגיע."
+    ],
+    [
+     "ברגע ש~",
+     "~하자마자",
+     "אתקשר ברגע שאגיע."
+    ],
+    [
+     "אלא אם כן ~",
+     "~하지 않으면",
+     "אלא אם כן נמהר, נאחר."
+    ],
+    [
+     "אולי ~",
+     "~할지도 모른다",
+     "אולי ירד גשם."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "אם절에도 미래형을 씁니다.",
+    "en": "The אם clause takes the future too."
+   },
+   {
+    "ko": "'ירד'는 문맥으로 과거/미래를 구분합니다.",
+    "en": "ירד is past or future by context."
+   },
+   {
+    "ko": "'אלא אם כן'은 문어체에 가깝습니다.",
+    "en": "אלא אם כן is fairly formal."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אם ירד גשם, אשאר בבית.",
+    "read": "im yered geshem, esha'er babayit.",
+    "ko": "비가 오면 집에 있을 거예요.",
+    "en": "If it rains, I'll stay at home."
+   },
+   {
+    "t": "אם יהיה שמשי מחר, נלך לחוף.",
+    "read": "im yihye shimshi makhar, nelekh lakhof.",
+    "ko": "내일 맑으면 우리는 해변에 갈 거예요.",
+    "en": "If it's sunny tomorrow, we'll go to the beach."
+   },
+   {
+    "t": "אם לא נמהר, נאחר.",
+    "read": "im lo namher, ne'akher.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "If we don't hurry, we'll be late."
+   },
+   {
+    "t": "אתקשר אליך ברגע שאגיע.",
+    "read": "etkasher eleikha berega she'agi'a.",
+    "ko": "도착하자마자 전화할게요.",
+    "en": "I'll call you as soon as I arrive."
+   },
+   {
+    "t": "אלמד אחרי שאכל ארוחת ערב.",
+    "read": "elmad akharei she'okhal arukhat erev.",
+    "ko": "저녁을 먹은 후에 공부할 거예요.",
+    "en": "I'll study after I have dinner."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "אם ___ גשם, אשאר בבית.",
+    "options": [
+     "ירד",
+     "יורד",
+     "ירדה"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אם לא נמהר, ___.",
+    "options": [
+     "נאחר",
+     "איחרנו",
+     "מאחרים"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "אתקשר אליך ברגע ש___.",
+    "options": [
+     "אגיע",
+     "הגעתי",
+     "מגיע"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ לא נמהר, נאחר.",
+    "options": [
+     "אם",
+     "כי",
+     "אבל"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה תעשה אם ירד גשם?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 비가 오면 뭐 할 거예요?",
+     "en": "(Question) What will you do if it rains?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אשאר בבית.",
+       "אני בן עשר.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תתקשר אליי כשתגיע?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 도착하면 전화해 줄래요?",
+     "en": "(Question) Will you call me when you arrive?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כן, אתקשר ברגע שאגיע.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך יהיה מזג האוויר מחר?"
+      },
+      {
+       "s": "B",
+       "t": "אם יהיה שמשי, נלך לחוף. אם ירד גשם, נראה סרט."
+      },
+      {
+       "s": "A",
+       "t": "בסדר. אם לא נצא מוקדם, תהיה תנועה."
+      },
+      {
+       "s": "B",
+       "t": "אז נצא בשמונה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 내일 날씨가 어떨까?\nB: 맑으면 해변에 가자. 비가 오면 영화를 보러 가자.\nA: 좋아. 일찍 출발하지 않으면 길이 막힐 거야.\nB: 그럼 여덟 시에 출발하자.",
+     "en": "A: What will the weather be like tomorrow?\nB: If it's sunny, let's go to the beach. If it rains, let's see a film.\nA: OK. If we don't leave early, the traffic will be bad.\nB: Then let's leave at eight."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יעשו אם ירד גשם?",
+      "options": [
+       "יראו סרט",
+       "ילכו לחוף",
+       "יישארו בבית"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מחר כנראה יהיה שמשי. אם יהיה שמשי, נאכל ארוחת צהריים בפארק. אבל אם ירד גשם, נישאר בבית. אחרי ארוחת הצהריים נרכב על אופניים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "내일은 맑을 것 같아요. 맑으면 우리는 공원에서 점심을 먹을 거예요. 하지만 비가 오면 집에 있을 거예요. 점심을 먹은 후에는 자전거를 탈 거예요.",
+     "en": "Tomorrow will probably be sunny. If it's sunny, we'll have lunch in the park. But if it rains, we'll stay at home. After lunch we'll ride our bikes."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יעשו אחרי ארוחת הצהריים?",
+      "options": [
+       "ירכבו על אופניים",
+       "ילכו לחוף",
+       "יראו סרט"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "היית רוצה לקנות כרטיסים?"
+      },
+      {
+       "s": "B",
+       "t": "אם ירד גשם, אפשר לקבל את הכסף בחזרה?"
+      },
+      {
+       "s": "A",
+       "t": "כן, אם ירד גשם נחזיר לך את הכסף."
+      },
+      {
+       "s": "B",
+       "t": "אז שני כרטיסים, בבקשה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 표를 사시겠어요?\n손님: 비가 오면 환불이 되나요?\n직원: 네, 비가 오면 환불해 드려요.\n손님: 그럼 두 장 주세요.",
+     "en": "Clerk: Would you like to buy tickets?\nCustomer: If it rains, can I get my money back?\nClerk: Yes, if it rains we'll give you a refund.\nCustomer: Then two tickets, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "אם ירד גשם: מחזירים את ה______",
+      "answers": [
+       "כסף"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "כרטיסים: ______",
+      "answers": [
+       "שני"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) אם ירד גשם, ___ בבית.\n2) ___ לא נמהר, נאחר.\n3) אלמד אחרי ש___ ארוחת ערב.",
+    "trans": {
+     "ko": "1) 비가 오면 집에 있을 거예요. 2) 서두르지 않으면 늦을 거예요. 3) 저녁을 먹은 후에 공부할 거예요.",
+     "en": "1) If it rains, I'll stay at home. 2) If we don't hurry, we'll be late. 3) I'll study after I have dinner."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "אם ירד גשם, ___ בבית.",
+      "options": [
+       "אשאר",
+       "נשארתי",
+       "נשאר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ לא נמהר, נאחר.",
+      "options": [
+       "אם",
+       "כי",
+       "אבל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אלמד אחרי ש___ ארוחת ערב.",
+      "options": [
+       "אוכל",
+       "אוכלת",
+       "אכלו"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "היי סם! אם (1) שמשי מחר, נלך לחוף. אם ירד גשם, נראה סרט. אתקשר אליך ברגע ש(2) לשם. אם לא נצא מוקדם, (3) תנועה.",
+    "trans": {
+     "ko": "안녕, 샘! 내일 맑으면 우리는 해변에 갈 거야. 비가 오면 영화를 볼 거야. 도착하면 전화할게. 같이 갈래?",
+     "en": "Hi Sam! If it's sunny tomorrow, we'll go to the beach. If it rains, we'll see a film. I'll call you when I get there. Do you want to come?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "יהיה",
+       "היה",
+       "הוא"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "אגיע",
+       "הגעתי",
+       "מגיע"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "תהיה",
+       "היה",
+       "הייתה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעה\nשמשי: פיקניק בחוף\nגשם: סרט\nיציאה: 8:00",
+    "trans": {
+     "ko": "안내\n맑음: 해변 소풍\n비: 영화\n출발: 오전 8시",
+     "en": "NOTICE\nSunny: beach picnic\nRain: film\nDeparture: 8 am"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה התוכנית אם יהיה שמשי?",
+      "options": [
+       "פיקניק בחוף",
+       "סרט",
+       "בית"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מתי יוצאים?",
+      "options": [
+       "8:00",
+       "9:00",
+       "7:00"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "אם ירד גשם, הקונצרט בחוץ יבוטל. מי שכבר קנה כרטיס יקבל את כספו בחזרה. אי אפשר להיכנס בלי כרטיס.",
+    "trans": {
+     "ko": "비가 오면 야외 콘서트는 취소돼요. 표를 이미 산 사람은 돈을 돌려받아요. 표를 사지 않으면 입장할 수 없어요.",
+     "en": "If it rains, the outdoor concert will be cancelled. People who have already bought a ticket will get their money back. You can't go in unless you buy a ticket."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "הקונצרט יבוטל אם ירד גשם.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "אפשר להיכנס בלי כרטיס.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הקונצרט מתחיל בשמונה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה תעשה אם ירד גשם?",
+    "read": "ma ta'ase im yered geshem?",
+    "ko": "비가 오면 뭐 할 거예요?",
+    "en": "What will you do if it rains?",
+    "situation": {
+     "ko": "조건을 물을 때",
+     "en": "Asking about a condition"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אם ירד גשם, אשאר בבית.",
+    "read": "im yered geshem, esha'er babayit.",
+    "ko": "비가 오면 집에 있을 거예요.",
+    "en": "If it rains, I'll stay at home.",
+    "situation": {
+     "ko": "조건과 결과를 말할 때",
+     "en": "Saying condition and result"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אם תהיה פנוי מחר, בוא נפגש.",
+    "read": "im tihye panuy makhar, bo nipagesh.",
+    "ko": "내일 시간이 되면 만나요.",
+    "en": "If you're free tomorrow, let's meet.",
+    "situation": {
+     "ko": "조건부로 제안할 때",
+     "en": "Making a conditional suggestion"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אם לא נמהר, נאחר.",
+    "read": "im lo namher, ne'akher.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "If we don't hurry, we'll be late.",
+    "situation": {
+     "ko": "경고할 때",
+     "en": "Giving a warning"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "אתקשר אליך כשאגיע.",
+    "read": "etkasher eleikha keshe'agi'a.",
+    "ko": "도착하면 전화할게요.",
+    "en": "I'll call you when I arrive.",
+    "situation": {
+     "ko": "약속할 때",
+     "en": "Making a promise"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "אולי ירד גשם.",
+    "read": "ulay yered geshem.",
+    "ko": "비가 올지도 몰라요.",
+    "en": "It might rain.",
+    "situation": {
+     "ko": "가능성을 말할 때",
+     "en": "Saying something is possible"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "נעל את הדלת לפני שתצא.",
+    "read": "ne'ol et hadelet lifnei shetetse.",
+    "ko": "나가기 전에 문을 잠그세요.",
+    "en": "Lock the door before you leave.",
+    "situation": {
+     "ko": "순서를 알려 줄 때",
+     "en": "Giving a sequence"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "קח מטריה, שמא ירד גשם.",
+    "read": "kakh mitriya, shema yered geshem.",
+    "ko": "우산을 가져가는 게 좋아요, 비가 오면요.",
+    "en": "Take an umbrella in case it rains.",
+    "situation": {
+     "ko": "대비하라고 할 때",
+     "en": "Telling someone to be prepared"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אם ~, א~.",
+    "read": "im ~, e~.",
+    "ko": "만약 ~라면 ~할 거예요.",
+    "en": "If ~, I'll ~."
+   },
+   {
+    "id": "w2",
+    "t": "א~ כש~.",
+    "read": "e~ keshe~.",
+    "ko": "~하면 ~할게요.",
+    "en": "I'll ~ when ~."
+   },
+   {
+    "id": "w3",
+    "t": "אם לא נ~, נ~.",
+    "read": "im lo ni~, ne~.",
+    "ko": "~하지 않으면 ~할 거예요.",
+    "en": "If we don't ~, we'll ~."
+   },
+   {
+    "id": "w4",
+    "t": "אולי י~.",
+    "read": "ulay yi~.",
+    "ko": "~할지도 몰라요.",
+    "en": "It might ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "날씨에 따라 달라지는 주말 계획을 3문장으로 쓰세요. If를 쓰세요.",
+    "en": "Write 3 sentences about weekend plans that depend on the weather. Use 'if'."
+   },
+   "must_include": [
+    {
+     "label": "אם יהיה שמשי ~",
+     "match": [
+      "אם יהיה שמשי"
+     ]
+    },
+    {
+     "label": "אם ירד גשם, ~",
+     "match": [
+      "אם ירד גשם"
+     ]
+    },
+    {
+     "label": "אני ~ ברגע ש~",
+     "match": [
+      "ברגע ש"
+     ]
+    }
+   ],
+   "model": "אם יהיה שמשי מחר, נלך לחוף. אם ירד גשם, נישאר בבית. אתקשר אליך ברגע שאגיע.",
+   "model_trans": {
+    "ko": "내일 맑으면 우리는 해변에 갈 거예요. 비가 오면 집에 있을 거예요. 도착하자마자 전화할게요.",
+    "en": "If it's sunny tomorrow, we'll go to the beach. If it rains, we'll stay at home. I'll call you as soon as I arrive."
+   }
+  }
+ }
+}

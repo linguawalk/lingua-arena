@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "id": "he_a2_u13",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 13,
+  "concept": "A2.U13",
+  "status": "live",
+  "title": {
+   "target": "נותנים עצה",
+   "ko": "조언하기",
+   "en": "Giving advice"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "כְּדַאי",
+   "pos": "modal",
+   "read": "kedai",
+   "ko": "~하는 게 좋다",
+   "en": "should",
+   "ex": {
+    "t": "כדאי לך לפנות לרופא.",
+    "read": "kedai lekha lifnot lerofe.",
+    "ko": "당신은 의사를 만나는 게 좋아요.",
+    "en": "You should see a doctor."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לֹא כְּדַאי",
+   "pos": "modal",
+   "read": "lo kedai",
+   "ko": "~하지 않는 게 좋다",
+   "en": "shouldn't",
+   "ex": {
+    "t": "לא כדאי ללכת לישן מאחר מדי.",
+    "read": "lo kedai lalekhet lishon me'ukhar miday.",
+    "ko": "너무 늦게 자지 않는 게 좋아요.",
+    "en": "You shouldn't go to bed too late."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "עֵצָה",
+   "pos": "noun",
+   "read": "etsa",
+   "ko": "조언",
+   "en": "advice",
+   "ex": {
+    "t": "אפשר לתת לך עצה?",
+    "read": "efshar latet lekha etsa?",
+    "ko": "조언 하나 해도 될까요?",
+    "en": "Can I give you some advice?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "מָה דַּעְתְּךָ",
+   "pos": "phrase",
+   "read": "ma datkha",
+   "ko": "~하는 게 어때요?",
+   "en": "why don't you",
+   "ex": {
+    "t": "מה דעתך לנוח קצת?",
+    "read": "ma datkha lanuakh ketsat?",
+    "ko": "좀 쉬는 게 어때요?",
+    "en": "Why don't you have a rest?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "נַסֵּה",
+   "pos": "verb",
+   "read": "nase",
+   "ko": "해 보다",
+   "en": "try",
+   "ex": {
+    "t": "נסה קצת תה.",
+    "read": "nase ketsat te.",
+    "ko": "차를 한번 마셔 보세요.",
+    "en": "Try some tea."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לָנוּחַ",
+   "pos": "verb",
+   "read": "lanuakh",
+   "ko": "쉬다 · 휴식",
+   "en": "rest",
+   "ex": {
+    "t": "נוח בבית.",
+    "read": "nuakh babayit.",
+    "ko": "집에서 좀 쉬세요.",
+    "en": "Have a rest at home."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהִתְעַמֵּל",
+   "pos": "verb",
+   "read": "lehitamel",
+   "ko": "운동하다 · 운동",
+   "en": "exercise",
+   "ex": {
+    "t": "כדאי להתעמל כל יום.",
+    "read": "kedai lehitamel kol yom.",
+    "ko": "매일 운동하는 게 좋아요.",
+    "en": "You should exercise every day."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "בָּרִיא",
+   "pos": "adj",
+   "read": "bari",
+   "ko": "건강한",
+   "en": "healthy",
+   "ex": {
+    "t": "אכל אכל בריא.",
+    "read": "ekhol okhel bari.",
+    "ko": "건강한 음식을 드세요.",
+    "en": "Eat healthy food."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לָחוּץ",
+   "pos": "adj",
+   "read": "lakhuts",
+   "ko": "스트레스를 받은",
+   "en": "stressed",
+   "ex": {
+    "t": "אני מרגיש לחוץ בזמן האחרון.",
+    "read": "ani margish lakhuts bazman ha'akharon.",
+    "ko": "저는 요즘 스트레스를 받아요.",
+    "en": "I feel stressed these days."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לִישֹׁן",
+   "pos": "verb",
+   "read": "lishon",
+   "ko": "자다 · 잠",
+   "en": "sleep",
+   "ex": {
+    "t": "כדאי לישן יותר.",
+    "read": "kedai lishon yoter.",
+    "ko": "더 많이 자는 게 좋아요.",
+    "en": "You should sleep more."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "조언하기: כדאי לך ל~ · לא כדאי ל~ · מה דעתך ל~?",
+   "en": "Giving advice: כדאי לך ל~ · לא כדאי ל~ · מה דעתך ל~?"
+  },
+  "explain": {
+   "ko": "조언은 'כדאי ל + 부정사'(~하는 게 좋다)로 합니다. 상대에게는 'כדאי לך'를 씁니다: כדאי לך לפנות לרופא. 부정은 'לא כדאי': לא כדאי ללכת לישון מאוחר. 제안은 'מה דעתך ל + 부정사?'(~하는 게 어때요?): מה דעתך לנוח קצת? 명령형으로도 권합니다: נסה קצת תה · נוח בבית. 도움을 청할 때는 'מה כדאי לי לעשות?'(제가 뭘 하면 좋을까요?)라고 합니다. 'כדאי'는 성·수에 따라 변하지 않습니다.",
+   "en": "Advice uses כדאי ל + infinitive. To the listener: כדאי לך לפנות לרופא. Negative: לא כדאי. Suggestions: מה דעתך ל + infinitive?: מה דעתך לנוח קצת? Imperatives also work: נסה קצת תה · נוח בבית. Asking for advice: מה כדאי לי לעשות? כדאי does not change for gender or number."
+  },
+  "table": {
+   "head": [
+    "표현 / Phrase",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "כדאי לך ל~",
+     "~하는 게 좋다",
+     "כדאי לך לנוח."
+    ],
+    [
+     "לא כדאי ל~",
+     "~하지 않는 게 좋다",
+     "לא כדאי לשתות קפה."
+    ],
+    [
+     "מה דעתך ל~?",
+     "~하는 게 어때요?",
+     "מה דעתך לטייל?"
+    ],
+    [
+     "מה כדאי לי?",
+     "뭘 하면 좋을까요?",
+     "מה כדאי לי לעשות?"
+    ],
+    [
+     "נסה ~",
+     "~해 보세요",
+     "נסה קצת תה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'כדאי'는 어미가 변하지 않습니다.",
+    "en": "כדאי is invariable."
+   },
+   {
+    "ko": "'נסה'는 남성, 'נסי'는 여성에게 씁니다.",
+    "en": "נסה (to m.), נסי (to f.)."
+   },
+   {
+    "ko": "'מדי'는 '너무'입니다: מאוחר מדי.",
+    "en": "מדי = too: מאוחר מדי."
+   }
+  ],
+  "examples": [
+   {
+    "t": "כדאי לך לפנות לרופא.",
+    "read": "kedai lekha lifnot lerofe.",
+    "ko": "당신은 의사를 만나는 게 좋아요.",
+    "en": "You should see a doctor."
+   },
+   {
+    "t": "לא כדאי ללכת לישן מאחר מדי.",
+    "read": "lo kedai lalekhet lishon me'ukhar miday.",
+    "ko": "너무 늦게 자지 않는 게 좋아요.",
+    "en": "You shouldn't go to bed too late."
+   },
+   {
+    "t": "מה דעתך לנוח קצת?",
+    "read": "ma datkha lanuakh ketsat?",
+    "ko": "좀 쉬는 게 어때요?",
+    "en": "Why don't you have a rest?"
+   },
+   {
+    "t": "כדאי להתעמל כל יום.",
+    "read": "kedai lehitamel kol yom.",
+    "ko": "매일 운동하는 게 좋아요.",
+    "en": "You should exercise every day."
+   },
+   {
+    "t": "מה כדאי לי לעשות?",
+    "read": "ma kedai li la'asot?",
+    "ko": "제가 뭘 해야 할까요?",
+    "en": "What should I do?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ לך לפנות לרופא.",
+    "options": [
+     "כדאי",
+     "אסור",
+     "יכול"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "לא ___ לך לשתות הרבה קפה.",
+    "options": [
+     "כדאי",
+     "יכול",
+     "חייב"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "מה ___ לנוח קצת?",
+    "options": [
+     "דעתך",
+     "קפה",
+     "רופא"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "מה ___ לי לעשות?",
+    "options": [
+     "כדאי",
+     "בכלל",
+     "הרבה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כואב לי הראש. מה כדאי לי לעשות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 머리가 아파요. 어떻게 해야 할까요?",
+     "en": "(Question) I have a headache. What should I do?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כדאי לך לקחת תרופה.",
+       "אני בן עשר.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אני כל כך עייף בזמן האחרון. אפשר עצה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 저는 요즘 너무 피곤해요. 조언 좀 해 주세요.",
+     "en": "(Question) I'm so tired these days. Can you give me some advice?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כדאי לך ללכת לישון מוקדם יותר.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אני לא ישנה טוב בזמן האחרון."
+      },
+      {
+       "s": "B",
+       "t": "לא כדאי לך לשתות הרבה קפה. וכדאי ללכת לישון מוקדם."
+      },
+      {
+       "s": "A",
+       "t": "כדאי גם להתעמל?"
+      },
+      {
+       "s": "B",
+       "t": "כן. מה דעתך ללכת לטייל בערב?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 요즘 잠을 잘 못 자.\nB: 커피를 너무 많이 마시지 않는 게 좋아. 그리고 일찍 자 봐.\nA: 운동도 해야 할까?\nB: 응, 저녁에 걷는 게 어때?",
+     "en": "A: I can't sleep well these days.\nB: You shouldn't drink too much coffee. And try to go to bed early.\nA: Should I do some exercise too?\nB: Yes. Why don't you go for a walk in the evening?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה לא כדאי לאישה לשתות הרבה?",
+      "options": [
+       "קפה",
+       "מים",
+       "חלב"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הנה כמה עצות לבריאות. כדאי לשתות הרבה מים כל יום. לא כדאי ללכת לישון מאוחר. וכדאי להתעמל שלוש פעמים בשבוע."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "건강을 위한 조언을 드릴게요. 매일 물을 많이 마셔야 해요. 늦게 자면 안 돼요. 그리고 일주일에 세 번은 운동하는 게 좋아요.",
+     "en": "Here is some advice for your health. You should drink a lot of water every day. You shouldn't go to bed late. And you should exercise three times a week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "באיזו תדירות כדאי להתעמל?",
+      "options": [
+       "שלוש פעמים בשבוע",
+       "כל יום",
+       "פעם בשבוע"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הבעיה?"
+      },
+      {
+       "s": "B",
+       "t": "כואב לי הראש."
+      },
+      {
+       "s": "A",
+       "t": "כדאי לך לקחת תרופה ולנוח היום."
+      },
+      {
+       "s": "B",
+       "t": "בסדר, תודה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사: 어디가 아프세요?\n환자: 머리가 아파요.\n의사: 약을 드시고 오늘은 쉬세요.\n환자: 알겠습니다.",
+     "en": "Doctor: What's the problem?\nPatient: I have a headache.\nDoctor: You should take some medicine and rest today.\nPatient: OK, thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הבעיה: כאב ______",
+      "answers": [
+       "ראש"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "עצה: לקחת תרופה ו______",
+      "answers": [
+       "לנוח"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ לך לפנות לרופא.\n2) לא ___ לך ללכת לישון מאוחר.\n3) מה ___ לנוח קצת?",
+    "trans": {
+     "ko": "1) 당신은 의사를 만나는 게 좋아요. 2) 너무 늦게 자지 않는 게 좋아요. 3) 좀 쉬는 게 어때요?",
+     "en": "1) You should see a doctor. 2) You shouldn't go to bed too late. 3) Why don't you have a rest?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ לך לפנות לרופא.",
+      "options": [
+       "כדאי",
+       "בטח",
+       "בכלל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "לא ___ לך ללכת לישון מאוחר.",
+      "options": [
+       "כדאי",
+       "יכול",
+       "רוצה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה ___ לנוח קצת?",
+      "options": [
+       "דעתך",
+       "עצה",
+       "רופא"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "היי אן! שמעתי שאת חולה. (1) לך לנוח בבית. (2) קצת תה חם. לא (3) לך לעבוד מחר.",
+    "trans": {
+     "ko": "안녕, 앤! 네가 아프다고 들었어. 집에서 쉬는 게 좋아. 따뜻한 차를 마셔 봐. 내일은 일하지 않는 게 좋겠어.",
+     "en": "Hi Ann! I heard you are sick. You should rest at home. Try some warm tea. You shouldn't work tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "כדאי",
+       "אסור",
+       "בכלל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "נסי",
+       "נסה",
+       "ניסיתי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "כדאי",
+       "רוצה",
+       "יכולה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "טיפים לבריאות\nלשתות הרבה מים.\nללכת לישון לפני 23:00.\nלהתעמל שלוש פעמים בשבוע.",
+    "trans": {
+     "ko": "건강 팁\n물을 많이 마시세요.\n밤 11시 전에 자세요.\n일주일에 세 번 운동하세요.",
+     "en": "HEALTH TIPS\nDrink a lot of water.\nGo to bed before 11 pm.\nExercise three times a week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מתי כדאי ללכת לישון?",
+      "options": [
+       "לפני 23:00",
+       "אחרי 23:00",
+       "בצהריים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "באיזו תדירות כדאי להתעמל?",
+      "options": [
+       "שלוש פעמים בשבוע",
+       "כל יום",
+       "פעם בחודש"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג׳ק מרגיש לחוץ בזמן האחרון. הרופאה אמרה לו לישון יותר. היא גם אמרה לו לשתות פחות קפה.",
+    "trans": {
+     "ko": "잭은 요즘 스트레스를 많이 받아요. 의사는 그에게 더 많이 자라고 했어요. 커피는 줄이라고도 했어요.",
+     "en": "Jack feels very stressed these days. The doctor told him to sleep more. She also told him to drink less coffee."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ג׳ק מרגיש לחוץ.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ג׳ק צריך לשתות יותר קפה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ג׳ק עובד בבנק.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה כדאי לי לעשות?",
+    "read": "ma kedai li la'asot?",
+    "ko": "제가 어떻게 해야 할까요?",
+    "en": "What should I do?",
+    "situation": {
+     "ko": "조언을 구할 때",
+     "en": "Asking for advice"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "כדאי לך לפנות לרופא.",
+    "read": "kedai lekha lifnot lerofe.",
+    "ko": "의사를 만나는 게 좋겠어요.",
+    "en": "You should see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "לא כדאי לך ללכת לישן מאחר מדי.",
+    "read": "lo kedai lekha lalekhet lishon me'ukhar miday.",
+    "ko": "너무 늦게 자지 않는 게 좋아요.",
+    "en": "You shouldn't go to bed too late.",
+    "situation": {
+     "ko": "하지 말라고 조언할 때",
+     "en": "Advising against something"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "מה דעתך לנוח קצת?",
+    "read": "ma datkha lanuakh ketsat?",
+    "ko": "좀 쉬는 게 어때요?",
+    "en": "Why don't you have a rest?",
+    "situation": {
+     "ko": "부드럽게 제안할 때",
+     "en": "Making a gentle suggestion"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "כדאי לך להתעמל יותר.",
+    "read": "kedai lekha lehitamel yoter.",
+    "ko": "운동을 더 하는 게 좋아요.",
+    "en": "You should do more exercise.",
+    "situation": {
+     "ko": "건강 조언을 할 때",
+     "en": "Giving health advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "אני מרגיש לחוץ מאד.",
+    "read": "ani margish lakhuts me'od.",
+    "ko": "저는 스트레스를 많이 받아요.",
+    "en": "I feel very stressed.",
+    "situation": {
+     "ko": "문제를 말할 때",
+     "en": "Describing a problem"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "נסה לשתות יותר מים.",
+    "read": "nase lishtot yoter mayim.",
+    "ko": "물을 많이 마셔 보세요.",
+    "en": "Try drinking more water.",
+    "situation": {
+     "ko": "해 보라고 권할 때",
+     "en": "Suggesting to try something"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "רעיון טוב, תודה.",
+    "read": "rayon tov, toda.",
+    "ko": "좋은 생각이에요, 고마워요.",
+    "en": "Good idea, thanks.",
+    "situation": {
+     "ko": "조언에 답할 때",
+     "en": "Responding to advice"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כדאי לך ל~.",
+    "read": "kedai lekha li~.",
+    "ko": "~하는 게 좋아요.",
+    "en": "You should ~."
+   },
+   {
+    "id": "w2",
+    "t": "לא כדאי לך ל~.",
+    "read": "lo kedai lekha li~.",
+    "ko": "~하지 않는 게 좋아요.",
+    "en": "You shouldn't ~."
+   },
+   {
+    "id": "w3",
+    "t": "מה דעתך ל~?",
+    "read": "ma datkha li~?",
+    "ko": "~하는 게 어때요?",
+    "en": "Why don't you ~?"
+   },
+   {
+    "id": "w4",
+    "t": "מה כדאי לי ל~?",
+    "read": "ma kedai li li~?",
+    "ko": "제가 뭘 ~해야 할까요?",
+    "en": "What should I ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "잠을 잘 못 자는 친구에게 조언 3가지를 쓰세요. should, shouldn't, Why don't you를 쓰세요.",
+    "en": "Give a friend who can't sleep three pieces of advice. Use should, shouldn't and Why don't you."
+   },
+   "must_include": [
+    {
+     "label": "כדאי לך ל~",
+     "match": [
+      "כדאי לך"
+     ]
+    },
+    {
+     "label": "לא כדאי ל~",
+     "match": [
+      "לא כדאי"
+     ]
+    },
+    {
+     "label": "מה דעתך ל~?",
+     "match": [
+      "מה דעתך"
+     ]
+    }
+   ],
+   "model": "כדאי לך ללכת לישון מוקדם. לא כדאי לך לשתות קפה. מה דעתך לנסות קצת חלב חם?",
+   "model_trans": {
+    "ko": "너는 일찍 자는 게 좋아. 커피는 마시지 않는 게 좋아. 따뜻한 우유를 마셔 보는 게 어때?",
+    "en": "You should go to bed early. You shouldn't drink coffee. Why don't you try some warm milk?"
+   }
+  }
+ }
+}

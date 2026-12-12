@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_a2_u22",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 22,
+  "concept": "A2.U22",
+  "status": "live",
+  "title": {
+   "target": "כש ובזמן ש",
+   "ko": "when과 while: 과거진행형과 과거형",
+   "en": "When and while: past continuous and past simple"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "כְּשֶׁ",
+   "pos": "conj",
+   "read": "keshe",
+   "ko": "~할 때",
+   "en": "when",
+   "ex": {
+    "t": "כשהגעתי, הוא היה מבשל.",
+    "read": "keshehigati, hu haya mevashel.",
+    "ko": "내가 도착했을 때 그는 요리하고 있었어요.",
+    "en": "When I arrived, he was cooking."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "בִּזְמַן שֶׁ",
+   "pos": "conj",
+   "read": "bizman she",
+   "ko": "~하는 동안",
+   "en": "while",
+   "ex": {
+    "t": "בזמן שישנתי, הטלפון צלצל.",
+    "read": "bizman sheyashanti, hatelefon tsiltsel.",
+    "ko": "내가 자는 동안 전화가 울렸어요.",
+    "en": "While I was sleeping, the phone rang."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "צִלְצֵל",
+   "pos": "verb",
+   "read": "tsiltsel",
+   "ko": "울리다",
+   "en": "ring",
+   "ex": {
+    "t": "הטלפון צלצל.",
+    "read": "hatelefon tsiltsel.",
+    "ko": "전화가 울렸어요.",
+    "en": "The phone rang."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "הִגִּיעַ",
+   "pos": "verb",
+   "read": "higi'a",
+   "ko": "도착하다",
+   "en": "arrive",
+   "ex": {
+    "t": "כשהגענו, ירד גשם.",
+    "read": "keshehiganu, yarad geshem.",
+    "ko": "우리가 도착했을 때 비가 오고 있었어요.",
+    "en": "When we arrived, it was raining."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "נָפַל",
+   "pos": "verb",
+   "read": "nafal",
+   "ko": "떨어지다",
+   "en": "fall",
+   "ex": {
+    "t": "נפלתי כשהלכתי.",
+    "read": "nafalti keshehalakhti.",
+    "ko": "걷다가 넘어졌어요.",
+    "en": "I fell while I was walking."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "רָאָה",
+   "pos": "verb",
+   "read": "ra'a",
+   "ko": "보다",
+   "en": "see",
+   "ex": {
+    "t": "ראיתי חבר בזמן שחכיתי לאוטובוס.",
+    "read": "ra'iti khaver bizman shekhikiti la'otobus.",
+    "ko": "버스를 기다리다가 친구를 봤어요.",
+    "en": "I saw a friend while I was waiting for the bus."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "פִּתְאוֹם",
+   "pos": "adv",
+   "read": "pitom",
+   "ko": "갑자기",
+   "en": "suddenly",
+   "ex": {
+    "t": "פתאום האור כבה.",
+    "read": "pitom ha'or kava.",
+    "ko": "갑자기 불이 꺼졌어요.",
+    "en": "Suddenly the light went out."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "פָּגַע",
+   "pos": "verb",
+   "read": "paga",
+   "ko": "부딪치다",
+   "en": "hit",
+   "ex": {
+    "t": "הכדור פגע בחלון.",
+    "read": "hakadur paga bakhalon.",
+    "ko": "공이 창문에 부딪쳤어요.",
+    "en": "The ball hit the window."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "הִתְעוֹרֵר",
+   "pos": "phrasal verb",
+   "read": "hitorer",
+   "ko": "깨다",
+   "en": "wake up",
+   "ex": {
+    "t": "התעוררתי בשבע.",
+    "read": "hitorarti besheva.",
+    "ko": "나는 7시에 깼어요.",
+    "en": "I woke up at seven."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "תְּאוּנָה",
+   "pos": "noun",
+   "read": "te'una",
+   "ko": "사고",
+   "en": "accident",
+   "ex": {
+    "t": "ראיתי תאונה ברחוב.",
+    "read": "ra'iti te'una barkhov.",
+    "ko": "길에서 사고를 봤어요.",
+    "en": "I saw an accident in the street."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "כש / בזמן ש + 과거: כשהגעתי, הוא היה מבשל · בזמן שישנתי, הטלפון צלצל",
+   "en": "כש / בזמן ש + past: כשהגעתי, הוא היה מבשל · בזמן שישנתי, הטלפון צלצל"
+  },
+  "explain": {
+   "ko": "긴 동작은 'היה + 분사'(과거진행)로, 끼어든 짧은 사건은 과거형으로 말합니다. 연결어는 'כש'(~할 때)와 'בזמן ש'(~하는 동안)입니다: כשהגעתי, הוא היה מבשל · בזמן שישנתי, הטלפון צלצל · נפלתי כשהלכתי. 'כש'와 'בזמן ש'는 문장 앞에도 뒤에도 올 수 있습니다. 'פתאום'(갑자기)은 짧은 사건 앞에 씁니다: פתאום האור כבה. 질문: מה היית עושה כשהטלפון צלצל?",
+   "en": "The longer action is היה + participle (past continuous); the shorter interrupting event is the simple past. Link them with כש (when) and בזמן ש (while): כשהגעתי, הוא היה מבשל · בזמן שישנתי, הטלפון צלצל · נפלתי כשהלכתי. Both can start or end the sentence. פתאום (suddenly) introduces the short event: פתאום האור כבה. Ask: מה היית עושה כשהטלפון צלצל?"
+  },
+  "table": {
+   "head": [
+    "연결어 / Link",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "כש~",
+     "~할 때",
+     "כשהגעתי, הוא בישל."
+    ],
+    [
+     "בזמן ש~",
+     "~하는 동안",
+     "בזמן שישנתי, הוא התקשר."
+    ],
+    [
+     "פתאום",
+     "갑자기",
+     "פתאום האור כבה."
+    ],
+    [
+     "היה + 분사",
+     "~하고 있었다",
+     "הוא היה מבשל."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "긴 동작은 היה + 분사, 짧은 사건은 과거형입니다.",
+    "en": "Long action: היה + participle; short event: past."
+   },
+   {
+    "ko": "'כש'는 붙여 씁니다: כשהגעתי.",
+    "en": "כש is written attached."
+   },
+   {
+    "ko": "'בזמן ש'는 '~하는 동안'입니다.",
+    "en": "בזמן ש = while."
+   }
+  ],
+  "examples": [
+   {
+    "t": "כשהגעתי, הוא היה מבשל.",
+    "read": "keshehigati, hu haya mevashel.",
+    "ko": "내가 도착했을 때 그는 요리하고 있었어요.",
+    "en": "When I arrived, he was cooking."
+   },
+   {
+    "t": "בזמן שישנתי, הטלפון צלצל.",
+    "read": "bizman sheyashanti, hatelefon tsiltsel.",
+    "ko": "내가 자는 동안 전화가 울렸어요.",
+    "en": "While I was sleeping, the phone rang."
+   },
+   {
+    "t": "נפלתי כשהלכתי.",
+    "read": "nafalti keshehalakhti.",
+    "ko": "걷다가 넘어졌어요.",
+    "en": "I fell while I was walking."
+   },
+   {
+    "t": "ירד גשם כשהם הגיעו.",
+    "read": "yarad geshem keshehem higi'u.",
+    "ko": "그들이 도착했을 때 비가 오고 있었어요.",
+    "en": "It was raining when they arrived."
+   },
+   {
+    "t": "מה היית עושה כשהטלפון צלצל?",
+    "read": "ma hayita ose keshehatelefon tsiltsel?",
+    "ko": "너 전화 왔을 때 뭐 하고 있었어?",
+    "en": "What were you doing when the phone rang?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "כשהגעתי, הוא ___ מבשל.",
+    "options": [
+     "היה",
+     "הייתי",
+     "היו"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "בזמן ש___ ישן, הטלפון צלצל.",
+    "options": [
+     "הייתי",
+     "הוא",
+     "היית"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "נפלתי כש___ הולך.",
+    "options": [
+     "הייתי",
+     "היה",
+     "היו"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הטלפון ___ בזמן שישנתי.",
+    "options": [
+     "צלצל",
+     "צלצלנו",
+     "מצלצלת"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היית עושה כשהטלפון צלצל?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 전화가 울렸을 때 뭐 하고 있었어요?",
+     "en": "(Question) What were you doing when the phone rang?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הייתי אוכל ארוחת ערב.",
+       "אני בן עשר.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מתי נפלת?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 언제 넘어졌어요?",
+     "en": "(Question) When did you fall?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בזמן שהלכתי.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ראיתי אתמול תאונה ברחוב."
+      },
+      {
+       "s": "B",
+       "t": "באמת? מה היית עושה?"
+      },
+      {
+       "s": "A",
+       "t": "הייתי מחכה לאוטובוס. פתאום מכונית פגעה באופנוע."
+      },
+      {
+       "s": "B",
+       "t": "מישהו נפגע?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 길에서 사고를 봤어.\nB: 정말? 그때 뭐 하고 있었어?\nA: 버스를 기다리고 있었어. 갑자기 차가 오토바이와 부딪쳤어.\nB: 다친 사람은 없었어?",
+     "en": "A: I saw an accident in the street yesterday.\nB: Really? What were you doing?\nA: I was waiting for the bus. Suddenly a car hit a motorbike.\nB: Was anybody hurt?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הדובר היה עושה?",
+      "options": [
+       "מחכה לאוטובוס",
+       "הולך",
+       "נוהג"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אתמול בבוקר הייתי הולך בפארק. בזמן שהלכתי, ראיתי חבר. כשדיברנו, פתאום התחיל לרדת גשם. רצנו הביתה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "어제 아침에 나는 공원에서 걷고 있었어요. 걷는 동안 친구를 봤어요. 우리가 이야기하고 있을 때 갑자기 비가 오기 시작했어요. 우리는 집으로 달려갔어요.",
+     "en": "Yesterday morning I was walking in the park. While I was walking, I saw a friend. When we were talking, it suddenly started to rain. We ran home."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה קרה כשהם דיברו?",
+      "options": [
+       "התחיל לרדת גשם",
+       "הם נפלו",
+       "הטלפון צלצל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מתי קרתה התאונה?"
+      },
+      {
+       "s": "B",
+       "t": "בערך בשלוש אחר הצהריים. הייתי הולך."
+      },
+      {
+       "s": "A",
+       "t": "מה ראית?"
+      },
+      {
+       "s": "B",
+       "t": "מכונית כחולה עברה ברמזור אדום."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 사고는 언제 일어났어요?\n손님: 오후 3시쯤이었어요. 저는 걷고 있었어요.\n직원: 무엇을 봤어요?\n손님: 파란 차가 신호를 무시했어요.",
+     "en": "Clerk: When did the accident happen?\nGuest: At about three in the afternoon. I was walking.\nClerk: What did you see?\nGuest: A blue car went through the red light."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "בערך ב______ אחר הצהריים",
+      "answers": [
+       "שלוש"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "מכונית ______ עברה ברמזור אדום",
+      "answers": [
+       "כחולה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) כשהגעתי, הוא ___ מבשל.\n2) בזמן שישנתי, הטלפון ___.\n3) נפלתי ___ הלכתי.",
+    "trans": {
+     "ko": "1) 내가 도착했을 때 그는 요리하고 있었어요. 2) 내가 자는 동안 전화가 울렸어요. 3) 걷다가 넘어졌어요.",
+     "en": "1) When I arrived, he was cooking. 2) While I was sleeping, the phone rang. 3) I fell while I was walking."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כשהגעתי, הוא ___ מבשל.",
+      "options": [
+       "היה",
+       "הייתי",
+       "היו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "בזמן שישנתי, הטלפון ___.",
+      "options": [
+       "צלצל",
+       "צלצלה",
+       "מצלצל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "נפלתי ___ הלכתי.",
+      "options": [
+       "כש",
+       "אבל",
+       "כי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "אתמול בבוקר (1) בפארק. בזמן שהלכתי, (2) חבר. כשדיברנו, פתאום (3) לרדת גשם.",
+    "trans": {
+     "ko": "어제 아침에 나는 공원에서 걷고 있었어요. 걷는 동안 친구를 봤어요. 우리가 이야기하고 있을 때 갑자기 비가 오기 시작했어요.",
+     "en": "Yesterday morning I was walking in the park. While I was walking, I saw a friend. When we were talking, it suddenly started to rain."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "הייתי הולך",
+       "אלך",
+       "הולך"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ראיתי",
+       "אראה",
+       "רואה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "התחיל",
+       "התחילו",
+       "מתחיל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "דוח תאונה\nשעה: 15:00\nמקום: הרחוב מול הפארק\nמה קרה: מכונית כחולה פגעה באופנוע.",
+    "trans": {
+     "ko": "사고 보고서\n시간: 오후 3시\n장소: 공원 앞 길\n내용: 파란 차가 오토바이와 부딪쳤어요.",
+     "en": "ACCIDENT REPORT\nTime: 3 p.m.\nPlace: The street in front of the park\nWhat happened: A blue car hit a motorbike."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "באיזו שעה זה קרה?",
+      "options": [
+       "15:00",
+       "16:00",
+       "14:00"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה פגע באופנוע?",
+      "options": [
+       "מכונית כחולה",
+       "אוטובוס",
+       "אופניים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "תום היה מחכה לאוטובוס. אז הוא ראה חבר ותיק. הם דיברו שעה.",
+    "trans": {
+     "ko": "톰은 버스를 기다리고 있었어요. 그때 그는 오랜 친구를 봤어요. 그들은 한 시간 동안 이야기했어요.",
+     "en": "Tom was waiting for the bus. Then he saw an old friend. They talked for an hour."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "תום היה מחכה לאוטובוס.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "תום פגש חבר חדש.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הם דיברו שעתיים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "כשהגעתי, הוא היה מבשל.",
+    "read": "keshehigati, hu haya mevashel.",
+    "ko": "내가 도착했을 때 그는 요리하고 있었어요.",
+    "en": "When I arrived, he was cooking.",
+    "situation": {
+     "ko": "그때 한 일을 말할 때",
+     "en": "Saying what was happening"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "בזמן שישנתי, הטלפון צלצל.",
+    "read": "bizman sheyashanti, hatelefon tsiltsel.",
+    "ko": "내가 자는 동안 전화가 울렸어요.",
+    "en": "While I was sleeping, the phone rang.",
+    "situation": {
+     "ko": "중간에 일어난 일을 말할 때",
+     "en": "Saying what interrupted"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "נפלתי כשהלכתי.",
+    "read": "nafalti keshehalakhti.",
+    "ko": "걷다가 넘어졌어요.",
+    "en": "I fell while I was walking.",
+    "situation": {
+     "ko": "사고를 말할 때",
+     "en": "Telling about an accident"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "פתאום האור כבה.",
+    "read": "pitom ha'or kava.",
+    "ko": "갑자기 불이 꺼졌어요.",
+    "en": "Suddenly the light went out.",
+    "situation": {
+     "ko": "갑작스러운 일을 말할 때",
+     "en": "Describing a sudden event"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "מה היית עושה כשהטלפון צלצל?",
+    "read": "ma hayita ose keshehatelefon tsiltsel?",
+    "ko": "전화 왔을 때 뭐 하고 있었어요?",
+    "en": "What were you doing when the phone rang?",
+    "situation": {
+     "ko": "물어볼 때",
+     "en": "Asking what was happening"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ראיתי חבר בזמן שחכיתי לאוטובוס.",
+    "read": "ra'iti khaver bizman shekhikiti la'otobus.",
+    "ko": "버스를 기다리다가 친구를 봤어요.",
+    "en": "I saw a friend while I was waiting for the bus.",
+    "situation": {
+     "ko": "우연한 일을 말할 때",
+     "en": "Talking about a chance meeting"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "כשהגענו, ירד גשם.",
+    "read": "keshehiganu, yarad geshem.",
+    "ko": "우리가 도착했을 때 비가 오고 있었어요.",
+    "en": "When we arrived, it was raining.",
+    "situation": {
+     "ko": "날씨를 말할 때",
+     "en": "Describing the weather"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "כשהתעוררתי בשבע, אבא כבר היה עובד.",
+    "read": "keshehitorarti besheva, aba kevar haya oved.",
+    "ko": "7시에 일어났을 때 아빠는 이미 일하고 있었어요.",
+    "en": "When I woke up at seven, Dad was already working.",
+    "situation": {
+     "ko": "아침 상황을 말할 때",
+     "en": "Describing the morning"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כש~תי, הוא היה ~.",
+    "read": "keshe~ti, hu haya ~.",
+    "ko": "~했을 때 …하고 있었어요.",
+    "en": "When I ~, he was ~ing."
+   },
+   {
+    "id": "w2",
+    "t": "בזמן ש~תי, ~.",
+    "read": "bizman she~ti, ~.",
+    "ko": "~하는 동안 …했어요.",
+    "en": "While I was ~ing, ~ (past)."
+   },
+   {
+    "id": "w3",
+    "t": "פתאום ~.",
+    "read": "pitom ~.",
+    "ko": "갑자기 ~했어요.",
+    "en": "Suddenly ~ (past)."
+   },
+   {
+    "id": "w4",
+    "t": "הייתי ~ כש~.",
+    "read": "hayiti ~ keshe~.",
+    "ko": "~하고 있었는데 …했어요.",
+    "en": "I was ~ing when ~ (past)."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "과거진행형과 과거형으로 어제 일어난 일을 3문장으로 써 보세요 (when / while 사용).",
+    "en": "Write 3 sentences about something that happened yesterday using the past continuous and the past simple (with when / while)."
+   },
+   "must_include": [
+    {
+     "label": "כש~",
+     "match": [
+      "כש"
+     ]
+    },
+    {
+     "label": "בזמן ש~",
+     "match": [
+      "בזמן ש"
+     ]
+    },
+    {
+     "label": "פתאום ~",
+     "match": [
+      "פתאום"
+     ]
+    }
+   ],
+   "model": "כשהגעתי לבית הספר, ירד גשם. בזמן שחיכיתי לאוטובוס, ראיתי חבר. פתאום הגשם הפסיק.",
+   "model_trans": {
+    "ko": "내가 학교에 도착했을 때 비가 오고 있었어요. 버스를 기다리는 동안 친구를 봤어요. 갑자기 비가 그쳤어요.",
+    "en": "When I arrived at school, it was raining. While I was waiting for the bus, I saw a friend. Suddenly the rain stopped."
+   }
+  }
+ }
+}
