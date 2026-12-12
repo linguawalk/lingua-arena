@@ -18,12 +18,12 @@
   var L = window.LA;
   var app = document.getElementById('app');
   var code = L.qs().l || 'en';
-  var HAS_GUIDE = ['en', 'ko', 'ja', 'zh', 'fr', 'de', 'es', 'pt', 'it', 'ru', 'vi', 'ar', 'fa'];
+  var HAS_GUIDE = ['en', 'ko', 'ja', 'zh', 'fr', 'de', 'es', 'pt', 'it', 'ru', 'vi', 'ar', 'fa', 'tr'];
 
   var TONE = {
     en: ['#E8F0FF', '#2F5BD3'], fr: ['#ECEEFF', '#4A4FD0'], de: ['#FFF2D9', '#B86F00'], es: ['#FFE8E2', '#D4442E'],
     pt: ['#E4F5EA', '#1E8E4E'], it: ['#E3F6EE', '#0F8F78'], ru: ['#E8EFF8', '#35608F'], ko: ['#FFE9F1', '#D6336C'],
-    ja: ['#FDE8EA', '#C92A3A'], zh: ['#FFEFDA', '#D9480F'], vi: ['#FFF6CF', '#A67C00'], ar: ['#E6F4EA', '#1B7F4B'], fa: ['#EAF1FB', '#1F5FA8']
+    ja: ['#FDE8EA', '#C92A3A'], zh: ['#FFEFDA', '#D9480F'], vi: ['#FFF6CF', '#A67C00'], ar: ['#E6F4EA', '#1B7F4B'], fa: ['#EAF1FB', '#1F5FA8'], tr: ['#FDE9E7', '#C0392B']
   };
   (function () { var tn = TONE[code] || ['#EEF1F8', '#1B2547'];
     document.body.style.setProperty('--tint', tn[0]); document.body.style.setProperty('--acc', tn[1]); })();
