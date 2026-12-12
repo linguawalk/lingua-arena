@@ -179,21 +179,21 @@ header.nav .nav-row.wrap{max-width:1280px;}
 .home .hero .sub{margin-left:0;max-width:600px;font-size:15.5px}
 .home .eyebrow{display:inline-block;padding:4px 12px;border-radius:100px;background:#E1F4EF;color:var(--teal)}
 .home .hello{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.home .hello span{padding:6px 14px;border-radius:100px;background:linear-gradient(135deg,var(--tint),var(--acc));color:#fff;font-weight:600;font-size:14px}
+.home .hello span{padding:6px 14px;border-radius:100px;background:var(--tint);color:var(--acc);font-weight:600;font-size:14px}
 .home section.block{padding:34px 0 4px}
 .home .block-head{border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px}
 .home .block-head h2{font-size:22px}
 .home .grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.home .lang-card{position:relative;background:linear-gradient(135deg,var(--tint),var(--acc));border:0;border-top:0;color:#fff;border-radius:16px;padding:20px 20px 18px;gap:5px;overflow:hidden}
-.home .lang-card .native{color:#fff;font-size:28px}
-.home .lang-card .en{color:rgba(255,255,255,.88);font-weight:500}
-.home .lang-card .bar{display:block;height:5px;border-radius:5px;background:rgba(255,255,255,.3);margin-top:10px;overflow:hidden}
-.home .lang-card .bar i{display:block;height:100%;background:#fff;border-radius:5px}
-.home .lang-card .meta{margin-top:2px;color:rgba(255,255,255,.72)}
+.home .lang-card{position:relative;background:var(--tint);border:0;border-top:5px solid var(--acc);border-radius:16px;padding:20px 20px 18px;gap:5px;overflow:hidden}
+.home .lang-card .native{color:var(--acc);font-size:28px}
+.home .lang-card .en{color:var(--ink);font-weight:500}
+.home .lang-card .bar{display:block;height:5px;border-radius:5px;background:rgba(255,255,255,.75);margin-top:10px;overflow:hidden}
+.home .lang-card .bar i{display:block;height:100%;background:var(--acc);border-radius:5px}
+.home .lang-card .meta{margin-top:2px;color:var(--ink-dim)}
 .home .lang-card .exams{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
-.home .lang-card .exams b{font-weight:600;font-size:11.5px;padding:2px 9px;border-radius:100px;background:rgba(255,255,255,.14);color:#fff}
-.home .lang-card .go{position:absolute;right:16px;top:16px;font-size:20px;color:#fff;opacity:0;transform:translateX(-6px);transition:all .15s}
-.home a.lang-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,37,71,.14)}
+.home .lang-card .exams b{font-weight:600;font-size:11.5px;padding:2px 9px;border-radius:100px;background:#fff;color:var(--acc)}
+.home .lang-card .go{position:absolute;right:16px;top:16px;font-size:20px;color:var(--acc);opacity:0;transform:translateX(-6px);transition:all .15s}
+.home a.lang-card:hover{background:var(--tint);transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,37,71,.14)}
 .home a.lang-card:hover .go{opacity:1;transform:none}
 .home main{padding-bottom:44px}
 
