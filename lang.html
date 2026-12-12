@@ -41,10 +41,10 @@
       L.examSections(lang.code) + '</div></div></main>' + L.footer();
     app.innerHTML = html;
     L.bindToggle(app);
-    // 시험이 여러 개인 언어(영어)는 시험마다 다른 색을 쓴다.
+    // 시험 영역은 주황부터 시작하고, 시험이 여러 개인 언어(영어)는 시험마다 다른 색을 쓴다.
     var EXAM_TONES = [['#FFF0DC', '#D9780F'], ['#E3F6EE', '#0F8F78'], ['#FDE8EA', '#C92A3A'], ['#ECEEFF', '#4A4FD0']];
     var blocks = app.querySelectorAll('.pane section.block');
-    if (blocks.length > 1) {
+    if (blocks.length >= 1) {
       Array.prototype.forEach.call(blocks, function (el, i) {
         var tn = EXAM_TONES[i % EXAM_TONES.length];
         el.style.setProperty('--tint', tn[0]); el.style.setProperty('--acc', tn[1]); el.classList.add('exam-tone');
