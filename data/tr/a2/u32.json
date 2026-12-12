@@ -1,0 +1,802 @@
+{
+ "meta": {
+  "id": "tr_a2_u32",
+  "lang": "tr",
+  "family": "mideast",
+  "level": "a2",
+  "unit": 32,
+  "concept": "A2.U32",
+  "status": "live",
+  "title": {
+   "target": "Doktorda",
+   "ko": "병원에서",
+   "en": "At the doctor's"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "baş ağrısı",
+   "pos": "noun",
+   "ko": "두통",
+   "en": "headache",
+   "ex": {
+    "t": "Başım ağrıyor.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "öksürük",
+   "pos": "noun",
+   "ko": "기침",
+   "en": "cough",
+   "ex": {
+    "t": "Öksürüğüm var.",
+    "ko": "나는 기침이 나요.",
+    "en": "I have a cough."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "ateş",
+   "pos": "noun",
+   "ko": "열",
+   "en": "fever",
+   "ex": {
+    "t": "Ateşim ve öksürüğüm var.",
+    "ko": "아이는 열이 있어요.",
+    "en": "The child has a fever."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "karın",
+   "pos": "noun",
+   "ko": "배",
+   "en": "stomach",
+   "ex": {
+    "t": "Karnım ağrıyor.",
+    "ko": "배가 아파요.",
+    "en": "I have a stomach ache."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "doktor",
+   "pos": "noun",
+   "ko": "의사",
+   "en": "doctor",
+   "ex": {
+    "t": "Doktora gitmelisin.",
+    "ko": "의사에게 가야 해요.",
+    "en": "You should see a doctor."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "ilaç",
+   "pos": "noun",
+   "ko": "약",
+   "en": "medicine",
+   "ex": {
+    "t": "Bu ilacı günde iki kez al.",
+    "ko": "이 약을 드세요.",
+    "en": "Take this medicine."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "dinlenmek",
+   "pos": "verb",
+   "ko": "쉬다",
+   "en": "rest",
+   "ex": {
+    "t": "Evde dinlenmek zorundasın.",
+    "ko": "집에서 쉬세요.",
+    "en": "Rest at home."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "su",
+   "pos": "noun",
+   "ko": "물",
+   "en": "water",
+   "ex": {
+    "t": "Bol su içmelisin.",
+    "ko": "물을 많이 마시세요.",
+    "en": "Drink plenty of water."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "hasta",
+   "pos": "adj",
+   "ko": "아픈",
+   "en": "ill",
+   "ex": {
+    "t": "Kaç gündür hastasın?",
+    "ko": "저는 아파서 학교에 못 갔어요.",
+    "en": "I was ill, so I didn't go to school."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "randevu",
+   "pos": "noun",
+   "ko": "예약",
+   "en": "appointment",
+   "ex": {
+    "t": "Doktor randevum var.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "건강: ~ ağrıyor · ~ var · -meli · -ma/-me (금지)",
+   "en": "Health: ~ ağrıyor · ~ var · -meli · -ma/-me"
+  },
+  "explain": {
+   "ko": "아픈 곳은 '신체 + 소유 어미 + ağrıyor'로 말합니다: Başım ağrıyor(머리가 아파요), Karnım ağrıyor(배가 아파요). 증상은 '소유 어미 + var': Ateşim ve öksürüğüm var(열과 기침이 있어요). 의사의 조언은 -meli: Doktora gitmelisin, 의무는 'zorundasın': Evde dinlenmek zorundasın. 금지는 명령형 부정 -ma/-me: Dışarı çıkma. 복용법은 'günde iki kez': Bu ilacı günde iki kez al. 질문은 'Sorun ne?(어디가 안 좋으세요?)', 'Ne zamandır hastasın?'. 예약은 'Doktor randevum var.'",
+   "en": "Pain uses body part + possessive + ağrıyor: Başım ağrıyor, Karnım ağrıyor. Symptoms use possessive + var: Ateşim ve öksürüğüm var. Advice: -meli: Doktora gitmelisin; necessity: zorundasın: Evde dinlenmek zorundasın. Prohibition uses the negative imperative -ma/-me: Dışarı çıkma. Dosage: günde iki kez: Bu ilacı günde iki kez al. Ask: Sorun ne? Ne zamandır hastasın? Appointment: Doktor randevum var."
+  },
+  "table": {
+   "head": [
+    "구조 / Yapı",
+    "예 / Örnek",
+    "뜻 / Anlam"
+   ],
+   "rows": [
+    [
+     "~ ağrıyor",
+     "Başım ağrıyor.",
+     "머리가 아프다"
+    ],
+    [
+     "~ var",
+     "Ateşim var.",
+     "열이 있다"
+    ],
+    [
+     "-meli",
+     "Doktora gitmelisin.",
+     "병원에 가야 한다"
+    ],
+    [
+     "zorundasın",
+     "Dinlenmek zorundasın.",
+     "쉬어야 한다"
+    ],
+    [
+     "-ma / -me",
+     "Çıkma.",
+     "나가지 마"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'başım'은 baş + ım(내 머리).",
+    "en": "'başım' = my head."
+   },
+   {
+    "ko": "금지는 -ma/-me입니다.",
+    "en": "Prohibition: -ma/-me."
+   },
+   {
+    "ko": "'günde iki kez'는 '하루 두 번'입니다.",
+    "en": "'günde iki kez' = twice a day."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Başım ağrıyor.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache."
+   },
+   {
+    "t": "Ateşim ve öksürüğüm var.",
+    "ko": "나는 열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough."
+   },
+   {
+    "t": "Doktora gitmelisin.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor."
+   },
+   {
+    "t": "Bu ilacı günde iki kez al.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day."
+   },
+   {
+    "t": "Evde dinlenmek zorundasın.",
+    "ko": "집에서 쉬어야 해요.",
+    "en": "You have to rest at home."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Baş___ ağrıyor.",
+    "options": [
+     "ım",
+     "ın",
+     "ı"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Ateş___ var.",
+    "options": [
+     "im",
+     "in",
+     "i"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Doktora git___.",
+    "options": [
+     "melisin",
+     "tim",
+     "ecek"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Dışarı çık___.",
+    "options": [
+     "ma",
+     "mak",
+     "tı"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Sorun ne?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어디가 아파요?",
+     "en": "(Question) What's the matter?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Hangi cevap en uygun?",
+      "options": [
+       "Başım ağrıyor.",
+       "On yaşındayım.",
+       "Seul'de."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Ne zamandır hastasın?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 약은 어떻게 먹어요?",
+     "en": "(Question) How do I take this medicine?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Hangi cevap en uygun?",
+      "options": [
+       "Üç gündür.",
+       "Pazartesi.",
+       "Mavi."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Sorun ne?"
+      },
+      {
+       "s": "B",
+       "t": "Başım ağrıyor. Ateşim ve öksürüğüm var."
+      },
+      {
+       "s": "A",
+       "t": "Ne zamandır hastasın?"
+      },
+      {
+       "s": "B",
+       "t": "Üç gündür."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어디가 아프세요?\nB: 머리가 아프고 열이 있어요.\nA: 언제부터 그랬어요?\nB: 이틀 전부터요. 기침도 해요.",
+     "en": "A: What's the matter?\nB: I have a headache and a fever.\nA: How long have you had them?\nB: For two days. I have a cough too."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Ne zamandır hasta?",
+      "options": [
+       "Üç gün",
+       "İki gün",
+       "Bir hafta"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Doktora gittim. Ateşim ve öksürüğüm vardı. Doktor ilacı günde iki kez almamı söyledi. Evde dinlenmek zorundayım."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "İlacı günde kaç kez almalı?",
+      "options": [
+       "İki",
+       "Bir",
+       "Üç"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Sorun ne?"
+      },
+      {
+       "s": "B",
+       "t": "Karnım ağrıyor."
+      },
+      {
+       "s": "A",
+       "t": "Bol su içmelisiniz."
+      },
+      {
+       "s": "B",
+       "t": "Tamam, içeceğim."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 예약하셨어요?\n손님: 네, 3시에 예약했어요.\n직원: 성함이 어떻게 되세요?\n손님: 에바 리예요.",
+     "en": "Receptionist: Do you have an appointment?\nGuest: Yes, at three o'clock.\nReceptionist: What's your name?\nGuest: Eva Lee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Ağrı: ______ ağrıyor",
+      "answers": [
+       "karnım"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Doktor: bol ______",
+      "answers": [
+       "su"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Baş___ ağrıyor.\n2) Ateş___ var.\n3) Doktora ___.",
+    "trans": {
+     "ko": "1) 나는 머리가 아파요. 2) 의사에게 가는 게 좋겠어요. 3) 이 약을 하루에 두 번 드세요.",
+     "en": "1) I have a headache. 2) You should see a doctor. 3) Take this medicine twice a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Baş___ ağrıyor.",
+      "options": [
+       "ım",
+       "ın",
+       "ı"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Ateş___ var.",
+      "options": [
+       "im",
+       "in",
+       "i"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Doktora ___.",
+      "options": [
+       "gitmelisin",
+       "gittin",
+       "gidecek"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Merhaba! Başım (1). Ateşim ve öksürüğüm (2). Doktora (3).",
+    "trans": {
+     "ko": "의사 선생님이 말했어요. 집에서 쉬세요. 물을 많이 드세요. 이 약을 하루에 두 번 드세요. 3일 후에도 낫지 않으면 다시 오세요.",
+     "en": "The doctor said, 'Rest at home. Drink plenty of water. Take this medicine twice a day. If you are not better in three days, come back.'"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "ağrıyor",
+       "ağrıdı",
+       "ağrıyacak"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "var",
+       "yok",
+       "mı"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "gitmeliyim",
+       "gittin",
+       "gidecek"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "RANDEVU\nHasta: Mina\nŞikayet: baş ağrısı, ateş\nİlaç: günde 2 kez",
+    "trans": {
+     "ko": "진료 카드\n환자: 에바 리\n증상: 두통, 열\n처방: 약 하루 2회",
+     "en": "PATIENT CARD\nName: Eva Lee\nSymptoms: headache, fever\nTreatment: medicine twice a day"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Mina'nın şikayeti ne?",
+      "options": [
+       "Baş ağrısı ve ateş",
+       "Karın ağrısı",
+       "Öksürük"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "İlaç günde kaç kez?",
+      "options": [
+       "İki",
+       "Bir",
+       "Üç"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Ali hasta. Ateşi ve öksürüğü var. Doktor ona evde dinlenmesini söyledi. İlaç da verdi.",
+    "trans": {
+     "ko": "톰은 열이 나고 기침을 해요. 그는 의사에게 갔어요. 의사는 그에게 집에서 쉬라고 했어요.",
+     "en": "Tom has a fever and a cough. He went to the doctor. The doctor told him to rest at home."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Ali iyi.",
+      "options": [
+       "Doğru",
+       "Yanlış",
+       "Belirtilmemiş"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Ali'nin ateşi var.",
+      "options": [
+       "Doğru",
+       "Yanlış",
+       "Belirtilmemiş"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Ali okula gidecek.",
+      "options": [
+       "Doğru",
+       "Yanlış",
+       "Belirtilmemiş"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Sorun ne?",
+    "ko": "어디가 아파요?",
+    "en": "What's the matter?",
+    "situation": {
+     "ko": "증상을 물을 때",
+     "en": "Asking what is wrong"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Başım ağrıyor.",
+    "ko": "나는 머리가 아파요.",
+    "en": "I have a headache.",
+    "situation": {
+     "ko": "증상을 말할 때",
+     "en": "Saying a symptom"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Ateşim ve öksürüğüm var.",
+    "ko": "열이 나고 기침을 해요.",
+    "en": "I have a fever and a cough.",
+    "situation": {
+     "ko": "여러 증상을 말할 때",
+     "en": "Saying more symptoms"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Ne zamandır hastasın?",
+    "ko": "언제부터 아팠어요?",
+    "en": "How long have you felt ill?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "Doktora gitmelisin.",
+    "ko": "의사에게 가는 게 좋겠어요.",
+    "en": "You should see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Bu ilacı günde iki kez al.",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "en": "Take this medicine twice a day.",
+    "situation": {
+     "ko": "약 복용법을 말할 때",
+     "en": "Saying how to take medicine"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Bol su içmek zorundasın.",
+    "ko": "물을 많이 마셔야 해요.",
+    "en": "You have to drink plenty of water.",
+    "situation": {
+     "ko": "필요한 일을 말할 때",
+     "en": "Saying what is necessary"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Doktor randevum var.",
+    "ko": "의사 예약이 있어요.",
+    "en": "I have a doctor's appointment.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Talking about an appointment"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ ağrıyor.",
+    "ko": "나는 ~이 아파요.",
+    "en": "I have a ~."
+   },
+   {
+    "id": "w2",
+    "t": "~ var.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "You should ~."
+   },
+   {
+    "id": "w3",
+    "t": "~malısın.",
+    "ko": "~해야 해요.",
+    "en": "You have to ~."
+   },
+   {
+    "id": "w4",
+    "t": "~ma.",
+    "ko": "~하지 마세요.",
+    "en": "Don't ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "아플 때 하는 말을 3문장으로 써 보세요: 증상, 의사의 조언, 약 복용법.",
+    "en": "Write 3 sentences: your symptom, the doctor's advice and how to take the medicine."
+   },
+   "must_include": [
+    {
+     "label": "~ ağrıyor",
+     "match": [
+      "ağrıyor"
+     ]
+    },
+    {
+     "label": "~ var",
+     "match": [
+      "var"
+     ]
+    },
+    {
+     "label": "~malısın",
+     "match": [
+      "malısın",
+      "melisin"
+     ]
+    }
+   ],
+   "model": "Başım ağrıyor. Ateşim var. Doktora gitmelisin.",
+   "model_trans": {
+    "ko": "나는 머리가 아파요. 의사가 집에서 쉬라고 했어요. 이 약을 하루에 두 번 먹어요.",
+    "en": "I have a headache. The doctor says I should rest at home. I take this medicine twice a day."
+   }
+  }
+ }
+}
