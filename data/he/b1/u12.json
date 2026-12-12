@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_b1_u12",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 12,
+  "concept": "B1.U12",
+  "status": "live",
+  "title": {
+   "target": "מדווחים מה אמרו",
+   "ko": "남이 한 말 전하기",
+   "en": "Reporting what people said"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "אָמַר",
+   "pos": "verb",
+   "read": "amar",
+   "ko": "말하다",
+   "en": "say",
+   "ex": {
+    "t": "הוא אמר שהוא עיף.",
+    "read": "hu amar shehu ayef.",
+    "ko": "그는 지쳤다고 말했어요.",
+    "en": "He said (that) he was tired."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "סִפֵּר",
+   "pos": "verb",
+   "read": "siper",
+   "ko": "말해 주다",
+   "en": "tell",
+   "ex": {
+    "t": "היא ספרה לי שהיא תאחר.",
+    "read": "hi sipra li shehi te'akher.",
+    "ko": "그녀는 저에게 지각할 거라고 말했어요.",
+    "en": "She told me (that) she would be late."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "הִסְבִּיר",
+   "pos": "verb",
+   "read": "hisbir",
+   "ko": "설명하다",
+   "en": "explain",
+   "ex": {
+    "t": "הוא הסביר שהבנין ישן מדי.",
+    "read": "hu hisbir shehabinyan yashan miday.",
+    "ko": "선생님은 규칙을 설명했어요.",
+    "en": "The teacher explained the rules."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "הִבְטִיחַ",
+   "pos": "verb",
+   "read": "hivtiakh",
+   "ko": "약속하다",
+   "en": "promise",
+   "ex": {
+    "t": "היא הבטיחה לעזר.",
+    "read": "hi hivtikha la'azor.",
+    "ko": "그는 일찍 오겠다고 약속했어요.",
+    "en": "He promised (that) he would come early."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "הוֹדָה",
+   "pos": "verb",
+   "read": "hoda",
+   "ko": "인정하다",
+   "en": "admit",
+   "ex": {
+    "t": "הוא הודה שהוא טעה.",
+    "read": "hu hoda shehu ta'a.",
+    "ko": "그녀는 실수했다고 인정했어요.",
+    "en": "She admitted (that) she had made a mistake."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "הוֹדִיעַ",
+   "pos": "verb",
+   "read": "hodi'a",
+   "ko": "알리다 · 알려 주다",
+   "en": "inform",
+   "ex": {
+    "t": "הוא הודיע שהספריה תסגר.",
+    "read": "hu hodi'a shehasifriya tisager.",
+    "ko": "회사는 직원들에게 변경 사항을 알렸어요.",
+    "en": "The company informed staff about the change."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "הוֹסִיף",
+   "pos": "verb",
+   "read": "hosif",
+   "ko": "덧붙이다",
+   "en": "add",
+   "ex": {
+    "t": "הוא הוסיף שיבנה בנין חדש.",
+    "read": "hu hosif sheyibane binyan khadash.",
+    "ko": "그는 도움이 더 필요하다고 덧붙였어요.",
+    "en": "He added that he needed more help."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "הִכְרִיז",
+   "pos": "verb",
+   "read": "hikhriz",
+   "ko": "발표하다",
+   "en": "announce",
+   "ex": {
+    "t": "ראש העיר הכריז על תכנית.",
+    "read": "rosh ha'ir hikhriz al takhnit.",
+    "ko": "시장은 새 다리를 짓겠다고 발표했어요.",
+    "en": "The mayor announced that a new bridge would be built."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְמָחֳרָת",
+   "pos": "phrase",
+   "read": "lemakhorat",
+   "ko": "그다음 날",
+   "en": "the next day",
+   "ex": {
+    "t": "היא אמרה שהיא תלך למחרת.",
+    "read": "hi amra shehi telekh lemakhorat.",
+    "ko": "그녀는 다음 날 떠난다고 말했어요.",
+    "en": "She said she was leaving the next day."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "יוֹם קוֹדֵם",
+   "pos": "phrase",
+   "read": "yom kodem",
+   "ko": "그 전날",
+   "en": "the day before",
+   "ex": {
+    "t": "הוא אמר שהוא פגש אותו יום קודם.",
+    "read": "hu amar shehu pagash oto yom kodem.",
+    "ko": "그는 그 전날 돌아왔다고 말했어요.",
+    "en": "He said he had come back the day before."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "간접화법(평서문): אמר ש~ · אמר לי ש~ · הבטיח ל~ · הודה ש~ · 시제 불변",
+   "en": "Reported statements: אמר ש~ · אמר לי ש~ · הבטיח ל~ · הודה ש~ · no backshift"
+  },
+  "explain": {
+   "ko": "간접화법에서 히브리어는 시제를 한 단계 뒤로 옮기지 않습니다. 원래 말의 시제를 그대로 두고 'ש'(that)로 연결하며 대명사만 바꿉니다: 'אני עייף' → הוא אמר שהוא עייף · 'אלך מחר' → היא אמרה שתלך מחר. 과거 시점에서 보는 '다음날'은 'למחרת', '전날'은 'יום קודם / יום לפני'로 바꿉니다. 말을 듣는 사람이 있으면 'אמר ל + 사람 + ש'(אמרה לי ש~) 또는 'סיפר ל'를 씁니다. 동사: הבטיח ל + 부정사(약속) · הודה ש(인정) · הוסיף ש · הודיע ש · הסביר ש. 질문: מה הוא אמר? · למה ניק לא בא לפגישה? 대답: הוא אמר שהיה לו תור לרופא.",
+   "en": "Hebrew does not backshift the tense in reported speech. Keep the original tense and link with ש (that); only pronouns change: 'אני עייף' → הוא אמר שהוא עייף · 'אלך מחר' → היא אמרה שתלך מחר. 'Next day' seen from the past is למחרת; 'the day before' is יום קודם / יום לפני. With a listener: אמר ל + person + ש (אמרה לי ש~) or סיפר ל. Verbs: הבטיח ל + infinitive (promise) · הודה ש (admit) · הוסיף ש · הודיע ש · הסביר ש. Ask: מה הוא אמר? · למה ניק לא בא לפגישה? Answer: הוא אמר שהיה לו תור לרופא."
+  },
+  "table": {
+   "head": [
+    "직접화법 / Direct",
+    "간접화법 / Reported",
+    "뜻 / Meaning"
+   ],
+   "rows": [
+    [
+     "אני עייף.",
+     "הוא אמר שהוא עייף.",
+     "시제 불변"
+    ],
+    [
+     "אלך מחר.",
+     "היא אמרה שתלך מחר.",
+     "'למחרת'도 가능"
+    ],
+    [
+     "הרגע הגעתי.",
+     "הוא אמר שהוא הגיע הרגע.",
+     "시제 불변"
+    ],
+    [
+     "אאחר.",
+     "היא אמרה לי שתאחר.",
+     "אמר ל + 사람"
+    ],
+    [
+     "אעזור.",
+     "היא הבטיחה לעזור.",
+     "הבטיח ל + 부정사"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "히브리어는 시제를 뒤로 옮기지 않습니다.",
+    "en": "No tense backshift."
+   },
+   {
+    "ko": "'ש'가 'that'을 대신합니다.",
+    "en": "ש replaces 'that'."
+   },
+   {
+    "ko": "'למחרת'는 '다음날'입니다.",
+    "en": "למחרת = the next day."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הוא אמר שהוא עיף.",
+    "read": "hu amar shehu ayef.",
+    "ko": "그는 \"저는 피곤해요.\"라고 말했어요 → 그는 피곤하다고 말했어요.",
+    "en": "He said, 'I'm tired.' → He said (that) he was tired."
+   },
+   {
+    "t": "היא אמרה שהיא תלך מחר.",
+    "read": "hi amra shehi telekh makhar.",
+    "ko": "그녀는 \"내일 갈 거예요.\"라고 말했어요 → 그녀는 다음 날 간다고 말했어요.",
+    "en": "She said, 'I'll go tomorrow.' → She said she would go the next day."
+   },
+   {
+    "t": "תם אמר שהוא הגיע הרגע.",
+    "read": "tom amar shehu higi'a harega.",
+    "ko": "톰은 \"방금 도착했어요.\"라고 말했어요 → 톰은 방금 도착했다고 말했어요.",
+    "en": "Tom said, 'I've just arrived.' → Tom said he had just arrived."
+   },
+   {
+    "t": "היא אמרה לי שהיא תאחר.",
+    "read": "hi amra li shehi te'akher.",
+    "ko": "그녀는 저에게 늦을 거라고 말했어요.",
+    "en": "She told me she would be late."
+   },
+   {
+    "t": "הם אמרו שהם היו שם קדם.",
+    "read": "hem amru shehem hayu sham kodem.",
+    "ko": "그들은 전에 거기 가 본 적이 있다고 말했어요.",
+    "en": "They said they had been there before."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הוא אמר ___ הוא עייף.",
+    "options": [
+     "ש",
+     "של",
+     "אם"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "היא אמרה ___ שהיא תאחר.",
+    "options": [
+     "לי",
+     "אני",
+     "שלי"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "היא ___ לעזור.",
+    "options": [
+     "הבטיחה",
+     "הבטחתי",
+     "הבטחה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הוא ___ שהוא טעה.",
+    "options": [
+     "הודה",
+     "הודו",
+     "הודיתי"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הוא אמר?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 뭐라고 했어요?",
+     "en": "(Question) What did he say?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא אמר שהוא עייף.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה ניק לא בא לפגישה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 닉은 왜 회의에 안 왔어요?",
+     "en": "(Question) Why didn't Nick come to the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא אמר שהיה לו תור לרופא.",
+       "השעה תשע.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה המנהלת אמרה?"
+      },
+      {
+       "s": "B",
+       "t": "היא אמרה שאנחנו עוברים משרד בחודש הבא. הבניין החדש קרוב יותר לתחנה."
+      },
+      {
+       "s": "A",
+       "t": "אנחנו צריכים לשאת הכול בעצמנו?"
+      },
+      {
+       "s": "B",
+       "t": "לא. היא הבטיחה שחברת הובלות תעשה הכול."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 매니저가 뭐라고 했어?\nB: 사무실을 다음 달에 옮긴다고 했어. 새 건물은 역에서 더 가깝대.\nA: 우리가 직접 짐을 옮겨야 한대?\nB: 아니, 이삿짐 회사가 와서 모든 걸 해 준다고 약속했어.",
+     "en": "A: What did the manager say?\nB: She said we were moving offices next month. The new building is closer to the station.\nA: Do we have to carry everything ourselves?\nB: No. She promised that a removal company would do everything."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה המנהלת הבטיחה?",
+      "options": [
+       "שחברת הובלות תעשה את העבודה",
+       "שיהיה חופש",
+       "שהמשרד יישאר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מבזק חדשות. בוועידת עיתונאים הבוקר הודיע ראש העיר שהספרייה המרכזית תיסגר בשנה הבאה. הוא הסביר שהבניין ישן מדי וייקר מדי לתיקון. ראש העיר הוסיף שספרייה חדשה תיבנה עד 2028."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "뉴스 속보입니다. 시장은 오늘 아침 기자 회견에서 중앙 도서관이 내년에 문을 닫는다고 발표했습니다. 그는 건물이 너무 낡아서 수리하는 데 비용이 많이 든다고 설명했습니다. 시장은 새 도서관이 2028년까지 지어질 것이라고 덧붙였습니다.",
+     "en": "Breaking news. At a press conference this morning, the mayor announced that the central library would close next year. He explained that the building was too old and would be too expensive to repair. The mayor added that a new library would be built by 2028."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הספרייה תיסגר?",
+      "options": [
+       "הבניין ישן מדי",
+       "אין מבקרים",
+       "אין תקציב"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שירות לקוחות."
+      },
+      {
+       "s": "B",
+       "t": "בשבוע שעבר מוכר אמר לי שהדגם החדש יגיע ביום רביעי."
+      },
+      {
+       "s": "A",
+       "t": "אבדוק. אפשר את שמך?"
+      },
+      {
+       "s": "B",
+       "t": "פיטר רובינסון."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 고객 지원입니다.\n손님: 지난주에 점원이 새 모델이 수요일에 들어온다고 말했어요.\n직원: 확인해 보겠습니다. 성함이 어떻게 되시죠?\n손님: 피터 로빈슨입니다.",
+     "en": "Agent: Customer support.\nCustomer: Last week an assistant told me the new model would arrive on Wednesday.\nAgent: Let me check. Can I have your name?\nCustomer: Peter Robinson."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הדגם מגיע ביום ______",
+      "answers": [
+       "רביעי"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "שם: פיטר ______",
+      "answers": [
+       "רובינסון"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הוא אמר ___ הוא עייף.\n2) היא ___ לי שהיא תאחר.\n3) הם אמרו שהם ___ שם קודם.",
+    "trans": {
+     "ko": "1) 그는 지쳤다고 말했어요. 2) 그녀는 저에게 늦을 거라고 말했어요. 3) 그들은 전에 거기 가 본 적이 있다고 말했어요.",
+     "en": "1) He said he was tired. 2) She told me she would be late. 3) They said they had been there before."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הוא אמר ___ הוא עייף.",
+      "options": [
+       "ש",
+       "של",
+       "אם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "היא ___ לי שהיא תאחר.",
+      "options": [
+       "אמרה",
+       "אמרתי",
+       "אמרו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הם אמרו שהם ___ שם קודם.",
+      "options": [
+       "היו",
+       "יהיו",
+       "הם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "היי לורה, דייב התקשר אתמול בלילה. הוא אמר שהוא (1) עבודה חדשה ושהוא (2) בחודש הבא. הוא הוסיף שהוא (3) להזמין את כולנו למסיבה.",
+    "trans": {
+     "ko": "안녕, 로라! 어젯밤에 데이브가 전화했어. 그는 새 직장을 구했다고 말했고, 다음 달부터 일을 시작한다고 했어. 또 우리 모두를 파티에 초대하고 싶다고 덧붙였어.",
+     "en": "Hi Laura, Dave rang last night. He said he had found a new job and that he would start next month. He added that he wanted to invite us all to a party."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "מצא",
+       "ימצא",
+       "מוצא"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "יתחיל",
+       "התחיל",
+       "מתחיל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "רוצה",
+       "רצה",
+       "ירצה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעת מנהלת בית הספר\nאתמול אמרה המנהלת לכל התלמידים שבית הספר יהיה סגור ביום שני. היא הסבירה שמערכת החימום התקלקלה. היא אמרה שהטכנאים יוכלו לסיים את העבודה עד יום שלישי בבוקר. היא הזכירה לתלמידים לעשות שיעורי בית.",
+    "trans": {
+     "ko": "교장의 공지\n교장은 어제 전교생에게 학교가 월요일에 쉰다고 알렸습니다. 그는 난방 시스템이 고장 났다고 설명했습니다. 수리 기사가 화요일 아침에는 작업을 끝낼 수 있을 것이라고 했습니다. 교장은 학생들에게 숙제를 반드시 하라고 당부했습니다.",
+     "en": "HEAD TEACHER'S NOTICE\nYesterday the head teacher told all students that the school would be closed on Monday. He explained that the heating system had broken down. He said the engineers would be able to finish the work by Tuesday morning. He reminded the students to do their homework."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה אמרה המנהלת על יום שני?",
+      "options": [
+       "שבית הספר יהיה סגור",
+       "שיש בחינה",
+       "שיש חג"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "למה בית הספר סגור?",
+      "options": [
+       "מערכת החימום התקלקלה",
+       "יש שביתה",
+       "יש סופה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "אתמול פגשתי את חברתי הוותיקה אן. היא אמרה שהיא התחילה עבודה חדשה בלונדון. היא סיפרה לי שהיא מאוד מאושרת מאז שעברה, והבטיחה לבקר אותי בחודש הבא.",
+    "trans": {
+     "ko": "어제 저는 오랜 친구 앤을 만났어요. 그녀는 런던에서 새 일을 시작했다고 말했어요. 그녀는 이사한 이후로 아주 행복하다고 했고, 다음 달에 저를 보러 오겠다고 약속했어요.",
+     "en": "Yesterday I met my old friend Ann. She said she had started a new job in London. She told me she had been very happy since she moved, and she promised to visit me the following month."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "אן התחילה עבודה חדשה בלונדון.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "אן אומללה בלונדון.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "אן קנתה דירה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה הוא אמר?",
+    "read": "ma hu amar?",
+    "ko": "그가 뭐라고 했어요?",
+    "en": "What did he say?",
+    "situation": {
+     "ko": "남이 한 말을 물을 때",
+     "en": "Asking what someone said"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "הוא אמר שהוא עיף.",
+    "read": "hu amar shehu ayef.",
+    "ko": "그는 지쳤다고 했어요.",
+    "en": "He said he was tired.",
+    "situation": {
+     "ko": "남의 말을 전할 때",
+     "en": "Reporting a statement"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "היא ספרה לי שהיא תאחר.",
+    "read": "hi sipra li shehi te'akher.",
+    "ko": "그녀가 저에게 지각할 거라고 했어요.",
+    "en": "She told me she would be late.",
+    "situation": {
+     "ko": "tell로 전할 때",
+     "en": "Using tell"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "הוא אמר שהוא כבר אכל ארוחת צהרים.",
+    "read": "hu amar shehu kevar akhal arukhat tsahorayim.",
+    "ko": "그는 이미 점심을 먹었다고 했어요.",
+    "en": "He said he had already had lunch.",
+    "situation": {
+     "ko": "과거를 전할 때",
+     "en": "Reporting something in the past"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הם אמרו שהם עוברים בשבוע הבא.",
+    "read": "hem amru shehem ovrim bashavu'a haba.",
+    "ko": "그들은 다음 주에 이사한다고 했어요.",
+    "en": "They said they were moving the following week.",
+    "situation": {
+     "ko": "시간 표현을 바꿀 때",
+     "en": "Changing time words"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "היא הבטיחה לעזר.",
+    "read": "hi hivtikha la'azor.",
+    "ko": "그녀가 도와주겠다고 약속했어요.",
+    "en": "She promised to help.",
+    "situation": {
+     "ko": "약속을 전할 때",
+     "en": "Reporting a promise"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הוא הודה שהוא טעה.",
+    "read": "hu hoda shehu ta'a.",
+    "ko": "그는 실수했다고 인정했어요.",
+    "en": "He admitted he had made a mistake.",
+    "situation": {
+     "ko": "인정을 전할 때",
+     "en": "Reporting an admission"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "היא אמרה שהיא לא תבוא.",
+    "read": "hi amra shehi lo tavo.",
+    "ko": "그녀가 오지 않을 거라고 했어요.",
+    "en": "She said she wouldn't come.",
+    "situation": {
+     "ko": "부정을 전할 때",
+     "en": "Reporting a negative"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "הוא אמר ש~.",
+    "read": "hu amar she~.",
+    "ko": "그는 ~라고 말했어요.",
+    "en": "He said (that) ~."
+   },
+   {
+    "id": "w2",
+    "t": "היא ספרה לי ש~.",
+    "read": "hi sipra li she~.",
+    "ko": "그녀는 저에게 ~라고 말했어요.",
+    "en": "She told me (that) ~."
+   },
+   {
+    "id": "w3",
+    "t": "הוא הבטיח ל~.",
+    "read": "hu hivtiakh l~.",
+    "ko": "그는 ~하겠다고 약속했어요.",
+    "en": "He promised (to) ~."
+   },
+   {
+    "id": "w4",
+    "t": "הם הודו ש~.",
+    "read": "hem hodu she~.",
+    "ko": "그들은 ~했다고 인정했어요.",
+    "en": "They admitted ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 들은 말을 3문장으로 전해 보세요: 친구가 한 말, 계획에 대해 한 말, 그가 한 약속.",
+    "en": "Report 3 things a friend told you: something they said, something about their plans, and a promise they made."
+   },
+   "must_include": [
+    {
+     "label": "הוא אמר ש~",
+     "match": [
+      "אמר"
+     ]
+    },
+    {
+     "label": "היא סיפרה לי ש~",
+     "match": [
+      "סיפרה לי"
+     ]
+    },
+    {
+     "label": "הם הבטיחו ל~",
+     "match": [
+      "הבטיחה",
+      "הבטיח"
+     ]
+    }
+   ],
+   "model": "החברה שלי אמרה שהיא עייפה. היא סיפרה לי שהיא עוברת בשבוע הבא. היא הבטיחה לקנות לי קפה אם אעזור לה.",
+   "model_trans": {
+    "ko": "제 친구는 피곤하다고 말했어요. 그녀는 다음 주에 이사한다고 했어요. 그리고 이사를 도와주면 커피를 사겠다고 약속했어요.",
+    "en": "My friend said she was tired. She told me she was moving the following week. She promised to buy me a coffee if I helped her."
+   }
+  }
+ }
+}

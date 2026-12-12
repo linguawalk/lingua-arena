@@ -1,0 +1,846 @@
+{
+ "meta": {
+  "id": "he_b1_u28",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 28,
+  "concept": "B1.U28",
+  "status": "live",
+  "title": {
+   "target": "כמויות",
+   "ko": "수량 표현: some · any · much · many · each · every",
+   "en": "Quantifiers: some, any, much, many, each, every"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "מַסְפִּיק",
+   "pos": "adj",
+   "read": "maspik",
+   "ko": "충분한",
+   "en": "enough",
+   "ex": {
+    "t": "אין לנו מספיק זמן.",
+    "read": "ein lanu maspik zeman.",
+    "ko": "우리는 충분한 시간이 없어요.",
+    "en": "We don't have enough time."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "כָּלְשֶׁהוּ",
+   "pos": "det",
+   "read": "kalshehu",
+   "ko": "조금도",
+   "en": "any",
+   "ex": {
+    "t": "אין חלב כלשהו.",
+    "read": "ein khalav kalshehu.",
+    "ko": "냉장고에 우유가 조금도 없어요.",
+    "en": "There isn't any milk in the fridge."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "הַרְבֵּה",
+   "pos": "det",
+   "read": "harbe",
+   "ko": "많은(셀 수 있는)",
+   "en": "many",
+   "ex": {
+    "t": "אין לי הרבה כסף.",
+    "read": "ein li harbe kesef.",
+    "ko": "이 도시에는 공원이 많지 않아요.",
+    "en": "There aren't many parks in this city."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "מְעַט",
+   "pos": "det",
+   "read": "me'at",
+   "ko": "많은(셀 수 없는)",
+   "en": "much",
+   "ex": {
+    "t": "יש מעט חניות בשכונה.",
+    "read": "yesh me'at khanuyot bashkhuna.",
+    "ko": "나는 돈이 많지 않아요.",
+    "en": "I don't have much money."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "כַּמָּה",
+   "pos": "det",
+   "read": "kama",
+   "ko": "몇몇의",
+   "en": "a few",
+   "ex": {
+    "t": "יש לי כמה חברים באנגליה.",
+    "read": "yesh li kama khaverim be'angliya.",
+    "ko": "나는 영국에 친구가 몇 명 있어요.",
+    "en": "I have a few friends in England."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "קְצָת",
+   "pos": "det",
+   "read": "ketsat",
+   "ko": "약간의",
+   "en": "a little",
+   "ex": {
+    "t": "תוסיף קצת מלח למרק.",
+    "read": "tosif ketsat melakh lamarak.",
+    "ko": "수프에 소금을 조금 넣으세요.",
+    "en": "Add a little salt to the soup."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "כָּל",
+   "pos": "det",
+   "read": "kal",
+   "ko": "각각",
+   "en": "each",
+   "ex": {
+    "t": "כל סטודנט חיב להביא ספר.",
+    "read": "kal setudent khayav lehavi sefer.",
+    "ko": "각 학생은 책을 한 권씩 가져야 해요.",
+    "en": "Each student must bring a book."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "כָּל אֶחָד",
+   "pos": "det",
+   "read": "kal ekhad",
+   "ko": "모든",
+   "en": "every",
+   "ex": {
+    "t": "כל אחד מכיר את השכנים.",
+    "read": "kal ekhad makir et hashkhenim.",
+    "ko": "나는 매일 아침 운동을 해요.",
+    "en": "I exercise every morning."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "רֹב",
+   "pos": "det",
+   "read": "rov",
+   "ko": "대부분",
+   "en": "most",
+   "ex": {
+    "t": "רב האנשים מסכימים.",
+    "read": "rov ha'anashim maskimim.",
+    "ko": "대부분의 사람들이 그 의견에 동의해요.",
+    "en": "Most people agree with that opinion."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "אַף אֶחָד",
+   "pos": "pron",
+   "read": "af ekhad",
+   "ko": "아무도 ~않다",
+   "en": "no one",
+   "ex": {
+    "t": "אף אחד לא בא.",
+    "read": "af ekhad lo ba.",
+    "ko": "아무도 그 문제에 답하지 못했어요.",
+    "en": "No one could answer the question."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "수량 표현: הרבה · מעט · כמה · קצת · מספיק · כל ~ · רוב ~ · אף ~ לא",
+   "en": "Quantifiers: הרבה · מעט · כמה · קצת · מספיק · כל ~ · רוב ~ · אף ~ לא"
+  },
+  "explain": {
+   "ko": "히브리어 'הרבה'는 셀 수 있는 명사와 셀 수 없는 명사에 모두 씁니다: אין הרבה פארקים בעיר · אין לי הרבה כסף. '적은'은 'מעט', '몇몇'은 'כמה', '조금'은 'קצת'입니다: יש לי כמה חברים באנגליה · תוסיף קצת מלח למרק. 부정문의 '조금도'는 'שום / אף ~ לא'입니다: אין חלב · אף אחד לא בא. '충분히'는 'מספיק': אין לנו מספיק זמן. 'כל + 단수'는 '각각', 'בכל + 시간'은 '매 ~': כל סטודנט חייב להביא ספר · אני מתעמל בכל בוקר. 'רוב'는 '대부분': רוב האנשים מסכימים. 질문: יש חלב במקרר? · כמה כסף יש לך? 대답: קצת. · לא הרבה.",
+   "en": "Hebrew הרבה covers both countable and uncountable nouns: אין הרבה פארקים בעיר · אין לי הרבה כסף. Few is מעט, several is כמה, a little is קצת: יש לי כמה חברים באנגליה · תוסיף קצת מלח למרק. 'Any' in negatives is שום / אף ~ לא: אין חלב · אף אחד לא בא. Enough is מספיק: אין לנו מספיק זמן. כל + singular means each, בכל + time means every: כל סטודנט חייב להביא ספר · אני מתעמל בכל בוקר. רוב = most: רוב האנשים מסכימים. Ask: יש חלב במקרר? · כמה כסף יש לך? Answer: קצת. · לא הרבה."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "הרבה / מעט",
+     "많은 / 적은",
+     "אין הרבה פארקים."
+    ],
+    [
+     "כמה / קצת",
+     "몇몇 / 조금",
+     "כמה חברים · קצת מלח"
+    ],
+    [
+     "מספיק",
+     "충분히",
+     "אין מספיק זמן."
+    ],
+    [
+     "כל ~ / בכל ~",
+     "각 ~ / 매 ~",
+     "כל סטודנט · בכל בוקר"
+    ],
+    [
+     "רוב ~ / אף ~ לא",
+     "대부분 / 아무도 ~ 않다",
+     "רוב האנשים · אף אחד לא"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'הרבה'는 셀 수 있는 명사와 없는 명사에 모두 씁니다.",
+    "en": "הרבה works with both."
+   },
+   {
+    "ko": "'כמה'는 셀 수 있는 명사, 'קצת'은 셀 수 없는 명사입니다.",
+    "en": "כמה is countable, קצת uncountable."
+   },
+   {
+    "ko": "'כל ~'는 단수와 함께 씁니다.",
+    "en": "כל takes a singular."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אין לנו מספיק זמן.",
+    "read": "ein lanu maspik zeman.",
+    "ko": "우리는 충분한 시간이 없어요.",
+    "en": "We don't have enough time."
+   },
+   {
+    "t": "אין הרבה פרקים בעיר הזאת.",
+    "read": "ein harbe parkim ba'ir hazot.",
+    "ko": "이 도시에는 공원이 많지 않아요.",
+    "en": "There aren't many parks in this city."
+   },
+   {
+    "t": "אין לי הרבה כסף.",
+    "read": "ein li harbe kesef.",
+    "ko": "나는 돈이 많지 않아요.",
+    "en": "I don't have much money."
+   },
+   {
+    "t": "כל סטודנט חיב להביא ספר.",
+    "read": "kal setudent khayav lehavi sefer.",
+    "ko": "각 학생은 책을 한 권씩 가져야 해요.",
+    "en": "Each student must bring a book."
+   },
+   {
+    "t": "אני מתעמל בכל בקר.",
+    "read": "ani mitamel bekhal boker.",
+    "ko": "나는 매일 아침 운동을 해요.",
+    "en": "I exercise every morning."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "אין לנו ___ זמן.",
+    "options": [
+     "מספיק",
+     "כמה",
+     "קצת"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אין ___ פארקים בעיר הזאת.",
+    "options": [
+     "הרבה",
+     "מספיק",
+     "כל"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "תוסיף ___ מלח למרק.",
+    "options": [
+     "קצת",
+     "כמה",
+     "רוב"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ סטודנט חייב להביא ספר.",
+    "options": [
+     "כל",
+     "רוב",
+     "קצת"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "יש חלב במקרר?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 냉장고에 우유가 있어요?",
+     "en": "(Question) Is there any milk in the fridge?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כן, יש קצת.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה כסף יש לך?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 돈이 얼마나 있어요?",
+     "en": "(Question) How much money do you have?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "לא הרבה.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה אנשים באים למסיבה?"
+      },
+      {
+       "s": "B",
+       "t": "כמה חברים. לא הרבה."
+      },
+      {
+       "s": "A",
+       "t": "יהיה מספיק אוכל?"
+      },
+      {
+       "s": "B",
+       "t": "כן. יש קצת עוגה והרבה פירות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 파티에 사람이 몇 명 올까?\nB: 친구 몇 명이 올 거야. 많지는 않아.\nA: 음식이 충분할까?\nB: 응. 케이크도 조금 있고 과일도 많아.",
+     "en": "A: How many people are coming to the party?\nB: A few friends. Not many.\nA: Will there be enough food?\nB: Yes. There's a little cake and plenty of fruit."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כמה אנשים באים?",
+      "options": [
+       "כמה חברים",
+       "הרבה אורחים",
+       "אף אחד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אין הרבה פארקים בשכונה שלי, אבל יש כמה בתי קפה. רוב השכנים ידידותיים וכל אחד מכיר את האחרים. בכל בוקר אני מתחיל את היום בטיול בפארק."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 대부분의 이웃들은 친절하고 모두 서로를 알아요. 매일 아침 나는 공원에서 걸으며 하루를 시작해요.",
+     "en": "There aren't many parks in my neighbourhood, but there are a few cafés. Most of my neighbours are friendly and each one knows the others. Every morning I start the day with a walk in the park."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הדובר עושה בכל בוקר?",
+      "options": [
+       "מטייל בפארק",
+       "קורא עיתון",
+       "רץ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "סופרמרקט."
+      },
+      {
+       "s": "B",
+       "t": "יש חלב במחלקת החלב?"
+      },
+      {
+       "s": "A",
+       "t": "יש קצת, אבל לא הרבה."
+      },
+      {
+       "s": "B",
+       "t": "אז אקח שני בקבוקים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 슈퍼마켓입니다.\n손님: 유제품 코너에 우유가 있나요?\n직원: 조금 남아 있지만 많지는 않습니다.\n손님: 그럼 두 병만 주세요.",
+     "en": "Assistant: Supermarket.\nGuest: Is there any milk in the dairy section?\nAssistant: There's a little left, but not much.\nGuest: Then I'll take two bottles."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הלקוחה שואלת על ______",
+      "answers": [
+       "חלב"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הלקוחה תיקח שני ______",
+      "answers": [
+       "בקבוקים"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) אין לנו ___ זמן.\n2) אין ___ פארקים בעיר הזאת.\n3) אין לי ___ כסף.",
+    "trans": {
+     "ko": "1) 우리는 충분한 시간이 없어요. 2) 이 도시에는 공원이 많지 않아요. 3) 나는 돈이 많지 않아요.",
+     "en": "1) We don't have enough time. 2) There aren't many parks in this city. 3) I don't have much money."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "אין לנו ___ זמן.",
+      "options": [
+       "מספיק",
+       "כמה",
+       "קצת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אין ___ פארקים בעיר הזאת.",
+      "options": [
+       "הרבה",
+       "מספיק",
+       "כל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אין לי ___ כסף.",
+      "options": [
+       "הרבה",
+       "מספיק",
+       "כל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "אין (1) פארקים בשכונה שלי, אבל יש (2) בתי קפה. רוב השכנים ידידותיים ו(3) אחד מכיר את האחרים.",
+    "trans": {
+     "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 대부분의 이웃들은 친절하고 모두 서로를 알아요. 매일 아침 나는 공원에서 걸으며 하루를 시작해요.",
+     "en": "There aren't many parks in my neighbourhood, but there are a few cafés. Most of my neighbours are friendly and each one knows the others. Every morning I start the day with a walk in the park."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "הרבה",
+       "מספיק",
+       "כל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "כמה",
+       "הרבה",
+       "כל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "כל",
+       "רוב",
+       "קצת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעה\nכל סטודנט חייב להביא ספר עד יום שני הבא. רק כמה סטודנטים כבר הביאו. אין הרבה ספרים בספרייה, ולכן כדאי להתכונן מראש.",
+    "trans": {
+     "ko": "공지\n각 학생은 다음 주 월요일까지 책 한 권을 가져와야 합니다. 소수의 학생만 이미 가져왔습니다. 도서관에는 책이 많이 없으니 미리 준비하세요.",
+     "en": "NOTICE\nEach student must bring a book by next Monday. Only a few students have brought one already. There aren't many books in the library, so prepare in advance."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה כל סטודנט חייב להביא?",
+      "options": [
+       "ספר",
+       "מחברת",
+       "מחשב"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "כמה סטודנטים כבר הביאו?",
+      "options": [
+       "רק כמה",
+       "כולם",
+       "אף אחד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "מיי קנתה אוכל למסיבה. יש מספיק עוגה, אבל רק מעט משקאות. היא החליטה לקנות עוד מחר.",
+    "trans": {
+     "ko": "메이는 파티에 필요한 음식을 샀어요. 케이크는 충분하지만 음료수는 조금밖에 없어요. 그녀는 내일 더 사기로 했어요.",
+     "en": "May bought food for the party. There is enough cake, but there are only a few drinks. She decided to buy more tomorrow."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "יש מספיק עוגה במסיבה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יש הרבה משקאות.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המסיבה ביום שבת.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "יש חלב במקרר?",
+    "read": "yesh khalav bamkarer?",
+    "ko": "돈이 얼마나 있어요?",
+    "en": "How much money do you have?",
+    "situation": {
+     "ko": "셀 수 없는 수량을 물을 때",
+     "en": "Asking about an uncountable amount"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "כן, יש קצת.",
+    "read": "ken, yesh ketsat.",
+    "ko": "친구가 몇 명이에요?",
+    "en": "How many friends do you have?",
+    "situation": {
+     "ko": "셀 수 있는 수량을 물을 때",
+     "en": "Asking about a countable number"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "כמה כסף יש לך?",
+    "read": "kama kesef yesh lekha?",
+    "ko": "우유가 조금도 없어요.",
+    "en": "There isn't any milk.",
+    "situation": {
+     "ko": "부정문에서",
+     "en": "In negative sentences"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "לא הרבה.",
+    "read": "lo harbe.",
+    "ko": "영국에 친구가 몇 명 있어요.",
+    "en": "I have a few friends in England.",
+    "situation": {
+     "ko": "조금 있음을 말할 때",
+     "en": "Saying there are some"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "יש לי כמה חברים באנגליה.",
+    "read": "yesh li kama khaverim be'angliya.",
+    "ko": "수프에 소금을 조금 넣으세요.",
+    "en": "Add a little salt to the soup.",
+    "situation": {
+     "ko": "소량을 말할 때",
+     "en": "Saying a small amount"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "תוסיף קצת מלח למרק.",
+    "read": "tosif ketsat melakh lamarak.",
+    "ko": "각 학생은 책을 가져와야 해요.",
+    "en": "Each student must bring a book.",
+    "situation": {
+     "ko": "하나씩 말할 때",
+     "en": "Talking about one by one"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "רב האנשים מסכימים.",
+    "read": "rov ha'anashim maskimim.",
+    "ko": "대부분의 사람들이 동의해요.",
+    "en": "Most people agree.",
+    "situation": {
+     "ko": "대다수를 말할 때",
+     "en": "Talking about the majority"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "אין לנו מספיק זמן.",
+    "read": "ein lanu maspik zeman.",
+    "ko": "시간이 충분하지 않아요.",
+    "en": "We don't have enough time.",
+    "situation": {
+     "ko": "부족함을 말할 때",
+     "en": "Saying something is not enough"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "יש כמה ~.",
+    "read": "yesh kama ~.",
+    "ko": "~가 ~개 있어요.",
+    "en": "There are a few ~."
+   },
+   {
+    "id": "w2",
+    "t": "יש קצת ~.",
+    "read": "yesh ketsat ~.",
+    "ko": "~가 약간 있어요.",
+    "en": "There is a little ~."
+   },
+   {
+    "id": "w3",
+    "t": "אין הרבה ~.",
+    "read": "ein harbe ~.",
+    "ko": "~가 많지 않아요.",
+    "en": "There aren't many / much ~."
+   },
+   {
+    "id": "w4",
+    "t": "כל ~ ; רב ~.",
+    "read": "kal ~ ; rov ~.",
+    "ko": "각 ~는 ~해야 해요.",
+    "en": "Each / Every ~ must ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "우리 동네나 집에 있는 것과 없는 것을 수량 표현을 사용해 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about what there is and isn't in your neighbourhood or home, using quantifiers."
+   },
+   "must_include": [
+    {
+     "label": "הרבה / מעט",
+     "match": [
+      "הרבה",
+      "מעט"
+     ]
+    },
+    {
+     "label": "כמה / קצת",
+     "match": [
+      "כמה",
+      "קצת"
+     ]
+    },
+    {
+     "label": "כל ~",
+     "match": [
+      "כל"
+     ]
+    },
+    {
+     "label": "רוב ~",
+     "match": [
+      "רוב"
+     ]
+    }
+   ],
+   "model": "אין הרבה פארקים בשכונה שלי, אבל יש כמה בתי קפה. אין לי הרבה זמן בבית, ולכן אני קם מוקדם בכל בוקר. רוב השכנים ידידותיים וכל אחד מכיר את האחרים.",
+   "model_trans": {
+    "ko": "우리 동네에는 공원이 많지 않아요. 하지만 카페는 몇 개 있어요. 나는 집에 시간이 많지 않아서 매일 아침 일찍 일어나요. 대부분의 이웃들은 친절하고 모두 서로를 알아요.",
+    "en": "There aren't many parks in my neighbourhood. But there are a few cafés. I don't have much time at home, so I get up early every morning. Most of my neighbours are friendly and each one knows the others."
+   }
+  }
+ }
+}

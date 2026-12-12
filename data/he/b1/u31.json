@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "id": "he_b1_u31",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 31,
+  "concept": "B1.U31",
+  "status": "live",
+  "title": {
+   "target": "בעיות בנסיעות",
+   "ko": "여행 중 문제 해결하기",
+   "en": "Travel problems and solutions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "התעכבה",
+   "pos": "adj",
+   "read": "htkhv",
+   "ko": "지연된",
+   "en": "delayed",
+   "ex": {
+    "t": "הטיסה התעכבה בשעתים.",
+    "read": "hatisa hitakva bishatayim.",
+    "ko": "비행기가 두 시간 지연되었어요.",
+    "en": "The flight was delayed by two hours."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "בֻּטְּלָה",
+   "pos": "adj",
+   "read": "butla",
+   "ko": "취소된",
+   "en": "cancelled",
+   "ex": {
+    "t": "הטיסה בטלה בגלל הסערה.",
+    "read": "hatisa butla biglal hasara.",
+    "ko": "폭풍 때문에 기차가 취소되었어요.",
+    "en": "The train was cancelled because of the storm."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מָלֵא",
+   "pos": "adj",
+   "read": "male",
+   "ko": "예약 초과",
+   "en": "overbooked",
+   "ex": {
+    "t": "המלון מלא, ואין חדרים.",
+    "read": "hamalon male, ve'ein khadarim.",
+    "ko": "호텔이 예약 초과여서 방이 없어요.",
+    "en": "The hotel is overbooked, so there are no rooms."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "חִבּוּר",
+   "pos": "noun",
+   "read": "khibur",
+   "ko": "환승",
+   "en": "connection",
+   "ex": {
+    "t": "החמצתי את הטיסה המחברת.",
+    "read": "hikhmatsti et hatisa hamkhaberet.",
+    "ko": "나는 환승편을 놓쳤어요.",
+    "en": "I missed my connection."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מִזְוָדָה",
+   "pos": "noun",
+   "read": "mizvada",
+   "ko": "수하물",
+   "en": "luggage",
+   "ex": {
+    "t": "המזודה שלי לא הגיעה.",
+    "read": "hamizvada sheli lo higi'a.",
+    "ko": "제 수하물이 도착하지 않았어요.",
+    "en": "My luggage hasn't arrived."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "צֶ'ק אִין",
+   "pos": "noun",
+   "read": "tse'k in",
+   "ko": "탑승 수속",
+   "en": "check-in",
+   "ex": {
+    "t": "הצ'ק אין נפתח בשבע.",
+    "read": "hatse'k in niftakh besheva.",
+    "ko": "탑승 수속은 출발 두 시간 전에 시작돼요.",
+    "en": "Check-in opens two hours before departure."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "פִּצּוּי",
+   "pos": "noun",
+   "read": "pitsuy",
+   "ko": "보상",
+   "en": "compensation",
+   "ex": {
+    "t": "החברה נתנה לנוסעים פצוי.",
+    "read": "hakhevra natna lanosim pitsuy.",
+    "ko": "항공사는 승객들에게 보상을 해 주었어요.",
+    "en": "The airline gave the passengers compensation."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "חֲלוּפָה",
+   "pos": "noun",
+   "read": "khalufa",
+   "ko": "대체",
+   "en": "alternative",
+   "ex": {
+    "t": "יש חלופה?",
+    "read": "yesh khalufa?",
+    "ko": "다른 방법을 제안해 주시겠어요?",
+    "en": "Could you suggest an alternative?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "דַּרְכּוֹן",
+   "pos": "noun",
+   "read": "darkon",
+   "ko": "여권",
+   "en": "passport",
+   "ex": {
+    "t": "אני צריך את הדרכון.",
+    "read": "ani tsarikh et hadarkon.",
+    "ko": "여권이 만료되기 전에 갱신해야 해요.",
+    "en": "You must renew your passport before it expires."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "אִי נוֹחוּת",
+   "pos": "noun",
+   "read": "i nokhut",
+   "ko": "불편",
+   "en": "inconvenience",
+   "ex": {
+    "t": "אנחנו מתנצלים על אי הנוחות.",
+    "read": "anakhnu mitnatslim al i hanokhut.",
+    "ko": "불편을 드려 죄송합니다.",
+    "en": "We apologise for the inconvenience."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "여행 중 문제: התעכבה · בוטלה · מלא · לא הגיעה · אפשר להעביר אותי ל~ · מגיע לי פיצוי?",
+   "en": "Travel problems: התעכבה · בוטלה · מלא · לא הגיעה · אפשר להעביר אותי ל~ · מגיע לי פיצוי?"
+  },
+  "explain": {
+   "ko": "문제를 설명할 때는 과거형·수동 동사를 씁니다: הטיסה התעכבה בשעתיים · הטיסה בוטלה · המלון מלא · המזוודה שלי לא הגיעה. 해결을 정중히 부탁할 때는 'אפשר ל' 또는 'תוכל ל': אפשר להעביר אותי לטיסה הבאה? · יש חלופה? 권리는 'מגיע לי ~?': מגיע לי פיצוי? 직원의 답: אנו מתנצלים על אי הנוחות · נסדר לך מלון · מגיע לך פיצוי. 질문: מה הבעיה? · מתי הטיסה הבאה? 대답: הטיסה שלי התעכבה · יש אחת מחר בשמונה. 'ביטלו / בוטלה'를 구별하세요: 앞은 비인칭, 뒤는 수동입니다.",
+   "en": "Describe a problem with past and passive-style verbs: הטיסה התעכבה בשעתיים · הטיסה בוטלה · המלון מלא · המזוודה שלי לא הגיעה. Ask politely for a solution with אפשר ל or תוכל ל: אפשר להעביר אותי לטיסה הבאה? · יש חלופה? Rights: מגיע לי ~?: מגיע לי פיצוי? Staff reply: אנו מתנצלים על אי הנוחות · נסדר לך מלון · מגיע לך פיצוי. Ask: מה הבעיה? · מתי הטיסה הבאה? Answer: הטיסה שלי התעכבה · יש אחת מחר בשמונה. Contrast ביטלו (impersonal) with בוטלה (passive)."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "~ התעכבה / בוטלה",
+     "지연되었다 / 취소되었다",
+     "הטיסה התעכבה בשעתיים."
+    ],
+    [
+     "~ לא הגיעה",
+     "도착하지 않았다",
+     "המזוודה לא הגיעה."
+    ],
+    [
+     "אפשר להעביר אותי ל~?",
+     "~로 바꿔 주실 수 있나요?",
+     "אפשר להעביר אותי לטיסה הבאה?"
+    ],
+    [
+     "מגיע לי ~?",
+     "~를 받을 자격이 있나요?",
+     "מגיע לי פיצוי?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "문제는 과거형이나 수동형으로 말합니다.",
+    "en": "State problems with the past or a passive."
+   },
+   {
+    "ko": "정중히는 'אפשר ל'를 씁니다.",
+    "en": "Be polite with אפשר ל."
+   },
+   {
+    "ko": "권리는 'מגיע לי'입니다.",
+    "en": "Rights: מגיע לי."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הטיסה התעכבה בשעתים.",
+    "read": "hatisa hitakva bishatayim.",
+    "ko": "비행기가 두 시간 지연되었어요.",
+    "en": "The flight was delayed by two hours."
+   },
+   {
+    "t": "המלון מלא, ואין חדרים.",
+    "read": "hamalon male, ve'ein khadarim.",
+    "ko": "호텔이 예약 초과여서 방이 없어요.",
+    "en": "The hotel is overbooked, so there are no rooms."
+   },
+   {
+    "t": "המזודה שלי לא הגיעה.",
+    "read": "hamizvada sheli lo higi'a.",
+    "ko": "제 수하물이 도착하지 않았어요.",
+    "en": "My luggage hasn't arrived."
+   },
+   {
+    "t": "אפשר להעביר אותי לטיסה הבאה?",
+    "read": "efshar leha'avir oti latisa haba'a?",
+    "ko": "항공사는 승객들에게 보상을 해 주었어요.",
+    "en": "The airline gave the passengers compensation."
+   },
+   {
+    "t": "מגיע לי פצוי?",
+    "read": "magi'a li pitsuy?",
+    "ko": "불편을 드려 죄송합니다.",
+    "en": "We apologise for the inconvenience."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הטיסה שלי ___ בשעתיים.",
+    "options": [
+     "התעכבה",
+     "התעכב",
+     "מתעכבת"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "המזוודה שלי לא ___.",
+    "options": [
+     "הגיעה",
+     "הגיע",
+     "מגיעה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "אפשר ___ אותי לטיסה הבאה?",
+    "options": [
+     "להעביר",
+     "מעביר",
+     "העברתי"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אנו מתנצלים ___ אי הנוחות.",
+    "options": [
+     "על",
+     "ל",
+     "מ"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הבעיה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무슨 문제가 있으세요?",
+     "en": "(Question) What seems to be the problem?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הטיסה שלי התעכבה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מתי הטיסה הבאה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 다음 비행기는 몇 시예요?",
+     "en": "(Question) What time is the next flight?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "יש אחת מחר בשמונה.",
+       "השעה תשע.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "סליחה. שמעתי שהטיסה שלי בוטלה."
+      },
+      {
+       "s": "B",
+       "t": "כן, היא בוטלה בגלל הסופה. אנו מתנצלים על אי הנוחות."
+      },
+      {
+       "s": "A",
+       "t": "אפשר להעביר אותי לטיסה הבאה?"
+      },
+      {
+       "s": "B",
+       "t": "יש אחת מחר בשמונה בבוקר. נסדר לך גם מלון."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 실례합니다. 제 비행기가 취소됐다고 들었어요.\nB: 네, 폭풍 때문에 취소되었습니다. 불편을 드려 죄송합니다.\nA: 다음 비행기로 바꿔 주시겠어요?\nB: 내일 아침 8시 비행기가 있습니다. 호텔도 제공해 드립니다.",
+     "en": "A: Excuse me. I heard my flight has been cancelled.\nB: Yes, it was cancelled because of the storm. We apologise for the inconvenience.\nA: Could you put me on the next flight?\nB: There's one at eight tomorrow morning. We'll also provide a hotel."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הטיסה בוטלה?",
+      "options": [
+       "בגלל סופה",
+       "בגלל שביתה",
+       "בגלל תקלה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "נוסעים יקרים, בגלל ערפל כבד כל הטיסות מתעכבות בכשעתיים. אנו מתנצלים על אי הנוחות. תקבלו שובר ארוחה בזמן ההמתנה. מידע נוסף אפשר לקבל בדלפק המידע."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "승객 여러분께 안내 말씀드립니다. 짙은 안개 때문에 모든 비행기가 두 시간 정도 지연되고 있습니다. 불편을 드려 죄송합니다. 기다리시는 동안 식사권을 드립니다. 자세한 안내는 안내 데스크에서 받으실 수 있습니다.",
+     "en": "Attention, passengers. Because of heavy fog, all flights are delayed by about two hours. We apologise for the inconvenience. We'll give you a meal voucher while you wait. You can get more information at the information desk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הנוסעים יקבלו?",
+      "options": [
+       "שובר ארוחה",
+       "כרטיס חדש",
+       "הנחה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שירותי מזוודות."
+      },
+      {
+       "s": "B",
+       "t": "המזוודה שלי לא הגיעה."
+      },
+      {
+       "s": "A",
+       "t": "אפשר את שמך ומספר הטיסה?"
+      },
+      {
+       "s": "B",
+       "t": "אווה לי, הטיסה מסיאול לפריז."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 분실물 센터입니다.\n손님: 제 수하물이 도착하지 않았어요.\n직원: 성함과 항공편을 알려 주세요.\n손님: 에바 리, 서울에서 파리로 오는 비행기였어요.",
+     "en": "Agent: Baggage services.\nGuest: My luggage hasn't arrived.\nAgent: May I have your name and flight number?\nGuest: Eva Lee, the flight from Seoul to Paris."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "המזוודה של האורח לא ______",
+      "answers": [
+       "הגיעה"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הטיסה מסיאול ל______",
+      "answers": [
+       "פריז"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הטיסה ___ בשעתיים.\n2) המלון מלא, ולכן ___ חדרים.\n3) המזוודה שלי לא ___.",
+    "trans": {
+     "ko": "1) 비행기가 두 시간 지연되었어요. 2) 호텔이 예약 초과여서 방이 없어요. 3) 제 수하물이 도착하지 않았어요.",
+     "en": "1) The flight was delayed by two hours. 2) The hotel is overbooked, so there are no rooms. 3) My luggage hasn't arrived."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הטיסה ___ בשעתיים.",
+      "options": [
+       "התעכבה",
+       "התעכב",
+       "מתעכבת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "המלון מלא, ולכן ___ חדרים.",
+      "options": [
+       "אין",
+       "יש",
+       "היו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "המזוודה שלי לא ___.",
+      "options": [
+       "הגיעה",
+       "הגיע",
+       "מגיעה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "נוסעים יקרים, בגלל ערפל כבד כל הטיסות (1) בכשעתיים. אנו (2) על אי הנוחות. תקבלו שובר ארוחה בזמן ההמתנה. מידע (3) אפשר לקבל בדלפק המידע.",
+    "trans": {
+     "ko": "승객 여러분께 안내 말씀드립니다. 짙은 안개 때문에 모든 비행기가 두 시간 정도 지연되고 있습니다. 불편을 드려 죄송합니다. 기다리시는 동안 식사권을 드립니다. 자세한 안내는 안내 데스크에서 받으실 수 있습니다.",
+     "en": "Attention, passengers. Because of heavy fog, all flights are delayed by about two hours. We apologise for the inconvenience. We'll give you a meal voucher while you wait. You can get more information at the information desk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "מתעכבות",
+       "התעכבו",
+       "יתעכבו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "מתנצלים",
+       "מתנצל",
+       "התנצלו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "נוסף",
+       "נוספת",
+       "נוספים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מייל\nלכבוד מנהל חברת התעופה, ביום שישי שעבר הטיסה שלי לפריז בוטלה והגעתי יום באיחור. כתוצאה מכך הפסדתי את הלילה הראשון במלון. אני מבקש פיצוי. מצורפת הקבלה. אני מצפה לשמוע ממך.",
+    "trans": {
+     "ko": "이메일\n담당자님께. 지난 금요일 파리행 비행기가 취소되어 저는 하루 늦게 도착했습니다. 이로 인해 호텔 첫날 예약비를 잃었습니다. 보상을 요청드립니다. 영수증을 첨부합니다. 답변 기다리겠습니다.",
+     "en": "EMAIL\nDear Sir or Madam, Last Friday my flight to Paris was cancelled and I arrived a day late. As a result I lost the first night's hotel booking. I would like to request compensation. I attach the receipt. I look forward to hearing from you."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הכותב הגיע באיחור?",
+      "options": [
+       "הטיסה בוטלה",
+       "הוא התעכב",
+       "המלון היה מלא"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה הכותב מבקש?",
+      "options": [
+       "פיצוי",
+       "טיסה חדשה",
+       "התנצלות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "סו הגיעה למלון אבל הוא היה מלא ולא היה חדר. הצוות התנצל והציע מלון קרוב בחינם. סו הייתה מרוצה.",
+    "trans": {
+     "ko": "수는 호텔에 도착했지만 객실이 예약 초과여서 방이 없었어요. 직원은 사과하고 근처의 다른 호텔을 무료로 제공했어요. 수는 만족했어요.",
+     "en": "Sue arrived at the hotel but it was overbooked and there was no room. The staff apologised and offered a nearby hotel for free. Sue was satisfied."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "המלון היה מלא.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "הצוות סירב לעזור.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "סו נסעה עם חברה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה הבעיה?",
+    "read": "ma habaya?",
+    "ko": "무슨 문제가 있으세요?",
+    "en": "What seems to be the problem?",
+    "situation": {
+     "ko": "문제를 물을 때",
+     "en": "Asking about the problem"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "הטיסה שלי התעכבה.",
+    "read": "hatisa sheli hitakva.",
+    "ko": "제 비행기가 지연되었어요.",
+    "en": "My flight has been delayed.",
+    "situation": {
+     "ko": "문제를 설명할 때",
+     "en": "Explaining the problem"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "המזודה שלי לא הגיעה.",
+    "read": "hamizvada sheli lo higi'a.",
+    "ko": "제 수하물이 도착하지 않았어요.",
+    "en": "My luggage hasn't arrived.",
+    "situation": {
+     "ko": "분실을 알릴 때",
+     "en": "Reporting missing luggage"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אפשר להעביר אותי לטיסה הבאה?",
+    "read": "efshar leha'avir oti latisa haba'a?",
+    "ko": "다른 방법이 있을까요?",
+    "en": "Is there an alternative?",
+    "situation": {
+     "ko": "대안을 물을 때",
+     "en": "Asking for an alternative"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "יש חלופה?",
+    "read": "yesh khalufa?",
+    "ko": "다음 비행기로 바꿔 주시겠어요?",
+    "en": "Could you put me on the next flight?",
+    "situation": {
+     "ko": "변경을 요청할 때",
+     "en": "Requesting a change"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "מגיע לי פצוי?",
+    "read": "magi'a li pitsuy?",
+    "ko": "보상을 받을 수 있나요?",
+    "en": "Am I entitled to compensation?",
+    "situation": {
+     "ko": "권리를 물을 때",
+     "en": "Asking about your rights"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אנחנו מתנצלים על אי הנוחות.",
+    "read": "anakhnu mitnatslim al i hanokhut.",
+    "ko": "불편을 드려 죄송합니다.",
+    "en": "We apologise for the inconvenience.",
+    "situation": {
+     "ko": "사과할 때",
+     "en": "Apologising"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "נתן לך שובר ארוחה.",
+    "read": "niten lekha shover arukha.",
+    "ko": "기다리는 동안 식사를 제공해 드립니다.",
+    "en": "We'll give you a meal voucher while you wait.",
+    "situation": {
+     "ko": "해결책을 제시할 때",
+     "en": "Offering a solution"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ה~ שלי התעכב / בטל.",
+    "read": "ah~ sheli hitakev / butal.",
+    "ko": "~가 지연되었어요 / 취소되었어요.",
+    "en": "My ~ has been delayed / cancelled."
+   },
+   {
+    "id": "w2",
+    "t": "ה~ שלי לא הגיע.",
+    "read": "ah~ sheli lo higi'a.",
+    "ko": "~가 도착하지 않았어요.",
+    "en": "My ~ hasn't arrived."
+   },
+   {
+    "id": "w3",
+    "t": "אפשר להעביר אותי ל~?",
+    "read": "efshar leha'avir oti l~?",
+    "ko": "~로 바꿔 주시겠어요?",
+    "en": "Could you put me on ~?"
+   },
+   {
+    "id": "w4",
+    "t": "מגיע לי ~?",
+    "read": "magi'a li ~?",
+    "ko": "~를 받을 수 있나요?",
+    "en": "Am I entitled to ~?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "공항이나 호텔에서 문제를 겪었다고 가정하고, 문제를 설명하고 해결을 요청하는 4문장을 써 보세요.",
+    "en": "Imagine a problem at an airport or hotel and write 4 sentences explaining it and asking for a solution."
+   },
+   "must_include": [
+    {
+     "label": "~ התעכבה / בוטלה",
+     "match": [
+      "התעכבה",
+      "בוטלה",
+      "התעכב",
+      "בוטל"
+     ]
+    },
+    {
+     "label": "~ לא הגיעה",
+     "match": [
+      "לא הגיעה",
+      "לא הגיע"
+     ]
+    },
+    {
+     "label": "אפשר ל~?",
+     "match": [
+      "אפשר"
+     ]
+    },
+    {
+     "label": "פיצוי / מתנצלים",
+     "match": [
+      "פיצוי",
+      "מתנצל"
+     ]
+    }
+   ],
+   "model": "הטיסה שלי התעכבה בשעתיים, ולכן החמצתי את הטיסה המחברת. המזוודה שלי לא הגיעה. אפשר להעביר אותי לטיסה הבאה? אני יודע שאתם מתנצלים על אי הנוחות, אבל אני רוצה לדעת אם מגיע לי פיצוי.",
+   "model_trans": {
+    "ko": "제 비행기가 두 시간 지연되어서 환승편을 놓쳤어요. 제 수하물도 아직 도착하지 않았어요. 다음 비행기로 바꿔 주시겠어요? 불편을 드려 죄송하다는 말을 들었지만 보상을 받을 수 있는지 알고 싶어요.",
+    "en": "My flight was delayed by two hours, so I missed my connection. My luggage hasn't arrived either. Could you put me on the next flight? I was told you apologise for the inconvenience, but I'd like to know if I am entitled to compensation."
+   }
+  }
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "he_b1_u13",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 13,
+  "concept": "B1.U13",
+  "status": "live",
+  "title": {
+   "target": "מדווחים על שאלות ובקשות",
+   "ko": "질문과 부탁 전하기",
+   "en": "Reporting questions and requests"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "שָׁאַל",
+   "pos": "verb",
+   "read": "sha'al",
+   "ko": "묻다",
+   "en": "ask",
+   "ex": {
+    "t": "הוא שאל איפה אני גר.",
+    "read": "hu sha'al eifo ani gar.",
+    "ko": "그녀는 저에게 어디에 사는지 물었어요.",
+    "en": "She asked me where I lived."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "תָּהָה",
+   "pos": "verb",
+   "read": "taha",
+   "ko": "궁금해하다",
+   "en": "wonder",
+   "ex": {
+    "t": "תהיתי מתי נוכל לראות את התוצאות.",
+    "read": "tahiti matay nukhal lirot et hatotsa'ot.",
+    "ko": "그가 올지 궁금해요.",
+    "en": "I wonder if he will come."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "רָצָה לָדַעַת",
+   "pos": "phrase",
+   "read": "ratsa lada'at",
+   "ko": "알고 싶어 하다",
+   "en": "want to know",
+   "ex": {
+    "t": "היא רצתה לדעת מתי זה התחיל.",
+    "read": "hi ratsta lada'at matay ze hitkhil.",
+    "ko": "그들은 언제 시작하는지 알고 싶어 했어요.",
+    "en": "They wanted to know when it started."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "בִּקֵּשׁ",
+   "pos": "verb",
+   "read": "bikesh",
+   "ko": "요청하다",
+   "en": "request",
+   "ex": {
+    "t": "היא בקשה ממני לסגר את הדלת.",
+    "read": "hi biksha mimeni lisgor et hadelet.",
+    "ko": "그는 창가 자리를 요청했어요.",
+    "en": "He requested a window seat."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "אָמַר לְ",
+   "pos": "phrase",
+   "read": "amar le",
+   "ko": "부탁하다",
+   "en": "ask someone to",
+   "ex": {
+    "t": "הרופא אמר לי לקחת את התרופה.",
+    "read": "harofe amar li lakakhat et hatrufa.",
+    "ko": "그녀는 저에게 문을 닫아 달라고 부탁했어요.",
+    "en": "She asked me to close the door."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "אִם",
+   "pos": "phrase",
+   "read": "im",
+   "ko": "~하라고 말하다",
+   "en": "tell someone to",
+   "ex": {
+    "t": "הוא שאל אם אני מדבר אנגלית.",
+    "read": "hu sha'al im ani medaber anglit.",
+    "ko": "선생님은 학생들에게 조용히 하라고 말했어요.",
+    "en": "The teacher told the students to be quiet."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "עָנָה",
+   "pos": "conj",
+   "read": "ana",
+   "ko": "~인지 아닌지",
+   "en": "whether",
+   "ex": {
+    "t": "הלקוחות ענו שזמן ההמתנה ארך.",
+    "read": "halakokhot anu shezman hahamtana arokh.",
+    "ko": "그가 올지 안 올지 모르겠어요.",
+    "en": "I don't know whether he will come."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "רֵאָיוֹן",
+   "pos": "verb",
+   "read": "re'ayon",
+   "ko": "대답하다",
+   "en": "reply",
+   "ex": {
+    "t": "היה לי ראיון היום.",
+    "read": "haya li re'ayon hayom.",
+    "ko": "그녀는 이메일에 바로 답장했어요.",
+    "en": "She replied to the email at once."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "סֶקֶר",
+   "pos": "noun",
+   "read": "seker",
+   "ko": "면접",
+   "en": "interview",
+   "ex": {
+    "t": "החוקר עשה סקר.",
+    "read": "hakhoker asa seker.",
+    "ko": "면접관은 제가 왜 지원했는지 물었어요.",
+    "en": "The interviewer asked why I had applied."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "אָמַר לֹא לְ",
+   "pos": "noun",
+   "read": "amar lo le",
+   "ko": "설문",
+   "en": "survey",
+   "ex": {
+    "t": "הוא אמר לנו לא לאכל פה.",
+    "read": "hu amar lanu lo le'ekhol po.",
+    "ko": "그들은 우리에게 얼마나 자주 운동하는지 물었어요.",
+    "en": "They asked us how often we exercised in the survey."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "간접 의문·요청: שאל איפה ~ · שאל אם ~ · ביקש ל~ · אמר לי ל~ · אמר לנו לא ל~",
+   "en": "Reported questions and requests: שאל איפה ~ · שאל אם ~ · ביקש ל~ · אמר לי ל~ · אמר לנו לא ל~"
+  },
+  "explain": {
+   "ko": "간접 의문문에서는 의문어를 그대로 두고 어순은 평서문이 됩니다. 의문부호는 없습니다: 'איפה אתה גר?' → היא שאלה אותי איפה אני גר. 예/아니요 질문은 'אם'(~인지)을 씁니다: הוא שאל אם אני מדבר אנגלית · לא יודע אם הוא יבוא. 시제는 원래대로 둡니다. 요청과 지시는 'ביקש מ + 사람 + ל + 부정사' 또는 'אמר ל + 사람 + ל + 부정사'입니다: היא ביקשה ממני לסגור את הדלת · הרופא אמר לי לקחת את התרופה. 부정은 'לא ל + 부정사'입니다: הוא אמר לנו לא לאכול פה. 질문: מה המראיין שאל? 대답: היא שאלה למה הגשתי מועמדות.",
+   "en": "In reported questions the question word stays, the word order is that of a statement and there is no question mark: 'איפה אתה גר?' → היא שאלה אותי איפה אני גר. Yes/no questions use אם (whether): הוא שאל אם אני מדבר אנגלית · לא יודע אם הוא יבוא. The tense stays as it was. Requests and instructions: ביקש מ + person + ל + infinitive or אמר ל + person + ל + infinitive: היא ביקשה ממני לסגור את הדלת · הרופא אמר לי לקחת את התרופה. Negative: לא ל + infinitive: הוא אמר לנו לא לאכול פה. Ask: מה המראיין שאל? Answer: היא שאלה למה הגשתי מועמדות."
+  },
+  "table": {
+   "head": [
+    "종류 / Type",
+    "예 / Example",
+    "뜻 / Meaning"
+   ],
+   "rows": [
+    [
+     "의문사 질문",
+     "היא שאלה אותי איפה אני גר.",
+     "wh-question"
+    ],
+    [
+     "예/아니요 질문",
+     "הוא שאל אם אני מדבר אנגלית.",
+     "if / whether"
+    ],
+    [
+     "요청",
+     "היא ביקשה ממני לסגור את הדלת.",
+     "ask to"
+    ],
+    [
+     "지시",
+     "הרופא אמר לי לקחת את התרופה.",
+     "tell to"
+    ],
+    [
+     "부정 지시",
+     "הוא אמר לנו לא לאכול פה.",
+     "tell not to"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "어순은 평서문입니다.",
+    "en": "Statement word order."
+   },
+   {
+    "ko": "예/아니요 질문에는 'אם'을 씁니다.",
+    "en": "Yes/no questions use אם."
+   },
+   {
+    "ko": "부정 지시는 'לא ל + 부정사'입니다.",
+    "en": "Negative orders: לא ל + infinitive."
+   }
+  ],
+  "examples": [
+   {
+    "t": "היא שאלה אותי איפה אני גר.",
+    "read": "hi sha'ala oti eifo ani gar.",
+    "ko": "그녀는 \"어디에 사세요?\"라고 물었어요 → 그녀는 제가 어디에 사는지 물었어요.",
+    "en": "She asked, 'Where do you live?' → She asked me where I lived."
+   },
+   {
+    "t": "הוא שאל אם אני מדבר אנגלית.",
+    "read": "hu sha'al im ani medaber anglit.",
+    "ko": "그는 \"영어 해요?\"라고 물었어요 → 그는 제가 영어를 하는지 물었어요.",
+    "en": "He asked, 'Do you speak English?' → He asked if I spoke English."
+   },
+   {
+    "t": "הרופא אמר לי לקחת את התרופה.",
+    "read": "harofe amar li lakakhat et hatrufa.",
+    "ko": "의사는 \"약을 드세요.\"라고 말했어요 → 의사는 제게 약을 먹으라고 했어요.",
+    "en": "The doctor said, 'Take the medicine.' → The doctor told me to take the medicine."
+   },
+   {
+    "t": "היא בקשה ממני לסגר את הדלת.",
+    "read": "hi biksha mimeni lisgor et hadelet.",
+    "ko": "그녀는 \"문 좀 닫아 줄래요?\"라고 했어요 → 그녀는 문을 닫아 달라고 부탁했어요.",
+    "en": "She said, 'Could you close the door?' → She asked me to close the door."
+   },
+   {
+    "t": "הוא אמר לנו לא לאכל פה.",
+    "read": "hu amar lanu lo le'ekhol po.",
+    "ko": "그는 \"여기서 먹지 마세요.\"라고 했어요 → 그는 거기서 먹지 말라고 했어요.",
+    "en": "He said, 'Don't eat here.' → He told us not to eat there."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "היא שאלה אותי איפה אני ___.",
+    "options": [
+     "גר",
+     "גרתי",
+     "אגור"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "הוא שאל ___ אני מדבר אנגלית.",
+    "options": [
+     "אם",
+     "כי",
+     "אז"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הרופא אמר לי ___ את התרופה.",
+    "options": [
+     "לקחת",
+     "לוקח",
+     "לקחתי"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הוא אמר לנו ___ לאכול פה.",
+    "options": [
+     "לא",
+     "אל",
+     "אין"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה המראיין שאל?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 면접관이 뭐라고 물었어요?",
+     "en": "(Question) What did the interviewer ask?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "היא שאלה למה הגשתי מועמדות.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הרופא אמר לך?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 의사가 뭐라고 했어요?",
+     "en": "(Question) What did the doctor tell you?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא אמר לי לקחת את התרופה פעמיים ביום.",
+       "השעה תשע.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך היה הראיון?"
+      },
+      {
+       "s": "B",
+       "t": "בסדר. היא שאלה למה הגשתי מועמדות ואם יש לי ניסיון."
+      },
+      {
+       "s": "A",
+       "t": "היא שאלה עוד משהו?"
+      },
+      {
+       "s": "B",
+       "t": "כן, היא רצתה לדעת אם אוכל להתחיל ביום שני."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 면접은 어땠어?\nB: 괜찮았어. 면접관이 왜 지원했는지 묻고, 경력이 있는지도 물었어.\nA: 다른 것도 물었어?\nB: 네, 월요일부터 일할 수 있는지 알고 싶어 했어.",
+     "en": "A: How was the interview?\nB: Fine. She asked why I'd applied and whether I had any experience.\nA: Did she ask anything else?\nB: Yes, she wanted to know if I could start on Monday."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה המראיינת רצתה לדעת בסוף?",
+      "options": [
+       "אם יוכל להתחיל ביום שני",
+       "כמה הוא רוצה",
+       "איפה הוא גר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הבוקר חוקר הגיע לבית שלנו לערוך סקר. הוא שאל באיזו תדירות אני מתעמל ואיך אני מגיע לעבודה. הוא אמר לי לענות בכנות. בסוף תהיתי מתי אוכל לראות את התוצאות, והוא אמר שהן יהיו באתר בחודש הבא."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "오늘 아침 조사원이 저희 집에 와서 설문을 했습니다. 그는 한 주에 몇 번 운동을 하는지 물었고, 어떤 교통수단을 타고 출근하는지도 물었습니다. 그리고 저에게 정직하게 답하라고 했습니다. 마지막에는 결과를 언제 볼 수 있는지 궁금해하자 다음 달에 웹사이트에 올라온다고 알려 주었습니다.",
+     "en": "This morning a researcher came to our house to do a survey. He asked how often I exercised and how I travelled to work. He told me to answer honestly. At the end, I wondered when I could see the results, and he said they would be on the website next month."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה החוקר אמר לדובר לעשות?",
+      "options": [
+       "לענות בכנות",
+       "לחכות",
+       "לצאת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הבעיה?"
+      },
+      {
+       "s": "B",
+       "t": "כואב לי הגרון."
+      },
+      {
+       "s": "A",
+       "t": "אתן לך תרופה. קח אותה שלוש פעמים ביום, והימנע מאוכל קר."
+      },
+      {
+       "s": "B",
+       "t": "בסדר. מתי לחזור?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "의사: 어디가 불편하세요?\n환자: 목이 아파요.\n의사: 약을 처방해 드릴게요. 하루에 세 번 드시고, 차가운 음식은 피하세요.\n환자: 알겠습니다. 언제 다시 와야 하나요?",
+     "en": "Doctor: What seems to be the problem?\nPatient: I have a sore throat.\nDoctor: I'll prescribe some medicine. Take it three times a day, and avoid cold food.\nPatient: Okay. When should I come back?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "לקחת ______ פעמים ביום",
+      "answers": [
+       "שלוש"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "להימנע מאוכל ______",
+      "answers": [
+       "קר"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) היא שאלה אותי איפה אני ___.\n2) הוא שאל ___ אני מדבר אנגלית.\n3) הרופא אמר לי ___ את התרופה.",
+    "trans": {
+     "ko": "1) 그녀는 저에게 어디에 사는지 물었어요. 2) 그는 제가 영어를 하는지 물었어요. 3) 의사는 저에게 약을 먹으라고 했어요.",
+     "en": "1) She asked me where I lived. 2) He asked if I spoke English. 3) The doctor told me to take the medicine."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "היא שאלה אותי איפה אני ___.",
+      "options": [
+       "גר",
+       "גרתי",
+       "אגור"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הוא שאל ___ אני מדבר אנגלית.",
+      "options": [
+       "אם",
+       "כי",
+       "אז"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הרופא אמר לי ___ את התרופה.",
+      "options": [
+       "לקחת",
+       "לוקח",
+       "לקחתי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "היי הלן, היה לי ראיון היום. המראיינת שאלה למה (1) את העבודה ורצתה לדעת (2) עבדתי בצוות. היא ביקשה ממני (3) שוב את המסמכים עד מחר.",
+    "trans": {
+     "ko": "안녕, 헬렌! 오늘 면접을 봤어. 면접관은 왜 이 일을 원하는지 물었고, 팀에서 일해 본 적이 있는지도 알고 싶어 했어. 내일까지 서류를 다시 보내 달라고 부탁했어.",
+     "en": "Hi Helen, I had my interview today. The interviewer asked why I wanted the job and wanted to know whether I had worked in a team. She asked me to send my documents again by tomorrow."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "רציתי",
+       "ארצה",
+       "רוצה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "אם",
+       "כי",
+       "אז"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "לשלוח",
+       "שולח",
+       "שלחתי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "סקר לקוחות\nבשבוע שעבר שאלו עובדי החנות 200 לקוחות שביקרו בחנות. הם שאלו עד כמה האנשים מרוצים מהשירות ואם יבקרו שוב. רוב הלקוחות ענו שזמן ההמתנה ארוך מדי, וכמה הצביעו על בעיות חניה. התוצאות יידונו בפגישה בחודש הבא.",
+    "trans": {
+     "ko": "고객 만족 조사\n지난주 우리 매장을 찾은 고객 200명에게 직원들이 질문했습니다. 직원들은 서비스에 얼마나 만족하는지, 다시 방문할 의향이 있는지 물었습니다. 대부분의 고객은 대기 시간이 너무 길다고 답했고, 일부는 주차 문제를 지적했습니다. 결과는 다음 달 회의에서 논의될 예정입니다.",
+     "en": "CUSTOMER SURVEY\nLast week staff questioned 200 customers who visited our store. They asked how satisfied people were with the service and whether they would visit again. Most customers answered that the waiting time was too long, and some pointed out parking problems. The results will be discussed at next month's meeting."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה שאלו העובדים את הלקוחות?",
+      "options": [
+       "עד כמה הם מרוצים",
+       "מה הם קנו",
+       "איפה הם גרים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "על מה רוב הלקוחות התלוננו?",
+      "options": [
+       "זמן המתנה ארוך",
+       "מחירים",
+       "חניה בלבד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "נהג המונית שאל אותי לאן אני נוסע. כשאמרתי שלשדה התעופה, הוא שאל אם יש לי הרבה מזוודות. אחר כך הוא ביקש ממני לחגור חגורת בטיחות, ויצאנו לדרך.",
+    "trans": {
+     "ko": "택시 기사는 저에게 어디로 가는지 물었어요. 제가 공항이라고 대답하자 그는 짐이 많은지 물었어요. 그러더니 안전벨트를 매 달라고 했고, 우리는 출발했어요.",
+     "en": "The taxi driver asked me where I was going. When I said the airport, he asked if I had a lot of luggage. Then he asked me to fasten my seat belt, and we set off."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "הנהג שאל לאן הדובר נוסע.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "הנהג אמר לדובר למהר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הנהג היה משדה התעופה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה המראין שאל?",
+    "read": "ma hamrayen sha'al?",
+    "ko": "면접관이 뭐라고 물었어요?",
+    "en": "What did the interviewer ask?",
+    "situation": {
+     "ko": "질문을 전해 들을 때",
+     "en": "Asking what was asked"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "היא שאלה למה הגשתי מועמדות.",
+    "read": "hi sha'ala lama higashti mu'amadut.",
+    "ko": "제가 왜 지원했는지 물었어요.",
+    "en": "She asked why I had applied.",
+    "situation": {
+     "ko": "wh-질문을 전할 때",
+     "en": "Reporting a wh-question"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "היא שאלה אם יש לי נסיון.",
+    "read": "hi sha'ala im yesh li nisayon.",
+    "ko": "제가 경력이 있는지 물었어요.",
+    "en": "She asked if I had any experience.",
+    "situation": {
+     "ko": "yes/no 질문을 전할 때",
+     "en": "Reporting a yes/no question"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "הרופא אמר לי לקחת את התרופה.",
+    "read": "harofe amar li lakakhat et hatrufa.",
+    "ko": "의사가 약을 먹으라고 했어요.",
+    "en": "The doctor told me to take the medicine.",
+    "situation": {
+     "ko": "지시를 전할 때",
+     "en": "Reporting an instruction"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "היא בקשה ממני לסגר את הדלת.",
+    "read": "hi biksha mimeni lisgor et hadelet.",
+    "ko": "그녀가 문을 닫아 달라고 부탁했어요.",
+    "en": "She asked me to close the door.",
+    "situation": {
+     "ko": "부탁을 전할 때",
+     "en": "Reporting a request"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "הוא אמר לנו לא לאכל פה.",
+    "read": "hu amar lanu lo le'ekhol po.",
+    "ko": "그는 여기서 먹지 말라고 했어요.",
+    "en": "He told us not to eat here.",
+    "situation": {
+     "ko": "금지를 전할 때",
+     "en": "Reporting a prohibition"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הם רצו לדעת מתי זה התחיל.",
+    "read": "hem ratsu lada'at matay ze hitkhil.",
+    "ko": "언제 시작하는지 알고 싶어 했어요.",
+    "en": "They wanted to know when it started.",
+    "situation": {
+     "ko": "궁금증을 전할 때",
+     "en": "Reporting curiosity"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "אני לא יודע אם הוא יבוא.",
+    "read": "ani lo yode'a im hu yavo.",
+    "ko": "그가 올지 모르겠어요.",
+    "en": "I don't know whether he will come.",
+    "situation": {
+     "ko": "불확실함을 말할 때",
+     "en": "Saying you are unsure"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "היא שאלה למה ~.",
+    "read": "hi sha'ala lama ~.",
+    "ko": "그녀는 제가 ~인지 물었어요.",
+    "en": "She asked me if ~."
+   },
+   {
+    "id": "w2",
+    "t": "הוא שאל אם ~.",
+    "read": "hu sha'al im ~.",
+    "ko": "그는 ~가 언제인지 알고 싶어 했어요.",
+    "en": "He wanted to know when ~."
+   },
+   {
+    "id": "w3",
+    "t": "הוא אמר לי ל~.",
+    "read": "hu amar li l~.",
+    "ko": "그는 저에게 ~하라고 했어요.",
+    "en": "He told me to ~."
+   },
+   {
+    "id": "w4",
+    "t": "הוא אמר לי לא ל~.",
+    "read": "hu amar li lo l~.",
+    "ko": "그는 저에게 ~하지 말라고 했어요.",
+    "en": "He told me not to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "면접이나 상담에서 들은 말을 3문장으로 전해 보세요: 들은 질문 하나, yes/no 질문 하나, 지시 하나.",
+    "en": "Report 3 things you were asked or told in an interview or appointment: a wh-question, a yes/no question, and an instruction."
+   },
+   "must_include": [
+    {
+     "label": "היא שאלה ~",
+     "match": [
+      "שאלה"
+     ]
+    },
+    {
+     "label": "הוא ביקש / אמר לי ל~",
+     "match": [
+      "ביקשה",
+      "אמרה לי",
+      "אמר לי"
+     ]
+    },
+    {
+     "label": "הוא שאל אם ~",
+     "match": [
+      "שאלה",
+      "אם"
+     ]
+    }
+   ],
+   "model": "המראיינת שאלה למה הגשתי מועמדות. היא שאלה גם אם יש לי ניסיון. בסוף היא ביקשה ממני לשלוח קורות חיים עד יום שני.",
+   "model_trans": {
+    "ko": "면접관은 제가 왜 지원했는지 물었어요. 그리고 경력이 있는지도 물었어요. 마지막에는 월요일까지 이력서를 보내 달라고 했어요.",
+    "en": "The interviewer asked why I had applied. She also asked if I had any experience. At the end, she asked me to send my CV by Monday."
+   }
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_b1_u23",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 23,
+  "concept": "B1.U23",
+  "status": "live",
+  "title": {
+   "target": "עצות וחובות",
+   "ko": "조언과 의무: should · ought to · had better",
+   "en": "Advice and obligation: should, ought to, had better"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "עֵצָה",
+   "pos": "noun",
+   "read": "etsa",
+   "ko": "조언",
+   "en": "advice",
+   "ex": {
+    "t": "אני רוצה לתת לך עצה.",
+    "read": "ani rotse latet lekha etsa.",
+    "ko": "의사가 나에게 좋은 조언을 해 주었어요.",
+    "en": "The doctor gave me some good advice."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "עָדִיף",
+   "pos": "phrase",
+   "read": "adif",
+   "ko": "~하는 게 좋겠다",
+   "en": "had better",
+   "ex": {
+    "t": "עדיף שתקח מטריה.",
+    "read": "adif shetikakh mitriya.",
+    "ko": "우산을 가져가는 게 좋겠어요. 비가 올 거예요.",
+    "en": "You'd better take an umbrella. It's going to rain."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "כְּדַאי",
+   "pos": "phrase",
+   "read": "kedai",
+   "ko": "~해야 한다",
+   "en": "ought to",
+   "ex": {
+    "t": "כדאי לך ללכת לרופא.",
+    "read": "kedai lekha lalekhet larofe.",
+    "ko": "너는 부모님께 전화해야 해.",
+    "en": "You ought to call your parents."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "אָמוּר",
+   "pos": "phrase",
+   "read": "amur",
+   "ko": "~하기로 되어 있다",
+   "en": "be supposed to",
+   "ex": {
+    "t": "הישיבה אמורה להתחיל בתשע.",
+    "read": "hayshiva amura lehatkhil betesha.",
+    "ko": "회의는 9시에 시작하기로 되어 있어요.",
+    "en": "The meeting is supposed to start at nine."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "כְּלָל",
+   "pos": "noun",
+   "read": "kelal",
+   "ko": "규칙",
+   "en": "rule",
+   "ex": {
+    "t": "צריך לדעת את הכללים.",
+    "read": "tsarikh lada'at et haklalim.",
+    "ko": "이곳에서는 규칙을 지켜야 해요.",
+    "en": "You must follow the rules here."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לִשְׁקֹל",
+   "pos": "verb",
+   "read": "lishkol",
+   "ko": "고려하다",
+   "en": "consider",
+   "ex": {
+    "t": "כדאי לשקל את האפשרות.",
+    "read": "kedai lishkol et ha'efsharut.",
+    "ko": "그 제안을 고려해 보는 게 좋겠어요.",
+    "en": "You should consider that offer."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "בָּרִיא",
+   "pos": "adj",
+   "read": "bari",
+   "ko": "건강한",
+   "en": "healthy",
+   "ex": {
+    "t": "אכל בריא עוזר.",
+    "read": "okhel bari ozer.",
+    "ko": "더 건강해지고 싶다면 채소를 더 먹어야 해요.",
+    "en": "If you want to be healthier, you should eat more vegetables."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לְמַהֵר",
+   "pos": "phrase",
+   "read": "lemaher",
+   "ko": "서두르다",
+   "en": "hurry up",
+   "ex": {
+    "t": "כדאי למהר.",
+    "read": "kedai lemaher.",
+    "ko": "서두르는 게 좋겠어. 기차가 곧 떠나.",
+    "en": "You'd better hurry up. The train's leaving soon."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְאַחֵר",
+   "pos": "phrase",
+   "read": "le'akher",
+   "ko": "지각하다",
+   "en": "be late",
+   "ex": {
+    "t": "עדיף לא לאחר.",
+    "read": "adif lo le'akher.",
+    "ko": "지각하지 않는 게 좋겠어요. 사장님이 화나실 거예요.",
+    "en": "You'd better not be late. The boss will be angry."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "חוֹבָה",
+   "pos": "noun",
+   "read": "khova",
+   "ko": "의무",
+   "en": "duty",
+   "ex": {
+    "t": "זאת חובה שלי.",
+    "read": "zot khova sheli.",
+    "ko": "투표는 시민의 의무예요.",
+    "en": "Voting is a citizen's duty."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "조언과 의무: כדאי ל~ · צריך ל~ · עדיף ש~ · אמור ל~ · אם הייתי במקומך",
+   "en": "Advice and obligation: כדאי ל~ · צריך ל~ · עדיף ש~ · אמור ל~ · אם הייתי במקומך"
+  },
+  "explain": {
+   "ko": "조언은 'כדאי ל + 부정사' 또는 'צריך ל + 부정사'입니다: כדאי לך ללכת לרופא · אתה צריך להתקשר להורים. 강한 조언은 'עדיף ש + 미래형'(~하는 편이 낫다)이고, 부정은 'עדיף לא ל': עדיף שתיקח מטרייה. עדיף לא לאחר. 규칙과 예정은 'אמור ל + 부정사'입니다: הישיבה אמורה להתחיל בתשע. 부드러운 조언은 'אם הייתי במקומך, הייתי ...'입니다: אם הייתי במקומך, הייתי מקבל את ההצעה. 질문: מה אתה חושב שאני צריך לעשות? · מה יקרה אם אאחר? 대답: כדאי לך לשאול אותה.",
+   "en": "Advice is כדאי ל + infinitive or צריך ל + infinitive: כדאי לך ללכת לרופא · אתה צריך להתקשר להורים. Stronger advice is עדיף ש + future (it would be better that), negated עדיף לא ל: עדיף שתיקח מטרייה. עדיף לא לאחר. Rules and arrangements use אמור ל + infinitive: הישיבה אמורה להתחיל בתשע. Soft advice: אם הייתי במקומך, הייתי ...: אם הייתי במקומך, הייתי מקבל את ההצעה. Ask: מה אתה חושב שאני צריך לעשות? · מה יקרה אם אאחר? Answer: כדאי לך לשאול אותה."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "כדאי ל~ / צריך ל~",
+     "~하는 게 좋다 / ~해야 한다",
+     "כדאי לך ללכת לרופא."
+    ],
+    [
+     "עדיף ש~ / עדיף לא ל~",
+     "~하는 편이 낫다",
+     "עדיף שתיקח מטרייה."
+    ],
+    [
+     "אמור ל~",
+     "~하기로 되어 있다",
+     "הישיבה אמורה להתחיל בתשע."
+    ],
+    [
+     "אם הייתי במקומך, הייתי ~",
+     "내가 너라면",
+     "הייתי מקבל את ההצעה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'כדאי'는 부드러운 조언입니다.",
+    "en": "כדאי is soft advice."
+   },
+   {
+    "ko": "'עדיף'는 더 강한 조언입니다.",
+    "en": "עדיף is stronger."
+   },
+   {
+    "ko": "'אמור ל'는 규칙이나 예정을 나타냅니다.",
+    "en": "אמור ל = supposed to."
+   }
+  ],
+  "examples": [
+   {
+    "t": "עדיף שתקח מטריה. הרי הולך לרדת גשם.",
+    "read": "adif shetikakh mitriya. harei holekh laredet geshem.",
+    "ko": "우산을 가져가는 게 좋겠어요. 비가 올 거예요.",
+    "en": "You'd better take an umbrella. It's going to rain."
+   },
+   {
+    "t": "כדאי לך להתקשר להורים שלך.",
+    "read": "kedai lekha lehitkasher lahorim shelkha.",
+    "ko": "너는 부모님께 전화해야 해.",
+    "en": "You ought to call your parents."
+   },
+   {
+    "t": "הישיבה אמורה להתחיל בתשע.",
+    "read": "hayshiva amura lehatkhil betesha.",
+    "ko": "회의는 9시에 시작하기로 되어 있어요.",
+    "en": "The meeting is supposed to start at nine."
+   },
+   {
+    "t": "אם אתה רוצה להיות בריא יותר, אתה צריך לאכל יותר ירקות.",
+    "read": "im ata rotse lihyot bari yoter, ata tsarikh le'ekhol yoter yerakot.",
+    "ko": "더 건강해지고 싶다면 채소를 더 먹어야 해요.",
+    "en": "If you want to be healthier, you should eat more vegetables."
+   },
+   {
+    "t": "עדיף לא לאחר. המנהל יכעס.",
+    "read": "adif lo le'akher. hamnahel yikhas.",
+    "ko": "지각하지 않는 게 좋겠어요. 사장님이 화나실 거예요.",
+    "en": "You'd better not be late. The boss will be angry."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ לך ללכת לרופא.",
+    "options": [
+     "כדאי",
+     "עדיף שלא",
+     "אסור"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "עדיף ___ לאחר.",
+    "options": [
+     "לא",
+     "אל",
+     "אין"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הישיבה ___ להתחיל בתשע.",
+    "options": [
+     "אמורה",
+     "אמור",
+     "אמרו"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אם הייתי במקומך, ___ מקבל את ההצעה.",
+    "options": [
+     "הייתי",
+     "אהיה",
+     "היה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אתה חושב שאני צריך לעשות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떻게 하면 좋을까요?",
+     "en": "(Question) What do you think I should do?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כדאי לך לשאול אותה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה יקרה אם אאחר?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 지각하면 어떻게 될까요?",
+     "en": "(Question) What will happen if I'm late?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "המנהל יכעס.",
+       "השעה תשע.",
+       "היום יום שני."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "יש לי כל הזמן כאבי ראש. מה כדאי לעשות?"
+      },
+      {
+       "s": "B",
+       "t": "כדאי לך ללכת לרופא. וצריך גם לשתות יותר מים."
+      },
+      {
+       "s": "A",
+       "t": "בסדר. כדאי לצמצם גם קפה?"
+      },
+      {
+       "s": "B",
+       "t": "כן, עדיף לשתות לא יותר משני כוסות ביום."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 요즘 계속 두통이 있어. 어떻게 해야 할까?\nB: 의사를 만나는 게 좋겠어. 그리고 물을 더 마셔야 해.\nA: 맞아. 커피도 줄여야겠지?\nB: 응, 하루 두 잔 이하로 마시는 게 좋겠어.",
+     "en": "A: I keep getting headaches. What should I do?\nB: You should see a doctor. And you ought to drink more water.\nA: Right. Should I cut down on coffee too?\nB: Yes, you'd better drink no more than two cups a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה האישה צריכה לעשות קודם?",
+      "options": [
+       "ללכת לרופא",
+       "לשתות קפה",
+       "לנוח"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ברוכים הבאים, עובדים חדשים. העבודה אמורה להתחיל בתשע. עדיף לא לאחר. כל העובדים חייבים לציית לכללי הבטיחות, והפסקת הצהריים נמשכת שעה. אם יש לכם שאלות, אפשר לפנות בכל עת לצוות משאבי אנוש."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "새 직원 여러분, 환영합니다. 근무는 9시에 시작하기로 되어 있어요. 지각하지 않는 게 좋아요. 모든 직원은 안전 규칙을 지켜야 하고 점심시간은 한 시간이에요. 질문이 있으면 언제든지 인사팀에 물어보세요.",
+     "en": "Welcome, new staff. Work is supposed to start at nine. You'd better not be late. All staff must follow the safety rules, and lunch is one hour. If you have any questions, ask the HR team at any time."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "באיזו שעה העבודה אמורה להתחיל?",
+      "options": [
+       "תשע",
+       "שמונה",
+       "עשר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מידע על הגירה."
+      },
+      {
+       "s": "B",
+       "t": "אני רוצה לבדוק אם הדרכון שלי פג תוקף."
+      },
+      {
+       "s": "A",
+       "t": "עדיף שתחדש אותו לפני שתצא."
+      },
+      {
+       "s": "B",
+       "t": "כן. הבקשה נמשכת שלושה ימים?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 출입국 안내소입니다.\n손님: 여권이 만료됐는지 확인하고 싶어요.\n직원: 출발 전에 갱신하시는 게 좋겠습니다.\n손님: 네. 신청에 3일 걸리죠?",
+     "en": "Agent: Immigration information.\nGuest: I'd like to check whether my passport has expired.\nAgent: You'd better renew it before you leave.\nGuest: Yes. Does the application take three days?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "האורח רוצה לבדוק את ה______",
+      "answers": [
+       "דרכון"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הבקשה נמשכת ______ ימים",
+      "answers": [
+       "שלושה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) עדיף ש___ מטרייה.\n2) כדאי לך ___ להורים שלך.\n3) הישיבה אמורה ___ בתשע.",
+    "trans": {
+     "ko": "1) 우산을 가져가는 게 좋겠어요. 2) 너는 부모님께 전화해야 해. 3) 회의는 9시에 시작하기로 되어 있어요.",
+     "en": "1) You'd better take an umbrella. 2) You ought to call your parents. 3) The meeting is supposed to start at nine."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "עדיף ש___ מטרייה.",
+      "options": [
+       "תיקח",
+       "לקחת",
+       "לקחתי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "כדאי לך ___ להורים שלך.",
+      "options": [
+       "להתקשר",
+       "מתקשר",
+       "התקשרת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הישיבה אמורה ___ בתשע.",
+      "options": [
+       "להתחיל",
+       "מתחילה",
+       "התחילה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "לעובדים חדשים: כל העובדים (1) לציית לכללי הבטיחות. העבודה אמורה (2) בתשע, ולכן עדיף (3) לאחר. הפסקת הצהריים נמשכת שעה. אם יש שאלות, פנו לצוות משאבי אנוש.",
+    "trans": {
+     "ko": "신입 사원에게. 모든 직원은 안전 규칙을 지켜야 합니다. 근무는 9시에 시작하기로 되어 있으니 지각하지 않는 게 좋습니다. 점심시간은 한 시간입니다. 질문이 있으면 인사팀에 문의하세요.",
+     "en": "To new staff: all employees must follow the safety rules. Work is supposed to start at nine, so you'd better not be late. Lunch is one hour. If you have any questions, ask the HR team."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "חייבים",
+       "אסור",
+       "מותר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "להתחיל",
+       "מתחילה",
+       "התחילה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "לא",
+       "אל",
+       "אין"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "עצות לבריאות\nשאלה: אני לא ישן בזמן האחרון. מה כדאי לעשות?\nתשובה: עדיף לא להשתמש בטלפון לפני השינה. כדאי ללכת לישון ולקום באותה שעה בכל יום. אם זה לא עוזר, לכו לרופא.",
+    "trans": {
+     "ko": "건강 상담\n질문: 요즘 잠을 못 자요. 어떻게 해야 할까요?\n답변: 자기 전에 휴대폰을 보지 않는 게 좋아요. 매일 같은 시간에 자고 일어나야 해요. 그래도 안 되면 의사를 만나세요.",
+     "en": "HEALTH ADVICE\nQuestion: I can't sleep these days. What should I do?\nAnswer: You'd better not use your phone before bed. You ought to go to bed and get up at the same time every day. If that doesn't work, see a doctor."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עדיף לא לעשות לפני השינה?",
+      "options": [
+       "להשתמש בטלפון",
+       "לאכול",
+       "לקרוא"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה עושים אם שום דבר לא עוזר?",
+      "options": [
+       "הולכים לרופא",
+       "מחכים",
+       "שותים קפה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג'ימין הייתה מאוד מודאגת לפני הבחינה. המורה שלה יעץ לה ללכת לישון מוקדם ולאכול ארוחת בוקר. ג'ימין החליטה לקבל את העצה.",
+    "trans": {
+     "ko": "지민은 시험을 앞두고 걱정이 많았어요. 선생님은 그녀에게 일찍 자고 아침을 꼭 먹으라고 조언했어요. 지민은 그 조언을 받아들이기로 했어요.",
+     "en": "Jimin was very worried before the exam. Her teacher advised her to go to bed early and have breakfast. Jimin decided to take the advice."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ג'ימין דאגה לפני הבחינה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "המורה אמר לה להישאר ערה עד מאוחר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "לג'ימין יש אחות גדולה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה אתה חושב שאני צריך לעשות?",
+    "read": "ma ata khoshev she'ani tsarikh la'asot?",
+    "ko": "어떻게 하면 좋을까요?",
+    "en": "What do you think I should do?",
+    "situation": {
+     "ko": "조언을 구할 때",
+     "en": "Asking for advice"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "כדאי לך ללכת לרופא.",
+    "read": "kedai lekha lalekhet larofe.",
+    "ko": "의사를 만나는 게 좋겠어요.",
+    "en": "I think you should see a doctor.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "עדיף שתקח מטריה.",
+    "read": "adif shetikakh mitriya.",
+    "ko": "우산을 가져가는 게 좋겠어요.",
+    "en": "You'd better take an umbrella.",
+    "situation": {
+     "ko": "강하게 권할 때",
+     "en": "Giving strong advice"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אתה צריך להתקשר להורים שלך.",
+    "read": "ata tsarikh lehitkasher lahorim shelkha.",
+    "ko": "부모님께 전화해야 해요.",
+    "en": "You ought to call your parents.",
+    "situation": {
+     "ko": "도리를 말할 때",
+     "en": "Saying what is right"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הישיבה אמורה להתחיל בתשע.",
+    "read": "hayshiva amura lehatkhil betesha.",
+    "ko": "회의는 9시에 시작하기로 되어 있어요.",
+    "en": "The meeting is supposed to start at nine.",
+    "situation": {
+     "ko": "예정을 말할 때",
+     "en": "Talking about an arrangement"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "עדיף לא לאחר.",
+    "read": "adif lo le'akher.",
+    "ko": "지각하지 않는 게 좋겠어요.",
+    "en": "You'd better not be late.",
+    "situation": {
+     "ko": "경고할 때",
+     "en": "Giving a warning"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אם הייתי במקומך, הייתי מקבל את ההצעה.",
+    "read": "im hayiti bimkomkha, hayiti mekabel et hahatsa'a.",
+    "ko": "제가 당신이라면 그 제안을 받아들일 거예요.",
+    "en": "If I were you, I'd accept the offer.",
+    "situation": {
+     "ko": "조언을 부드럽게 할 때",
+     "en": "Softening advice"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "נראה לי שאעשה את זה. תודה.",
+    "read": "nire li she'e'ese et ze. toda.",
+    "ko": "저도 그렇게 해야겠네요. 고마워요.",
+    "en": "I think I'll do that. Thanks.",
+    "situation": {
+     "ko": "조언을 받아들일 때",
+     "en": "Accepting advice"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כדאי לך ל~.",
+    "read": "kedai lekha l~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "You should ~."
+   },
+   {
+    "id": "w2",
+    "t": "עדיף ש~.",
+    "read": "adif she~.",
+    "ko": "~하는 게 좋겠어요(경고).",
+    "en": "You'd better ~."
+   },
+   {
+    "id": "w3",
+    "t": "אתה צריך ל~.",
+    "read": "ata tsarikh l~.",
+    "ko": "~해야 해요.",
+    "en": "You ought to ~."
+   },
+   {
+    "id": "w4",
+    "t": "אם הייתי במקומך, ~.",
+    "read": "im hayiti bimkomkha, ~.",
+    "ko": "~하기로 되어 있어요.",
+    "en": "~ is supposed to ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구가 새 직장에서 겪는 문제에 대해 조언 4문장을 써 보세요.",
+    "en": "Write 4 sentences of advice for a friend who is having problems at a new job."
+   },
+   "must_include": [
+    {
+     "label": "כדאי ל~",
+     "match": [
+      "כדאי"
+     ]
+    },
+    {
+     "label": "עדיף ש~ / עדיף לא ל~",
+     "match": [
+      "עדיף"
+     ]
+    },
+    {
+     "label": "אתה צריך ל~",
+     "match": [
+      "צריך"
+     ]
+    },
+    {
+     "label": "אם הייתי במקומך, ~",
+     "match": [
+      "אם הייתי במקומך"
+     ]
+    }
+   ],
+   "model": "כדאי לך לדבר קודם עם המנהל. אתה צריך לבקש עזרה מהעמיתים. עדיף לא לאחר, כי המנהל יתאכזב. אם הייתי במקומך, הייתי מכין רשימת משימות.",
+   "model_trans": {
+    "ko": "너는 먼저 상사와 이야기해야 해. 동료들에게 도움을 요청하는 것도 좋겠어. 지각하지 않는 게 좋겠어. 그렇지 않으면 상사가 실망할 거야. 내가 너라면 업무를 정리하는 목록을 만들 거야.",
+    "en": "You should talk to your boss first. You ought to ask your colleagues for help. You'd better not be late, or your boss will be disappointed. If I were you, I'd make a to-do list."
+   }
+  }
+ }
+}

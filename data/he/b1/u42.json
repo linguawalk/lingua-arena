@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_b1_u42",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 42,
+  "concept": "B1.U42",
+  "status": "live",
+  "title": {
+   "target": "קניות וזכויות צרכן",
+   "ko": "쇼핑과 소비",
+   "en": "Shopping and consumer rights"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "הַנָּחָה",
+   "pos": "noun",
+   "read": "hanakha",
+   "ko": "할인",
+   "en": "discount",
+   "ex": {
+    "t": "יש הנחה לסטודנטים.",
+    "read": "yesh hanakha lestudentim.",
+    "ko": "이 가게는 학생에게 10% 할인을 해 줘요.",
+    "en": "This shop gives students a ten per cent discount."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "מִבְצָע",
+   "pos": "noun",
+   "read": "mivtsa",
+   "ko": "세일",
+   "en": "sale",
+   "ex": {
+    "t": "יש מבצע בחנות.",
+    "read": "yesh mivtsa bakhanut.",
+    "ko": "그 가게는 지금 세일 중이에요.",
+    "en": "That shop has a sale on now."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מְחִיר",
+   "pos": "noun",
+   "read": "mekhir",
+   "ko": "가격",
+   "en": "price",
+   "ex": {
+    "t": "מה המחיר של המוצר הזה?",
+    "read": "ma hamkhir shel hamutsar haze?",
+    "ko": "이 제품의 가격은 너무 비싸요.",
+    "en": "The price of this product is too high."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "אֵיכוּת",
+   "pos": "noun",
+   "read": "eikhut",
+   "ko": "품질",
+   "en": "quality",
+   "ex": {
+    "t": "האיכות טובה מאד.",
+    "read": "ha'eikhut tova me'od.",
+    "ko": "이 가방은 품질이 아주 좋아요.",
+    "en": "This bag is of very good quality."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "אַחְרָיוּת",
+   "pos": "noun",
+   "read": "akhrayut",
+   "ko": "보증",
+   "en": "warranty",
+   "ex": {
+    "t": "למחשב יש אחריות של שנה.",
+    "read": "lamakhshev yesh akhrayut shel shana.",
+    "ko": "이 노트북은 1년 보증이 있어요.",
+    "en": "This laptop has a one-year warranty."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לְהַשְׁוֹת",
+   "pos": "verb",
+   "read": "lehashvot",
+   "ko": "비교하다",
+   "en": "compare",
+   "ex": {
+    "t": "כדאי להשות מחירים.",
+    "read": "kedai lehashvot mekhirim.",
+    "ko": "구매하기 전에 가격을 비교해 보세요.",
+    "en": "Compare prices before you buy."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "בִּיקֹּרֶת",
+   "pos": "noun",
+   "read": "bikoret",
+   "ko": "후기",
+   "en": "review",
+   "ex": {
+    "t": "קרא ביקרות לפני שתקנה.",
+    "read": "kera bikorot lifnei shetikne.",
+    "ko": "구매하기 전에 후기를 읽어 보세요.",
+    "en": "Read the reviews before you buy."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "הֲכִי זוֹל",
+   "pos": "adj",
+   "read": "hakhi zol",
+   "ko": "가장 저렴한",
+   "en": "cheapest",
+   "ex": {
+    "t": "זה הדגם הכי זול בחנות.",
+    "read": "ze hadegem hakhi zol bakhanut.",
+    "ko": "이게 이 가게에서 가장 저렴한 모델이에요.",
+    "en": "This is the cheapest model in the shop."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "הַחְלָפָה",
+   "pos": "verb",
+   "read": "hakhlafa",
+   "ko": "교환하다",
+   "en": "exchange",
+   "ex": {
+    "t": "אני רוצה להחליף את הנעלים.",
+    "read": "ani rotse lehakhlif et hana'alayim.",
+    "ko": "사이즈가 맞지 않으면 교환할 수 있어요.",
+    "en": "You can exchange it if the size doesn't fit."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "קַבָּלָה",
+   "pos": "noun",
+   "read": "kabala",
+   "ko": "영수증",
+   "en": "receipt",
+   "ex": {
+    "t": "צריך את הקבלה בשביל החזר.",
+    "read": "tsarikh et hakabala bishvil hekhzer.",
+    "ko": "환불을 받으려면 영수증이 필요해요.",
+    "en": "You need the receipt to get a refund."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "쇼핑: זול יותר מ~ · הכי זול · אחריות · קבלה · החלפה · החזר",
+   "en": "Shopping: זול יותר מ~ · הכי זול · אחריות · קבלה · החלפה · החזר"
+  },
+  "explain": {
+   "ko": "비교급은 '형용사 + יותר מ~', 최상급은 'הכי + 형용사'입니다: המחשב הזה זול יותר מההוא · זה הדגם הכי זול בחנות. 같은 정도는 'באותה מידה ~ כמו': הוא זול כמו ההוא. 구매 전에는 'להשוות מחירים', 'לקרוא ביקורות', 'לבדוק אחריות'를 합니다. 교환과 환불: אני רוצה להחליף את הנעליים כי הן קטנות מדי · אפשר לקבל החזר, בבקשה? 조건: צריך את הקבלה בשביל החזר. 질문: כמה עולה המוצר הזה? · כמה זמן האחריות? 대답: מאתיים אלף וון · שנתיים. 'יש הנחה לסטודנטים'는 할인을 묻는 가장 흔한 표현입니다.",
+   "en": "Comparative is adjective + יותר מ~, superlative is הכי + adjective: המחשב הזה זול יותר מההוא · זה הדגם הכי זול בחנות. Equal degree: כמו: הוא זול כמו ההוא. Before buying: להשוות מחירים, לקרוא ביקורות, לבדוק אחריות. Exchange and refund: אני רוצה להחליף את הנעליים כי הן קטנות מדי · אפשר לקבל החזר, בבקשה? Condition: צריך את הקבלה בשביל החזר. Ask: כמה עולה המוצר הזה? · כמה זמן האחריות? Answer: מאתיים אלף וון · שנתיים. יש הנחה לסטודנטים is the usual way to ask about a discount."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "~ יותר מ~",
+     "~보다 더 ~하다",
+     "זול יותר מההוא."
+    ],
+    [
+     "הכי ~",
+     "가장 ~하다",
+     "הדגם הכי זול."
+    ],
+    [
+     "אני רוצה להחליף ~",
+     "~를 교환하고 싶다",
+     "אני רוצה להחליף את הנעליים."
+    ],
+    [
+     "אפשר לקבל החזר?",
+     "환불받을 수 있나요?",
+     "צריך קבלה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "비교급은 'יותר מ'를 씁니다.",
+    "en": "Comparative: יותר מ."
+   },
+   {
+    "ko": "최상급은 'הכי'를 씁니다.",
+    "en": "Superlative: הכי."
+   },
+   {
+    "ko": "환불에는 'קבלה'가 필요합니다.",
+    "en": "A refund needs a קבלה."
+   }
+  ],
+  "examples": [
+   {
+    "t": "המחשב הזה זול יותר מההוא.",
+    "read": "hamakhshev haze zol yoter mehahu.",
+    "ko": "이 가게는 학생에게 10% 할인을 해 줘요.",
+    "en": "This shop gives students a ten per cent discount."
+   },
+   {
+    "t": "זה הדגם הכי זול בחנות.",
+    "read": "ze hadegem hakhi zol bakhanut.",
+    "ko": "이 노트북은 1년 보증이 있어요.",
+    "en": "This laptop has a one-year warranty."
+   },
+   {
+    "t": "למחשב יש אחריות של שנה.",
+    "read": "lamakhshev yesh akhrayut shel shana.",
+    "ko": "구매하기 전에 후기를 읽어 보세요.",
+    "en": "Read the reviews before you buy."
+   },
+   {
+    "t": "אני רוצה להחליף את הנעלים כי הן קטנות מדי.",
+    "read": "ani rotse lehakhlif et hana'alayim ki hen ketanot miday.",
+    "ko": "이게 이 가게에서 가장 저렴한 모델이에요.",
+    "en": "This is the cheapest model in the shop."
+   },
+   {
+    "t": "אפשר לקבל החזר, בבקשה?",
+    "read": "efshar lekabel hekhzer, bevakasha?",
+    "ko": "환불을 받으려면 영수증이 필요해요.",
+    "en": "You need the receipt to get a refund."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "המחשב הזה זול ___ מההוא.",
+    "options": [
+     "יותר",
+     "הכי",
+     "מאוד"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "זה הדגם ___ זול בחנות.",
+    "options": [
+     "הכי",
+     "יותר",
+     "מ"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "אני רוצה ___ את הנעליים.",
+    "options": [
+     "להחליף",
+     "מחליף",
+     "החלפתי"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "צריך את ה___ בשביל החזר.",
+    "options": [
+     "קבלה",
+     "חנות",
+     "מחיר"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה עולה המוצר הזה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 제품은 얼마예요?",
+     "en": "(Question) How much is this product?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "מאתיים אלף וון.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה זמן האחריות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 보증 기간은 얼마예요?",
+     "en": "(Question) How long is the warranty?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "שנתיים.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה ההבדל בין שני המחשבים האלה?"
+      },
+      {
+       "s": "B",
+       "t": "זה זול יותר, אבל ההוא מהיר יותר ויש לו אחריות של שנתיים."
+      },
+      {
+       "s": "A",
+       "t": "יש הנחה לסטודנטים?"
+      },
+      {
+       "s": "B",
+       "t": "כן, תראה כרטיס סטודנט ותקבל עשרה אחוז הנחה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 두 노트북의 차이가 뭐예요?\nB: 이 모델이 더 저렴하지만 저 모델이 더 빠르고 보증도 2년이에요.\nA: 학생 할인이 되나요?\nB: 네, 학생증을 보여 주시면 10% 할인해 드려요.",
+     "en": "A: What's the difference between these two laptops?\nB: This one is cheaper, but that one is faster and has a two-year warranty.\nA: Is there a student discount?\nB: Yes, show your student card and you'll get ten per cent off."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה ההבדל בין המחשבים?",
+      "options": [
+       "אחד זול יותר, השני מהיר יותר",
+       "אחד חדש",
+       "אחד גדול"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בדקו כמה דברים לפני שאתם קונים. קודם השוו מחירים בכמה חנויות וקראו ביקורות באינטרנט. מוצר עם אחריות ארוכה יותר בטוח יותר. אחרי הקנייה שמרו את הקבלה. אם יש בעיה, אפשר לקבל החזר או החלפה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "물건을 사기 전에 몇 가지를 확인하세요. 먼저 여러 가게의 가격을 비교하고 인터넷 후기를 읽어 보세요. 보증 기간이 긴 제품이 더 안전합니다. 산 뒤에는 영수증을 꼭 보관하세요. 문제가 생기면 환불이나 교환을 받을 수 있습니다.",
+     "en": "Check a few things before you buy. First compare prices in several shops and read online reviews. A product with a longer warranty is safer. After you buy it, keep the receipt. If there's a problem, you can get a refund or an exchange."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושים אחרי הקנייה?",
+      "options": [
+       "שומרים את הקבלה",
+       "זורקים את האריזה",
+       "מחכים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ברוכה הבאה."
+      },
+      {
+       "s": "B",
+       "t": "הנעליים שקניתי בשבוע שעבר קטנות מדי, ואני רוצה להחליף אותן."
+      },
+      {
+       "s": "A",
+       "t": "אפשר לראות את הקבלה?"
+      },
+      {
+       "s": "B",
+       "t": "כן, בבקשה. אני רוצה מידה אחת יותר גדולה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "점원: 어서 오세요.\n손님: 지난주에 산 구두가 작아서 교환하고 싶어요.\n점원: 영수증을 보여 주시겠어요?\n손님: 네, 여기 있어요. 한 치수 큰 걸로 주세요.",
+     "en": "Assistant: Welcome.\nGuest: The shoes I bought last week are too small, so I'd like to exchange them.\nAssistant: Could I see the receipt?\nGuest: Yes, here you are. I'd like one size bigger, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הנעליים קטנות מ______",
+      "answers": [
+       "מדי"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הלקוחה רוצה ______ אחת יותר גדולה",
+      "answers": [
+       "מידה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) בחנות הזאת יש ___ של עשרה אחוז לסטודנטים.\n2) קרא ___ לפני שתקנה.\n3) צריך את ה___ בשביל החזר.",
+    "trans": {
+     "ko": "1) 이 가게는 학생에게 10% 할인을 해 줘요. 2) 구매하기 전에 후기를 읽어 보세요. 3) 환불을 받으려면 영수증이 필요해요.",
+     "en": "1) This shop gives students a ten per cent discount. 2) Read the reviews before you buy. 3) You need the receipt to get a refund."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "בחנות הזאת יש ___ של עשרה אחוז לסטודנטים.",
+      "options": [
+       "הנחה",
+       "מחיר",
+       "מבצע ישן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "קרא ___ לפני שתקנה.",
+      "options": [
+       "ביקורות",
+       "ביקורת",
+       "חדשות"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "צריך את ה___ בשביל החזר.",
+      "options": [
+       "קבלה",
+       "חנות",
+       "מחיר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "בדקו כמה דברים לפני שאתם קונים. קודם (1) מחירים בכמה חנויות. מוצר עם אחריות ארוכה יותר הוא (2) יותר. אחרי הקנייה (3) את הקבלה. אם יש בעיה, אפשר לקבל החזר או החלפה.",
+    "trans": {
+     "ko": "물건을 사기 전에 몇 가지를 확인하세요. 먼저 여러 가게의 가격을 비교하고 인터넷 후기를 읽어 보세요. 보증 기간이 긴 제품이 더 안전합니다. 산 뒤에는 영수증을 꼭 보관하세요. 문제가 생기면 환불이나 교환을 받을 수 있습니다.",
+     "en": "Check a few things before you buy. First compare prices in several shops and read online reviews. A product with a longer warranty is safer. After you buy it, keep the receipt. If there's a problem, you can get a refund or an exchange."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "השוו",
+       "משווה",
+       "השוויתם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "בטוח",
+       "בטוחה",
+       "בטוחים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "שמרו",
+       "שומר",
+       "שמרתי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעה על מבצע\nמבצע חורף! 1–15 בדצמבר. שלושים אחוז הנחה על כל המעילים. עוד עשרה אחוז הנחה עם כרטיס סטודנט. החלפות והחזרים: תוך 14 יום עם קבלה.",
+    "trans": {
+     "ko": "세일 안내\n겨울 대세일! 12월 1일~15일\n모든 외투 30% 할인\n학생증 지참 시 추가 10% 할인\n교환·환불: 구매 후 14일 이내, 영수증 지참",
+     "en": "SALE NOTICE\nWinter sale! 1–15 December\n30% off all coats\nExtra 10% off with a student card\nExchanges and refunds: within 14 days with the receipt"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כמה הנחה על המעילים?",
+      "options": [
+       "שלושים אחוז",
+       "עשרה אחוז",
+       "חמישים אחוז"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "תוך כמה ימים אפשר להחזיר?",
+      "options": [
+       "14 ימים",
+       "7 ימים",
+       "30 ימים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג'ון הזמין נעליים באינטרנט. כשהגיעו, האיכות לא הייתה טובה כמו בתמונה. הוא ביקש להחזיר וקיבל החזר מלא.",
+    "trans": {
+     "ko": "준은 온라인으로 신발을 주문했어요. 도착한 신발은 사진보다 품질이 좋지 않았어요. 그는 반품을 신청해서 전액 환불받았어요.",
+     "en": "Jun ordered shoes online. When they arrived, the quality wasn't as good as in the photo. He asked for a return and got a full refund."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ג'ון הזמין נעליים באינטרנט.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "הנעליים היו טובות יותר מבתמונה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "חבר של ג'ון קנה אותן נעליים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "כמה עולה המוצר הזה?",
+    "read": "kama ole hamutsar haze?",
+    "ko": "이 제품은 얼마예요?",
+    "en": "How much is this product?",
+    "situation": {
+     "ko": "가격을 물을 때",
+     "en": "Asking the price"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "מאתים אלף וון.",
+    "read": "matayim elef uvon.",
+    "ko": "이게 가장 저렴한 모델이에요.",
+    "en": "This is the cheapest model.",
+    "situation": {
+     "ko": "추천할 때",
+     "en": "Recommending"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "כמה זמן האחריות?",
+    "read": "kama zeman ha'akhrayut?",
+    "ko": "이 노트북은 더 좋지만 더 비싸요.",
+    "en": "This laptop is better, but more expensive.",
+    "situation": {
+     "ko": "비교할 때",
+     "en": "Comparing"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "יש הנחה?",
+    "read": "yesh hanakha?",
+    "ko": "보증 기간은 얼마예요?",
+    "en": "How long is the warranty?",
+    "situation": {
+     "ko": "보증을 물을 때",
+     "en": "Asking about the warranty"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "זה הדגם הכי זול.",
+    "read": "ze hadegem hakhi zol.",
+    "ko": "할인이 있나요?",
+    "en": "Is there a discount?",
+    "situation": {
+     "ko": "할인을 물을 때",
+     "en": "Asking for a discount"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "המחשב הזה טוב יותר, אבל יקר יותר.",
+    "read": "hamakhshev haze tov yoter, aval yakar yoter.",
+    "ko": "사이즈가 맞지 않아서 교환하고 싶어요.",
+    "en": "It doesn't fit, so I'd like to exchange it.",
+    "situation": {
+     "ko": "교환을 요청할 때",
+     "en": "Asking for an exchange"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אני רוצה להחליף את זה.",
+    "read": "ani rotse lehakhlif et ze.",
+    "ko": "환불해 주시겠어요?",
+    "en": "Could I have a refund, please?",
+    "situation": {
+     "ko": "환불을 요청할 때",
+     "en": "Asking for a refund"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "אפשר לקבל החזר, בבקשה?",
+    "read": "efshar lekabel hekhzer, bevakasha?",
+    "ko": "후기를 읽어 보고 결정할게요.",
+    "en": "I'll read the reviews and decide.",
+    "situation": {
+     "ko": "결정을 미룰 때",
+     "en": "Postponing a decision"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "זה ~ יותר מ~.",
+    "read": "ze ~ yoter me~.",
+    "ko": "이게 ~보다 더 ~해요.",
+    "en": "This is more ~ than ~."
+   },
+   {
+    "id": "w2",
+    "t": "זה ה~ הכי ~.",
+    "read": "ze ah~ hakhi ~.",
+    "ko": "이게 가장 ~해요.",
+    "en": "This is the ~est / most ~."
+   },
+   {
+    "id": "w3",
+    "t": "אני רוצה להחליף ~.",
+    "read": "ani rotse lehakhlif ~.",
+    "ko": "~를 교환하고 싶어요.",
+    "en": "I'd like to exchange ~."
+   },
+   {
+    "id": "w4",
+    "t": "אני רוצה החזר על ~.",
+    "read": "ani rotse hekhzer al ~.",
+    "ko": "~를 환불받고 싶어요.",
+    "en": "I'd like a refund for ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "물건을 사려고 비교한 경험을 비교급·최상급을 사용해 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about comparing products before buying, using comparatives and superlatives."
+   },
+   "must_include": [
+    {
+     "label": "זול יותר / הכי זול",
+     "match": [
+      "זול"
+     ]
+    },
+    {
+     "label": "אחריות",
+     "match": [
+      "אחריות"
+     ]
+    },
+    {
+     "label": "קבלה",
+     "match": [
+      "קבלה"
+     ]
+    },
+    {
+     "label": "החזר",
+     "match": [
+      "החזר"
+     ]
+    }
+   ],
+   "model": "לפני שקניתי מחשב קראתי ביקורות והשוויתי מחירים. הדגם הזה הכי זול, אבל ההוא מהיר יותר ויש לו אחריות ארוכה יותר. לכן קניתי את הדגם היקר קצת יותר. אני שומר את הקבלה למקרה שאצטרך החזר.",
+   "model_trans": {
+    "ko": "나는 노트북을 사기 전에 후기를 읽고 가격을 비교했어요. 이 모델이 가장 저렴하지만 저 모델이 더 빠르고 보증도 더 길어요. 그래서 조금 더 비싼 모델을 샀어요. 영수증은 환불을 위해 잘 보관하고 있어요.",
+    "en": "Before buying a laptop I read the reviews and compared prices. This model is the cheapest, but that one is faster and has a longer warranty. So I bought the slightly more expensive model. I'm keeping the receipt in case I need a refund."
+   }
+  }
+ }
+}

@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "id": "he_b1_u48",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 48,
+  "concept": "B1.U48",
+  "status": "live",
+  "title": {
+   "target": "הצעות ושכנוע",
+   "ko": "제안하고 설득하기",
+   "en": "Making suggestions and persuading"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "הַצָּעָה",
+   "pos": "noun",
+   "read": "hatsa'a",
+   "ko": "제안",
+   "en": "suggestion",
+   "ex": {
+    "t": "יש לי הצעה.",
+    "read": "yesh li hatsa'a.",
+    "ko": "좋은 제안이에요.",
+    "en": "That's a good suggestion."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לְשַׁכְנֵעַ",
+   "pos": "verb",
+   "read": "leshakhne'a",
+   "ko": "설득하다",
+   "en": "persuade",
+   "ex": {
+    "t": "אני מנסה לשכנע אותו.",
+    "read": "ani menase leshakhne'a oto.",
+    "ko": "그녀는 나를 설득해 여행에 함께 가게 했어요.",
+    "en": "She persuaded me to go on the trip."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מָה דַּעְתְּךָ",
+   "pos": "phrase",
+   "read": "ma datkha",
+   "ko": "~하는 게 어때요",
+   "en": "how about",
+   "ex": {
+    "t": "מה דעתך ללכת לטיל?",
+    "read": "ma datkha lalekhet letayel?",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לָמָּה שֶׁלֹּא",
+   "pos": "phrase",
+   "read": "lama shelo",
+   "ko": "~하지 않을래요",
+   "en": "why don't we",
+   "ex": {
+    "t": "למה שלא נאכל ארוחת ערב יחד?",
+    "read": "lama shelo nokhal arukhat erev yakhad?",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "בּוֹא נ",
+   "pos": "phrase",
+   "read": "bo n",
+   "ko": "~하자",
+   "en": "let's",
+   "ex": {
+    "t": "בוא נלך לקולנוע.",
+    "read": "bo nelekh lakolno'a.",
+    "ko": "영화를 보러 가자.",
+    "en": "Let's go to the cinema."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "בְּעַד",
+   "pos": "phrase",
+   "read": "be'ad",
+   "ko": "찬성하다",
+   "en": "be in favour of",
+   "ex": {
+    "t": "אני בעד התכנית.",
+    "read": "ani be'ad hatakhnit.",
+    "ko": "나는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מִתְנַגֵּד",
+   "pos": "verb",
+   "read": "mitnaged",
+   "ko": "반대하다",
+   "en": "object to",
+   "ex": {
+    "t": "הוא מתנגד לרעיון.",
+    "read": "hu mitnaged larayon.",
+    "ko": "일부 주민들은 새 도로에 반대해요.",
+    "en": "Some residents object to the new road."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "בָּטוּחַ",
+   "pos": "phrase",
+   "read": "batuakh",
+   "ko": "확신하다",
+   "en": "be sure",
+   "ex": {
+    "t": "אני בטוח שזאת השטה הטובה ביותר.",
+    "read": "ani batuakh shezot hashita hatova beyoter.",
+    "ko": "나는 이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "יִתָּרוֹן",
+   "pos": "noun",
+   "read": "yitaron",
+   "ko": "장점",
+   "en": "benefit",
+   "ex": {
+    "t": "יש לזה יתרון.",
+    "read": "yesh laze yitaron.",
+    "ko": "운동의 장점은 건강이에요.",
+    "en": "A benefit of exercise is good health."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "פְּשָׁרָה",
+   "pos": "verb",
+   "read": "peshara",
+   "ko": "타협하다",
+   "en": "compromise",
+   "ex": {
+    "t": "בוא נעשה פשרה.",
+    "read": "bo na'ase peshara.",
+    "ko": "우리는 가운데에서 타협했어요.",
+    "en": "We compromised and met in the middle."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "제안과 설득: בוא נ~ · מה דעתך ל~? · למה שלא נ~? · אני חושב שכדאי ש~ · אני בטוח ש~",
+   "en": "Suggesting and persuading: בוא נ~ · מה דעתך ל~? · למה שלא נ~? · אני חושב שכדאי ש~ · אני בטוח ש~"
+  },
+  "explain": {
+   "ko": "제안은 'בוא נ + 미래형'(~하자), 'מה דעתך ל + 부정사?'(~하는 건 어때?), 'למה שלא נ + 미래형?'(~하지 않을래?), 'אני חושב שכדאי ש~ / כדאי ש~'입니다: בוא נלך לקולנוע · מה דעתך ללכת לטייל בסוף השבוע? · למה שלא נאכל ארוחת ערב יחד? 동의: רעיון טוב · אני מסכים · אני בעד. 정중한 반대: אני חושש שאני לא מסכים. 설득은 'אני בטוח ש~' 또는 'היתרון הוא ש~'입니다: אני בטוח שהשיטה הזאת הכי טובה. 절충은 'בוא נעשה פשרה'입니다. 질문: מה נעשה? · מה דעתך על ההצעה? 대답: מה דעתך ללכת לטייל?",
+   "en": "Suggestions: בוא נ + future (let's), מה דעתך ל + infinitive? (how about), למה שלא נ + future? (why don't we), אני חושב שכדאי ש~ / כדאי ש~: בוא נלך לקולנוע · מה דעתך ללכת לטייל בסוף השבוע? · למה שלא נאכל ארוחת ערב יחד? Agreeing: רעיון טוב · אני מסכים · אני בעד. Polite disagreement: אני חושש שאני לא מסכים. Persuading: אני בטוח ש~ or היתרון הוא ש~: אני בטוח שהשיטה הזאת הכי טובה. Compromise: בוא נעשה פשרה. Ask: מה נעשה? · מה דעתך על ההצעה? Answer: מה דעתך ללכת לטייל?"
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "בוא נ~",
+     "~하자",
+     "בוא נלך לקולנוע."
+    ],
+    [
+     "מה דעתך ל~?",
+     "~하는 건 어때?",
+     "מה דעתך ללכת לטייל?"
+    ],
+    [
+     "למה שלא נ~?",
+     "~하지 않을래?",
+     "למה שלא נאכל יחד?"
+    ],
+    [
+     "אני חושב שכדאי ש~ / אני בטוח ש~",
+     "~하는 게 좋겠다 / 확신한다",
+     "אני בטוח שנהנה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'בוא נ + 미래형'은 '~하자'입니다.",
+    "en": "בוא נ + future = let's."
+   },
+   {
+    "ko": "'מה דעתך ל~'는 '~하는 건 어때'입니다.",
+    "en": "מה דעתך ל~ = how about."
+   },
+   {
+    "ko": "정중한 반대는 'אני חושש ש'입니다.",
+    "en": "Polite disagreement: אני חושש ש."
+   }
+  ],
+  "examples": [
+   {
+    "t": "בוא נלך לקולנוע.",
+    "read": "bo nelekh lakolno'a.",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?"
+   },
+   {
+    "t": "מה דעתך ללכת לטיל בסוף השבוע?",
+    "read": "ma datkha lalekhet letayel besof hashavu'a?",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?"
+   },
+   {
+    "t": "למה שלא נאכל ארוחת ערב יחד?",
+    "read": "lama shelo nokhal arukhat erev yakhad?",
+    "ko": "나는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan."
+   },
+   {
+    "t": "אני חושב שכדאי לנסות.",
+    "read": "ani khoshev shekdai lenasot.",
+    "ko": "나는 이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method."
+   },
+   {
+    "t": "אני בטוח שנהנה.",
+    "read": "ani batuakh shenehane.",
+    "ko": "우리는 가운데에서 타협했어요.",
+    "en": "We compromised and met in the middle."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "בוא ___ לקולנוע.",
+    "options": [
+     "נלך",
+     "הלכנו",
+     "הולך"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "מה ___ ללכת לטייל בסוף השבוע?",
+    "options": [
+     "דעתך",
+     "דעה",
+     "חושב"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "למה ___ נאכל ארוחת ערב יחד?",
+    "options": [
+     "שלא",
+     "לא",
+     "אל"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אני ___ שנהנה.",
+    "options": [
+     "בטוח",
+     "בטוחה",
+     "בטחון"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה נעשה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떻게 하면 좋을까요?",
+     "en": "(Question) What shall we do?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "מה דעתך ללכת לטייל?",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה דעתך על ההצעה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 제안을 어떻게 생각해요?",
+     "en": "(Question) What do you think of that suggestion?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "זו הצעה טובה.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה נעשה בסוף השבוע?"
+      },
+      {
+       "s": "B",
+       "t": "מה דעתך ללכת לטייל? מזג האוויר טוב."
+      },
+      {
+       "s": "A",
+       "t": "רעיון טוב. אבל קשה לי לקום מוקדם."
+      },
+      {
+       "s": "B",
+       "t": "אז בוא נעשה פשרה ונצא בעשר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 주말에 뭐 할까?\nB: 등산하는 게 어때? 날씨도 좋잖아.\nA: 좋은 생각이야. 하지만 나는 일찍 일어나기 힘들어.\nB: 그럼 10시에 출발하는 걸로 타협하자.",
+     "en": "A: What shall we do this weekend?\nB: How about going hiking? The weather is good.\nA: Good idea. But it's hard for me to get up early.\nB: Then let's compromise and leave at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "על מה הם עושים פשרה?",
+      "options": [
+       "לצאת בעשר",
+       "לא לטייל",
+       "לנסוע"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אני רוצה להציע לחברה הצעה חדשה. מה דעתכם לתת לעובדים לעבוד מהבית פעם בחודש? אני בטוח שזה יקצר את זמן הנסיעה וישפר את היעילות. גם אם חלק מהעובדים יתנגדו, אני חושב שכדאי לנסות במשך שלושה חודשים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 회사에 새로운 제안을 하고 싶습니다. 직원들이 한 달에 한 번 재택근무를 하는 것은 어떨까요? 출퇴근 시간이 줄고 업무 효율이 높아질 것이라고 확신합니다. 일부 직원이 반대하더라도 일단 3개월 동안 시도해 보면 좋겠습니다.",
+     "en": "I would like to make a new suggestion to the company. How about letting staff work from home once a month? I'm sure it will reduce commuting time and improve efficiency. Even if some staff object, I think we should try it for three months."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה ההצעה?",
+      "options": [
+       "לעבוד מהבית פעם בחודש",
+       "לעבוד פחות",
+       "לעבור משרד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מרכז גיוס למועדונים."
+      },
+      {
+       "s": "B",
+       "t": "אני חושב להצטרף למועדון הטיולים."
+      },
+      {
+       "s": "A",
+       "t": "למה שלא תצטרף? זה טוב לבריאות ואפשר להכיר חברים."
+      },
+      {
+       "s": "B",
+       "t": "בסדר. אנסה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 동아리 모집 센터입니다.\n학생: 등산 동아리에 들어갈까 고민 중이에요.\n직원: 가입해 보세요. 건강에도 좋고 친구도 사귈 수 있어요.\n학생: 좋아요. 한번 해 볼게요.",
+     "en": "Staff: Club recruitment centre.\nStudent: I'm thinking about joining the hiking club.\nStaff: Why don't you join? It's good for your health and you can make friends.\nStudent: OK. I'll give it a try."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הסטודנט חושב להצטרף למועדון ה______",
+      "answers": [
+       "טיולים"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הסטודנט אומר: ______",
+      "answers": [
+       "אנסה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) מה ___ ללכת לטייל בסוף השבוע?\n2) למה שלא ___ ארוחת ערב יחד?\n3) אני ___ התכנית הזאת.",
+    "trans": {
+     "ko": "1) 주말에 등산하는 게 어때요? 2) 함께 저녁을 먹지 않을래요? 3) 나는 그 계획에 찬성해요.",
+     "en": "1) How about going hiking at the weekend? 2) Why don't we have dinner together? 3) I'm in favour of that plan."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה ___ ללכת לטייל בסוף השבוע?",
+      "options": [
+       "דעתך",
+       "דעה",
+       "חושב"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "למה שלא ___ ארוחת ערב יחד?",
+      "options": [
+       "נאכל",
+       "אכלנו",
+       "אוכל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אני ___ התכנית הזאת.",
+      "options": [
+       "בעד",
+       "נגד",
+       "בלי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "אני רוצה להציע לחברה הצעה חדשה. אני (1) שזה יקצר את זמן הנסיעה וישפר את היעילות. גם אם חלק מהעובדים יתנגדו, אני חושב ש(2) לנסות במשך שלושה חודשים.",
+    "trans": {
+     "ko": "저는 회사에 새로운 제안을 하고 싶습니다. 직원들이 한 달에 한 번 재택근무를 하는 것은 어떨까요? 출퇴근 시간이 줄고 업무 효율이 높아질 것이라고 확신합니다. 일부 직원이 반대하더라도 일단 3개월 동안 시도해 보면 좋겠습니다.",
+     "en": "I would like to make a new suggestion to the company. How about letting staff work from home once a month? I'm sure it will reduce commuting time and improve efficiency. Even if some staff object, I think we should try it for three months."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "בטוח",
+       "בטחון",
+       "בטחתי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "כדאי",
+       "אסור",
+       "חבל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "לוח מודעות\nניקיון הפארק. ביום שבת בשעה 10:00, בכניסה לפארק. ביחד אפשר להפוך את הפארק לנקי יותר! כפפות ושקיות מסופקות. למה שלא תצטרפו עם השכנים?",
+    "trans": {
+     "ko": "게시판\n동네 공원 청소 모임\n이번 토요일 오전 10시, 공원 입구\n함께하면 공원이 더 깨끗해져요! 장갑과 쓰레기봉투는 준비되어 있어요. 이웃들과 함께 참여해 보지 않으실래요?",
+     "en": "NOTICE BOARD\nPark clean-up\nThis Saturday, 10 a.m., at the park entrance\nTogether we can make the park cleaner! Gloves and bags are provided. Why don't you join in with your neighbours?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מתי ניקיון הפארק?",
+      "options": [
+       "שבת בשעה 10:00",
+       "ראשון בשעה 9:00",
+       "שישי בערב"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה מסופק?",
+      "options": [
+       "כפפות ושקיות",
+       "אוכל",
+       "כובעים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "תום הציע לחברתו מיי לנסות מסעדה חדשה. בהתחלה מיי התנגדה כי זה יקר מדי, אבל כשתום הראה לה את התפריט היא שינתה את דעתה. בסוף הם החליטו ללכת יחד.",
+    "trans": {
+     "ko": "톰은 친구 메이에게 새 식당에 가 보자고 제안했어요. 처음에 메이는 너무 비싸다고 반대했지만 톰이 메뉴를 보여 주자 마음을 바꿨어요. 결국 둘은 함께 가기로 했어요.",
+     "en": "Tom suggested to his friend May that they try a new restaurant. At first May objected that it was too expensive, but when Tom showed her the menu she changed her mind. In the end they decided to go together."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "תום הציע לנסות מסעדה חדשה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "מיי הסכימה מיד.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המסעדה בפריז.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה נעשה?",
+    "read": "ma na'ase?",
+    "ko": "어떻게 하면 좋을까요?",
+    "en": "What shall we do?",
+    "situation": {
+     "ko": "의견을 구할 때",
+     "en": "Asking for ideas"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "בוא נלך לקולנוע.",
+    "read": "bo nelekh lakolno'a.",
+    "ko": "영화를 보러 가자.",
+    "en": "Let's go to the cinema.",
+    "situation": {
+     "ko": "가볍게 제안할 때",
+     "en": "Making a casual suggestion"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "מה דעתך ללכת לטיל בסוף השבוע?",
+    "read": "ma datkha lalekhet letayel besof hashavu'a?",
+    "ko": "주말에 등산하는 게 어때요?",
+    "en": "How about going hiking at the weekend?",
+    "situation": {
+     "ko": "제안할 때",
+     "en": "Suggesting an activity"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "למה שלא נאכל ארוחת ערב יחד?",
+    "read": "lama shelo nokhal arukhat erev yakhad?",
+    "ko": "함께 저녁을 먹지 않을래요?",
+    "en": "Why don't we have dinner together?",
+    "situation": {
+     "ko": "제안할 때",
+     "en": "Inviting someone"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "אני בעד התכנית הזאת.",
+    "read": "ani be'ad hatakhnit hazot.",
+    "ko": "저는 그 계획에 찬성해요.",
+    "en": "I'm in favour of that plan.",
+    "situation": {
+     "ko": "동의할 때",
+     "en": "Agreeing"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "אני חושש שאני לא מסכים.",
+    "read": "ani khoshesh she'ani lo maskim.",
+    "ko": "저는 그 점에는 동의하지 않아요.",
+    "en": "I'm afraid I don't agree.",
+    "situation": {
+     "ko": "반대할 때",
+     "en": "Disagreeing politely"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אני בטוח שזאת השטה הטובה ביותר.",
+    "read": "ani batuakh shezot hashita hatova beyoter.",
+    "ko": "가운데에서 타협하면 어떨까요?",
+    "en": "Why don't we compromise?",
+    "situation": {
+     "ko": "타협을 제안할 때",
+     "en": "Suggesting a compromise"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "למה שלא נעשה פשרה?",
+    "read": "lama shelo na'ase peshara?",
+    "ko": "이 방법이 최선이라고 확신해요.",
+    "en": "I'm sure this is the best method.",
+    "situation": {
+     "ko": "설득할 때",
+     "en": "Persuading"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "מה דעתך ל~?",
+    "read": "ma datkha l~?",
+    "ko": "~하자.",
+    "en": "Let's ~."
+   },
+   {
+    "id": "w2",
+    "t": "למה שלא נ~?",
+    "read": "lama shelo n~?",
+    "ko": "~하는 게 어때요?",
+    "en": "How about + -ing?"
+   },
+   {
+    "id": "w3",
+    "t": "אני חושב שכדאי ל~.",
+    "read": "ani khoshev shekdai l~.",
+    "ko": "~하지 않을래요?",
+    "en": "Why don't we ~?"
+   },
+   {
+    "id": "w4",
+    "t": "אני בטוח ש~.",
+    "read": "ani batuakh she~.",
+    "ko": "~하는 게 좋겠어요.",
+    "en": "I think we should ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "친구에게 주말 계획을 제안하고 설득하는 말을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences suggesting weekend plans to a friend and persuading them."
+   },
+   "must_include": [
+    {
+     "label": "מה דעתך ל~?",
+     "match": [
+      "מה דעתך"
+     ]
+    },
+    {
+     "label": "למה שלא נ~?",
+     "match": [
+      "למה שלא"
+     ]
+    },
+    {
+     "label": "אני חושב שכדאי ש~",
+     "match": [
+      "כדאי"
+     ]
+    },
+    {
+     "label": "אני בטוח ש~",
+     "match": [
+      "אני בטוח"
+     ]
+    }
+   ],
+   "model": "מה דעתך לצאת לטייל בסוף השבוע? מזג האוויר טוב וזה טוב לבריאות. למה שלא נצא מוקדם? אני חושב שכדאי. אני בטוח שנהנה אם נלך יחד.",
+   "model_trans": {
+    "ko": "주말에 등산하는 게 어때요? 날씨도 좋고 건강에도 좋아요. 일찍 출발하지 않을래요? 저는 그러는 게 좋다고 생각해요. 함께 가면 분명히 즐거울 거예요.",
+    "en": "How about going hiking at the weekend? The weather is good and it's good for your health. Why don't we leave early? I think we should. I'm sure we'll enjoy it if we go together."
+   }
+  }
+ }
+}

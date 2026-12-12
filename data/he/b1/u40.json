@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_b1_u40",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b1",
+  "unit": 40,
+  "concept": "B1.U40",
+  "status": "live",
+  "title": {
+   "target": "פשע וחוק",
+   "ko": "범죄와 법",
+   "en": "Crime and the law"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "גַּנָּב",
+   "pos": "noun",
+   "read": "ganav",
+   "ko": "도둑",
+   "en": "thief",
+   "ex": {
+    "t": "הגנב ברח.",
+    "read": "haganav barakh.",
+    "ko": "도둑이 창문으로 들어왔어요.",
+    "en": "A thief came in through the window."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "גָּנַב",
+   "pos": "verb",
+   "read": "ganav",
+   "ko": "훔치다",
+   "en": "steal",
+   "ex": {
+    "t": "מישהו גנב את האופנים שלי.",
+    "read": "mishehu ganav et ha'ofanayim sheli.",
+    "ko": "내 자전거를 누군가 훔쳐 갔어요.",
+    "en": "Somebody stole my bike."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "שׁוֹד",
+   "pos": "noun",
+   "read": "shod",
+   "ko": "강도",
+   "en": "robbery",
+   "ex": {
+    "t": "היה שוד בבנק אמש.",
+    "read": "haya shod babank emesh.",
+    "ko": "어젯밤 은행 강도 사건이 있었어요.",
+    "en": "There was a bank robbery last night."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "עָצַר",
+   "pos": "verb",
+   "read": "atsar",
+   "ko": "체포하다",
+   "en": "arrest",
+   "ex": {
+    "t": "המשטרה עצרה את החשוד.",
+    "read": "hamishtara atsra et hekhashud.",
+    "ko": "경찰은 용의자를 체포했어요.",
+    "en": "The police arrested the suspect."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "עֵד",
+   "pos": "noun",
+   "read": "ed",
+   "ko": "목격자",
+   "en": "witness",
+   "ex": {
+    "t": "העד עזר למשטרה.",
+    "read": "ha'ed azar lamishtara.",
+    "ko": "그 사고의 목격자가 있었어요.",
+    "en": "There was a witness to the accident."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "חָשׁוּד",
+   "pos": "noun",
+   "read": "khashud",
+   "ko": "용의자",
+   "en": "suspect",
+   "ex": {
+    "t": "החשוד היה גבוה.",
+    "read": "hekhashud haya gavoah.",
+    "ko": "용의자는 20대 남성이에요.",
+    "en": "The suspect is a man in his twenties."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "דִּוֵּחַ",
+   "pos": "verb",
+   "read": "diveakh",
+   "ko": "신고하다",
+   "en": "report",
+   "ex": {
+    "t": "דוחתי על הארוע למשטרה.",
+    "read": "divakhti al ha'eru'a lamishtara.",
+    "ko": "나는 그 사건을 경찰에 신고했어요.",
+    "en": "I reported the incident to the police."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "מִשְׁפָּט",
+   "pos": "noun",
+   "read": "mishpat",
+   "ko": "재판",
+   "en": "trial",
+   "ex": {
+    "t": "המשפט יתקים בשבוע הבא.",
+    "read": "hamishpat yitkayem bashavu'a haba.",
+    "ko": "재판은 다음 달에 열려요.",
+    "en": "The trial will take place next month."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "קְנָס",
+   "pos": "noun",
+   "read": "kenas",
+   "ko": "벌금",
+   "en": "fine",
+   "ex": {
+    "t": "הוא שלם קנס על חניה אסורה.",
+    "read": "hu shilem kenas al khaniya asura.",
+    "ko": "그는 주차 위반으로 벌금을 냈어요.",
+    "en": "He paid a fine for illegal parking."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "בְּבִטָּחוֹן",
+   "pos": "adv",
+   "read": "bevitakhon",
+   "ko": "안전하게",
+   "en": "safely",
+   "ex": {
+    "t": "תחזר הביתה בבטחון.",
+    "read": "takhzor habayta bevitakhon.",
+    "ko": "집을 나갈 때 문을 안전하게 잠그세요.",
+    "en": "Lock the door safely when you leave."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "범죄 신고: נגנב · הייתי + 분사 כש~ · החשוד היה ~ · דיווחתי למשטרה",
+   "en": "Reporting a crime: נגנב · הייתי + participle כש~ · החשוד היה ~ · דיווחתי למשטרה"
+  },
+  "explain": {
+   "ko": "범죄를 말할 때는 과거형과 수동, 과거 진행을 함께 씁니다. 과거형: מישהו גנב את האופניים שלי · המשטרה עצרה את החשוד. 수동: התיק שלי נגנב ברכבת התחתית. 과거 진행은 'הייתי + 현재 분사 + כש + 과거형'입니다: הייתי קורא ספר כשמישהו לקח אותו. 목격 설명: החשוד היה גבוה ולבש מעיל שחור. 신고: דיווחתי על האירוע למשטרה מיד. 질문: מה קרה? · מה עשית באותו זמן? 대답: התיק שלי נגנב · הייתי הולך ברחוב. 행위자를 모르면 수동이나 비인칭 'גנבו לי'를 씁니다.",
+   "en": "Crime stories combine the past, the passive and the past continuous. Past: מישהו גנב את האופניים שלי · המשטרה עצרה את החשוד. Passive: התיק שלי נגנב ברכבת התחתית. Past continuous: הייתי + present participle + כש + past: הייתי קורא ספר כשמישהו לקח אותו. Description: החשוד היה גבוה ולבש מעיל שחור. Reporting: דיווחתי על האירוע למשטרה מיד. Ask: מה קרה? · מה עשית באותו זמן? Answer: התיק שלי נגנב · הייתי הולך ברחוב. If the doer is unknown, use the passive or the impersonal גנבו לי."
+  },
+  "table": {
+   "head": [
+    "구조 / Form",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "~ שלי נגנב",
+     "내 ~이 도난당했다",
+     "התיק שלי נגנב."
+    ],
+    [
+     "הייתי + 분사 כש~",
+     "~하는 중에",
+     "הייתי הולך כשמישהו ~."
+    ],
+    [
+     "המשטרה עצרה ~",
+     "경찰이 ~를 체포했다",
+     "המשטרה עצרה את החשוד."
+    ],
+    [
+     "דיווחתי ל~ על ~",
+     "~에게 ~를 신고했다",
+     "דיווחתי למשטרה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "행위자를 모르면 수동을 씁니다.",
+    "en": "Use the passive if the doer is unknown."
+   },
+   {
+    "ko": "과거 진행은 'הייתי + 분사'입니다.",
+    "en": "Past continuous: הייתי + participle."
+   },
+   {
+    "ko": "신고는 'דיווח ל~ על ~'입니다.",
+    "en": "Reporting: דיווח ל~ על ~."
+   }
+  ],
+  "examples": [
+   {
+    "t": "מישהו גנב את האופנים שלי.",
+    "read": "mishehu ganav et ha'ofanayim sheli.",
+    "ko": "내 자전거를 누군가 훔쳐 갔어요.",
+    "en": "Somebody stole my bike."
+   },
+   {
+    "t": "התיק שלי נגנב ברכבת התחתית.",
+    "read": "hatik sheli nignav barakevet hatakhtit.",
+    "ko": "어젯밤 은행 강도 사건이 있었어요.",
+    "en": "There was a bank robbery last night."
+   },
+   {
+    "t": "הייתי קורא ספר כשמישהו לקח אותו.",
+    "read": "hayiti kore sefer keshemishehu lakakh oto.",
+    "ko": "경찰은 용의자를 체포했어요.",
+    "en": "The police arrested the suspect."
+   },
+   {
+    "t": "החשוד היה גבוה ולבש מעיל שחור.",
+    "read": "hekhashud haya gavoah velavash me'il shakhor.",
+    "ko": "나는 그 사건을 경찰에 신고했어요.",
+    "en": "I reported the incident to the police."
+   },
+   {
+    "t": "דוחתי על הארוע למשטרה מיד.",
+    "read": "divakhti al ha'eru'a lamishtara miyad.",
+    "ko": "그는 주차 위반으로 벌금을 냈어요.",
+    "en": "He paid a fine for illegal parking."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "התיק שלי ___ ברכבת התחתית.",
+    "options": [
+     "נגנב",
+     "גנב",
+     "יגנוב"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ קורא ספר כשמישהו לקח אותו.",
+    "options": [
+     "הייתי",
+     "אהיה",
+     "היה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "המשטרה ___ את החשוד.",
+    "options": [
+     "עצרה",
+     "עצר",
+     "תעצור"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "דיווחתי על האירוע ___.",
+    "options": [
+     "למשטרה",
+     "המשטרה",
+     "משטרה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה קרה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무슨 일이 있었어요?",
+     "en": "(Question) What happened?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "התיק שלי נגנב.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה עשית באותו זמן?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그때 뭘 하고 계셨어요?",
+     "en": "(Question) What were you doing at the time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הייתי קורא ספר.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תחנת משטרה. מה העניין?"
+      },
+      {
+       "s": "B",
+       "t": "התיק שלי נגנב אתמול בלילה ברכבת התחתית."
+      },
+      {
+       "s": "A",
+       "t": "מה עשית באותו זמן?"
+      },
+      {
+       "s": "B",
+       "t": "הייתי קורא ספר. החשוד היה גבוה ולבש מעיל שחור."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 경찰서입니다. 무슨 일이세요?\nB: 어젯밤 지하철에서 제 가방이 도난당했어요.\nA: 그때 뭘 하고 계셨나요?\nB: 책을 읽고 있었어요. 용의자는 키가 크고 검은 코트를 입고 있었어요.",
+     "en": "A: Police station. What's the matter?\nB: My bag was stolen on the subway last night.\nA: What were you doing at the time?\nB: I was reading a book. The suspect was tall and wearing a black coat."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איפה התיק נגנב?",
+      "options": [
+       "ברכבת התחתית",
+       "בבנק",
+       "במסעדה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בסביבות עשר אתמול בלילה היה שוד בבנק במרכז העיר. שני גברים פרצו לבנק וגנבו מזומנים. המשטרה הגיעה מיד ועצרה חשוד אחד כעבור שעה. עזרתו של עד הייתה חשובה מאוד."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "어젯밤 10시쯤 시내 은행에서 강도 사건이 일어났습니다. 두 명의 남성이 은행에 침입해 현금을 훔쳤습니다. 경찰은 사건 직후 도착했고 한 시간 뒤 용의자 한 명을 체포했습니다. 목격자의 도움이 컸습니다.",
+     "en": "At about ten o'clock last night a robbery took place at a bank in the city centre. Two men broke into the bank and stole some cash. The police arrived immediately and arrested one suspect an hour later. The help of a witness was very important."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עזר למשטרה?",
+      "options": [
+       "עד",
+       "מצלמה",
+       "כלב"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מרכז דיווח."
+      },
+      {
+       "s": "B",
+       "t": "האופניים שלי נגנבו אתמול בלילה."
+      },
+      {
+       "s": "A",
+       "t": "איפה הם נגנבו?"
+      },
+      {
+       "s": "B",
+       "t": "מול הבית, בסביבות עשר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "경찰: 신고 접수 센터입니다.\n손님: 어젯밤 제 자전거가 도난당했어요.\n경찰: 어디서 도난당했나요?\n손님: 집 앞에서요. 오후 10시쯤이었어요.",
+     "en": "Police: Reporting centre.\nGuest: My bicycle was stolen last night.\nPolice: Where was it stolen?\nGuest: In front of my house, at about ten o'clock."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "האופניים נגנבו מול ה______",
+      "answers": [
+       "בית"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "זה קרה בסביבות ______",
+      "answers": [
+       "עשר"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) מישהו ___ את האופניים שלי.\n2) המשטרה ___ את החשוד.\n3) ___ על האירוע למשטרה.",
+    "trans": {
+     "ko": "1) 내 자전거를 누군가 훔쳐 갔어요. 2) 경찰은 용의자를 체포했어요. 3) 나는 그 사건을 경찰에 신고했어요.",
+     "en": "1) Somebody stole my bike. 2) The police arrested the suspect. 3) I reported the incident to the police."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מישהו ___ את האופניים שלי.",
+      "options": [
+       "גנב",
+       "גנבה",
+       "גנבו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "המשטרה ___ את החשוד.",
+      "options": [
+       "עצרה",
+       "עצר",
+       "תעצור"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ על האירוע למשטרה.",
+      "options": [
+       "דיווחתי",
+       "דיווח",
+       "אדווח"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "בסביבות עשר אתמול בלילה (1) שוד בבנק במרכז העיר. שני גברים פרצו לבנק ו(2) מזומנים. המשטרה הגיעה מיד ו(3) חשוד אחד כעבור שעה.",
+    "trans": {
+     "ko": "어젯밤 10시쯤 시내 은행에서 강도 사건이 일어났습니다. 두 명의 남성이 은행에 침입해 현금을 훔쳤습니다. 경찰은 사건 직후 도착했고 한 시간 뒤 용의자 한 명을 체포했습니다. 목격자의 도움이 컸습니다.",
+     "en": "At about ten o'clock last night a robbery took place at a bank in the city centre. Two men broke into the bank and stole some cash. The police arrived immediately and arrested one suspect an hour later. The help of a witness was very important."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "היה",
+       "הייתה",
+       "יהיה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "גנבו",
+       "גנב",
+       "ינגנבו"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "עצרה",
+       "עצר",
+       "עצרו"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "אזהרה\nגניבות אופניים הולכות ומתרבות באזור בזמן האחרון. אנא הקפידו לנעול את האופניים, ודווחו למשטרה על כל אדם חשוד.",
+    "trans": {
+     "ko": "경고문\n최근 이 지역에서 자전거 도난 사건이 늘고 있습니다. 자전거는 반드시 잠가 두시고 의심스러운 사람을 보면 경찰에 신고해 주세요.",
+     "en": "WARNING\nBicycle thefts have been increasing in this area recently. Please make sure to lock your bicycle, and report anyone suspicious to the police."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הולך ומתרבה באזור?",
+      "options": [
+       "גניבות אופניים",
+       "שריפות",
+       "תאונות"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה כדאי לעשות עם האופניים?",
+      "options": [
+       "לנעול אותם",
+       "להשאיר אותם",
+       "למכור אותם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "מרק קיבל אתמול קנס על חנייה אסורה. הוא אמר שלא ראה את השלט. בסוף הוא החליט לשלם את הקנס.",
+    "trans": {
+     "ko": "마크는 어제 주차 위반으로 벌금을 받았어요. 그는 표지판을 보지 못했다고 말했어요. 결국 그는 벌금을 내기로 했어요.",
+     "en": "Mark was fined for illegal parking yesterday. He said he hadn't seen the sign. In the end he decided to pay the fine."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "מרק קיבל קנס על חנייה אסורה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "מרק סירב לשלם את הקנס.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "מרק חנה מול בנק.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה קרה?",
+    "read": "ma kara?",
+    "ko": "무슨 일이 있었어요?",
+    "en": "What happened?",
+    "situation": {
+     "ko": "상황을 물을 때",
+     "en": "Asking what happened"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "מישהו גנב את האופנים שלי.",
+    "read": "mishehu ganav et ha'ofanayim sheli.",
+    "ko": "내 자전거를 누군가 훔쳐 갔어요.",
+    "en": "Somebody stole my bike.",
+    "situation": {
+     "ko": "도난을 알릴 때",
+     "en": "Reporting a theft"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "התיק שלי נגנב.",
+    "read": "hatik sheli nignav.",
+    "ko": "제 가방이 도난당했어요.",
+    "en": "My bag was stolen.",
+    "situation": {
+     "ko": "수동태로 말할 때",
+     "en": "Using the passive"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "מה עשית באותו זמן?",
+    "read": "ma asita be'oto zeman?",
+    "ko": "그때 뭘 하고 계셨어요?",
+    "en": "What were you doing at the time?",
+    "situation": {
+     "ko": "경찰이 물을 때",
+     "en": "What the police ask"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הייתי הולך ברחוב.",
+    "read": "hayiti holekh barkhov.",
+    "ko": "저는 길을 걷고 있었어요.",
+    "en": "I was walking along the street.",
+    "situation": {
+     "ko": "상황을 설명할 때",
+     "en": "Describing the situation"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ראית את החשוד?",
+    "read": "ra'ita et hekhashud?",
+    "ko": "용의자를 보셨어요?",
+    "en": "Did you see the suspect?",
+    "situation": {
+     "ko": "목격 여부를 물을 때",
+     "en": "Asking about a witness"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הוא היה גבוה ולבש מעיל שחור.",
+    "read": "hu haya gavoah velavash me'il shakhor.",
+    "ko": "키가 크고 검은 코트를 입고 있었어요.",
+    "en": "He was tall and wearing a black coat.",
+    "situation": {
+     "ko": "외모를 설명할 때",
+     "en": "Describing someone"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "דוח למשטרה מיד.",
+    "read": "davakh lamishtara miyad.",
+    "ko": "바로 경찰에 신고하세요.",
+    "en": "Report it to the police immediately.",
+    "situation": {
+     "ko": "조언할 때",
+     "en": "Giving advice"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "ה~ שלי נגנב.",
+    "read": "ah~ sheli nignav.",
+    "ko": "~가 도난당했어요.",
+    "en": "My ~ was stolen."
+   },
+   {
+    "id": "w2",
+    "t": "הייתי ~ כש~.",
+    "read": "hayiti ~ keshe~.",
+    "ko": "나는 ~하고 있었어요.",
+    "en": "I was ~ing when ~."
+   },
+   {
+    "id": "w3",
+    "t": "החשוד היה ~.",
+    "read": "hekhashud haya ~.",
+    "ko": "경찰은 ~를 체포했어요.",
+    "en": "The police arrested ~."
+   },
+   {
+    "id": "w4",
+    "t": "דוחתי ל~ על ~.",
+    "read": "divakhti l~ al ~.",
+    "ko": "~를 경찰에 신고했어요.",
+    "en": "I reported ~ to the police."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 도난 사건을 경찰에 신고하는 상황을 과거형과 수동태를 사용해 4문장으로 써 보세요.",
+    "en": "Imagine reporting a theft to the police and write 4 sentences using the past simple and the passive."
+   },
+   "must_include": [
+    {
+     "label": "~ נגנב",
+     "match": [
+      "נגנב"
+     ]
+    },
+    {
+     "label": "הייתי ~ כש~",
+     "match": [
+      "הייתי"
+     ]
+    },
+    {
+     "label": "החשוד היה ~",
+     "match": [
+      "חשוד"
+     ]
+    },
+    {
+     "label": "דיווחתי ל~",
+     "match": [
+      "דיווחתי"
+     ]
+    }
+   ],
+   "model": "התיק שלי נגנב ברכבת התחתית אתמול בלילה. הייתי קורא ספר כשמישהו לקח אותו. החשוד היה גבוה ולבש מעיל שחור. דיווחתי על כך למשטרה מיד.",
+   "model_trans": {
+    "ko": "어젯밤 제 가방이 지하철에서 도난당했어요. 저는 책을 읽고 있었는데 누군가 가방을 가져갔어요. 용의자는 키가 크고 검은 코트를 입고 있었어요. 저는 바로 경찰에 신고했어요.",
+    "en": "My bag was stolen on the subway last night. I was reading a book when somebody took it. The suspect was tall and wearing a black coat. I reported it to the police immediately."
+   }
+  }
+ }
+}
