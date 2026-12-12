@@ -22,7 +22,7 @@
   var FAM = { europe: ['#E8F0FF', '#2F5BD3'], asia: ['#FFF6CF', '#A67C00'], mideast: ['#E6F4EA', '#1B7F4B'] };
   var FAMOF = {};
   var HELLO = [['Hello', 'en'], ['Bonjour', 'fr'], ['Hallo', 'de'], ['Hola', 'es'], ['Olá', 'pt'], ['Ciao', 'it'],
-    ['Привет', 'ru'], ['안녕하세요', 'ko'], ['こんにちは', 'ja'], ['你好', 'zh'], ['Xin chào', 'vi'], ['مرحبا', 'ar'], ['سلام', 'fa'], ['Merhaba', 'tr']];
+    ['Привет', 'ru'], ['안녕하세요', 'ko'], ['こんにちは', 'ja'], ['你好', 'zh'], ['Xin chào', 'vi'], ['مرحبا', 'ar'], ['سلام', 'fa'], ['Merhaba', 'tr'], ['שלום', 'he']];
 
   function card(lang, ready, live, total) {
     var tone = FAM[lang.family] || FAM.europe;
@@ -45,7 +45,7 @@
     function liveOf(code) { return c.a1_units.filter(function (u) { return (u.live || []).indexOf(code) >= 0; }).length; }
     var html = L.header('');
     html += '<main><div class="wrap">' +
-      '<section class="hero"><span class="eyebrow">Fourteen languages · A1–C2 · six skills</span>' +
+      '<section class="hero"><span class="eyebrow">Fifteen languages · A1–C2 · six skills</span>' +
       '<h1>' + L.esc(L.t('heroTitle')) + '</h1>' +
       '<p class="sub">' + L.esc(L.t('heroSub')) + '</p>' +
       '<div class="hello" aria-hidden="true">' + HELLO.map(function (h) {

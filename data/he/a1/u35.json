@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_a1_u35",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 35,
+  "concept": "A1.U35",
+  "status": "live",
+  "title": {
+   "target": "כרטיסים ותחנות",
+   "ko": "표와 역",
+   "en": "Tickets and stations"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "כַּרְטִיס",
+   "pos": "noun",
+   "read": "kartis",
+   "ko": "표",
+   "en": "ticket",
+   "ex": {
+    "t": "כרטיס אחד לסאול, בבקשה.",
+    "read": "kartis ekhad lese'ul, bevakasha.",
+    "ko": "표를 한 장 사고 싶어요.",
+    "en": "I want to buy a ticket."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "כִּוּוּן אֶחָד",
+   "pos": "noun",
+   "read": "kivun ekhad",
+   "ko": "편도",
+   "en": "single",
+   "ex": {
+    "t": "כוון אחד או הלוך ושוב?",
+    "read": "kivun ekhad o halokh vashov?",
+    "ko": "편도 한 장 주세요.",
+    "en": "A single ticket, please."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "הָלוֹךְ וָשׁוֹב",
+   "pos": "noun",
+   "read": "halokh vashov",
+   "ko": "왕복",
+   "en": "return",
+   "ex": {
+    "t": "הלוך ושוב, בבקשה.",
+    "read": "halokh vashov, bevakasha.",
+    "ko": "왕복표 한 장 주세요.",
+    "en": "A return ticket, please."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "רַכֶּבֶת",
+   "pos": "noun",
+   "read": "rakevet",
+   "ko": "기차",
+   "en": "train",
+   "ex": {
+    "t": "הרכבת לסאול יוצאת בשעה עשר.",
+    "read": "harakevet lese'ul yotset besha'a eser.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten o'clock."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "רָצִיף",
+   "pos": "noun",
+   "read": "ratsif",
+   "ko": "승강장",
+   "en": "platform",
+   "ex": {
+    "t": "הרכבת יוצאת מרציף שלוש.",
+    "read": "harakevet yotset meratsif shalosh.",
+    "ko": "기차는 3번 승강장에서 출발해요.",
+    "en": "The train leaves from platform three."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "יוֹצֵאת",
+   "pos": "verb",
+   "read": "yotset",
+   "ko": "출발하다",
+   "en": "leave",
+   "ex": {
+    "t": "הרכבת יוצאת בשעה עשר.",
+    "read": "harakevet yotset besha'a eser.",
+    "ko": "기차는 언제 출발해요?",
+    "en": "When does the train leave?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מַגִּיעָה",
+   "pos": "verb",
+   "read": "magi'a",
+   "ko": "도착하다",
+   "en": "arrive",
+   "ex": {
+    "t": "הרכבת מגיעה בשעה שתים עשרה.",
+    "read": "harakevet magi'a besha'a sheteim esre.",
+    "ko": "기차는 열두 시에 도착해요.",
+    "en": "The train arrives at twelve."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "כַּמָּה עוֹלֶה",
+   "pos": "adv",
+   "read": "kama ole",
+   "ko": "얼마",
+   "en": "how much",
+   "ex": {
+    "t": "כמה עולה הכרטיס?",
+    "read": "kama ole hakartis?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is a ticket?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "תַּחֲנָה",
+   "pos": "noun",
+   "read": "takhana",
+   "ko": "역",
+   "en": "station",
+   "ex": {
+    "t": "התחנה בעיר.",
+    "read": "hatakhana ba'ir.",
+    "ko": "역은 시내에 있어요.",
+    "en": "The station is in the city."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לוּחַ זְמַנִּים",
+   "pos": "noun",
+   "read": "luakh zemanim",
+   "ko": "시간표",
+   "en": "timetable",
+   "ex": {
+    "t": "תסתכל בלוח הזמנים.",
+    "read": "tistakel beluakh hazmanim.",
+    "ko": "시간표를 보세요.",
+    "en": "Look at the timetable."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "표와 역: כרטיס אחד ל~, בבקשה · כיוון אחד / הלוך ושוב · באיזו שעה",
+   "en": "Tickets and stations: כרטיס אחד ל~, בבקשה · כיוון אחד / הלוך ושוב · באיזו שעה"
+  },
+  "explain": {
+   "ko": "표를 살 때는 'כרטיס אחד ל + 도착지, בבקשה'라고 합니다: כרטיס אחד לסיאול, בבקשה. 편도는 'כיוון אחד', 왕복은 'הלוך ושוב'입니다. 가격은 'כמה עולה הכרטיס?'. 기차는 여성 명사라 동사도 여성형입니다: הרכבת יוצאת(기차가 출발한다), הרכבת מגיעה(기차가 도착한다). 시간은 'בשעה + 숫자', 승강장은 'רציף + 숫자': רציף שלוש. 시간표는 'לוח זמנים'. 묻기는 'באיזו שעה הרכבת יוצאת?'입니다.",
+   "en": "Buy with כרטיס אחד ל + destination, בבקשה. Single is כיוון אחד; return is הלוך ושוב. Price: כמה עולה הכרטיס? Train (רכבת) is feminine, so the verbs are feminine: הרכבת יוצאת (leaves), הרכבת מגיעה (arrives). Time: בשעה + number; platform: רציף + number. Timetable: לוח זמנים. Ask באיזו שעה הרכבת יוצאת?"
+  },
+  "table": {
+   "head": [
+    "표현 / Phrase",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "כרטיס אחד ל~",
+     "~행 표 한 장",
+     "כרטיס אחד לסיאול"
+    ],
+    [
+     "כיוון אחד",
+     "편도",
+     "כיוון אחד, בבקשה."
+    ],
+    [
+     "הלוך ושוב",
+     "왕복",
+     "הלוך ושוב, בבקשה."
+    ],
+    [
+     "רציף ~",
+     "~번 승강장",
+     "רציף שלוש"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'רכבת'은 여성이라 'יוצאת · מגיעה'로 씁니다.",
+    "en": "רכבת is feminine: יוצאת · מגיעה."
+   },
+   {
+    "ko": "'כרטיס אחד'(표 한 장)는 남성형입니다.",
+    "en": "כרטיס אחד uses the masculine."
+   },
+   {
+    "ko": "승강장은 여성 숫자: רציף שלוש.",
+    "en": "Platform numbers use feminine forms: רציף שלוש."
+   }
+  ],
+  "examples": [
+   {
+    "t": "כרטיס אחד לסאול, בבקשה.",
+    "read": "kartis ekhad lese'ul, bevakasha.",
+    "ko": "편도 한 장 주세요.",
+    "en": "A single ticket, please."
+   },
+   {
+    "t": "כוון אחד או הלוך ושוב?",
+    "read": "kivun ekhad o halokh vashov?",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?"
+   },
+   {
+    "t": "הרכבת יוצאת בשעה עשר.",
+    "read": "harakevet yotset besha'a eser.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten o'clock."
+   },
+   {
+    "t": "הרכבת יוצאת מרציף שלוש.",
+    "read": "harakevet yotset meratsif shalosh.",
+    "ko": "표는 얼마예요?",
+    "en": "How much is a ticket?"
+   },
+   {
+    "t": "כמה עולה הכרטיס?",
+    "read": "kama ole hakartis?",
+    "ko": "기차는 3번 승강장에서 출발해요.",
+    "en": "The train leaves from platform three."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ אחד לסיאול, בבקשה. (ticket)",
+    "options": [
+     "כרטיס",
+     "רכבת",
+     "רציף"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "הלוך ___. (return)",
+    "options": [
+     "ושוב",
+     "וחצי",
+     "ולא"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הרכבת ___ בשעה עשר. (leaves)",
+    "options": [
+     "יוצאת",
+     "יוצא",
+     "יוצאים"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "כמה ___ הכרטיס? (costs)",
+    "options": [
+     "עולה",
+     "עולות",
+     "עלה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כיוון אחד או הלוך ושוב?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 편도예요, 왕복이에요?",
+     "en": "(Question) Single or return?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הלוך ושוב, בבקשה.",
+       "אני בן עשרים.",
+       "זה בנק."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "באיזו שעה הרכבת יוצאת?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 기차는 몇 시에 출발해요?",
+     "en": "(Question) What time does the train leave?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בשעה עשר.",
+       "ביום שני.",
+       "אני רוצה קפה."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כרטיס אחד לסיאול, בבקשה."
+      },
+      {
+       "s": "B",
+       "t": "כיוון אחד או הלוך ושוב?"
+      },
+      {
+       "s": "A",
+       "t": "הלוך ושוב. כמה זה עולה?"
+      },
+      {
+       "s": "B",
+       "t": "זה עשרים דולר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 서울행 표 한 장 주세요.\nB: 편도예요, 왕복이에요?\nA: 왕복이요. 얼마예요?\nB: 20달러예요.",
+     "en": "A: One ticket to Seoul, please.\nB: Single or return?\nA: Return, please. How much is it?\nB: It's twenty dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כמה עולה הכרטיס?",
+      "options": [
+       "עשרים דולר",
+       "חמישה עשר",
+       "עשרה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הרכבת לסיאול יוצאת בשעה עשר. היא יוצאת מרציף שלוש. היא מגיעה בשעה שתים עשרה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "서울행 기차는 열 시에 출발해요. 기차는 3번 승강장에서 출발해요. 기차는 열두 시에 도착해요.",
+     "en": "The train to Seoul leaves at ten o'clock. It leaves from platform three. It arrives at twelve."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מאיזה רציף יוצאת הרכבת?",
+      "options": [
+       "שלוש",
+       "חמש",
+       "שתיים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כרטיס אחד לפוסאן, בבקשה."
+      },
+      {
+       "s": "B",
+       "t": "כיוון אחד או הלוך ושוב?"
+      },
+      {
+       "s": "A",
+       "t": "כיוון אחד."
+      },
+      {
+       "s": "B",
+       "t": "זה חמישה עשר דולר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "손님: 부산행 표 한 장 주세요.\n직원: 편도예요, 왕복이에요?\n손님: 편도요.\n직원: 15달러예요.",
+     "en": "Guest: One ticket to Busan, please.\nClerk: Single or return?\nGuest: Single.\nClerk: It's fifteen dollars."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "אורח: כרטיס אחד ל______",
+      "answers": [
+       "פוסאן"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "מחיר: חמישה עשר ______",
+      "answers": [
+       "דולר"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) כרטיס ___ לסיאול, בבקשה.\n2) באיזו שעה הרכבת ___?\n3) כמה ___ הכרטיס?",
+    "trans": {
+     "ko": "1) 편도 한 장 주세요. 2) 기차는 몇 시에 출발해요? 3) 표는 얼마예요?",
+     "en": "1) A single ticket, please. 2) What time does the train leave? 3) How much is a ticket?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כרטיס ___ לסיאול, בבקשה.",
+      "options": [
+       "אחד",
+       "אחת",
+       "אחדים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "באיזו שעה הרכבת ___?",
+      "options": [
+       "יוצאת",
+       "יוצא",
+       "יוצאים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "כמה ___ הכרטיס?",
+      "options": [
+       "עולה",
+       "עולות",
+       "עלה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הרכבת לסיאול (1) בשעה עשר. היא יוצאת מרציף (2). היא (3) בשעה שתים עשרה. הכרטיס עולה עשרים דולר.",
+    "trans": {
+     "ko": "서울행 기차는 열 시에 출발해요. 기차는 3번 승강장에서 출발해요. 기차는 열두 시에 도착해요. 표는 20달러예요.",
+     "en": "The train to Seoul leaves at ten o'clock. It leaves from platform three. It arrives at twelve. The ticket is twenty dollars."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "יוצאת",
+       "יוצא",
+       "יוצאים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "שלוש",
+       "שלושה",
+       "שלושים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "מגיעה",
+       "מגיע",
+       "מגיעים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "לוח זמנים\nסיאול 10:00 רציף 3\nפוסאן 11:30 רציף 5",
+    "trans": {
+     "ko": "시간표\n서울행 10:00 3번 승강장\n부산행 11:30 5번 승강장",
+     "en": "TIMETABLE\nSeoul 10:00 platform 3\nBusan 11:30 platform 5"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מאיזה רציף הרכבת לסיאול?",
+      "options": [
+       "שלוש",
+       "חמש",
+       "שתיים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מתי הרכבת לפוסאן?",
+      "options": [
+       "באחת עשרה וחצי",
+       "בעשר",
+       "בתשע"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג׳ינה נוסעת לסיאול. היא קונה כרטיס הלוך ושוב. היא מחכה לרכבת.",
+    "trans": {
+     "ko": "지나는 서울에 가요. 그녀는 왕복표를 사요. 그녀는 기차를 기다려요.",
+     "en": "Gina goes to Seoul. She buys a return ticket. She waits for the train."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ג׳ינה קונה כרטיס הלוך ושוב.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ג׳ינה נוסעת באוטובוס.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ג׳ינה נוסעת עם חברה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "כרטיס אחד לסאול, בבקשה.",
+    "read": "kartis ekhad lese'ul, bevakasha.",
+    "ko": "서울행 표 한 장 주세요.",
+    "en": "One ticket to Seoul, please.",
+    "situation": {
+     "ko": "표를 살 때",
+     "en": "Buying a ticket"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "כוון אחד או הלוך ושוב?",
+    "read": "kivun ekhad o halokh vashov?",
+    "ko": "편도예요, 왕복이에요?",
+    "en": "Single or return?",
+    "situation": {
+     "ko": "종류를 물을 때",
+     "en": "Asking the type"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "הלוך ושוב, בבקשה.",
+    "read": "halokh vashov, bevakasha.",
+    "ko": "왕복이요.",
+    "en": "Return, please.",
+    "situation": {
+     "ko": "왕복이라고 답할 때",
+     "en": "Answering return"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "כמה עולה הכרטיס?",
+    "read": "kama ole hakartis?",
+    "ko": "표는 얼마예요?",
+    "en": "How much is the ticket?",
+    "situation": {
+     "ko": "가격을 물을 때",
+     "en": "Asking the price"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "באיזו שעה הרכבת יוצאת?",
+    "read": "be'eizo sha'a harakevet yotset?",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?",
+    "situation": {
+     "ko": "출발 시간을 물을 때",
+     "en": "Asking the time"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "הרכבת יוצאת בשעה עשר.",
+    "read": "harakevet yotset besha'a eser.",
+    "ko": "기차는 열 시에 출발해요.",
+    "en": "The train leaves at ten.",
+    "situation": {
+     "ko": "출발 시간을 말할 때",
+     "en": "Giving the time"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "מאיזה רציף?",
+    "read": "me'eize ratsif?",
+    "ko": "몇 번 승강장이에요?",
+    "en": "Which platform is it?",
+    "situation": {
+     "ko": "승강장을 물을 때",
+     "en": "Asking the platform"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "זה רציף שלוש.",
+    "read": "ze ratsif shalosh.",
+    "ko": "3번 승강장이에요.",
+    "en": "It's platform three.",
+    "situation": {
+     "ko": "승강장을 말할 때",
+     "en": "Giving the platform"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כרטיס אחד ל~, בבקשה.",
+    "read": "kartis ekhad le~, bevakasha.",
+    "ko": "~행 표 한 장 주세요.",
+    "en": "One ticket to ~, please."
+   },
+   {
+    "id": "w2",
+    "t": "כוון אחד / הלוך ושוב, בבקשה.",
+    "read": "kivun ekhad / halokh vashov, bevakasha.",
+    "ko": "편도 / 왕복이요.",
+    "en": "Single / Return, please."
+   },
+   {
+    "id": "w3",
+    "t": "באיזו שעה הרכבת יוצאת?",
+    "read": "be'eizo sha'a harakevet yotset?",
+    "ko": "기차는 몇 시에 출발해요?",
+    "en": "What time does the train leave?"
+   },
+   {
+    "id": "w4",
+    "t": "זה רציף ~.",
+    "read": "ze ratsif ~.",
+    "ko": "~번 승강장이에요.",
+    "en": "It's platform ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "표를 사는 대화를 3문장으로 써 보세요.",
+    "en": "Write 3 sentences for buying a train ticket."
+   },
+   "must_include": [
+    {
+     "label": "כרטיס אחד ל~",
+     "match": [
+      "כרטיס אחד"
+     ]
+    },
+    {
+     "label": "הלוך ושוב",
+     "match": [
+      "הלוך ושוב"
+     ]
+    },
+    {
+     "label": "באיזו שעה",
+     "match": [
+      "באיזו שעה"
+     ]
+    }
+   ],
+   "model": "כרטיס אחד לסיאול, בבקשה. הלוך ושוב, בבקשה. באיזו שעה הרכבת יוצאת?",
+   "model_trans": {
+    "ko": "서울행 표 한 장 주세요. 왕복이요. 기차는 몇 시에 출발해요?",
+    "en": "One ticket to Seoul, please. Return, please. What time does the train leave?"
+   }
+  }
+ }
+}

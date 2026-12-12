@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_a1_u06",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 6,
+  "concept": "A1.U06",
+  "status": "live",
+  "title": {
+   "target": "הזמנת אוכל",
+   "ko": "음식 주문하기",
+   "en": "Ordering food"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "תַּפְרִיט",
+   "pos": "noun",
+   "read": "tafrit",
+   "ko": "메뉴",
+   "en": "menu",
+   "ex": {
+    "t": "אפשר תפריט, בבקשה?",
+    "read": "efshar tafrit, bevakasha?",
+    "ko": "메뉴판을 볼 수 있을까요?",
+    "en": "Can I see the menu, please?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "קָפֶה",
+   "pos": "noun",
+   "read": "kafe",
+   "ko": "커피",
+   "en": "coffee",
+   "ex": {
+    "t": "אני רוצה קפה, בבקשה.",
+    "read": "ani rotse kafe, bevakasha.",
+    "ko": "커피 한 잔 주세요.",
+    "en": "I'd like a coffee, please."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "כָּרִיךְ",
+   "pos": "noun",
+   "read": "karikh",
+   "ko": "샌드위치",
+   "en": "sandwich",
+   "ex": {
+    "t": "כריך עוף, בבקשה.",
+    "read": "karikh of, bevakasha.",
+    "ko": "치킨 샌드위치 주세요.",
+    "en": "A chicken sandwich, please."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "סָלָט",
+   "pos": "noun",
+   "read": "salat",
+   "ko": "샐러드",
+   "en": "salad",
+   "ex": {
+    "t": "אני רוצה סלט קטן.",
+    "read": "ani rotsa salat katan.",
+    "ko": "작은 샐러드 하나 주세요.",
+    "en": "I'd like a small salad."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מָרָק",
+   "pos": "noun",
+   "read": "marak",
+   "ko": "수프",
+   "en": "soup",
+   "ex": {
+    "t": "המרק חם.",
+    "read": "hamarak kham.",
+    "ko": "수프는 뜨거워요.",
+    "en": "The soup is hot."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לֶחֶם",
+   "pos": "noun",
+   "read": "lekhem",
+   "ko": "빵",
+   "en": "bread",
+   "ex": {
+    "t": "אפשר עוד לחם?",
+    "read": "efshar od lekhem?",
+    "ko": "빵 좀 더 주실 수 있어요?",
+    "en": "Can I have some more bread?"
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מִיץ",
+   "pos": "noun",
+   "read": "mits",
+   "ko": "주스",
+   "en": "juice",
+   "ex": {
+    "t": "מיץ תפוזים, בבקשה.",
+    "read": "mits tapuzim, bevakasha.",
+    "ko": "오렌지 주스 주세요.",
+    "en": "An orange juice, please."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "רוֹצֶה",
+   "pos": "verb",
+   "read": "rotse",
+   "ko": "~하고 싶다 (would like)",
+   "en": "would like",
+   "ex": {
+    "t": "מה אתה רוצה?",
+    "read": "ma ata rotse?",
+    "ko": "무엇을 드시겠어요?",
+    "en": "What would you like?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "חֶשְׁבּוֹן",
+   "pos": "noun",
+   "read": "kheshbon",
+   "ko": "계산서",
+   "en": "bill",
+   "ex": {
+    "t": "את החשבון, בבקשה.",
+    "read": "et hakheshbon, bevakasha.",
+    "ko": "계산서 주세요.",
+    "en": "The bill, please."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לְהַזְמִין",
+   "pos": "verb",
+   "read": "lehazmin",
+   "ko": "주문하다",
+   "en": "order",
+   "ex": {
+    "t": "אני רוצה להזמין.",
+    "read": "ani rotse lehazmin.",
+    "ko": "주문하시겠어요?",
+    "en": "Are you ready to order?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "음식 주문: אני רוצה ~ (~을 원해요) · אפשר ~? (~해도 될까요?) · בבקשה",
+   "en": "Ordering food: אני רוצה ~ (I'd like) · אפשר ~? (may I have) · בבקשה (please)"
+  },
+  "explain": {
+   "ko": "식당에서는 'אני רוצה ~'(~을 원해요) 또는 'אפשר ~?'(~ 주실 수 있나요?)를 씁니다. 정중하게 하려면 끝에 בבקשה(부탁합니다)를 붙입니다. 'רוצה'는 말하는 사람이 남자면 רוצה, 여자면 רוצה(발음은 רוֹצֶה / רוֹצָה)로 쓰는 철자는 같지만 발음이 달라 남성은 -e, 여성은 -a로 끝납니다. 물건을 가리킬 때는 목적어 앞에 את(정관사가 붙은 목적어 앞)을 씁니다: אני רוצה את התפריט. 계산은 'את החשבון, בבקשה'라고 합니다. 'עוד'는 '더'입니다.",
+   "en": "In a restaurant use אני רוצה ~ (I'd like) or אפשר ~? (may I have ~?). Add בבקשה (please). רוצה is spelled the same for both genders but a man says rotse and a woman rotsa. Before a definite object use את: אני רוצה את התפריט. Ask for the bill with את החשבון, בבקשה. עוד means 'more'."
+  },
+  "table": {
+   "head": [
+    "표현 / Phrase",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "אני רוצה ~",
+     "~을 원해요",
+     "אני רוצה קפה."
+    ],
+    [
+     "אפשר ~?",
+     "~ 주실 수 있나요?",
+     "אפשר תפריט?"
+    ],
+    [
+     "עוד ~",
+     "~ 더",
+     "עוד לחם, בבקשה."
+    ],
+    [
+     "את החשבון",
+     "계산서를",
+     "את החשבון, בבקשה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'אפשר'는 '가능하다'는 뜻으로 요청할 때 가장 흔히 씁니다.",
+    "en": "אפשר = 'it is possible' and is the most common way to ask."
+   },
+   {
+    "ko": "'את'은 정관사가 붙은 목적어 앞에만 씁니다: את התפריט (O), את קפה (X).",
+    "en": "את appears only before a definite object: את התפריט, but just קפה."
+   },
+   {
+    "ko": "메뉴 이름 앞에는 관사가 없습니다: 'כריך עוף, בבקשה.'",
+    "en": "Menu items need no article: כריך עוף, בבקשה."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אני רוצה קפה, בבקשה.",
+    "read": "ani rotse kafe, bevakasha.",
+    "ko": "커피 한 잔 주세요.",
+    "en": "I'd like a coffee, please."
+   },
+   {
+    "t": "אפשר תפריט, בבקשה?",
+    "read": "efshar tafrit, bevakasha?",
+    "ko": "메뉴판을 볼 수 있을까요?",
+    "en": "Can I see the menu, please?"
+   },
+   {
+    "t": "מה אתה רוצה?",
+    "read": "ma ata rotse?",
+    "ko": "무엇을 드시겠어요?",
+    "en": "What would you like?"
+   },
+   {
+    "t": "אני רוצה סלט ומרק.",
+    "read": "ani rotse salat umarak.",
+    "ko": "샐러드와 수프 주세요.",
+    "en": "I'd like a salad and a soup."
+   },
+   {
+    "t": "את החשבון, בבקשה.",
+    "read": "et hakheshbon, bevakasha.",
+    "ko": "계산서 주세요.",
+    "en": "The bill, please."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "אני ___ קפה, בבקשה.",
+    "options": [
+     "רוצה",
+     "רוצים",
+     "רוצות"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אפשר ___, בבקשה? (the menu)",
+    "options": [
+     "תפריט",
+     "מרק",
+     "לחם"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "את ___, בבקשה. (the bill)",
+    "options": [
+     "החשבון",
+     "המיץ",
+     "הסלט"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אני רוצה סלט ___ מרק.",
+    "options": [
+     "ו",
+     "אבל",
+     "לא"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אתה רוצה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무엇을 드시겠어요?",
+     "en": "(Question) What would you like?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אני רוצה קפה, בבקשה.",
+       "אני גר בסיאול.",
+       "זה ספר."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אתה רוצה לשתות משהו?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 마실 것 드릴까요?",
+     "en": "(Question) Would you like something to drink?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כן, מים בבקשה.",
+       "אני בן עשרים.",
+       "יש לי אח."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שלום. אתם מוכנים להזמין?"
+      },
+      {
+       "s": "B",
+       "t": "כן, כריך, בבקשה."
+      },
+      {
+       "s": "A",
+       "t": "ולשתות?"
+      },
+      {
+       "s": "B",
+       "t": "מיץ תפוזים, בבקשה. זה הכול."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 안녕하세요. 주문하시겠어요?\nB: 네, 샌드위치 하나 주세요.\nA: 음료는요?\nB: 오렌지 주스 주세요. 그게 다예요.",
+     "en": "A: Hello. Are you ready to order?\nB: Yes, a sandwich, please.\nA: And to drink?\nB: An orange juice, please. That's all."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה האורח רוצה לשתות?",
+      "options": [
+       "מיץ תפוזים",
+       "קפה",
+       "תה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אני במסעדה. אני מזמין מרק וסלט. אני מזמין גם תה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 식당에 있어요. 저는 수프와 샐러드를 주문해요. 차도 한 잔 주문해요.",
+     "en": "I am at a restaurant. I order a soup and a salad. I also order a tea."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הדובר מזמין בנוסף?",
+      "options": [
+       "תה",
+       "קפה",
+       "מיץ"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אתה רוצה?"
+      },
+      {
+       "s": "B",
+       "t": "מרק ולחם, בבקשה."
+      },
+      {
+       "s": "A",
+       "t": "ולשתות?"
+      },
+      {
+       "s": "B",
+       "t": "מים, בבקשה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "웨이터: 무엇을 드시겠어요?\n손님: 수프 하나와 빵 주세요.\n웨이터: 마실 것은요?\n손님: 물 한 잔 주세요.",
+     "en": "Waiter: What would you like?\nGuest: A soup and some bread, please.\nWaiter: And to drink?\nGuest: A water, please."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "אוכל: ______ ולחם",
+      "answers": [
+       "מרק"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "שתייה: ______",
+      "answers": [
+       "מים"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) אני ___ קפה, בבקשה.\n2) אפשר ___, בבקשה?\n3) מה אתה ___?",
+    "trans": {
+     "ko": "1) 커피 한 잔 주세요. 2) 메뉴판을 볼 수 있을까요? 3) 무엇을 드시겠어요?",
+     "en": "1) I'd like a coffee, please. 2) Can I see the menu, please? 3) What would you like?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "אני ___ קפה, בבקשה.",
+      "options": [
+       "רוצה",
+       "רוצים",
+       "רצון"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אפשר ___, בבקשה?",
+      "options": [
+       "תפריט",
+       "חם",
+       "קטן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה אתה ___?",
+      "options": [
+       "רוצה",
+       "רוצים",
+       "רצון"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "שלום! אני רוצה (1), בבקשה. המרק (2). את (3), בבקשה.",
+    "trans": {
+     "ko": "안녕하세요! 샌드위치 하나 주세요. 수프는 뜨거워요. 계산서 주세요.",
+     "en": "Hello! I would like a sandwich, please. The soup is hot. The bill, please."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "כריך",
+       "ארבע",
+       "שם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "חם",
+       "חמה",
+       "חמים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "החשבון",
+       "הכריך",
+       "מים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "תפריט\nכריך: 5 דולר\nמרק: 3 דולר\nקפה: 2 דולר",
+    "trans": {
+     "ko": "메뉴\n샌드위치: 5달러\n수프: 3달러\n커피: 2달러",
+     "en": "MENU\nSandwich: $5\nSoup: $3\nCoffee: $2"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כמה עולה מרק?",
+      "options": [
+       "שלושה דולר",
+       "חמישה דולר",
+       "שניים דולר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה הכי זול?",
+      "options": [
+       "קפה",
+       "כריך",
+       "מרק"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "אנה במסעדה. היא מזמינה סלט ותה. הסלט טוב.",
+    "trans": {
+     "ko": "안나는 식당에 있어요. 그녀는 샐러드와 차를 주문해요. 샐러드는 맛있어요.",
+     "en": "Anna is at a restaurant. She orders a salad and a tea. The salad is good."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "אנה מזמינה סלט.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "אנה מזמינה קפה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "אנה משלמת בכרטיס.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "אפשר תפריט, בבקשה?",
+    "read": "efshar tafrit, bevakasha?",
+    "ko": "메뉴판 좀 볼 수 있을까요?",
+    "en": "Can I see the menu, please?",
+    "situation": {
+     "ko": "메뉴를 부탁할 때",
+     "en": "Asking for the menu"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אני רוצה להזמין.",
+    "read": "ani rotse lehazmin.",
+    "ko": "주문할게요.",
+    "en": "I'd like to order.",
+    "situation": {
+     "ko": "주문을 시작할 때",
+     "en": "Starting your order"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אני רוצה קפה, בבקשה.",
+    "read": "ani rotse kafe, bevakasha.",
+    "ko": "커피 한 잔 주세요.",
+    "en": "I'd like a coffee, please.",
+    "situation": {
+     "ko": "음료를 주문할 때",
+     "en": "Ordering a drink"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "כריך וסלט, בבקשה.",
+    "read": "karikh vesalat, bevakasha.",
+    "ko": "샌드위치와 샐러드 주세요.",
+    "en": "A sandwich and a salad, please.",
+    "situation": {
+     "ko": "음식을 주문할 때",
+     "en": "Ordering food"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "אפשר עוד מים?",
+    "read": "efshar od mayim?",
+    "ko": "물 좀 더 주실 수 있어요?",
+    "en": "Can I have some more water?",
+    "situation": {
+     "ko": "추가로 부탁할 때",
+     "en": "Asking for more"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "זה טוב.",
+    "read": "ze tov.",
+    "ko": "이거 맛있어요.",
+    "en": "This is good.",
+    "situation": {
+     "ko": "맛을 말할 때",
+     "en": "Saying food is good"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "את החשבון, בבקשה.",
+    "read": "et hakheshbon, bevakasha.",
+    "ko": "계산서 주세요.",
+    "en": "The bill, please.",
+    "situation": {
+     "ko": "계산할 때",
+     "en": "Asking for the bill"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "אפשר לשלם בכרטיס?",
+    "read": "efshar leshalem bekhartis?",
+    "ko": "카드로 계산할 수 있어요?",
+    "en": "Can I pay by card?",
+    "situation": {
+     "ko": "결제 방법을 물을 때",
+     "en": "Asking how to pay"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אני רוצה ~, בבקשה.",
+    "read": "ani rotse ~, bevakasha.",
+    "ko": "~ 주세요.",
+    "en": "I'd like a ~, please."
+   },
+   {
+    "id": "w2",
+    "t": "~ ו~, בבקשה.",
+    "read": "~ ve~, bevakasha.",
+    "ko": "~와 ~ 주세요.",
+    "en": "A ~ and a ~, please."
+   },
+   {
+    "id": "w3",
+    "t": "אפשר ~?",
+    "read": "efshar ~?",
+    "ko": "~를 볼 수 있을까요?",
+    "en": "Can I see the ~?"
+   },
+   {
+    "id": "w4",
+    "t": "את החשבון, בבקשה.",
+    "read": "et hakheshbon, bevakasha.",
+    "ko": "계산서 주세요.",
+    "en": "The bill, please."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "식당에서 쓰는 문장 3개를 써 보세요: 메뉴 요청, 음식 주문, 계산서 요청.",
+    "en": "Write 3 sentences for a restaurant: ask for the menu, order food, and ask for the bill."
+   },
+   "must_include": [
+    {
+     "label": "אפשר תפריט",
+     "match": [
+      "אפשר"
+     ]
+    },
+    {
+     "label": "אני רוצה ~",
+     "match": [
+      "אני רוצה"
+     ]
+    },
+    {
+     "label": "החשבון",
+     "match": [
+      "חשבון"
+     ]
+    }
+   ],
+   "model": "אפשר תפריט, בבקשה? אני רוצה כריך וקפה, בבקשה. את החשבון, בבקשה.",
+   "model_trans": {
+    "ko": "메뉴판 좀 볼 수 있을까요? 샌드위치와 커피 주세요. 계산서 주세요.",
+    "en": "Can I see the menu, please? I'd like a sandwich and a coffee, please. The bill, please."
+   }
+  }
+ }
+}

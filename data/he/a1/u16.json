@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_a1_u16",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 16,
+  "concept": "A1.U16",
+  "status": "live",
+  "title": {
+   "target": "הבית והחדרים",
+   "ko": "집과 방",
+   "en": "Home and rooms"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "בַּיִת",
+   "pos": "noun",
+   "read": "bayit",
+   "ko": "집",
+   "en": "house",
+   "ex": {
+    "t": "אני גר בבית גדול.",
+    "read": "ani gar bevayit gadol.",
+    "ko": "저는 큰 집에 살아요.",
+    "en": "I live in a big house."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "חֶדֶר",
+   "pos": "noun",
+   "read": "kheder",
+   "ko": "방",
+   "en": "room",
+   "ex": {
+    "t": "החדר שלי קטן.",
+    "read": "hakheder sheli katan.",
+    "ko": "제 방은 작아요.",
+    "en": "My room is small."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מִטְבָּח",
+   "pos": "noun",
+   "read": "mitbakh",
+   "ko": "부엌",
+   "en": "kitchen",
+   "ex": {
+    "t": "המטבח ליד הסלון.",
+    "read": "hamitbakh leyad hasalon.",
+    "ko": "부엌은 거실 옆에 있어요.",
+    "en": "The kitchen is next to the living room."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "חֲדַר שֵׁנָה",
+   "pos": "noun",
+   "read": "khadar shena",
+   "ko": "침실",
+   "en": "bedroom",
+   "ex": {
+    "t": "יש מטה בחדר השנה.",
+    "read": "yesh mita bakhadar hashena.",
+    "ko": "침실에 침대가 있어요.",
+    "en": "There is a bed in the bedroom."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "חֲדַר אַמְבַּטְיָה",
+   "pos": "noun",
+   "read": "khadar ambatya",
+   "ko": "화장실, 욕실",
+   "en": "bathroom",
+   "ex": {
+    "t": "איפה חדר האמבטיה?",
+    "read": "eifo khadar ha'ambatya?",
+    "ko": "화장실은 왼쪽에 있어요.",
+    "en": "The bathroom is on the left."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "סָלוֹן",
+   "pos": "noun",
+   "read": "salon",
+   "ko": "거실",
+   "en": "living room",
+   "ex": {
+    "t": "יש ספה בסלון.",
+    "read": "yesh sapa basalon.",
+    "ko": "우리는 거실에서 텔레비전을 봐요.",
+    "en": "We watch TV in the living room."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מִטָּה",
+   "pos": "noun",
+   "read": "mita",
+   "ko": "침대",
+   "en": "bed",
+   "ex": {
+    "t": "המטה בחדר שלי.",
+    "read": "hamita bakheder sheli.",
+    "ko": "침대는 제 방에 있어요.",
+    "en": "The bed is in my room."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "סַפָּה",
+   "pos": "noun",
+   "read": "sapa",
+   "ko": "소파",
+   "en": "sofa",
+   "ex": {
+    "t": "יש ספה בסלון.",
+    "read": "yesh sapa basalon.",
+    "ko": "거실에 소파가 있어요.",
+    "en": "There is a sofa in the living room."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "חַלּוֹן",
+   "pos": "noun",
+   "read": "khalon",
+   "ko": "창문",
+   "en": "window",
+   "ex": {
+    "t": "החלון גדול.",
+    "read": "hakhalon gadol.",
+    "ko": "창문이 커요.",
+    "en": "The window is big."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "דֶּלֶת",
+   "pos": "noun",
+   "read": "delet",
+   "ko": "문",
+   "en": "door",
+   "ex": {
+    "t": "הדלת ליד החלון.",
+    "read": "hadelet leyad hakhalon.",
+    "ko": "문은 창문 옆에 있어요.",
+    "en": "The door is next to the window."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "집과 방: יש ב~ (~에 있다) · 연결형 חדר שינה · ליד (옆에)",
+   "en": "Home and rooms: יש ב~ (there is in) · construct state חדר שינה · ליד (next to)"
+  },
+  "explain": {
+   "ko": "'~에 ~이 있다'는 'יש + 명사 + ב + 장소'입니다: יש מיטה בחדר השינה(침실에 침대가 있다). 'חדר שינה'(침실)처럼 두 명사가 이어지면 앞 명사의 끝이 바뀌어 연결형이 됩니다(חדר → חדר־). 정관사는 뒤 명사에만 붙습니다: חדר השינה(그 침실). 복수는 ־ים / ־ות: חדרים(방들), חלונות(창문들). 3~10의 숫자는 남성 복수 명사 앞에서 -ה로 끝납니다: שלושה חדרים(방 3개). '화장실/욕실'은 חדר אמבטיה입니다.",
+   "en": "'There is X in Y' is יש + noun + ב + place: יש מיטה בחדר השינה. Two nouns can join in a construct (חדר שינה); the article goes on the second: חדר השינה. Plurals: חדרים, חלונות. Numbers 3–10 take a -ה form with masculine plural nouns: שלושה חדרים."
+  },
+  "table": {
+   "head": [
+    "장소 / Place",
+    "히브리어 / Hebrew",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "거실",
+     "סלון",
+     "יש ספה בסלון."
+    ],
+    [
+     "침실",
+     "חדר שינה",
+     "יש מיטה בחדר השינה."
+    ],
+    [
+     "부엌",
+     "מטבח",
+     "המטבח ליד הסלון."
+    ],
+    [
+     "욕실",
+     "חדר אמבטיה",
+     "איפה חדר האמבטיה?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "ב + ה가 합쳐집니다: בסלון(거실에), בחדר(방에).",
+    "en": "ב + ה merges: בסלון, בחדר."
+   },
+   {
+    "ko": "'ליד'(~ 옆에)는 앞 단원에서 배웠습니다.",
+    "en": "ליד = next to."
+   },
+   {
+    "ko": "방 개수: שלושה חדרים(3개) · שני חדרים(2개).",
+    "en": "Count rooms: שלושה חדרים · שני חדרים."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אני גר בבית גדול.",
+    "read": "ani gar bevayit gadol.",
+    "ko": "저는 큰 집에 살아요.",
+    "en": "I live in a big house."
+   },
+   {
+    "t": "יש מטה בחדר השנה.",
+    "read": "yesh mita bakhadar hashena.",
+    "ko": "침실에 침대가 있어요.",
+    "en": "There is a bed in the bedroom."
+   },
+   {
+    "t": "המטבח ליד הסלון.",
+    "read": "hamitbakh leyad hasalon.",
+    "ko": "부엌은 거실 옆에 있어요.",
+    "en": "The kitchen is next to the living room."
+   },
+   {
+    "t": "יש ספה בסלון.",
+    "read": "yesh sapa basalon.",
+    "ko": "거실에 소파가 있어요.",
+    "en": "There is a sofa in the living room."
+   },
+   {
+    "t": "איפה חדר האמבטיה?",
+    "read": "eifo khadar ha'ambatya?",
+    "ko": "화장실은 어디에 있어요?",
+    "en": "Where is the bathroom?"
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "יש מיטה ___ שינה. (bedroom)",
+    "options": [
+     "בחדר",
+     "בגן",
+     "בבנק"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "המטבח ___ הסלון.",
+    "options": [
+     "ליד",
+     "לא",
+     "כן"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "יש ___ חדרים בבית. (three)",
+    "options": [
+     "שלושה",
+     "שלוש",
+     "שלושים"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "יש ספה ___. (in the living room)",
+    "options": [
+     "בסלון",
+     "במטבח",
+     "בגן"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איפה חדר האמבטיה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 화장실이 어디예요?",
+     "en": "(Question) Where is the bathroom?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא משמאל.",
+       "אני רוצה קפה.",
+       "השעה תשע."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה חדרים יש בבית?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 방이 몇 개예요?",
+     "en": "(Question) How many rooms are there?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "יש שלושה חדרים.",
+       "אני בן עשרים.",
+       "זה עט."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך הבית החדש שלך?"
+      },
+      {
+       "s": "B",
+       "t": "הוא גדול. יש שלושה חדרים."
+      },
+      {
+       "s": "A",
+       "t": "איפה המטבח?"
+      },
+      {
+       "s": "B",
+       "t": "הוא ליד הסלון."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 새 집은 어때요?\nB: 커요. 방이 세 개 있어요.\nA: 부엌은 어디에 있어요?\nB: 거실 옆에 있어요.",
+     "en": "A: How is your new house?\nB: It's big. There are three rooms.\nA: Where is the kitchen?\nB: It's next to the living room."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איפה המטבח?",
+      "options": [
+       "ליד הסלון",
+       "ליד חדר השינה",
+       "ליד הדלת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "חדר השינה שלי קטן. יש מיטה וכיסא בחדר השינה. החלון גדול."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "제 침실은 작아요. 침실에 침대와 의자가 있어요. 창문은 커요.",
+     "en": "My bedroom is small. There is a bed and a chair in the bedroom. The window is big."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יש בחדר השינה?",
+      "options": [
+       "מיטה וכיסא",
+       "ספה",
+       "שולחן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה חדרים יש בבית שלך?"
+      },
+      {
+       "s": "B",
+       "t": "ארבעה."
+      },
+      {
+       "s": "A",
+       "t": "וחדרי אמבטיה?"
+      },
+      {
+       "s": "B",
+       "t": "שניים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 집에 방이 몇 개예요?\n손님: 네 개요.\n직원: 화장실은요?\n손님: 두 개요.",
+     "en": "Clerk: How many rooms are there in your house?\nGuest: Four.\nClerk: And bathrooms?\nGuest: Two."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "חדרים: ______",
+      "answers": [
+       "ארבעה"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "חדרי אמבטיה: ______",
+      "answers": [
+       "שניים"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) יש ספה ב___.\n2) יש שני ___.\n3) המיטה ב___.",
+    "trans": {
+     "ko": "1) 거실에 소파가 있어요. 2) 창문이 두 개 있어요. 3) 침대는 침실에 있어요.",
+     "en": "1) There is a sofa in the living room. 2) There are two windows. 3) The bed is in the bedroom."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "יש ספה ב___.",
+      "options": [
+       "סלון",
+       "גן",
+       "בנק"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "יש שני ___.",
+      "options": [
+       "חלונות",
+       "חלון",
+       "חלונה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "המיטה ב___.",
+      "options": [
+       "חדר השינה",
+       "בנק",
+       "גן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "שלום! אני גר בבית (1). יש שני (2). יש ספה בסלון. המטבח (3) הסלון.",
+    "trans": {
+     "ko": "안녕하세요! 저는 작은 집에 살아요. 방이 두 개 있어요. 거실에 소파가 있어요. 부엌은 거실 옆에 있어요.",
+     "en": "Hello! I live in a small house. There are two rooms. There is a sofa in the living room. The kitchen is next to the living room."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "קטן",
+       "קטנה",
+       "קטנים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "חדרים",
+       "חדר",
+       "חדרה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ליד",
+       "מי",
+       "לא"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "תוכנית בית\nחדר שינה: מיטה, כיסא\nסלון: ספה\nמטבח: שולחן",
+    "trans": {
+     "ko": "집 안내\n침실: 침대, 의자\n거실: 소파\n부엌: 탁자",
+     "en": "HOUSE PLAN\nBedroom: bed, chair\nLiving room: sofa\nKitchen: table"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יש בסלון?",
+      "options": [
+       "ספה",
+       "מיטה",
+       "שולחן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "איפה השולחן?",
+      "options": [
+       "במטבח",
+       "בסלון",
+       "בחדר שינה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הבית של מינהו גדול. יש בו שלושה חדרי שינה. המטבח ליד הסלון.",
+    "trans": {
+     "ko": "민호의 집은 커요. 침실이 세 개 있어요. 부엌은 거실 옆에 있어요.",
+     "en": "Minho's house is big. There are three bedrooms. The kitchen is next to the living room."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "הבית של מינהו גדול.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יש בבית שני חדרים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "יש גן ליד הבית.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "אני גר בבית גדול.",
+    "read": "ani gar bevayit gadol.",
+    "ko": "우리 집을 소개할게요.",
+    "en": "Let me show you my house.",
+    "situation": {
+     "ko": "집을 소개할 때",
+     "en": "Showing your home"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "יש שלושה חדרים בבית שלי.",
+    "read": "yesh shelosha khadarim babayit sheli.",
+    "ko": "방이 몇 개예요?",
+    "en": "How many rooms are there?",
+    "situation": {
+     "ko": "방 개수를 물을 때",
+     "en": "Asking about rooms"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "המטבח ליד הסלון.",
+    "read": "hamitbakh leyad hasalon.",
+    "ko": "방이 세 개 있어요.",
+    "en": "There are three rooms.",
+    "situation": {
+     "ko": "방 개수를 말할 때",
+     "en": "Saying how many rooms"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "איפה חדר האמבטיה?",
+    "read": "eifo khadar ha'ambatya?",
+    "ko": "부엌은 거실 옆에 있어요.",
+    "en": "The kitchen is next to the living room.",
+    "situation": {
+     "ko": "위치를 설명할 때",
+     "en": "Describing locations"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "יש מטה בחדר השנה.",
+    "read": "yesh mita bakhadar hashena.",
+    "ko": "화장실이 어디예요?",
+    "en": "Where is the bathroom?",
+    "situation": {
+     "ko": "화장실을 찾을 때",
+     "en": "Asking for the bathroom"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "החדר שלי קטן.",
+    "read": "hakheder sheli katan.",
+    "ko": "침실에 침대가 있어요.",
+    "en": "There is a bed in the bedroom.",
+    "situation": {
+     "ko": "방 안을 설명할 때",
+     "en": "Describing a room"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "החלון גדול.",
+    "read": "hakhalon gadol.",
+    "ko": "제 방은 작아요.",
+    "en": "My room is small.",
+    "situation": {
+     "ko": "방을 설명할 때",
+     "en": "Describing your room"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "תראה לי את הבית.",
+    "read": "tare li et habayit.",
+    "ko": "창문이 커요.",
+    "en": "The window is big.",
+    "situation": {
+     "ko": "방을 설명할 때",
+     "en": "Describing a room"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "יש ~ בבית שלי.",
+    "read": "yesh ~ babayit sheli.",
+    "ko": "우리 집에는 ~가 있어요.",
+    "en": "There is a ~ in my house."
+   },
+   {
+    "id": "w2",
+    "t": "ה~ ליד ה~.",
+    "read": "ah~ leyad ah~.",
+    "ko": "~는 ~ 옆에 있어요.",
+    "en": "The ~ is next to the ~."
+   },
+   {
+    "id": "w3",
+    "t": "יש ~ ב~.",
+    "read": "yesh ~ ba~.",
+    "ko": "~에 ~가 있어요.",
+    "en": "There is a ~ in the ~."
+   },
+   {
+    "id": "w4",
+    "t": "החדר שלי ~.",
+    "read": "hakheder sheli ~.",
+    "ko": "제 방은 ~해요.",
+    "en": "My room is ~."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "집을 3문장으로 소개해 보세요: 방 개수, 한 방의 가구, 방의 위치.",
+    "en": "Describe your home in 3 sentences: how many rooms, furniture in one room, and where a room is."
+   },
+   "must_include": [
+    {
+     "label": "יש ~ בבית",
+     "match": [
+      "יש"
+     ]
+    },
+    {
+     "label": "ה~ ליד ה~",
+     "match": [
+      "ליד"
+     ]
+    },
+    {
+     "label": "החדר שלי ~",
+     "match": [
+      "שלי"
+     ]
+    }
+   ],
+   "model": "יש שלושה חדרים בבית שלי. יש ספה בסלון. המטבח ליד הסלון.",
+   "model_trans": {
+    "ko": "우리 집에는 방이 세 개 있어요. 거실에 소파가 있어요. 부엌은 거실 옆에 있어요.",
+    "en": "There are three rooms in my house. There is a sofa in the living room. The kitchen is next to the living room."
+   }
+  }
+ }
+}

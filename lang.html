@@ -18,7 +18,7 @@
   var L = window.LA;
   var app = document.getElementById('app');
   var code = L.qs().l || 'en';
-  var HAS_GUIDE = ['en', 'ko', 'ja', 'zh', 'fr', 'de', 'es', 'pt', 'it', 'ru', 'vi', 'ar', 'fa', 'tr'];
+  var HAS_GUIDE = ['en', 'ko', 'ja', 'zh', 'fr', 'de', 'es', 'pt', 'it', 'ru', 'vi', 'ar', 'fa', 'tr', 'he'];
 
   var TONE = {
     en: ['#E8F0FF', '#2F5BD3'], fr: ['#ECEEFF', '#4A4FD0'], de: ['#FFF2D9', '#B86F00'], es: ['#FFE8E2', '#D4442E'],
@@ -26,7 +26,7 @@
     ja: ['#FDE8EA', '#C92A3A'], zh: ['#FFEFDA', '#D9480F'], vi: ['#FFF6CF', '#A67C00'], ar: ['#E6F4EA', '#1B7F4B'], fa: ['#EAF1FB', '#1F5FA8'], tr: ['#FDE9E7', '#C0392B']
   };
   // 언어권별로 색 통일: 유럽=영어, 아시아=베트남어, 중동=아랍어
-  var FAMILY_TONE = { en: 'en', fr: 'en', de: 'en', es: 'en', pt: 'en', it: 'en', ru: 'en', ko: 'vi', ja: 'vi', zh: 'vi', vi: 'vi', ar: 'ar', fa: 'ar', tr: 'ar' };
+  var FAMILY_TONE = { en: 'en', fr: 'en', de: 'en', es: 'en', pt: 'en', it: 'en', ru: 'en', ko: 'vi', ja: 'vi', zh: 'vi', vi: 'vi', ar: 'ar', fa: 'ar', tr: 'ar', he: 'ar' };
   (function () { var tn = TONE[FAMILY_TONE[code]] || TONE[code] || ['#EEF1F8', '#1B2547'];
     document.body.style.setProperty('--tint', tn[0]); document.body.style.setProperty('--acc', tn[1]); })();
 

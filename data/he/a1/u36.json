@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_a1_u36",
+  "lang": "he",
+  "family": "mideast",
+  "level": "a1",
+  "unit": 36,
+  "concept": "A1.U36",
+  "status": "live",
+  "title": {
+   "target": "מלון והזמנות",
+   "ko": "호텔과 예약",
+   "en": "Hotel and booking"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "מָלוֹן",
+   "pos": "noun",
+   "read": "malon",
+   "ko": "호텔",
+   "en": "hotel",
+   "ex": {
+    "t": "המלון ליד התחנה.",
+    "read": "hamalon leyad hatakhana.",
+    "ko": "호텔은 역 옆에 있어요.",
+    "en": "The hotel is next to the station."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "חֶדֶר",
+   "pos": "noun",
+   "read": "kheder",
+   "ko": "방",
+   "en": "room",
+   "ex": {
+    "t": "אני צריך חדר.",
+    "read": "ani tsarikh kheder.",
+    "ko": "방이 필요해요.",
+    "en": "I need a room."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "חֶדֶר יָחִיד",
+   "pos": "noun",
+   "read": "kheder yakhid",
+   "ko": "1인실",
+   "en": "single room",
+   "ex": {
+    "t": "יש לכם חדר יחיד?",
+    "read": "yesh lakhem kheder yakhid?",
+    "ko": "1인실이 있어요?",
+    "en": "Do you have a single room?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "חֶדֶר זוּגִי",
+   "pos": "noun",
+   "read": "kheder zugi",
+   "ko": "2인실",
+   "en": "double room",
+   "ex": {
+    "t": "אני רוצה חדר זוגי.",
+    "read": "ani rotse kheder zugi.",
+    "ko": "2인실을 예약하고 싶어요.",
+    "en": "I'd like to book a double room."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "הַזְמָנָה",
+   "pos": "noun",
+   "read": "hazmana",
+   "ko": "예약",
+   "en": "reservation",
+   "ex": {
+    "t": "יש לי הזמנה.",
+    "read": "yesh li hazmana.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לַיְלָה",
+   "pos": "noun",
+   "read": "layla",
+   "ko": "박",
+   "en": "night",
+   "ex": {
+    "t": "אני נשאר שני לילות.",
+    "read": "ani nishar shenei leilot.",
+    "ko": "이틀 밤 묵어요.",
+    "en": "I stay for two nights."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מַפְתֵּחַ",
+   "pos": "noun",
+   "read": "mafteakh",
+   "ko": "열쇠",
+   "en": "key",
+   "ex": {
+    "t": "הנה המפתח שלך.",
+    "read": "hine hamafteakh shelkha.",
+    "ko": "여기 열쇠 있어요.",
+    "en": "Here is your key."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "אֲרוּחַת בֹּקֶר",
+   "pos": "noun",
+   "read": "arukhat boker",
+   "ko": "아침 식사",
+   "en": "breakfast",
+   "ex": {
+    "t": "האם ארוחת בקר כלולה?",
+    "read": "ha'im arukhat boker kelula?",
+    "ko": "아침 식사가 포함돼요?",
+    "en": "Is breakfast included?"
+   }
+  },
+  {
+   "id": "v9",
+   "t": "כְּנִיסָה",
+   "pos": "verb",
+   "read": "kenisa",
+   "ko": "체크인",
+   "en": "check in",
+   "ex": {
+    "t": "הכניסה בשעה שתים.",
+    "read": "haknisa besha'a shetayim.",
+    "ko": "체크인은 몇 시예요?",
+    "en": "What time is check-in?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "עֲזִיבָה",
+   "pos": "verb",
+   "read": "aziva",
+   "ko": "체크아웃",
+   "en": "check out",
+   "ex": {
+    "t": "העזיבה בשעה עשר.",
+    "read": "ha'aziva besha'a eser.",
+    "ko": "체크아웃은 열 시예요.",
+    "en": "Check-out is at ten."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "호텔과 예약: יש לי הזמנה · אני רוצה חדר ~ · אני נשאר ~ לילות",
+   "en": "Hotel and booking: יש לי הזמנה · אני רוצה חדר ~ · אני נשאר ~ לילות"
+  },
+  "explain": {
+   "ko": "호텔에서는 'יש לי הזמנה'(예약했어요) 또는 'אני רוצה חדר יחיד / זוגי'(1인실 / 2인실을 원해요)라고 합니다. 숙박은 'אני נשאר + 숫자 + לילות'(~박 묵는다)입니다: אני נשאר שני לילות. 숫자 2에는 'שני לילות', 3~10에는 'שלושה לילות'처럼 남성 복수 앞에 -ה를 붙입니다. 조식 포함은 'האם ארוחת בוקר כלולה?'로 묻습니다. 체크인·체크아웃은 'כניסה / עזיבה'이고 시간은 'בשעה ~'로 말합니다. 'הנה המפתח שלך'(열쇠 여기 있습니다).",
+   "en": "At a hotel: יש לי הזמנה or אני רוצה חדר יחיד / זוגי. Stay length: אני נשאר + number + לילות: אני נשאר שני לילות; 3–10 take -ה with masculine plurals: שלושה לילות. Ask האם ארוחת בוקר כלולה? Check-in / check-out are כניסה / עזיבה, with times בשעה ~. הנה המפתח שלך = here is your key."
+  },
+  "table": {
+   "head": [
+    "표현 / Phrase",
+    "뜻 / Meaning",
+    "예 / Example"
+   ],
+   "rows": [
+    [
+     "יש לי הזמנה",
+     "예약했어요",
+     "יש לי הזמנה."
+    ],
+    [
+     "חדר יחיד / זוגי",
+     "1인실 / 2인실",
+     "אני רוצה חדר זוגי."
+    ],
+    [
+     "~ לילות",
+     "~박",
+     "שני לילות"
+    ],
+    [
+     "ארוחת בוקר כלולה?",
+     "조식 포함인가요?",
+     "האם ארוחת בוקר כלולה?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'לילה'의 복수는 'לילות'(여성형 어미지만 남성 명사)입니다.",
+    "en": "לילה → לילות (masculine noun with -ות plural)."
+   },
+   {
+    "ko": "'כלולה'는 '포함된'입니다.",
+    "en": "כלולה = included."
+   },
+   {
+    "ko": "'הנה'는 '여기 있습니다'입니다.",
+    "en": "הנה = here is."
+   }
+  ],
+  "examples": [
+   {
+    "t": "יש לי הזמנה.",
+    "read": "yesh li hazmana.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation."
+   },
+   {
+    "t": "אני רוצה חדר זוגי.",
+    "read": "ani rotse kheder zugi.",
+    "ko": "2인실을 원해요.",
+    "en": "I'd like a double room."
+   },
+   {
+    "t": "אני נשאר שני לילות.",
+    "read": "ani nishar shenei leilot.",
+    "ko": "이틀 밤 묵어요.",
+    "en": "I stay for two nights."
+   },
+   {
+    "t": "האם ארוחת בקר כלולה?",
+    "read": "ha'im arukhat boker kelula?",
+    "ko": "아침 식사가 포함돼요?",
+    "en": "Is breakfast included?"
+   },
+   {
+    "t": "העזיבה בשעה עשר.",
+    "read": "ha'aziva besha'a eser.",
+    "ko": "체크아웃은 열 시예요.",
+    "en": "Check-out is at ten."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "יש לי ___. (a reservation)",
+    "options": [
+     "הזמנה",
+     "מלון",
+     "מפתח"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אני רוצה חדר ___. (double)",
+    "options": [
+     "זוגי",
+     "יחיד",
+     "גדול"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "אני נשאר שני ___. (nights)",
+    "options": [
+     "לילות",
+     "לילה",
+     "ליל"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "האם ארוחת בוקר ___? (included)",
+    "options": [
+     "כלולה",
+     "כלול",
+     "כלולים"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כמה לילות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 몇 박이에요?",
+     "en": "(Question) How many nights?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "שני לילות.",
+       "אני בן עשרים.",
+       "זה בנק."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "באיזו שעה העזיבה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 체크아웃은 몇 시예요?",
+     "en": "(Question) What time is check-out?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בשעה עשר.",
+       "ביום שני.",
+       "אני רוצה קפה."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שלום. יש לכם חדר?"
+      },
+      {
+       "s": "B",
+       "t": "כן. חדר יחיד או זוגי?"
+      },
+      {
+       "s": "A",
+       "t": "חדר זוגי. שני לילות."
+      },
+      {
+       "s": "B",
+       "t": "בסדר. ארוחת בוקר כלולה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 안녕하세요. 방이 있어요?\nB: 네, 있어요. 1인실이에요, 2인실이에요?\nA: 2인실이요. 이틀 밤이요.\nB: 알겠습니다. 아침 식사는 포함돼요.",
+     "en": "A: Hello. Do you have a room?\nB: Yes, we do. Single or double?\nA: A double room. Two nights.\nB: OK. Breakfast is included."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איזה חדר האדם הראשון רוצה?",
+      "options": [
+       "זוגי",
+       "יחיד",
+       "גדול"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אני נשאר במלון שני לילות. יש לי חדר זוגי. העזיבה בשעה עשר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "저는 호텔에 이틀 밤 묵어요. 저는 2인실을 예약했어요. 체크아웃은 열 시예요.",
+     "en": "I stay at the hotel for two nights. I have a double room. Check-out is at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מתי העזיבה?",
+      "options": [
+       "בשעה עשר",
+       "בשעה תשע",
+       "בשעה שתיים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שלום. יש לך הזמנה?"
+      },
+      {
+       "s": "B",
+       "t": "כן. שמי קים."
+      },
+      {
+       "s": "A",
+       "t": "הנה המפתח שלך. החדר שלוש מאות וחמש."
+      },
+      {
+       "s": "B",
+       "t": "תודה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 안녕하세요. 예약이 있으세요?\n손님: 네. 제 이름은 김이에요.\n직원: 여기 열쇠 있어요. 방은 305호예요.\n손님: 감사합니다.",
+     "en": "Clerk: Hello. Do you have a reservation?\nGuest: Yes. My name is Kim.\nClerk: Here is your key. Your room is three oh five.\nGuest: Thank you."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "שם: ______",
+      "answers": [
+       "קים"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "חדר: שלוש מאות ו______",
+      "answers": [
+       "חמש"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) יש לי ___.\n2) אני רוצה חדר ___.\n3) העזיבה ב___ עשר.",
+    "trans": {
+     "ko": "1) 저는 예약이 있어요. 2) 2인실을 원해요. 3) 체크아웃은 열 시예요.",
+     "en": "1) I have a reservation. 2) I'd like a double room. 3) Check-out is at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "יש לי ___.",
+      "options": [
+       "הזמנה",
+       "מלון",
+       "מפתח"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אני רוצה חדר ___.",
+      "options": [
+       "זוגי",
+       "יחיד",
+       "גדול"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "העזיבה ב___ עשר.",
+      "options": [
+       "שעה",
+       "שבוע",
+       "חודש"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "אני נשאר במלון (1) לילות. יש לי חדר (2). ארוחת בוקר (3). העזיבה בשעה עשר.",
+    "trans": {
+     "ko": "저는 호텔에 이틀 밤 묵어요. 저는 2인실을 예약했어요. 아침 식사는 포함돼요. 체크아웃은 열 시예요.",
+     "en": "I stay at the hotel for two nights. I have a double room. Breakfast is included. Check-out is at ten."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "שני",
+       "שתי",
+       "שלושה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "זוגי",
+       "יחיד",
+       "קטן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "כלולה",
+       "כלול",
+       "כלולים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מידע על המלון\nכניסה: 14:00\nעזיבה: 10:00",
+    "trans": {
+     "ko": "호텔 안내\n체크인: 14:00\n체크아웃: 10:00",
+     "en": "HOTEL INFORMATION\nCheck-in: 14:00\nCheck-out: 10:00"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מתי הכניסה?",
+      "options": [
+       "ב-14:00",
+       "ב-10:00",
+       "ב-9:00"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מתי העזיבה?",
+      "options": [
+       "ב-10:00",
+       "ב-14:00",
+       "ב-12:00"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג׳ינה הולכת למלון. יש לה חדר יחיד. היא נשארת שלושה לילות.",
+    "trans": {
+     "ko": "지나는 호텔에 가요. 그녀는 1인실을 예약했어요. 그녀는 사흘 밤 묵어요.",
+     "en": "Gina goes to the hotel. She has a single room. She stays for three nights."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "יש לג׳ינה חדר יחיד.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ג׳ינה נשארת לילה אחד.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המלון ליד הים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "שלום. יש לכם חדר?",
+    "read": "shalom. yesh lakhem kheder?",
+    "ko": "방이 있어요?",
+    "en": "Do you have a room?",
+    "situation": {
+     "ko": "방을 물을 때",
+     "en": "Asking for a room"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אני רוצה חדר זוגי.",
+    "read": "ani rotse kheder zugi.",
+    "ko": "1인실을 원해요.",
+    "en": "I'd like a single room.",
+    "situation": {
+     "ko": "방을 요청할 때",
+     "en": "Requesting a room"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אני נשאר שני לילות.",
+    "read": "ani nishar shenei leilot.",
+    "ko": "몇 박이에요?",
+    "en": "How many nights?",
+    "situation": {
+     "ko": "기간을 물을 때",
+     "en": "Asking how long"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "יש לי הזמנה.",
+    "read": "yesh li hazmana.",
+    "ko": "이틀 밤이요.",
+    "en": "Two nights.",
+    "situation": {
+     "ko": "기간을 말할 때",
+     "en": "Saying how long"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "האם ארוחת בקר כלולה?",
+    "read": "ha'im arukhat boker kelula?",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation.",
+    "situation": {
+     "ko": "예약을 말할 때",
+     "en": "Saying you have a booking"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "באיזו שעה העזיבה?",
+    "read": "be'eizo sha'a ha'aziva?",
+    "ko": "아침 식사가 포함돼요?",
+    "en": "Is breakfast included?",
+    "situation": {
+     "ko": "식사를 물을 때",
+     "en": "Asking about breakfast"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הנה המפתח שלך.",
+    "read": "hine hamafteakh shelkha.",
+    "ko": "체크아웃은 몇 시예요?",
+    "en": "What time is check-out?",
+    "situation": {
+     "ko": "시간을 물을 때",
+     "en": "Asking the time"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "תודה רבה.",
+    "read": "toda raba.",
+    "ko": "여기 열쇠 있어요.",
+    "en": "Here is your key.",
+    "situation": {
+     "ko": "열쇠를 줄 때",
+     "en": "Giving the key"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אני רוצה ~.",
+    "read": "ani rotse ~.",
+    "ko": "~을 원해요.",
+    "en": "I'd like ~."
+   },
+   {
+    "id": "w2",
+    "t": "אני נשאר ~ לילות.",
+    "read": "ani nishar ~ leilot.",
+    "ko": "~박 묵어요.",
+    "en": "I stay for ~ nights."
+   },
+   {
+    "id": "w3",
+    "t": "יש לי הזמנה.",
+    "read": "yesh li hazmana.",
+    "ko": "저는 예약이 있어요.",
+    "en": "I have a reservation."
+   },
+   {
+    "id": "w4",
+    "t": "האם ~ כלול?",
+    "read": "ha'im ~ kalul?",
+    "ko": "~이 포함돼요?",
+    "en": "Is ~ included?"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "호텔에서 방을 요청하는 문장을 3개 써 보세요.",
+    "en": "Write 3 sentences asking for a room at a hotel."
+   },
+   "must_include": [
+    {
+     "label": "אני רוצה ~",
+     "match": [
+      "אני רוצה"
+     ]
+    },
+    {
+     "label": "אני נשאר ~",
+     "match": [
+      "אני נשאר"
+     ]
+    },
+    {
+     "label": "האם ~ כלול",
+     "match": [
+      "כלולה"
+     ]
+    }
+   ],
+   "model": "אני רוצה חדר זוגי. אני נשאר שני לילות. האם ארוחת בוקר כלולה?",
+   "model_trans": {
+    "ko": "2인실을 원해요. 저는 이틀 밤 묵어요. 아침 식사가 포함돼요?",
+    "en": "I'd like a double room. I stay for two nights. Is breakfast included?"
+   }
+  }
+ }
+}
