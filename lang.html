@@ -25,8 +25,9 @@
     pt: ['#E4F5EA', '#1E8E4E'], it: ['#E3F6EE', '#0F8F78'], ru: ['#E8EFF8', '#35608F'], ko: ['#FFE9F1', '#D6336C'],
     ja: ['#FDE8EA', '#C92A3A'], zh: ['#FFEFDA', '#D9480F'], vi: ['#FFF6CF', '#A67C00'], ar: ['#E6F4EA', '#1B7F4B'], fa: ['#EAF1FB', '#1F5FA8'], tr: ['#FDE9E7', '#C0392B']
   };
-  var EUROPE = ['en', 'fr', 'de', 'es', 'pt', 'it', 'ru'];  // 유럽 언어권은 영어와 같은 파랑으로 통일
-  (function () { var tn = EUROPE.indexOf(code) >= 0 ? TONE.en : (TONE[code] || ['#EEF1F8', '#1B2547']);
+  // 언어권별로 색 통일: 유럽=영어, 아시아=베트남어, 중동=아랍어
+  var FAMILY_TONE = { en: 'en', fr: 'en', de: 'en', es: 'en', pt: 'en', it: 'en', ru: 'en', ko: 'vi', ja: 'vi', zh: 'vi', vi: 'vi', ar: 'ar', fa: 'ar', tr: 'ar' };
+  (function () { var tn = TONE[FAMILY_TONE[code]] || TONE[code] || ['#EEF1F8', '#1B2547'];
     document.body.style.setProperty('--tint', tn[0]); document.body.style.setProperty('--acc', tn[1]); })();
 
   function render(c) {
