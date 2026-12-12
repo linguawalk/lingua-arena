@@ -1,0 +1,801 @@
+{
+ "meta": {
+  "id": "tr_c2_u32",
+  "lang": "tr",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 32,
+  "concept": "C2.U32",
+  "status": "live",
+  "title": {
+   "target": "İkna ve mantık yanılgıları",
+   "ko": "설득과 논리적 오류",
+   "en": "Persuasion and logical fallacies"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "korkuluk adam",
+   "pos": "phrase",
+   "ko": "허수아비 논증",
+   "en": "straw man",
+   "ex": {
+    "t": "Karşıtının iddiasını çarpıtarak bir korkuluk adam yarattı.",
+    "ko": "그는 허수아비 논증을 사용했어요.",
+    "en": "He used a straw man argument."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "kişiye saldırı",
+   "pos": "phrase",
+   "ko": "인신공격",
+   "en": "ad hominem",
+   "ex": {
+    "t": "Kişiye saldırı asıl konudan uzaklaştırır.",
+    "ko": "인신공격은 논점을 흐려요.",
+    "en": "An ad hominem attack distracts from the point."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "kaygan zemin",
+   "pos": "phrase",
+   "ko": "미끄러운 경사",
+   "en": "slippery slope",
+   "ex": {
+    "t": "Bu kaygan zemin safsatasıdır: küçük bir taviz felakete götürür.",
+    "ko": "그건 미끄러운 경사 논증이에요.",
+    "en": "That is a slippery slope argument."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "yanlış ikilem",
+   "pos": "phrase",
+   "ko": "흑백 논리",
+   "en": "false dilemma",
+   "ex": {
+    "t": "Ya lehinde ya aleyhinde diye yanlış bir ikilem sundu.",
+    "ko": "흑백 논리는 선택지를 제한해요.",
+    "en": "A false dilemma limits the choices."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "öncül",
+   "pos": "phrase",
+   "ko": "논점 선취",
+   "en": "begging the question",
+   "ex": {
+    "t": "Öncül yanlışsa sonuç da yanlış olur.",
+    "ko": "그 주장은 논점을 선취해요.",
+    "en": "That claim begs the question."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "safsata",
+   "pos": "noun",
+   "ko": "오류",
+   "en": "fallacy",
+   "ex": {
+    "t": "Bir safsatayı işaret etti.",
+    "ko": "그 주장에는 오류가 있어요.",
+    "en": "The argument contains a fallacy."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "geçerli",
+   "pos": "noun",
+   "ko": "전제",
+   "en": "premise",
+   "ex": {
+    "t": "Geçerli bir akıl yürütme bile yanlış öncülle çöker.",
+    "ko": "전제가 틀리면 결론도 틀려요.",
+    "en": "If the premise is false, the conclusion fails."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "çürütmek",
+   "pos": "adj",
+   "ko": "타당한",
+   "en": "valid",
+   "ex": {
+    "t": "İddiayı çürüttü.",
+    "ko": "그 추론은 타당해요.",
+    "en": "The reasoning is valid."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "seçenekleri sınırlamak",
+   "pos": "verb",
+   "ko": "반박하다",
+   "en": "refute",
+   "ex": {
+    "t": "Yanlış ikilem seçenekleri sınırlar.",
+    "ko": "그는 주장을 반박했어요.",
+    "en": "He refuted the claim."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "sonuç",
+   "pos": "adj",
+   "ko": "교묘한",
+   "en": "specious",
+   "ex": {
+    "t": "Sonucu öncülde varsayıyor.",
+    "ko": "그건 그럴듯하지만 교묘한 주장이에요.",
+    "en": "It is a plausible but specious argument."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "논리적 오류: korkuluk adam · kişiye saldırı · kaygan zemin · yanlış ikilem · -mış gibi · öncül",
+   "en": "Logical fallacies: korkuluk adam · kişiye saldırı · kaygan zemin · yanlış ikilem · öncül"
+  },
+  "explain": {
+   "ko": "논리적 오류는 설득을 속이는 잘못된 추론입니다. 'Karşıtının iddiasını çarpıtarak bir korkuluk adam yarattı.'(허수아비). 'Kişiye saldırı asıl konudan uzaklaştırır.'(인신공격). 'Küçük bir taviz felakete götürür.'(미끄러운 비탈). 'Ya lehinde ya aleyhinde diye yanlış bir ikilem sundu.'(흑백논리). 'Öncül yanlışsa sonuç da yanlış olur.' 오류를 지적할 때는 정중하게 근거를 대세요.",
+   "en": "Fallacies are faulty reasoning that deceives. Karşıtının iddiasını çarpıtarak bir korkuluk adam yarattı (straw man). Kişiye saldırı asıl konudan uzaklaştırır (ad hominem). Küçük bir taviz felakete götürür (slippery slope). Ya lehinde ya aleyhinde diye yanlış bir ikilem sundu (false dilemma). Öncül yanlışsa sonuç da yanlış olur. Point out fallacies politely with evidence."
+  },
+  "table": {
+   "head": [
+    "구조 / Yapı",
+    "예 / Örnek",
+    "뜻 / Anlam"
+   ],
+   "rows": [
+    [
+     "korkuluk adam",
+     "iddiayı çarpıtmak",
+     "허수아비 논증"
+    ],
+    [
+     "kişiye saldırı",
+     "konudan uzaklaştırır",
+     "인신공격"
+    ],
+    [
+     "kaygan zemin",
+     "taviz felakete götürür",
+     "미끄러운 비탈"
+    ],
+    [
+     "yanlış ikilem",
+     "ya lehinde ya aleyhinde",
+     "거짓 딜레마"
+    ],
+    [
+     "öncül",
+     "öncül yanlışsa sonuç yanlış",
+     "전제"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'-sa -dır'는 조건입니다.",
+    "en": "'-sa' = if."
+   },
+   {
+    "ko": "오류는 '~로 보인다'로 완곡히 지적하세요.",
+    "en": "Point out fallacies tactfully."
+   },
+   {
+    "ko": "전제가 틀리면 결론도 무너집니다.",
+    "en": "A false premise breaks the conclusion."
+   }
+  ],
+  "examples": [
+   {
+    "t": "Karşıtının iddiasını çarpıtarak bir korkuluk adam yarattı.",
+    "ko": "그는 허수아비 논증을 사용했어요.",
+    "en": "He used a straw man argument."
+   },
+   {
+    "t": "Kişiye saldırı asıl konudan uzaklaştırır.",
+    "ko": "인신공격은 논점을 흐려요.",
+    "en": "An ad hominem attack distracts from the point."
+   },
+   {
+    "t": "Küçük bir taviz felakete götürür.",
+    "ko": "흑백 논리는 선택지를 제한해요.",
+    "en": "A false dilemma limits the choices."
+   },
+   {
+    "t": "Ya lehinde ya aleyhinde diye yanlış bir ikilem sundu.",
+    "ko": "그 주장은 논점을 선취해요.",
+    "en": "That claim begs the question."
+   },
+   {
+    "t": "Öncül yanlışsa sonuç da yanlış olur.",
+    "ko": "그는 그 주장을 반박했어요.",
+    "en": "He refuted the claim."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "Karşıtının iddiasını çarpıtarak bir ___ adam yarattı.",
+    "options": [
+     "korkuluk",
+     "korku",
+     "korkak"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "Kişiye ___ asıl konudan uzaklaştırır.",
+    "options": [
+     "saldırı",
+     "saldırmak",
+     "saldıran"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "Yanlış bir ___ sundu.",
+    "options": [
+     "ikilem",
+     "ikilemi",
+     "ikileme"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "Öncül yanlışsa sonuç da ___ olur.",
+    "options": [
+     "yanlış",
+     "yanlışı",
+     "yanlışa"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bu argümanda sorun ne?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 허수아비 논증이란 무엇인가요?",
+     "en": "(Question) What is a straw man argument?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "En uygun yanıt hangisi?",
+      "options": [
+       "Yanlış ikilem sunuyor.",
+       "On yaşındayım.",
+       "Bir araba."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bu kişiye saldırı mı?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 흑백 논리란 무엇인가요?",
+     "en": "(Question) What is a false dilemma?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "En uygun yanıt hangisi?",
+      "options": [
+       "Evet, kişiye saldırıyor.",
+       "Saat dokuz.",
+       "Pazartesi."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bu argümanda sorun ne?"
+      },
+      {
+       "s": "B",
+       "t": "Yanlış bir ikilem sunuyor."
+      },
+      {
+       "s": "A",
+       "t": "Nasıl?"
+      },
+      {
+       "s": "B",
+       "t": "Ya lehinde ya aleyhinde diyor."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그는 상대의 말을 왜곡해서 비판했어.\nB: 허수아비 논증이네.\nA: 그리고 상대를 인신공격까지 했어.\nB: 그렇다면 논점은 전혀 반박하지 못한 거야.",
+     "en": "A: He distorted his opponent's words and then criticised them.\nB: That is a straw man.\nA: And he even attacked the person.\nB: Then he never refuted the actual point."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Hangi seçenekler sunuluyor?",
+      "options": [
+       "Lehinde ya da aleyhinde",
+       "Üç seçenek",
+       "Hiçbiri"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Karşıtının iddiasını çarpıtarak bir korkuluk adam yarattı. Eleştirisi konuya değil kişiye saldırıyor. Bu kaygan zemin safsatasıdır: küçük bir taviz felakete götürür. Öncül yanlışsa sonuç çöker."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "논리적 오류는 그럴듯해 보이지만 타당하지 않은 추론입니다. 허수아비 논증은 상대의 주장을 왜곡하고, 인신공격은 사람을 공격하며, 흑백 논리는 선택지를 두 개로 제한합니다. 오류를 알면 남의 설득을 비판적으로 평가하고 내 논증도 점검할 수 있습니다.",
+     "en": "Logical fallacies are reasonings that seem plausible but are not valid. A straw man distorts the opponent's claim, an ad hominem attacks the person, and a false dilemma limits the choices to two. Knowing fallacies lets you evaluate others' persuasion critically and check your own arguments."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Kaygan zemin neyi iddia eder?",
+      "options": [
+       "Küçük taviz felakete götürür",
+       "Taviz iyidir",
+       "Taviz yoktur"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "Bu iddia neye dayanıyor?"
+      },
+      {
+       "s": "B",
+       "t": "Yanlış bir öncüle."
+      },
+      {
+       "s": "A",
+       "t": "O zaman sonuç?"
+      },
+      {
+       "s": "B",
+       "t": "Çöker."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "사회자: 이 주장에서 어떤 오류가 보이나요?\n패널: 논점을 선취하고 있습니다.\n사회자: 어떤 의미인가요?\n패널: 증명할 결론을 이미 전제로 삼고 있다는 뜻입니다.",
+     "en": "Moderator: Which fallacy do you see in this claim?\nPanelist: It begs the question.\nModerator: What does that mean?\nPanelist: It already takes the conclusion to be proved as its premise."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "Öğrenci: Yanlış bir ______",
+      "answers": [
+       "öncüle"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "Sonuç ______",
+      "answers": [
+       "çöker"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) Karşıtının iddiasını çarpıtarak bir ___ adam yarattı.\n2) Kişiye ___ asıl konudan uzaklaştırır.\n3) Yanlış bir ___ sundu.",
+    "trans": {
+     "ko": "1) 그는 허수아비 논증을 사용했어요. 2) 인신공격은 논점을 흐려요. 3) 흑백 논리는 선택지를 제한해요.",
+     "en": "1) He used a straw man argument. 2) An ad hominem attack distracts from the point. 3) A false dilemma limits the choices."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Karşıtının iddiasını çarpıtarak bir ___ adam yarattı.",
+      "options": [
+       "korkuluk",
+       "korku",
+       "korkak"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Kişiye ___ asıl konudan uzaklaştırır.",
+      "options": [
+       "saldırı",
+       "saldırmak",
+       "saldıran"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Yanlış bir ___ sundu.",
+      "options": [
+       "ikilem",
+       "ikilemi",
+       "ikileme"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "Öncül yanlışsa sonuç da (1) olur. Geçerli bir akıl yürütme bile yanlış öncülle (2). Bir safsatayı (3) etti.",
+    "trans": {
+     "ko": "그 주장은 그럴듯하지만 교묘하다. 전제는 증명되지 않았고 결론은 이미 전제에 들어 있다. 이런 논점 선취는 설득력을 떨어뜨린다.",
+     "en": "The claim is plausible but specious. The premise has not been proved, and the conclusion is already contained in it. Such begging the question weakens the persuasion."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "yanlış",
+       "yanlışı",
+       "yanlışa"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "çöker",
+       "çökmek",
+       "çöken"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "işaret",
+       "işareti",
+       "işarete"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "MANTIK DERSİ\nBir tartışmada sık görülen safsatalar vardır. Korkuluk adamda karşıtın iddiası çarpıtılır; kişiye saldırıda konu değil kişi hedef alınır. Kaygan zemin, küçük bir tavizin felakete götüreceğini söyler. Yanlış ikilem ise seçenekleri yapay biçimde ikiye indirir.",
+    "trans": {
+     "ko": "논리 칼럼\n오류를 알아보는 눈\n미끄러운 경사 논증은 작은 양보가 곧 재앙을 부른다고 주장한다. 그러나 각 단계가 실제로 일어나는지 증명하지 않는다면 그것은 오류다. 비판적 독자는 연결 고리를 하나씩 확인한다.",
+     "en": "LOGIC COLUMN\nAn eye for fallacies\nA slippery slope argument claims that a small concession will soon bring disaster. But if it does not show that each step will actually occur, it is a fallacy. A critical reader checks the links one by one."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "Korkuluk adamda ne olur?",
+      "options": [
+       "Karşıtın iddiası çarpıtılır",
+       "Kişi övülür",
+       "Konu değişir"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "Yanlış ikilem ne yapar?",
+      "options": [
+       "Seçenekleri ikiye indirir",
+       "Seçenekleri artırır",
+       "Hiçbir şey"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "Ali tartışmada rakibinin sözlerini çarpıttı. Hocası bunu hemen fark etti. Ali iddiasını yeniden ifade etmek zorunda kaldı.",
+    "trans": {
+     "ko": "칼럼은 미끄러운 경사 논증이 작은 양보가 재앙을 부른다고 주장한다고 본다. 칼럼은 그 논증이 항상 타당하다고 본다. 칼럼은 비판적 독자가 연결 고리를 하나씩 확인한다고 본다.",
+     "en": "The column says a slippery slope argument claims a small concession will bring disaster. The column says such arguments are always valid. The column says a critical reader checks the links one by one."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "Hocası hatayı fark etmedi.",
+      "options": [
+       "Doğru",
+       "Yanlış",
+       "Belirtilmemiş"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "Ali iddiasını yeniden ifade etti.",
+      "options": [
+       "Doğru",
+       "Yanlış",
+       "Belirtilmemiş"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "Ali tartışmayı kazandı.",
+      "options": [
+       "Doğru",
+       "Yanlış",
+       "Belirtilmemiş"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "Karşıtının iddiasını çarpıtarak bir korkuluk adam yarattı.",
+    "ko": "그는 상대의 주장을 왜곡해 허수아비 논증을 만들었습니다.",
+    "en": "He distorted his opponent's claim to create a straw man.",
+    "situation": {
+     "ko": "허수아비 논증",
+     "en": "Straw man"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "Kişiye saldırı asıl konudan uzaklaştırır.",
+    "ko": "그의 비판은 논점이 아니라 사람을 공격하는 인신공격입니다.",
+    "en": "His criticism attacks the person, not the point: an ad hominem.",
+    "situation": {
+     "ko": "인신공격",
+     "en": "Ad hominem"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "Bu kaygan zemin safsatasıdır.",
+    "ko": "그 논증은 작은 양보가 곧 재앙이 된다는 미끄러운 경사입니다.",
+    "en": "That argument is a slippery slope: a small concession leads to disaster.",
+    "situation": {
+     "ko": "미끄러운 경사",
+     "en": "Slippery slope"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "Ya lehinde ya aleyhinde diye yanlış bir ikilem sundu.",
+    "ko": "그는 찬성 아니면 반대라는 흑백 논리를 폈습니다.",
+    "en": "He presented a false dilemma: either for or against.",
+    "situation": {
+     "ko": "흑백 논리",
+     "en": "False dilemma"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "İddia sonucu öncülde varsayıyor.",
+    "ko": "그 주장은 증명해야 할 결론을 전제에 이미 담고 있습니다.",
+    "en": "The claim assumes in its premise the conclusion it must prove.",
+    "situation": {
+     "ko": "논점 선취",
+     "en": "Begging the question"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "Öncül yanlışsa sonuç da yanlış olur.",
+    "ko": "전제가 틀리면 아무리 타당한 추론도 결론이 틀립니다.",
+    "en": "If a premise is false, even valid reasoning yields a false conclusion.",
+    "situation": {
+     "ko": "논증을 평가할 때",
+     "en": "Evaluating arguments"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "Geçerli akıl yürütme bile yanlış öncülle çöker.",
+    "ko": "그럴듯해 보이지만 그 주장은 교묘합니다.",
+    "en": "The claim seems plausible but is specious.",
+    "situation": {
+     "ko": "비판할 때",
+     "en": "Criticising"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "Bir safsatayı işaret etti.",
+    "ko": "논증을 반박할 때는 오류의 유형을 구체적으로 지적하세요.",
+    "en": "When refuting an argument, name the specific type of fallacy.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "~ korkuluk adam ~.",
+    "ko": "논점이 아니라 사람을 공격하다.",
+    "en": "attack the person, not the point"
+   },
+   {
+    "id": "w2",
+    "t": "~ kişiye saldırı ~.",
+    "ko": "전제가 틀리면 결론도 틀리다.",
+    "en": "If the premise is false, the conclusion fails"
+   },
+   {
+    "id": "w3",
+    "t": "~ yanlış ikilem ~.",
+    "ko": "선택지를 제한하다.",
+    "en": "limit the choices"
+   },
+   {
+    "id": "w4",
+    "t": "~ öncül ~.",
+    "ko": "오류를 지적하다.",
+    "en": "point out a fallacy"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "논리적 오류를 두 가지 이상 지적하며 한 주장을 4문장으로 반박해 보세요.",
+    "en": "Refute a claim in four sentences, pointing out at least two logical fallacies."
+   },
+   "must_include": [
+    {
+     "label": "~ korkuluk adam ~",
+     "match": [
+      "korkuluk adam"
+     ]
+    },
+    {
+     "label": "~ kişiye saldırı ~",
+     "match": [
+      "kişiye saldırı"
+     ]
+    },
+    {
+     "label": "~ yanlış ikilem ~",
+     "match": [
+      "yanlış ikilem"
+     ]
+    }
+   ],
+   "model": "Bu bir korkuluk adamdır. Kişiye saldırı konudan uzaklaştırır. Yanlış ikilem seçenekleri sınırlar.",
+   "model_trans": {
+    "ko": "그의 주장에는 두 가지 오류가 있어요. 우선 그는 반대자를 공격하는 인신공격을 했어요. 또한 찬성 아니면 반대라는 흑백 논리를 폈어요. 오류의 유형을 지적해야 반박이 명확해져요.",
+    "en": "His argument contains two fallacies. First, he made an ad hominem attack on his opponent. Second, he presented a false dilemma: either for or against. Naming the type of fallacy makes the refutation clear."
+   }
+  }
+ }
+}
