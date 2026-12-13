@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c2_u03",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 3,
+  "concept": "C2.U03",
+  "status": "live",
+  "title": {
+   "target": "משפטי פיצול ומיקוד",
+   "ko": "분열문과 의사분열문으로 초점 두기",
+   "en": "Cleft and pseudo-cleft focus"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "מַכְרִיעַ",
+   "pos": "adj",
+   "read": "makhri'a",
+   "ko": "결정적인",
+   "en": "decisive",
+   "ex": {
+    "t": "זה גורם מכריע.",
+    "read": "ze gorem makhri'a.",
+    "ko": "그것이 결정적인 요인이었어요.",
+    "en": "That was the decisive factor."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לְהַדְגִּישׁ",
+   "pos": "verb",
+   "read": "lehadgish",
+   "ko": "강조하다",
+   "en": "stress",
+   "ex": {
+    "t": "אני מדגיש את הנקדה.",
+    "read": "ani madgish et hankuda.",
+    "ko": "그는 정직의 중요성을 강조했어요.",
+    "en": "He stressed the importance of honesty."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "לָתֵת מָקוֹם ל",
+   "pos": "phrase",
+   "read": "latet makom l",
+   "ko": "원인이 되다",
+   "en": "give rise to",
+   "ex": {
+    "t": "זה נתן מקום לוכוח.",
+    "read": "ze natan makom lavikuakh.",
+    "ko": "그 사건이 논란을 낳았어요.",
+    "en": "The incident gave rise to controversy."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לֵב הָעִנְיָן",
+   "pos": "noun",
+   "read": "lev ha'inyan",
+   "ko": "핵심",
+   "en": "crux",
+   "ex": {
+    "t": "לב הענין הוא אמון.",
+    "read": "lev ha'inyan hu emun.",
+    "ko": "문제의 핵심은 신뢰예요.",
+    "en": "The crux of the matter is trust."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "אֵינוֹ אֶלָּא",
+   "pos": "phrase",
+   "read": "eino ela",
+   "ko": "~에 불과하다",
+   "en": "amount to nothing more than",
+   "ex": {
+    "t": "זה אינו אלא תרוץ.",
+    "read": "ze eino ela teruts.",
+    "ko": "그건 변명에 불과해요.",
+    "en": "That amounts to nothing more than an excuse."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "דַּוְקָא",
+   "pos": "adv",
+   "read": "davka",
+   "ko": "정확히",
+   "en": "precisely",
+   "ex": {
+    "t": "דוקא הוא עזר.",
+    "read": "davka hu azar.",
+    "ko": "정확히 그 점이 문제예요.",
+    "en": "That is precisely the problem."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהִתְכַּוֵּן",
+   "pos": "verb",
+   "read": "lehitkaven",
+   "ko": "의도하다",
+   "en": "intend",
+   "ex": {
+    "t": "הוא התכון לטוב.",
+    "read": "hu hitkaven latov.",
+    "ko": "나는 상처를 줄 의도는 없었어요.",
+    "en": "I never intended to hurt anyone."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "אִי הֲבָנָה",
+   "pos": "noun",
+   "read": "i havana",
+   "ko": "오해",
+   "en": "misunderstanding",
+   "ex": {
+    "t": "היתה אי הבנה.",
+    "read": "hayta i havana.",
+    "ko": "그건 단순한 오해였어요.",
+    "en": "It was merely a misunderstanding."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "בְּבֵרוּר",
+   "pos": "adv",
+   "read": "beverur",
+   "ko": "명백히",
+   "en": "unmistakably",
+   "ex": {
+    "t": "זה ברור בברור.",
+    "read": "ze barur beverur.",
+    "ko": "그의 의도는 명백히 드러났어요.",
+    "en": "His intention was unmistakably clear."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "הַמַּמָּשׁ",
+   "pos": "phrase",
+   "read": "hamamash",
+   "ko": "바로 그",
+   "en": "the very",
+   "ex": {
+    "t": "זה הממש שחסר.",
+    "read": "ze hamamash shekhasar.",
+    "ko": "바로 그 사람이 나를 도왔어요.",
+    "en": "It was the very person who helped me."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "초점 구문: דווקא ~ היא ש · מה ש~ הוא · הסיבה ש~ היא · כל מה שעשיתי היה",
+   "en": "Cleft and pseudo-cleft: דווקא ~ היא ש · מה ש~ הוא · הסיבה ש~ היא · כל מה שעשיתי היה"
+  },
+  "explain": {
+   "ko": "분열문은 문장의 한 요소를 강조합니다. 'דווקא + 요소 + הוא/היא ש ~'는 주어·목적어·부사어를 부각하고, 'מה ש ~ הוא ~' 의사 분열문은 핵심을 뒤로 미룹니다. 이유: 'הסיבה ש ~ היא ש ~'. 최소한의 행동: 'כל מה שעשיתי היה ל + 동사원형'. 예: מה שהפתיע אותי היה שלוותו · דווקא שיקול דעתה הוא שהציל אותנו · כל מה שעשיתי היה לשאול שאלה אחת. 질문: מה היה הגורם המכריע להצלחה? 대답: דווקא שלוות הצוות הייתה מכרעת.",
+   "en": "Cleft sentences emphasise one element. דווקא + element + הוא/היא ש ~ highlights a subject, object or adverbial, while pseudo-clefts מה ש ~ הוא ~ delay the key information. Reason: הסיבה ש ~ היא ש ~. Minimal action: כל מה שעשיתי היה ל + infinitive. Examples: מה שהפתיע אותי היה שלוותו · דווקא שיקול דעתה הוא שהציל אותנו · כל מה שעשיתי היה לשאול שאלה אחת. Ask: מה היה הגורם המכריע להצלחה? Answer: דווקא שלוות הצוות הייתה מכרעת."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "מה ש ~ הוא ~",
+     "~한 것은 ~다",
+     "מה שהפתיע היה שלוותו."
+    ],
+    [
+     "דווקא ~ הוא ש ~",
+     "바로 ~가 ~했다",
+     "דווקא שיקול דעתה הציל."
+    ],
+    [
+     "הסיבה ש ~ היא ~",
+     "이유는 ~다",
+     "הסיבה שהלך היא ~"
+    ],
+    [
+     "כל מה ש ~ היה ל ~",
+     "~한 것은 ~뿐이다",
+     "כל מה שעשיתי היה לשאול."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "핵심 정보를 뒤로 미룹니다.",
+    "en": "Delay the key information."
+   },
+   {
+    "ko": "격식 있는 글에서 자주 씁니다.",
+    "en": "Common in formal writing."
+   },
+   {
+    "ko": "남용하면 부자연스럽습니다.",
+    "en": "Overuse sounds unnatural."
+   }
+  ],
+  "examples": [
+   {
+    "t": "מה שהפתיע אותי היה שלותו.",
+    "read": "ma shehifti'a oti haya shalvato.",
+    "ko": "나를 놀라게 한 것은 그의 침착함이었어요.",
+    "en": "What surprised me was his calm."
+   },
+   {
+    "t": "דוקא שקול הדעת שלה הוא שהציל אותנו.",
+    "read": "davka shikul hada'at shelah hu shehitsil otanu.",
+    "ko": "우리를 구한 것은 바로 그녀의 빠른 판단이었어요.",
+    "en": "It was her quick judgement that saved us."
+   },
+   {
+    "t": "כל מה שעשיתי היה לשאל שאלה אחת.",
+    "read": "kal ma she'asiti haya lishol she'ela akhat.",
+    "ko": "내가 한 일은 질문 하나뿐이었어요.",
+    "en": "All I did was ask one question."
+   },
+   {
+    "t": "הסבה שהוא התפטר היא חסר הכרה.",
+    "read": "hasiba shehu hitpater hi khoser hakara.",
+    "ko": "그가 떠난 이유는 돈이 아니라 존중 때문이었어요.",
+    "en": "The reason he left was not money but respect."
+   },
+   {
+    "t": "לב הענין הוא אמון.",
+    "read": "lev ha'inyan hu emun.",
+    "ko": "내가 정말 원하는 것은 평화와 고요예요.",
+    "en": "What I really want is peace and quiet."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ שהפתיע אותי היה שלוותו.",
+    "options": [
+     "מה",
+     "מי",
+     "איך"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "דווקא שיקול דעתה ___ שהציל אותנו.",
+    "options": [
+     "הוא",
+     "היא",
+     "הם"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "כל מה שעשיתי ___ לשאול שאלה אחת.",
+    "options": [
+     "היה",
+     "היו",
+     "הייתה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הסיבה שהוא הלך ___ חוסר הכרה.",
+    "options": [
+     "היא",
+     "הוא",
+     "הם"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היה הגורם המכריע להצלחת הפרויקט?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 프로젝트가 성공한 결정적 요인은 무엇이었나요?",
+     "en": "(Question) What was the decisive factor in the project's success?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "דווקא שלוות הצוות הייתה מכרעת.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה הוא התפטר?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 왜 사임했나요?",
+     "en": "(Question) Why did he resign?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "מה שהוא רצה היה כבוד.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מי הציל אותנו במשבר הזה?"
+      },
+      {
+       "s": "B",
+       "t": "העובדת החדשה. דווקא שיקול דעתה המהיר הוא שהציל אותנו."
+      },
+      {
+       "s": "A",
+       "t": "ומה אתה עשית?"
+      },
+      {
+       "s": "B",
+       "t": "כל מה שעשיתי היה להודיע לצוות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이번 위기를 구한 사람이 누구야?\nB: 바로 신입 직원이었어. 그녀의 빠른 판단이 우리를 구했어.\nA: 그럼 너는 뭘 했어?\nB: 나는 그냥 팀에 알린 것뿐이야.",
+     "en": "A: Who saved us in this crisis?\nB: It was the new employee. Her quick judgement is what saved us.\nA: And what did you do?\nB: All I did was let the team know."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עשה הגבר?",
+      "options": [
+       "הודיע לצוות",
+       "הציל לבד",
+       "ברח"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "באנגלית ובעברית משתמשים במשפטי פיצול כדי למקד תשומת לב. 'דווקא' מדגיש רכיב מסוים, ו'מה ש ~ הוא' מדגיש את הליבה. מבנים אלה חזקים במיוחד בכתיבה רשמית."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영어는 분열문으로 강조하고 싶은 부분에 청중의 주의를 집중시킵니다. It was ... that은 특정 요소를, What ... is는 핵심을 강조합니다. 이런 구문은 연설과 에세이에서 특히 효과적이지만 너무 자주 쓰면 문체가 무거워집니다.",
+     "en": "English uses cleft sentences to focus attention on the part you want to stress. It was ... that stresses a particular element, and What ... is stresses the core. These structures are especially effective in speeches and essays, but overuse makes the style heavy."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושים משפטי פיצול?",
+      "options": [
+       "מתמקדים בחלק אחד",
+       "מקצרים",
+       "מבטלים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מדוע עזבת את החברה?"
+      },
+      {
+       "s": "B",
+       "t": "לא כסף אלא הזדמנות לצמוח."
+      },
+      {
+       "s": "A",
+       "t": "תוכל להרחיב?"
+      },
+      {
+       "s": "B",
+       "t": "מה שרציתי באמת היה אתגר חדש."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "면접관: 회사를 떠난 이유가 무엇인가요?\n지원자: 돈 때문이 아니라 성장의 기회 때문이었어요.\n면접관: 그 점을 좀 더 말해 주시겠어요?\n지원자: 제가 정말 원한 것은 새로운 도전이었어요.",
+     "en": "Interviewer: What was the reason you left the company?\nCandidate: It was not money but a chance to grow.\nInterviewer: Could you say more about that?\nCandidate: What I really wanted was a new challenge."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "לא כסף אלא הזדמנות ל______",
+      "answers": [
+       "צמוח"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "מה שרציתי באמת היה ______ חדש",
+      "answers": [
+       "אתגר"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ שהפתיע אותי היה שלוותו.\n2) דווקא שיקול דעתה ___ שהציל אותנו.\n3) כל מה שעשיתי ___ לשאול שאלה אחת.",
+    "trans": {
+     "ko": "1) 나를 놀라게 한 것은 그의 침착함이었어요. 2) 우리를 구한 것은 그녀의 판단이었어요. 3) 내가 한 일은 질문 하나뿐이에요.",
+     "en": "1) What surprised me was his calm. 2) It was her judgement that saved us. 3) All I did was ask one question."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ שהפתיע אותי היה שלוותו.",
+      "options": [
+       "מה",
+       "מי",
+       "איך"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "דווקא שיקול דעתה ___ שהציל אותנו.",
+      "options": [
+       "הוא",
+       "היא",
+       "הם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "כל מה שעשיתי ___ לשאול שאלה אחת.",
+      "options": [
+       "היה",
+       "היו",
+       "הייתה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "מה שהוביל לוויכוח לא היה המדיניות עצמה אלא הדרך שבה הוכרזה. מה שהכעיס אזרחים היה שלא ניתן (1) מראש. כל מה שהממשלה צריכה לעשות עכשיו הוא לנסות (2) את (3).",
+    "trans": {
+     "ko": "논란을 낳은 것은 정책 자체가 아니라 그 발표 방식이었다. 시민들이 분노한 것은 사전 설명이 전혀 없었다는 점이다. 정부가 이제 해야 할 일은 신뢰를 회복하는 것뿐이다.",
+     "en": "What gave rise to controversy was not the policy itself but the way it was announced. What angered citizens was that there had been no prior explanation. All the government has to do now is restore trust."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "הסבר",
+       "הסברים",
+       "מסביר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "להחזיר",
+       "להרוס",
+       "לשכוח"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "האמון",
+       "המחיר",
+       "הזמן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מאמר מערכת\nשאלה של אמון\nלב הפרשה אינו חוסר מידע אלא קריסת אמון. מה שהאזרחים דורשים אינו התנצלות אלא פעולה אחראית. זה בדיוק מה שהממשלה צריכה להבין.",
+    "trans": {
+     "ko": "사설\n신뢰의 문제\n이 사태의 핵심은 정보 부족이 아니라 신뢰의 붕괴다. 시민들이 요구하는 것은 사과가 아니라 책임 있는 행동이다. 바로 그 점을 정부는 깨달아야 한다.",
+     "en": "EDITORIAL\nA question of trust\nThe crux of this affair is not a lack of information but a collapse of trust. What citizens demand is not an apology but responsible action. That is precisely what the government must realise."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהו לב הפרשה?",
+      "options": [
+       "קריסת אמון",
+       "חוסר מידע",
+       "מחיר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה דורשים האזרחים?",
+      "options": [
+       "פעולה אחראית",
+       "התנצלות",
+       "קנס"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "מאמר המערכת רואה בקריסת אמון את לב העניין. מאמר המערכת חושב שהאזרחים רוצים בעיקר התנצלות. מאמר המערכת חושב שהממשלה צריכה להבין זאת.",
+    "trans": {
+     "ko": "사설은 사태의 핵심이 신뢰의 붕괴라고 본다. 사설은 시민들이 사과를 가장 원한다고 본다. 사설은 정부가 이 점을 깨달아야 한다고 본다.",
+     "en": "The editorial sees a collapse of trust as the crux. The editorial thinks citizens mainly want an apology. The editorial thinks the government must realise this."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "מאמר המערכת רואה בקריסת אמון את לב העניין.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "האזרחים רוצים בעיקר התנצלות.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "מאמר המערכת פורסם בשנה שעברה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה שהרשים אותי ביותר היה שלות הצות.",
+    "read": "ma shehirshim oti beyoter haya shalvat hatsevet.",
+    "ko": "우리를 가장 놀라게 한 것은 그의 태도였습니다.",
+    "en": "What surprised us most was his attitude.",
+    "situation": {
+     "ko": "의사분열문으로 초점을 둘 때",
+     "en": "Focusing with a pseudo-cleft"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "דוקא הצעה קצרה של עמית היא ששנתה את המצב.",
+    "read": "davka hatsa'a ketsara shel amit hi sheshinta et hamatsav.",
+    "ko": "계획을 구한 것은 바로 마지막 순간의 결정이었습니다.",
+    "en": "It was a last-minute decision that saved the plan.",
+    "situation": {
+     "ko": "분열문으로 주어를 강조할 때",
+     "en": "Cleft focus on the subject"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "כל מה שעשיתי היה לתמך בהצעה.",
+    "read": "kal ma she'asiti haya litmokh behatsa'a.",
+    "ko": "그가 사임한 것은 바로 지난주였어요.",
+    "en": "It was only last week that he resigned.",
+    "situation": {
+     "ko": "시간을 강조할 때",
+     "en": "Focusing time"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "הסבה שהצלחנו היא האמון.",
+    "read": "hasiba shehitslakhnu hi ha'emun.",
+    "ko": "내가 한 일이라고는 사실을 말한 것뿐이에요.",
+    "en": "All I did was tell the truth.",
+    "situation": {
+     "ko": "행동을 축소해서 말할 때",
+     "en": "Minimising an action"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "לב הענין הוא אמון.",
+    "read": "lev ha'inyan hu emun.",
+    "ko": "우리가 실패한 이유는 준비 부족 때문입니다.",
+    "en": "The reason we failed is that we were poorly prepared.",
+    "situation": {
+     "ko": "이유를 강조할 때",
+     "en": "Highlighting a reason"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "זה אינו אלא תרוץ.",
+    "read": "ze eino ela teruts.",
+    "ko": "정말 필요한 것은 더 많은 시간이 아니라 더 나은 계획입니다.",
+    "en": "What we really need is not more time but a better plan.",
+    "situation": {
+     "ko": "대조로 초점을 둘 때",
+     "en": "Contrastive focus"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הוא התכון לטוב.",
+    "read": "hu hitkaven latov.",
+    "ko": "누구인지가 중요한 것이 아니라 무엇을 했느냐가 중요합니다.",
+    "en": "It is not who you are but what you do that matters.",
+    "situation": {
+     "ko": "기준을 바꿔 말할 때",
+     "en": "Redefining the criterion"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "היתה אי הבנה.",
+    "read": "hayta i havana.",
+    "ko": "바로 그 점이 우리가 다시 생각해야 할 부분입니다.",
+    "en": "That is precisely what we need to rethink.",
+    "situation": {
+     "ko": "핵심을 짚을 때",
+     "en": "Pinpointing the crux"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "מה שהרשים אותי ~.",
+    "read": "ma shehirshim oti ~.",
+    "ko": "~한 것은 …이다.",
+    "en": "What ... is ..."
+   },
+   {
+    "id": "w2",
+    "t": "דוקא ~ הוא ש~.",
+    "read": "davka ~ hu she~.",
+    "ko": "…한 것은 바로 ~이다.",
+    "en": "It was ... that ..."
+   },
+   {
+    "id": "w3",
+    "t": "כל מה שעשיתי ~.",
+    "read": "kal ma she'asiti ~.",
+    "ko": "내가 한 일은 ~뿐이다.",
+    "en": "All I did was (to) ..."
+   },
+   {
+    "id": "w4",
+    "t": "הסבה ~.",
+    "read": "hasiba ~.",
+    "ko": "~한 이유는 …이다.",
+    "en": "The reason ... is that ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "분열문과 의사분열문을 사용해 어떤 사건에서 가장 중요했던 것을 4문장으로 써 보세요.",
+    "en": "Write four sentences about what mattered most in an event, using cleft and pseudo-cleft sentences."
+   },
+   "must_include": [
+    {
+     "label": "מה ש",
+     "match": [
+      "מה ש"
+     ]
+    },
+    {
+     "label": "דווקא",
+     "match": [
+      "דווקא"
+     ]
+    },
+    {
+     "label": "כל מה שעשיתי",
+     "match": [
+      "כל מה שעשיתי"
+     ]
+    },
+    {
+     "label": "הסיבה",
+     "match": [
+      "הסיבה"
+     ]
+    }
+   ],
+   "model": "מה שהרשים אותי בימים ההם היה שלוות הצוות. דווקא הצעה קצרה של עמית היא ששינתה את המצב. כל מה שעשיתי היה לתמוך בהצעה. הסיבה שהצלחנו היא האמון ההדדי.",
+   "model_trans": {
+    "ko": "그날 가장 인상 깊었던 것은 팀원들의 침착함이었어요. 상황을 바꾼 것은 한 동료의 짧은 제안이었어요. 내가 한 일이라고는 그 제안을 지지한 것뿐이에요. 우리가 성공한 이유는 서로를 믿었기 때문이에요.",
+    "en": "What impressed me most that day was the team's calm. It was a colleague's short suggestion that changed the situation. All I did was back that suggestion. The reason we succeeded is that we trusted one another."
+   }
+  }
+ }
+}

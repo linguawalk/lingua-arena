@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_c2_u43",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 43,
+  "concept": "C2.U43",
+  "status": "live",
+  "title": {
+   "target": "התמודדות עם שאלות עוינות",
+   "ko": "공격적인 질문 대응",
+   "en": "Handling hostile questions"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "עוֹיֵן",
+   "pos": "adj",
+   "read": "oyen",
+   "ko": "공격적인",
+   "en": "hostile",
+   "ex": {
+    "t": "השאלה עוינת.",
+    "read": "hashela oyenet.",
+    "ko": "청중의 질문은 공격적이었어요.",
+    "en": "The question from the audience was hostile."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "שְׁאֵלָה טְעוּנָה",
+   "pos": "phrase",
+   "read": "she'ela te'una",
+   "ko": "유도 질문",
+   "en": "loaded question",
+   "ex": {
+    "t": "זו שאלה טעונה.",
+    "read": "zo she'ela te'una.",
+    "ko": "그건 유도 질문이에요.",
+    "en": "That is a loaded question."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "לְהַבְהִיר",
+   "pos": "verb",
+   "read": "lehavhir",
+   "ko": "분명히 하다",
+   "en": "clarify",
+   "ex": {
+    "t": "אני רוצה להבהיר.",
+    "read": "ani rotse lehavhir.",
+    "ko": "제 입장을 분명히 하겠습니다.",
+    "en": "Let me clarify my position."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לִדְחוֹת אֶת הַהַנָּחָה",
+   "pos": "phrase",
+   "read": "lidkhot et hahanakha",
+   "ko": "반박하다",
+   "en": "push back",
+   "ex": {
+    "t": "אני דוחה את ההנחה.",
+    "read": "ani dokhe et hahanakha.",
+    "ko": "저는 그 전제에 반박하겠습니다.",
+    "en": "I would push back on that premise."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "קֹר רוּחַ",
+   "pos": "noun",
+   "read": "kor ruakh",
+   "ko": "침착함",
+   "en": "composure",
+   "ex": {
+    "t": "שמר על קר רוח.",
+    "read": "shamar al kor ruakh.",
+    "ko": "그는 침착함을 유지했어요.",
+    "en": "He kept his composure."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "מִתְגּוֹנֵן",
+   "pos": "adj",
+   "read": "mitgonen",
+   "ko": "방어적인",
+   "en": "defensive",
+   "ex": {
+    "t": "הוא נראה מתגונן.",
+    "read": "hu nire mitgonen.",
+    "ko": "방어적으로 들리지 않게 하세요.",
+    "en": "Avoid sounding defensive."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְמַסְגֵּר מֵחָדָשׁ",
+   "pos": "verb",
+   "read": "lemasger mekhadash",
+   "ko": "질문을 재구성하다",
+   "en": "reframe",
+   "ex": {
+    "t": "מסגרתי מחדש.",
+    "read": "misgarti mekhadash.",
+    "ko": "질문을 중립적으로 재구성했어요.",
+    "en": "She reframed the question neutrally."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לְהִתְחַמֵּק",
+   "pos": "verb",
+   "read": "lehitkhamek",
+   "ko": "회피하다",
+   "en": "deflect",
+   "ex": {
+    "t": "הוא התחמק.",
+    "read": "hu hitkhamek.",
+    "ko": "그는 질문을 회피했어요.",
+    "en": "He deflected the question."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "חַסַּר בָּסִיס",
+   "pos": "adj",
+   "read": "khasar basis",
+   "ko": "근거 없는",
+   "en": "unfounded",
+   "ex": {
+    "t": "הטענה חסרת בסיס.",
+    "read": "hata'ana khasarat basis.",
+    "ko": "그 주장은 근거가 없어요.",
+    "en": "That claim is unfounded."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לְהוֹדוֹת לַשּׁוֹאֵל",
+   "pos": "verb",
+   "read": "lehodot lasho'el",
+   "ko": "이해를 구하다",
+   "en": "acknowledge",
+   "ex": {
+    "t": "הודיתי לשואל.",
+    "read": "hodeiti lasho'el.",
+    "ko": "저는 우려를 인정합니다.",
+    "en": "I acknowledge your concern."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "적대적 질문 대응: אני מעריך את השאלה · אני דוחה את ההנחה · ליתר דיוק · שאלה טעונה",
+   "en": "Handling hostile questions: I appreciate the question · I reject the premise · to be precise · loaded question"
+  },
+  "explain": {
+   "ko": "적대적 질문에 감정적으로 반응하면 방어적으로 보입니다. 질문자에게 감사하고, 전제를 검토하고, 사실로 답하고, 핵심 메시지로 돌아옵니다. 표현: 'אני מעריך את השאלה'(질문에 감사합니다), 'אני דוחה את ההנחה'(그 전제를 거부합니다), 'ליתר דיוק'(분명히 하자면), 'שאלה טעונה'(유도 질문). 예: אני מעריך את השאלה · אני דוחה את ההנחה הזאת · לפי נתונים מאומתים העלויות דווקא ירדו · ליתר דיוק, נמשיך בתוכנית. 질문: איך מתחילים לענות על שאלה עוינת? 대답: אני מעריך את השאלה.",
+   "en": "Responding emotionally to a hostile question makes you look defensive. Thank the questioner, examine the premise, answer with facts, and return to your key message. Expressions: אני מעריך את השאלה (I appreciate the question), אני דוחה את ההנחה (I push back on the premise), ליתר דיוק (to be clear), שאלה טעונה (loaded question). Examples: אני מעריך את השאלה · אני דוחה את ההנחה הזאת · לפי נתונים מאומתים העלויות דווקא ירדו · ליתר דיוק, נמשיך בתוכנית. Ask: איך מתחילים לענות על שאלה עוינת? Answer: אני מעריך את השאלה."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "אני מעריך את השאלה",
+     "질문에 감사",
+     "אני מעריך את השאלה."
+    ],
+    [
+     "אני דוחה את ההנחה",
+     "전제 거부",
+     "אני דוחה את ההנחה."
+    ],
+    [
+     "ליתר דיוק",
+     "분명히 하자면",
+     "ליתר דיוק, ..."
+    ],
+    [
+     "קור רוח",
+     "침착",
+     "שמר על קור רוח."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "침착함을 유지합니다.",
+    "en": "Stay calm."
+   },
+   {
+    "ko": "사실로 반박합니다.",
+    "en": "Use facts."
+   },
+   {
+    "ko": "핵심 메시지로 돌아갑니다.",
+    "en": "Return to the key message."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אני מעריך את השאלה.",
+    "read": "ani ma'arikh et hashela.",
+    "ko": "청중의 질문은 공격적이었어요.",
+    "en": "The question from the audience was hostile."
+   },
+   {
+    "t": "אני דוחה את ההנחה הזאת.",
+    "read": "ani dokhe et hahanakha hazot.",
+    "ko": "그건 유도 질문이에요.",
+    "en": "That is a loaded question."
+   },
+   {
+    "t": "לפי נתונים מאמתים העלויות דוקא ירדו.",
+    "read": "lefi netunim me'umatim ha'aluyot davka yardu.",
+    "ko": "제 입장을 분명히 하겠습니다.",
+    "en": "Let me clarify my position."
+   },
+   {
+    "t": "ליתר דיוק, נמשיך בתכנית.",
+    "read": "leyeter diyuk, namshikh batakhnit.",
+    "ko": "그는 침착함을 유지했어요.",
+    "en": "He kept his composure."
+   },
+   {
+    "t": "הוא שמר על קר רוח.",
+    "read": "hu shamar al kor ruakh.",
+    "ko": "저는 우려를 인정합니다.",
+    "en": "I acknowledge your concern."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "אני ___ את השאלה.",
+    "options": [
+     "מעריך",
+     "מעריב",
+     "מעביר"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אני ___ את ההנחה הזאת.",
+    "options": [
+     "דוחה",
+     "דוחס",
+     "דוהה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "לפי נתונים ___ העלויות ירדו.",
+    "options": [
+     "מאומתים",
+     "מאוחרים",
+     "מאוכלסים"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הוא שמר על ___ רוח.",
+    "options": [
+     "קור",
+     "קול",
+     "קוד"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך מתחילים לענות על שאלה עוינת?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 공격적인 질문에는 어떻게 시작하나요?",
+     "en": "(Question) How do you begin to answer a hostile question?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אני מעריך את השאלה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך מגיבים לשאלה טעונה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 유도 질문에는 어떻게 대응하나요?",
+     "en": "(Question) How do you respond to a loaded question?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "לדחות את ההנחה ולמסגר מחדש.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה לעשות כשעיתונאי שואל בתוקפנות?"
+      },
+      {
+       "s": "B",
+       "t": "קודם להודות בקור רוח ולבדוק את ההנחה."
+      },
+      {
+       "s": "A",
+       "t": "איך מפריכים?"
+      },
+      {
+       "s": "B",
+       "t": "בנימוס ובעובדות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 기자가 공격적으로 질문하면 어떻게 하지?\nB: 먼저 침착하게 질문에 감사하고 전제를 짚어 봐.\nA: 반박은 어떻게 해?\nB: 사실을 들어 정중히 반박해.",
+     "en": "A: What should I do when a journalist asks aggressively?\nB: First thank them calmly and examine the premise.\nA: How do I rebut?\nB: Politely, with facts."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך מפריכים?",
+      "options": [
+       "בנימוס ובעובדות",
+       "בצעקות",
+       "בשתיקה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תגובה רגשית לשאלה עוינת גורמת להיראות מתגונן. מי שמודה לשואל, בודק את ההנחה, עונה בעובדות וחוזר למסר המרכזי שומר על אמינותו."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "공격적인 질문에 감정적으로 대응하면 방어적으로 보입니다. 질문에 감사하고, 전제를 짚고, 사실로 답한 뒤 핵심 메시지로 돌아오면 침착함과 신뢰를 유지할 수 있습니다. 유도 질문은 전제를 거부하며 재구성하는 것이 효과적입니다.",
+     "en": "Responding emotionally to a hostile question makes you look defensive. Thanking the questioner, examining the premise, answering with facts and returning to your key message maintains composure and credibility. With a loaded question, it is effective to reject the premise and reframe."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה שומר על האמינות?",
+      "options": [
+       "קור רוח ועובדות",
+       "כעס",
+       "חיוך"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "האין זו מדיניות כושלת?"
+      },
+      {
+       "s": "B",
+       "t": "שאלה טובה. אני דוחה את ההנחה הזאת."
+      },
+      {
+       "s": "A",
+       "t": "מה הראיות?"
+      },
+      {
+       "s": "B",
+       "t": "בדקנו נתונים מאומתים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 이 정책은 실패 아닙니까?\n장관: 좋은 질문입니다. 저는 그 전제에 반박하겠습니다.\n기자: 근거가 있나요?\n장관: 네, 확인된 자료가 있습니다.",
+     "en": "Journalist: Isn't this policy a failure?\nMinister: Good question. I would push back on that premise.\nJournalist: What is your evidence?\nMinister: Yes, we have verified data."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "אני דוחה את ה______ הזאת",
+      "answers": [
+       "הנחה"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "בדקנו ______ מאומתים",
+      "answers": [
+       "נתונים"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) השאלה מהקהל הייתה ___.\n2) זו שאלה ___.\n3) הוא שמר על ___ רוח.",
+    "trans": {
+     "ko": "1) 청중의 질문은 공격적이었어요. 2) 그건 유도 질문이에요. 3) 그는 침착함을 유지했어요.",
+     "en": "1) The question from the audience was hostile. 2) That is a loaded question. 3) He kept his composure."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "השאלה מהקהל הייתה ___.",
+      "options": [
+       "עוינת",
+       "נעימה",
+       "קצרה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "זו שאלה ___.",
+      "options": [
+       "טעונה",
+       "יפה",
+       "ישנה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הוא שמר על ___ רוח.",
+      "options": [
+       "קור",
+       "קול",
+       "קוד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "שאלת העיתונאי הייתה (1). השר שמר על קור רוח (2) את ההנחה. הוא ענה בעזרת נתונים (3).",
+    "trans": {
+     "ko": "기자의 질문은 공격적이었다. 장관은 침착함을 유지하며 전제에 반박했다. 그는 확인된 자료로 질문에 답했다.",
+     "en": "The journalist's question was hostile. The minister kept his composure and pushed back on the premise. He answered with verified data."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "עוינת",
+       "נעימה",
+       "קצרה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ודחה",
+       "ושכח",
+       "ואכל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "מאומתים",
+       "מאוחרים",
+       "מאוכלסים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מדריך להתמודדות עם תקשורת\nמענה לשאלות עוינות\nקודם קחו נשימה עמוקה והודו לשואל. בדקו את ההנחה והפריכו אותה, אך אל תתגוננו. בסוף חזרו למסר המרכזי שלכם.",
+    "trans": {
+     "ko": "언론 대응 가이드\n공격적인 질문에 답하는 법\n먼저 심호흡하고 질문에 감사하세요. 전제를 짚어 반박하되 감정적으로 대응하지 마세요. 마지막에는 핵심 메시지로 돌아오세요.",
+     "en": "MEDIA RESPONSE GUIDE\nAnswering hostile questions\nFirst take a deep breath and thank the questioner. Examine the premise and rebut it, but do not respond emotionally. At the end, return to your key message."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושים קודם?",
+      "options": [
+       "נושמים עמוק ומודים לשואל",
+       "צועקים",
+       "מתחמקים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "לאן חוזרים בסוף?",
+      "options": [
+       "למסר המרכזי",
+       "לשאלה",
+       "לשתיקה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "המדריך אומר להודות לשואל קודם. המדריך אומר להגיב ברגשנות. המדריך אומר לחזור למסר המרכזי.",
+    "trans": {
+     "ko": "가이드는 먼저 질문에 감사하라고 한다. 가이드는 감정적으로 대응하라고 한다. 가이드는 핵심 메시지로 돌아오라고 한다.",
+     "en": "The guide says to thank the questioner first. The guide says to respond emotionally. The guide says to return to the key message."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "יש להודות לשואל קודם.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יש להגיב ברגשנות.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המדריך פורסם בשנה שעברה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "אני מעריך את השאלה.",
+    "read": "ani ma'arikh et hashela.",
+    "ko": "좋은 질문 감사합니다. 분명히 말씀드리겠습니다.",
+    "en": "I appreciate the question. Let me be clear.",
+    "situation": {
+     "ko": "차분히 시작할 때",
+     "en": "Starting calmly"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "עם זאת, אני דוחה את ההנחה הזאת.",
+    "read": "im zot, ani dokhe et hahanakha hazot.",
+    "ko": "제 입장을 분명히 하겠습니다.",
+    "en": "Let me clarify my position.",
+    "situation": {
+     "ko": "입장을 밝힐 때",
+     "en": "Stating a position"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "לפי נתונים מאמתים העלויות דוקא ירדו.",
+    "read": "lefi netunim me'umatim ha'aluyot davka yardu.",
+    "ko": "그 전제에는 동의하지 않습니다.",
+    "en": "I would push back on that premise.",
+    "situation": {
+     "ko": "전제를 반박할 때",
+     "en": "Challenging a premise"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "ליתר דיוק, נמשיך בתכנית.",
+    "read": "leyeter diyuk, namshikh batakhnit.",
+    "ko": "그것은 이미 결론을 전제한 유도 질문입니다.",
+    "en": "That is a loaded question that presupposes the conclusion.",
+    "situation": {
+     "ko": "유도 질문에 대응할 때",
+     "en": "Answering a loaded question"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הוא שמר על קר רוח.",
+    "read": "hu shamar al kor ruakh.",
+    "ko": "저는 질문을 조금 다르게 표현해 보겠습니다.",
+    "en": "Let me reframe the question slightly.",
+    "situation": {
+     "ko": "질문을 재구성할 때",
+     "en": "Reframing a question"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "זו שאלה טעונה.",
+    "read": "zo she'ela te'una.",
+    "ko": "저는 우려를 인정하지만 그 주장은 근거가 없습니다.",
+    "en": "I acknowledge your concern, but the claim is unfounded.",
+    "situation": {
+     "ko": "인정과 반박",
+     "en": "Acknowledgement and rebuttal"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הטענה חסרת בסיס.",
+    "read": "hata'ana khasarat basis.",
+    "ko": "그는 침착함을 잃지 않고 질문에 답했습니다.",
+    "en": "He answered without losing his composure.",
+    "situation": {
+     "ko": "태도를 말할 때",
+     "en": "Describing manner"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "הודיתי לשואל.",
+    "read": "hodeiti lasho'el.",
+    "ko": "공격적인 질문에도 사실로 대응하는 것이 가장 강력합니다.",
+    "en": "Responding to hostile questions with facts is the most powerful approach.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אני מעריך את השאלה ~.",
+    "read": "ani ma'arikh et hashela ~.",
+    "ko": "좋은 질문 감사합니다.",
+    "en": "I appreciate the question."
+   },
+   {
+    "id": "w2",
+    "t": "אני דוחה את ההנחה ~.",
+    "read": "ani dokhe et hahanakha ~.",
+    "ko": "그 전제에 반박하다.",
+    "en": "push back on that premise"
+   },
+   {
+    "id": "w3",
+    "t": "ליתר דיוק ~.",
+    "read": "leyeter diyuk ~.",
+    "ko": "침착함을 유지하다.",
+    "en": "keep one's composure"
+   },
+   {
+    "id": "w4",
+    "t": "נתונים מאמתים ~.",
+    "read": "netunim me'umatim ~.",
+    "ko": "질문을 재구성하다.",
+    "en": "reframe the question"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "공격적인 질문에 침착하게 답하는 4문장을 써 보세요. (질문 인정, 반박, 사실, 마무리)",
+    "en": "Write four sentences calmly answering a hostile question (acknowledge, push back, facts, close)."
+   },
+   "must_include": [
+    {
+     "label": "אני מעריך את השאלה",
+     "match": [
+      "אני מעריך את השאלה"
+     ]
+    },
+    {
+     "label": "אני דוחה את ההנחה",
+     "match": [
+      "אני דוחה את ההנחה"
+     ]
+    },
+    {
+     "label": "ליתר דיוק",
+     "match": [
+      "ליתר דיוק"
+     ]
+    }
+   ],
+   "model": "אני מעריך את השאלה. עם זאת, אני דוחה את ההנחה הזאת. לפי נתונים מאומתים העלויות דווקא ירדו. ליתר דיוק, נמשיך בתוכנית.",
+   "model_trans": {
+    "ko": "좋은 질문 감사합니다. 다만 저는 그 전제에는 동의하지 않습니다. 확인된 자료에 따르면 비용은 오히려 감소했습니다. 분명히 말씀드리면, 우리는 투명성을 약속합니다.",
+    "en": "I appreciate the question. However, I would push back on that premise. According to verified data, costs have actually fallen. To be clear, we are committed to transparency."
+   }
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c2_u31",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 31,
+  "concept": "C2.U31",
+  "status": "live",
+  "title": {
+   "target": "רטוריקה פוליטית: אתוס, פתוס, לוגוס",
+   "ko": "정치 수사학: 에토스·파토스·로고스",
+   "en": "Political rhetoric: ethos, pathos, logos"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "רֶטוֹרִיקָה",
+   "pos": "noun",
+   "read": "retorika",
+   "ko": "수사학",
+   "en": "rhetoric",
+   "ex": {
+    "t": "הוא אדריכל הרטוריקה.",
+    "read": "hu adrikhal haretorika.",
+    "ko": "그는 수사학의 대가예요.",
+    "en": "He is a master of rhetoric."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "אֶתוֹס",
+   "pos": "noun",
+   "read": "etos",
+   "ko": "신뢰(에토스)",
+   "en": "ethos",
+   "ex": {
+    "t": "האתוס בונה אמון.",
+    "read": "ha'etos bone emun.",
+    "ko": "연설자는 에토스로 신뢰를 얻어요.",
+    "en": "The speaker gains trust through ethos."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "פָּתוֹס",
+   "pos": "noun",
+   "read": "patos",
+   "ko": "감정 호소(파토스)",
+   "en": "pathos",
+   "ex": {
+    "t": "הפתוס פונה לרגש.",
+    "read": "hapatos pone laregesh.",
+    "ko": "파토스는 청중의 감정에 호소해요.",
+    "en": "Pathos appeals to the audience's emotions."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לוֹגוֹס",
+   "pos": "noun",
+   "read": "logos",
+   "ko": "논리(로고스)",
+   "en": "logos",
+   "ex": {
+    "t": "הלוגוס נשען על הגיון.",
+    "read": "halogos nishan al hegyon.",
+    "ko": "로고스는 논리와 증거에 의존해요.",
+    "en": "Logos relies on logic and evidence."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "שְׁאֵלָה רֵטוֹרִית",
+   "pos": "phrase",
+   "read": "she'ela retorit",
+   "ko": "수사 의문문",
+   "en": "rhetorical question",
+   "ex": {
+    "t": "שאלה רטורית אינה דורשת תשובה.",
+    "read": "she'ela retorit einah doreshet teshuva.",
+    "ko": "수사 의문문은 답을 요구하지 않아요.",
+    "en": "A rhetorical question does not demand an answer."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "אָנָפוֹרָה",
+   "pos": "noun",
+   "read": "anafora",
+   "ko": "어구 반복",
+   "en": "anaphora",
+   "ex": {
+    "t": "האנפורה יוצרת קצב.",
+    "read": "ha'anafora yotseret ketsev.",
+    "ko": "연설은 어구 반복으로 힘을 얻어요.",
+    "en": "The speech gains force through anaphora."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "שְׁלָשָׁה",
+   "pos": "noun",
+   "read": "shelasha",
+   "ko": "3항 구조",
+   "en": "tricolon",
+   "ex": {
+    "t": "השלשה מדגישה.",
+    "read": "hashlasha madgisha.",
+    "ko": "3항 구조는 리듬을 만들어요.",
+    "en": "A tricolon creates rhythm."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לְשַׁכְנֵעַ",
+   "pos": "verb",
+   "read": "leshakhne'a",
+   "ko": "설득하다",
+   "en": "persuade",
+   "ex": {
+    "t": "הוא משכנע.",
+    "read": "hu meshakhne'a.",
+    "ko": "그는 청중을 설득했어요.",
+    "en": "He persuaded the audience."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "מַסִּית",
+   "pos": "adj",
+   "read": "masit",
+   "ko": "선동적인",
+   "en": "inflammatory",
+   "ex": {
+    "t": "זה נאום מסית.",
+    "read": "ze ne'um masit.",
+    "ko": "그의 말은 선동적이었어요.",
+    "en": "His words were inflammatory."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לִפְנוֹת אֶל",
+   "pos": "phrase",
+   "read": "lifnot el",
+   "ko": "호소하다",
+   "en": "appeal to",
+   "ex": {
+    "t": "הוא פונה אל הרגש.",
+    "read": "hu pone el haregesh.",
+    "ko": "그는 청중의 양심에 호소했어요.",
+    "en": "He appealed to the audience's conscience."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "정치 수사학: אתוס · פתוס · לוגוס · שאלה רטורית · אנפורה · שלשה",
+   "en": "Political rhetoric: ethos · pathos · logos · rhetorical question · anaphora · tricolon"
+  },
+  "explain": {
+   "ko": "아리스토텔레스는 설득의 세 수단을 제시했습니다. 에토스(אתוס)는 화자의 신뢰성, 파토스(פתוס)는 청중의 감정, 로고스(לוגוס)는 논리와 증거입니다. 좋은 연설은 이 셋을 균형 있게 씁니다. 수사 장치: 수사 의문문('האם לא כדאי לפעול עכשיו?'), 반복법(אנפורה), 삼중어(שלשה). 선동적 수사는 논리를 가릴 수 있습니다. 예: אני פועל בקהילה הזאת עשרים שנה · ילדינו בסכנה · הסטטיסטיקה מראה שהתאונות גדלות. 질문: מהם אתוס, פתוס ולוגוס? 대답: אמינות, רגש והגיון.",
+   "en": "Aristotle set out three means of persuasion. Ethos is the speaker's credibility, pathos the audience's emotion, logos logic and evidence. A good speech uses the three in balance. Devices: rhetorical question (האם לא כדאי לפעול עכשיו?), anaphora (אנפורה), tricolon (שלשה). Inflammatory rhetoric can obscure logic. Examples: אני פועל בקהילה הזאת עשרים שנה · ילדינו בסכנה · הסטטיסטיקה מראה שהתאונות גדלות. Ask: מהם אתוס, פתוס ולוגוס? Answer: אמינות, רגש והגיון."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "אתוס",
+     "신뢰성",
+     "עשרים שנה בקהילה."
+    ],
+    [
+     "פתוס",
+     "감정",
+     "ילדינו בסכנה."
+    ],
+    [
+     "לוגוס",
+     "논리",
+     "הסטטיסטיקה מראה."
+    ],
+    [
+     "שאלה רטורית",
+     "수사 의문문",
+     "האם לא כדאי לפעול?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "세 수단을 균형 있게 씁니다.",
+    "en": "Balance the three."
+   },
+   {
+    "ko": "수사 의문문은 답을 요구하지 않습니다.",
+    "en": "No answer expected."
+   },
+   {
+    "ko": "선동은 논리를 가립니다.",
+    "en": "Incitement hides logic."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אני פועל בקהלה הזאת עשרים שנה.",
+    "read": "ani po'el bakhila hazot esrim shana.",
+    "ko": "그는 수사학의 대가예요.",
+    "en": "He is a master of rhetoric."
+   },
+   {
+    "t": "אי אפשר להתעלם מכך שילדינו בסכנה.",
+    "read": "i efshar lehitalem mikakh sheyladeinu besakana.",
+    "ko": "파토스는 청중의 감정에 호소해요.",
+    "en": "Pathos appeals to the audience's emotions."
+   },
+   {
+    "t": "הסטטיסטיקה מראה שהתאונות גדלות.",
+    "read": "hastatistika mara shehatunot gedelot.",
+    "ko": "로고스는 논리와 증거에 의존해요.",
+    "en": "Logos relies on logic and evidence."
+   },
+   {
+    "t": "האם לא כדאי לפעל עכשיו?",
+    "read": "ha'im lo kedai lifol akhshayv?",
+    "ko": "3항 구조는 리듬을 만들어요.",
+    "en": "A tricolon creates rhythm."
+   },
+   {
+    "t": "הפתוס פונה לרגש.",
+    "read": "hapatos pone laregesh.",
+    "ko": "그는 청중의 양심에 호소했어요.",
+    "en": "He appealed to the audience's conscience."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ פונה לרגש.",
+    "options": [
+     "הפתוס",
+     "האתוס",
+     "הלוגוס"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ נשען על היגיון וראיות.",
+    "options": [
+     "הלוגוס",
+     "הפתוס",
+     "השיר"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "שאלה ___ אינה דורשת תשובה.",
+    "options": [
+     "רטורית",
+     "קצרה",
+     "ישנה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ יוצרת קצב.",
+    "options": [
+     "האנפורה",
+     "הדלת",
+     "המחיר"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מהם אתוס, פתוס ולוגוס?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 에토스, 파토스, 로고스는 각각 무엇인가요?",
+     "en": "(Question) What are ethos, pathos and logos?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אמינות, רגש והגיון.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה השפעתה של שאלה רטורית?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 수사 의문문의 효과는 무엇인가요?",
+     "en": "(Question) What is the effect of a rhetorical question?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "היא נותנת לקהל לספק את התשובה.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה הנאום הזה היה משכנע כל כך?"
+      },
+      {
+       "s": "B",
+       "t": "הוא בנה היגיון בסטטיסטיקה ופנה לרגש בסיפורים על ילדים."
+      },
+      {
+       "s": "A",
+       "t": "ומה על אתוס?"
+      },
+      {
+       "s": "B",
+       "t": "הדובר עובד בתחום עשרים שנה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그 연설이 왜 설득력 있었을까?\nB: 통계로 논리를 세우고 아이들 이야기로 감정에 호소했거든.\nA: 에토스는?\nB: 연설자가 오랜 경험을 이야기해서 신뢰를 얻었어.",
+     "en": "A: Why was that speech so persuasive?\nB: It built logic with statistics and appealed to emotion with stories about children.\nA: And ethos?\nB: The speaker gained trust by talking about long experience."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך נבנה האתוס?",
+      "options": [
+       "בניסיון של שנים",
+       "בכסף",
+       "בגיל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אריסטו קבע שלושה אמצעי שכנוע. אתוס הוא אמינות הדובר, פתוס הוא הרגש של הקהל, ולוגוס הוא היגיון וראיות. נאום טוב משלב את שלושתם בהרמוניה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "아리스토텔레스는 설득의 세 가지 수단을 제시했습니다. 에토스는 화자의 신뢰성, 파토스는 청중의 감정, 로고스는 논리와 증거입니다. 좋은 정치 연설은 이 세 가지를 균형 있게 사용하며, 수사 의문문과 어구 반복 같은 장치로 효과를 높입니다.",
+     "en": "Aristotle set out three means of persuasion. Ethos is the speaker's credibility, pathos is the audience's emotion, and logos is logic and evidence. A good political speech uses all three in balance, and heightens its effect through devices such as rhetorical questions and anaphora."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושה נאום טוב?",
+      "options": [
+       "משלב את שלושת האמצעים בהרמוניה",
+       "משתמש באחד",
+       "מקצר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה מיוחד בנאום הזה?"
+      },
+      {
+       "s": "B",
+       "t": "האנפורה יוצרת את הקצב."
+      },
+      {
+       "s": "A",
+       "t": "ומה על הפנייה לרגש?"
+      },
+      {
+       "s": "B",
+       "t": "הסיפורים על הילדים הם הפתוס."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 이 연설의 특징은 무엇인가요?\n분석가: 어구 반복이 리듬을 만듭니다.\n기자: 감정에 대한 호소는요?\n분석가: 아이들 이야기가 파토스입니다.",
+     "en": "Reporter: What is distinctive about this speech?\nAnalyst: Anaphora creates the rhythm.\nReporter: And the appeal to emotion?\nAnalyst: The stories about children are the pathos."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "האנפורה יוצרת את ה______",
+      "answers": [
+       "קצב"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הסיפורים על הילדים הם ה______",
+      "answers": [
+       "פתוס"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הוא אמן ה___.\n2) ___ פונה לרגשות הקהל.\n3) ___ נשען על היגיון וראיות.",
+    "trans": {
+     "ko": "1) 그는 수사학의 대가예요. 2) 파토스는 청중의 감정에 호소해요. 3) 로고스는 논리와 증거에 의존해요.",
+     "en": "1) He is a master of rhetoric. 2) Pathos appeals to the audience's emotions. 3) Logos relies on logic and evidence."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הוא אמן ה___.",
+      "options": [
+       "רטוריקה",
+       "מחשבה",
+       "מקצוע"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ פונה לרגשות הקהל.",
+      "options": [
+       "הפתוס",
+       "האתוס",
+       "הלוגוס"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ נשען על היגיון וראיות.",
+      "options": [
+       "הלוגוס",
+       "הפתוס",
+       "האתוס"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הדובר בנה (1) בניסיון רב שנים. הוא פנה לרגשות הקהל בסיפור נוגע ללב. לבסוף בנה (2) בסטטיסטיקה, ו(3) בלבד לא הספיקה.",
+    "trans": {
+     "ko": "연설자는 오랜 경험으로 에토스를 쌓았다. 그는 감동적인 이야기로 청중의 감정에 호소했다. 마지막으로 통계로 논리를 세웠다.",
+     "en": "The speaker built ethos through long experience. He appealed to the audience's emotions with a moving story. Finally, he built logic with statistics."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "אתוס",
+       "פתוס",
+       "לוגוס"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "לוגוס",
+       "פתוס",
+       "אתוס"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "הרגש",
+       "השכל",
+       "הכסף"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "טור פוליטי\nכוחה של רטוריקה\nמילים הן כוח. נאום טוב משלב אמינות, רגש והיגיון בהרמוניה. אך רטוריקה מסיתה הפונה לרגש בלבד עלולה לטשטש את ההיגיון.",
+    "trans": {
+     "ko": "정치 칼럼\n수사의 힘\n말은 힘이다. 좋은 연설은 신뢰, 감정, 논리를 균형 있게 사용한다. 그러나 감정만 자극하는 선동적 수사는 논리를 가릴 수 있으므로 청중은 비판적으로 들어야 한다.",
+     "en": "POLITICAL COLUMN\nThe power of rhetoric\nWords are power. A good speech uses credibility, emotion and logic in balance. But inflammatory rhetoric that only stirs emotion can obscure logic, so audiences must listen critically."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "במה משתמש נאום טוב?",
+      "options": [
+       "באמינות, ברגש ובהיגיון",
+       "בצעקות",
+       "בסיפורים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה עלולה רטוריקה מסיתה לעשות?",
+      "options": [
+       "לטשטש את ההיגיון",
+       "לחזק",
+       "להאריך"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הטור אומר שנאום טוב משלב אמינות, רגש והיגיון. הטור אומר שרטוריקה מסיתה תמיד מחזקת את ההיגיון. הטור אומר שמילים הן כוח.",
+    "trans": {
+     "ko": "칼럼은 좋은 연설이 신뢰, 감정, 논리를 균형 있게 사용한다고 본다. 칼럼은 선동적 수사가 항상 논리를 강화한다고 본다. 칼럼은 청중이 비판적으로 들어야 한다고 본다.",
+     "en": "The column says a good speech uses credibility, emotion and logic in balance. The column says inflammatory rhetoric always strengthens logic. The column says audiences must listen critically."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "נאום טוב משלב אמינות, רגש והיגיון.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "רטוריקה מסיתה תמיד מחזקת את ההיגיון.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הטור נכתב על ידי פוליטיקאי.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "אני פועל בקהלה הזאת עשרים שנה.",
+    "read": "ani po'el bakhila hazot esrim shana.",
+    "ko": "연설자는 경험과 평판으로 에토스를 쌓습니다.",
+    "en": "A speaker builds ethos through experience and reputation.",
+    "situation": {
+     "ko": "에토스를 설명할 때",
+     "en": "Explaining ethos"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אי אפשר להתעלם מכך שילדינו בסכנה.",
+    "read": "i efshar lehitalem mikakh sheyladeinu besakana.",
+    "ko": "파토스는 청중의 감정에 직접 호소합니다.",
+    "en": "Pathos appeals directly to the audience's emotions.",
+    "situation": {
+     "ko": "파토스를 설명할 때",
+     "en": "Explaining pathos"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "הסטטיסטיקה מראה שהתאונות גדלות.",
+    "read": "hastatistika mara shehatunot gedelot.",
+    "ko": "로고스는 논리적 근거와 증거에 의존합니다.",
+    "en": "Logos depends on logical reasoning and evidence.",
+    "situation": {
+     "ko": "로고스를 설명할 때",
+     "en": "Explaining logos"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "האם לא כדאי לפעל עכשיו?",
+    "read": "ha'im lo kedai lifol akhshayv?",
+    "ko": "그는 수사 의문문으로 청중이 스스로 답을 찾게 했습니다.",
+    "en": "He used rhetorical questions to let the audience find the answer themselves.",
+    "situation": {
+     "ko": "수사 장치",
+     "en": "A rhetorical device"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הפתוס פונה לרגש.",
+    "read": "hapatos pone laregesh.",
+    "ko": "어구 반복은 연설에 힘과 리듬을 더합니다.",
+    "en": "Anaphora adds force and rhythm to a speech.",
+    "situation": {
+     "ko": "수사 장치",
+     "en": "A rhetorical device"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "האנפורה יוצרת קצב.",
+    "read": "ha'anafora yotseret ketsev.",
+    "ko": "3항 구조는 기억에 남는 인상을 줍니다.",
+    "en": "A tricolon leaves a memorable impression.",
+    "situation": {
+     "ko": "수사 장치",
+     "en": "A rhetorical device"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הוא משכנע.",
+    "read": "hu meshakhne'a.",
+    "ko": "그의 선동적인 말은 청중을 흥분시켰습니다.",
+    "en": "His inflammatory words stirred up the audience.",
+    "situation": {
+     "ko": "연설을 비판할 때",
+     "en": "Criticising a speech"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "זה נאום מסית.",
+    "read": "ze ne'um masit.",
+    "ko": "좋은 연설은 세 가지 호소를 균형 있게 사용합니다.",
+    "en": "A good speech uses the three appeals in balance.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "עשרים שנה ~.",
+    "read": "esrim shana ~.",
+    "ko": "~에 호소하다.",
+    "en": "appeal to ..."
+   },
+   {
+    "id": "w2",
+    "t": "ילדינו בסכנה ~.",
+    "read": "yeladeinu besakana ~.",
+    "ko": "~을 쌓다.",
+    "en": "build ..."
+   },
+   {
+    "id": "w3",
+    "t": "הסטטיסטיקה ~.",
+    "read": "hastatistika ~.",
+    "ko": "균형 있게 사용하다.",
+    "en": "use in balance"
+   },
+   {
+    "id": "w4",
+    "t": "האם לא כדאי לפעל ~.",
+    "read": "ha'im lo kedai lifol ~.",
+    "ko": "청중을 설득하다.",
+    "en": "persuade the audience"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "에토스, 파토스, 로고스를 각각 한 문장씩 사용한 설득 연설을 4문장으로 써 보세요.",
+    "en": "Write a four-sentence persuasive speech using ethos, pathos and logos in one sentence each."
+   },
+   "must_include": [
+    {
+     "label": "עשרים שנה",
+     "match": [
+      "עשרים שנה"
+     ]
+    },
+    {
+     "label": "ילדינו בסכנה",
+     "match": [
+      "ילדינו בסכנה"
+     ]
+    },
+    {
+     "label": "הסטטיסטיקה",
+     "match": [
+      "הסטטיסטיקה"
+     ]
+    },
+    {
+     "label": "האם לא כדאי לפעול",
+     "match": [
+      "האם לא כדאי לפעול"
+     ]
+    }
+   ],
+   "model": "אני פועל בקהילה הזאת עשרים שנה. אי אפשר להתעלם מכך שילדינו בסכנה. הסטטיסטיקה מראה שהתאונות גדלות. האם לא כדאי לפעול עכשיו?",
+   "model_trans": {
+    "ko": "저는 20년간 이 지역에서 일해 왔습니다. 아이들이 위험에 처해 있다는 사실을 외면할 수 없습니다. 통계는 사고가 해마다 늘고 있음을 보여 줍니다. 그러니 지금 행동해야 하지 않겠습니까?",
+    "en": "I have worked in this community for twenty years. We cannot turn away from the fact that our children are in danger. The statistics show that accidents are rising every year. So shouldn't we act now?"
+   }
+  }
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "he_c2_u08",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 8,
+  "concept": "C2.U08",
+  "status": "live",
+  "title": {
+   "target": "השמטה והחלפה בדיבור",
+   "ko": "구어의 생략과 대용",
+   "en": "Ellipsis and substitution in speech"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "בְּרָצוֹן",
+   "pos": "phrase",
+   "read": "beratson",
+   "ko": "그렇게 하다",
+   "en": "do so",
+   "ex": {
+    "t": "ברצון, אבל אין לי זמן.",
+    "read": "beratson, aval ein li zeman.",
+    "ko": "원하는 사람은 그렇게 하셔도 좋아요.",
+    "en": "Anyone who wishes may do so."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "אֲנִי מַנִּיחַ שֶׁכֵּן",
+   "pos": "phrase",
+   "read": "ani maniakh sheken",
+   "ko": "그렇다고 생각하다",
+   "en": "I suppose so",
+   "ex": {
+    "t": "אני מניח שכן.",
+    "read": "ani maniakh sheken.",
+    "ko": "그럴 것 같아요.",
+    "en": "I suppose so."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "אֲנִי מְקַוֶּה שֶׁלֹּא",
+   "pos": "phrase",
+   "read": "ani mekave shelo",
+   "ko": "그러지 않기를 바라다",
+   "en": "I hope not",
+   "ex": {
+    "t": "אני מקוה שלא.",
+    "read": "ani mekave shelo.",
+    "ko": "비가 오지 않기를 바라요.",
+    "en": "I hope not."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "מֻבָּן מֵאֵלָיו",
+   "pos": "adj",
+   "read": "muban me'elayv",
+   "ko": "암시된",
+   "en": "implicit",
+   "ex": {
+    "t": "זה מבן מאליו.",
+    "read": "ze muban me'elayv.",
+    "ko": "그의 말에는 암시된 비판이 있었어요.",
+    "en": "There was an implicit criticism in his words."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "הַשְׁמָטָה",
+   "pos": "phrase",
+   "read": "hashmata",
+   "ko": "말하지 않고도 통하다",
+   "en": "go without saying",
+   "ex": {
+    "t": "יש כאן השמטה.",
+    "read": "yesh kan hashmata.",
+    "ko": "그건 말할 필요도 없어요.",
+    "en": "That goes without saying."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "כִּנּוּי",
+   "pos": "noun",
+   "read": "kinuy",
+   "ko": "생략",
+   "en": "omission",
+   "ex": {
+    "t": "זה כנוי.",
+    "read": "ze kinuy.",
+    "ko": "그 문장에는 몇 가지 생략이 있어요.",
+    "en": "The sentence contains several omissions."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהָבִין לְבַד",
+   "pos": "noun",
+   "read": "lehavin levad",
+   "ko": "대용어",
+   "en": "pro-form",
+   "ex": {
+    "t": "הבנתי לבד.",
+    "read": "hevanti levad.",
+    "ko": "do so는 대동사 대용어예요.",
+    "en": "'Do so' is a verb pro-form."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לֹא גָּמוּר",
+   "pos": "phrase",
+   "read": "lo gamur",
+   "ko": "눈치채다",
+   "en": "pick up on",
+   "ex": {
+    "t": "משפט לא גמור.",
+    "read": "mishpat lo gamur.",
+    "ko": "그는 암시를 곧 눈치챘어요.",
+    "en": "He picked up on the hint at once."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "כַּמּוּבָן",
+   "pos": "adj",
+   "read": "kamuvan",
+   "ko": "미완의",
+   "en": "unfinished",
+   "ex": {
+    "t": "כמובן שכן.",
+    "read": "kamuvan sheken.",
+    "ko": "그의 문장은 미완으로 끝났어요.",
+    "en": "His sentence was left unfinished."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "בְּטֶבַע",
+   "pos": "adv",
+   "read": "beteva",
+   "ko": "당연히",
+   "en": "naturally",
+   "ex": {
+    "t": "בטבע הדברים.",
+    "read": "beteva hadvarim.",
+    "ko": "당연히 나도 갈 거예요.",
+    "en": "Naturally, I'll go too."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "구어의 생략과 대용: ברצון · אני מניח שכן · אני מקווה שלא · את האדום · מי רוצה תה?",
+   "en": "Ellipsis and substitution in speech: ברצון · אני מניח שכן · אני מקווה שלא · האדום · anyone for tea?"
+  },
+  "explain": {
+   "ko": "구어에서는 이미 나온 정보를 반복하지 않고 생략하거나 대용어로 바꿉니다. 'רוצה לבוא? — ברצון, אבל אין לי זמן'(동사 생략). 'תבוא? — אני מניח שכן / אני מקווה שלא'. 형용사 대용: 'אהבתי את החולצה הכחולה, והיא העדיפה את האדומה'. 초대: 'מי רוצה תה?'. 공식 글쓰기에서는 완전한 문장을 씁니다. 예: ברצון, אבל אין לי זמן · אני מניח שכן · אני מקווה שלא. 질문: את רוצה להצטרף אלינו הערב? 대답: ברצון, אבל נשאר לי עבודה.",
+   "en": "In speech, known information is omitted or replaced rather than repeated. רוצה לבוא? — ברצון, אבל אין לי זמן (verb omitted). תבוא? — אני מניח שכן / אני מקווה שלא. Adjectival substitution: אהבתי את החולצה הכחולה, והיא העדיפה את האדומה. Offer: מי רוצה תה? In formal writing use full sentences. Examples: ברצון, אבל אין לי זמן · אני מניח שכן · אני מקווה שלא. Ask: את רוצה להצטרף אלינו הערב? Answer: ברצון, אבל נשאר לי עבודה."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "ברצון",
+     "기꺼이",
+     "ברצון, אבל אין זמן."
+    ],
+    [
+     "אני מניח שכן/שלא",
+     "그렇다고/아니라고 생각",
+     "אני מניח שכן."
+    ],
+    [
+     "את האדום",
+     "빨간 것",
+     "העדפתי את האדומה."
+    ],
+    [
+     "מי רוצה ~?",
+     "~ 드실 분?",
+     "מי רוצה תה?"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "구어를 자연스럽고 간결하게 합니다.",
+    "en": "Makes speech natural and concise."
+   },
+   {
+    "ko": "격식 글에서는 풀어 씁니다.",
+    "en": "Spell out in formal writing."
+   },
+   {
+    "ko": "지시 대상이 분명해야 합니다.",
+    "en": "The referent must be clear."
+   }
+  ],
+  "examples": [
+   {
+    "t": "ברצון, אבל נשאר לי עבודה.",
+    "read": "beratson, aval nishar li avoda.",
+    "ko": "누가 차를 마실래요? — 저요, 부탁해요.",
+    "en": "Anyone for tea? — Yes, please."
+   },
+   {
+    "t": "אני מניח שכן.",
+    "read": "ani maniakh sheken.",
+    "ko": "올 수 있어요? — 가고 싶지만 안 돼요.",
+    "en": "Can you come? — I'd love to, but I can't."
+   },
+   {
+    "t": "אני מקוה שלא ירד גשם.",
+    "read": "ani mekave shelo yered geshem.",
+    "ko": "그가 올까요? — 그럴 것 같아요.",
+    "en": "Will he come? — I suppose so."
+   },
+   {
+    "t": "אני אוהב את הכחל, והיא את האדם.",
+    "read": "ani ohev et hakakhol, vehi et ha'adom.",
+    "ko": "나는 파란 셔츠가 마음에 들어요. 당신은 빨간 걸 좋아하죠?",
+    "en": "I like the blue shirt. You prefer the red one, don't you?"
+   },
+   {
+    "t": "מי רוצה תה?",
+    "read": "mi rotse te?",
+    "ko": "원하시는 분은 그렇게 하셔도 좋습니다.",
+    "en": "Anyone who wishes to may do so."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "רוצה לבוא? — ___, אבל אין לי זמן.",
+    "options": [
+     "ברצון",
+     "ברצינות",
+     "בקושי"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "יבוא? — אני ___ שכן.",
+    "options": [
+     "מניח",
+     "מנוח",
+     "הנחה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "יירד גשם? — אני ___ שלא.",
+    "options": [
+     "מקווה",
+     "קיווה",
+     "תקווה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אהבתי את הכחולה, והיא את ה___.",
+    "options": [
+     "אדומה",
+     "אדום",
+     "אדומים"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "את רוצה להצטרף אלינו הערב?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 오늘 저녁에 함께 가실래요?",
+     "en": "(Question) Would you like to join us tonight?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "ברצון, אבל יש לי עבודה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הוא יתנצל?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 사과할까요?",
+     "en": "(Question) Will he apologise?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אני מניח שכן.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תצטרפי אלינו הערב?"
+      },
+      {
+       "s": "B",
+       "t": "ברצון, אבל נשארה לי עבודה."
+      },
+      {
+       "s": "A",
+       "t": "ומחר?"
+      },
+      {
+       "s": "B",
+       "t": "אני חושבת שזה אפשרי."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 오늘 저녁 같이 갈래?\nB: 가고 싶지만 일이 남았어.\nA: 그럼 내일은?\nB: 그건 괜찮을 것 같아.",
+     "en": "A: Will you join us tonight?\nB: I'd love to, but I've got work left.\nA: What about tomorrow?\nB: I think that should be fine."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה האישה לא יכולה לבוא הערב?",
+      "options": [
+       "נשארה לה עבודה",
+       "היא חולה",
+       "היא בחו\"ל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בדיבור לא חוזרים על מידע ידוע אלא משמיטים אותו או מחליפים אותו בכינויים כמו 'כן', 'לא' ו'האדום'. כך הדיבור נשמע טבעי וקצר. בכתיבה רשמית משתמשים במשפטים מלאים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "구어에서는 이미 알려진 정보를 반복하지 않고 생략하거나 so, not, one 같은 대용어로 바꿉니다. 이렇게 하면 말이 자연스럽고 간결해집니다. 그러나 격식 있는 글에서는 의미가 분명하도록 가능한 한 완전한 형태를 쓰세요.",
+     "en": "In speech, known information is not repeated but omitted or replaced with substitutes such as so, not and one. This makes speech natural and concise. In formal writing, however, use full forms where possible so the meaning is clear."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושה השמטה?",
+      "options": [
+       "הופכת את הדיבור לקצר",
+       "מאריכה",
+       "מבלבלת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אפשר להציע לך תה?"
+      },
+      {
+       "s": "B",
+       "t": "כן, בבקשה."
+      },
+      {
+       "s": "A",
+       "t": "ועם סוכר?"
+      },
+      {
+       "s": "B",
+       "t": "לא, תודה. רק קצת חלב."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "주인: 차 드실래요?\n손님: 좋죠, 부탁해요.\n주인: 설탕은요?\n손님: 아니요, 괜찮아요. 우유만 조금요.",
+     "en": "Host: Would you like some tea?\nGuest: Yes, please.\nHost: And sugar?\nGuest: No, thanks. Just a little milk."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "רק קצת ______",
+      "answers": [
+       "חלב"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "אפשר להציע לך ______",
+      "answers": [
+       "תה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) מי רוצה ___?\n2) תבוא? — ___, אבל אני לא יכול.\n3) יבוא? — אני מניח ___.",
+    "trans": {
+     "ko": "1) 누가 차를 마실래요? 2) 올 수 있어요? — 가고 싶지만 안 돼요. 3) 그가 올까요? — 그럴 것 같아요.",
+     "en": "1) Anyone for tea? 2) Can you come? — I'd love to, but I can't. 3) Will he come? — I suppose so."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מי רוצה ___?",
+      "options": [
+       "תה",
+       "תהה",
+       "תיה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "תבוא? — ___, אבל אני לא יכול.",
+      "options": [
+       "ברצון",
+       "ברצינות",
+       "בקושי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "יבוא? — אני מניח ___.",
+      "options": [
+       "שכן",
+       "שלא",
+       "שגם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הוא לא אהב את הספה הישנה. הוא רצה לקנות (1) חדשה. כששאל את דעת אשתו היא אמרה, 'כן'. איש מהם לא אמר זאת (2), אך כל אחד כבר ידע את דעת (3).",
+    "trans": {
+     "ko": "그는 오래된 소파가 마음에 들지 않았다. 새 것을 사고 싶어 했다. 아내에게 의견을 묻자 \"그렇게 하세요\"라고 했다. 둘 다 말하지 않았지만 서로의 뜻을 이미 알고 있었다.",
+     "en": "He did not like the old sofa. He wanted to buy a new one. When he asked his wife's opinion she said, \"Do so.\" Neither said it aloud, but each already knew the other's meaning."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "אחת",
+       "אחד",
+       "אחרת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "בקול",
+       "בשקט",
+       "בכלל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "השני",
+       "עצמו",
+       "כולם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "בלוג\nסודות השיחה הטבעית\nדוברי שפת אם מקצרים את דבריהם. במקום 'האם אתה רוצה לבוא?', הם אומרים 'בא לך?'. הם גם משמיטים לעתים קרובות מילים חוזרות. שליטה בהשמטה גורמת לדיבור להישמע טבעי.",
+    "trans": {
+     "ko": "블로그\n자연스러운 대화의 비결\n원어민은 말을 줄입니다. 'Do you want to come?' 대신 'Want to come?'이라고 하죠. 'I'd love to'처럼 앞에 나온 동사를 생략하는 습관도 흔합니다. 이런 생략을 익히면 훨씬 자연스럽게 들립니다.",
+     "en": "BLOG\nSecrets of natural conversation\nNative speakers cut their speech short. Instead of 'Do you want to come?', they say 'Want to come?'. They also commonly omit repeated verbs, as in 'I'd love to'. Mastering such ellipsis makes you sound much more natural."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושים דוברי שפת אם?",
+      "options": [
+       "מקצרים את דבריהם",
+       "מאריכים",
+       "שותקים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה עושה שליטה בהשמטה?",
+      "options": [
+       "גורמת לך להישמע טבעי",
+       "מקשה",
+       "מייגעת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הטקסט מסביר שדוברי שפת אם מקצרים את דבריהם. הטקסט מבקר השמטה כלא תקינה. הטקסט אומר ששליטה בהשמטה גורמת לדיבור להישמע טבעי.",
+    "trans": {
+     "ko": "글은 원어민이 말을 줄인다고 설명한다. 글은 생략이 비문법적이라고 비판한다. 글은 생략을 익히면 자연스러워진다고 말한다.",
+     "en": "The text explains that native speakers shorten speech. The text criticises ellipsis as ungrammatical. The text says mastering ellipsis sounds more natural."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "הטקסט מסביר שדוברי שפת אם מקצרים את דבריהם.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "הטקסט מבקר השמטה כלא תקינה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הטקסט נכתב על ידי מורה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "ברצון, אבל נשאר לי עבודה.",
+    "read": "beratson, aval nishar li avoda.",
+    "ko": "올 수 있어요? — 가고 싶지만 일이 있어서요.",
+    "en": "Can you join us? — I'd love to, but I have work.",
+    "situation": {
+     "ko": "to 뒤 반복을 생략할 때",
+     "en": "Dropping the repeated verb after 'to'"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אני מניח שכן.",
+    "read": "ani maniakh sheken.",
+    "ko": "다른 후보도 지원했나요? — 그런 것 같아요.",
+    "en": "Did other candidates apply? — I believe so.",
+    "situation": {
+     "ko": "so로 앞말을 대신할 때",
+     "en": "Substituting with 'so'"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אני מקוה שלא.",
+    "read": "ani mekave shelo.",
+    "ko": "비가 올까요? — 그러지 않기를 바랍니다.",
+    "en": "Will it rain? — I hope not.",
+    "situation": {
+     "ko": "not으로 부정할 때",
+     "en": "Substituting with 'not'"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "מי רוצה תה?",
+    "read": "mi rotse te?",
+    "ko": "저는 작은 것이 마음에 드는데, 큰 것은 비싸서요.",
+    "en": "I like the small one; the big one is too expensive.",
+    "situation": {
+     "ko": "one으로 명사를 대신할 때",
+     "en": "Substituting a noun with 'one'"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "אהבתי את הכחל, והיא את האדם.",
+    "read": "ahavti et hakakhol, vehi et ha'adom.",
+    "ko": "원하시는 분은 그렇게 하셔도 됩니다.",
+    "en": "Anyone who wishes to may do so.",
+    "situation": {
+     "ko": "do so로 동사구를 대신할 때",
+     "en": "Substituting a verb phrase"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "זה מבן מאליו.",
+    "read": "ze muban me'elayv.",
+    "ko": "물론 그 사실은 말할 필요도 없습니다.",
+    "en": "That fact, of course, goes without saying.",
+    "situation": {
+     "ko": "당연한 것을 말할 때",
+     "en": "Stating the obvious"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הבנתי לבד.",
+    "read": "hevanti levad.",
+    "ko": "그런 일을 하신 적 있나요? — 한 번도 없었습니다.",
+    "en": "Have you ever done that? — Never.",
+    "situation": {
+     "ko": "짧은 답으로 말할 때",
+     "en": "Short responses"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "כמובן שכן.",
+    "read": "kamuvan sheken.",
+    "ko": "저녁 어때요? — 좋죠, 몇 시에요?",
+    "en": "Dinner? — Sure, what time?",
+    "situation": {
+     "ko": "구어의 간결한 질문",
+     "en": "Clipped spoken questions"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "קפה? — ברצון ~.",
+    "read": "kafe? — beratson ~.",
+    "ko": "~하고 싶지만 …할 수 없다.",
+    "en": "I'd love to, but ..."
+   },
+   {
+    "id": "w2",
+    "t": "אני מניח שכן ~.",
+    "read": "ani maniakh sheken ~.",
+    "ko": "그렇게 생각한다/아니길 바란다.",
+    "en": "I think/suppose so. / I hope not."
+   },
+   {
+    "id": "w3",
+    "t": "האדם ~.",
+    "read": "ha'adom ~.",
+    "ko": "그것(들) 대신 one(s).",
+    "en": "the red one / the ones I mentioned"
+   },
+   {
+    "id": "w4",
+    "t": "אני מקוה שלא ~.",
+    "read": "ani mekave shelo ~.",
+    "ko": "그렇게 하다.",
+    "en": "do so / do the same"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "구어에서 쓰이는 생략과 대용(do so, so/not, one)을 사용해 4문장 대화를 써 보세요.",
+    "en": "Write a four-line dialogue using spoken ellipsis and substitution (do so, so/not, one)."
+   },
+   "must_include": [
+    {
+     "label": "ברצון",
+     "match": [
+      "ברצון"
+     ]
+    },
+    {
+     "label": "אני מניח שכן",
+     "match": [
+      "אני מניח שכן"
+     ]
+    },
+    {
+     "label": "האדום",
+     "match": [
+      "האדום"
+     ]
+    }
+   ],
+   "model": "קפה? — ברצון. נלך לבית הקפה החדש? — ברצון, אבל אין לי זמן. איזה כוס תשתמש, הכחול או האדום? — האדום. יבוא גם הוא? — אני מניח שכן.",
+   "model_trans": {
+    "ko": "커피 마실래요? — 좋죠. 새 카페에 가 볼까요? — 가고 싶지만 시간이 없어요. 파란 컵과 빨간 컵 중에 어느 걸 쓰시겠어요? — 빨간 걸로요. 그가 올까요? — 그럴 것 같아요.",
+    "en": "Coffee? — I'd love some. Shall we try the new café? — I'd love to, but I haven't time. Which cup will you use, the blue or the red one? — The red one. Will he come? — I suppose so."
+   }
+  }
+ }
+}

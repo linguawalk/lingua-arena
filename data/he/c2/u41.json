@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c2_u41",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 41,
+  "concept": "C2.U41",
+  "status": "live",
+  "title": {
+   "target": "משא ומתן ותבונה דיפלומטית",
+   "ko": "협상과 외교적 완곡함",
+   "en": "Negotiation and diplomatic tact"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "קַרְקַע מֻשְׁתֶּפֶת",
+   "pos": "phrase",
+   "read": "karka mushtefet",
+   "ko": "공통점",
+   "en": "common ground",
+   "ex": {
+    "t": "מצאנו קרקע משתפת.",
+    "read": "matsanu karka mushtefet.",
+    "ko": "우리는 공통점을 찾았어요.",
+    "en": "We found common ground."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לָלֶכֶת לִקְרַאת",
+   "pos": "phrase",
+   "read": "lalekhet likrat",
+   "ko": "중간에서 만나다",
+   "en": "meet halfway",
+   "ex": {
+    "t": "שני הצדדים הלכו לקראת.",
+    "read": "shenei hatsdadim halkhu likrat.",
+    "ko": "양쪽이 중간에서 만나야 해요.",
+    "en": "Both sides must meet halfway."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "קַו אָדֹם",
+   "pos": "phrase",
+   "read": "kav adom",
+   "ko": "넘어서는 안 되는 선",
+   "en": "red line",
+   "ex": {
+    "t": "זה קו אדם.",
+    "read": "ze kav adom.",
+    "ko": "이것은 우리의 넘어서는 안 될 선이에요.",
+    "en": "This is our red line."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "וִיתּוּר",
+   "pos": "noun",
+   "read": "vitur",
+   "ko": "양보",
+   "en": "concession",
+   "ex": {
+    "t": "הוא הציע ויתור.",
+    "read": "hu hitsi'a vitur.",
+    "ko": "그들은 큰 양보를 했어요.",
+    "en": "They made a major concession."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "דִּיפְלוֹמָטִי",
+   "pos": "adj",
+   "read": "diflomati",
+   "ko": "외교적인",
+   "en": "diplomatic",
+   "ex": {
+    "t": "זו תשובה דיפלומטית.",
+    "read": "zo teshuva diflomatit.",
+    "ko": "그는 외교적으로 대답했어요.",
+    "en": "He answered diplomatically."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "קִפָּאוֹן",
+   "pos": "noun",
+   "read": "kipa'on",
+   "ko": "교착 상태",
+   "en": "deadlock",
+   "ex": {
+    "t": "המשא ומתן בקפאון.",
+    "read": "hamasa umatan bekipa'on.",
+    "ko": "협상은 교착 상태에 빠졌어요.",
+    "en": "The negotiation reached a deadlock."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "פְּשָׁרָה",
+   "pos": "noun",
+   "read": "peshara",
+   "ko": "타협",
+   "en": "compromise",
+   "ex": {
+    "t": "הגענו לפשרה.",
+    "read": "higanu lifshara.",
+    "ko": "타협이 필요해요.",
+    "en": "A compromise is necessary."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לְהַצִּיעַ",
+   "pos": "phrase",
+   "read": "lehatsi'a",
+   "ko": "제안하다",
+   "en": "put forward",
+   "ex": {
+    "t": "הוא הציע מתוה.",
+    "read": "hu hitsi'a mitve.",
+    "ko": "새 제안을 내놓았어요.",
+    "en": "We put forward a new proposal."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "הִסְתַּיְּגוּת",
+   "pos": "noun",
+   "read": "histaygut",
+   "ko": "우려",
+   "en": "reservation",
+   "ex": {
+    "t": "יש לנו הסתיגות.",
+    "read": "yesh lanu histaygut.",
+    "ko": "저는 약간의 우려가 있어요.",
+    "en": "I have some reservations."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לְהַגִּיעַ לַהֲסָכָּמָה",
+   "pos": "phrase",
+   "read": "lehagi'a lahasakama",
+   "ko": "합의에 이르다",
+   "en": "reach an agreement",
+   "ex": {
+    "t": "הגענו להסכמה.",
+    "read": "higanu lahasakama.",
+    "ko": "마침내 합의에 이르렀어요.",
+    "en": "We finally reached an agreement."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "협상과 외교적 기술: בכל הכבוד · אני תוהה אם · קרקע משותפת · ללכת לקראת · קו אדום",
+   "en": "Negotiation and diplomatic tact: with respect · I wonder whether · common ground · meet halfway · red line"
+  },
+  "explain": {
+   "ko": "외교적 협상에서는 직접적인 거절 대신 재치 있는 표현을 씁니다. 'בכל הכבוד, אני סבור אחרת'(존중하지만 저는 다르게 봅니다), 'אני תוהה אם נוכל ללכת לקראת'(우리가 서로 양보할 수 있을지), 'קרקע משותפת'(공통 기반), 'קו אדום'(넘을 수 없는 선), 'ויתור'(양보). 일반적인 순서는 공통 기반 → 레드라인 → 양보 → 합의입니다. 예: בכל הכבוד, אני סבור אחרת · יש בינינו קרקע משותפת חשובה · אנחנו מוכנים לוויתור אחד · הגענו להסכמה. 질문: איך מביעים אי הסכמה בנימוס? 대답: בכל הכבוד, אני סבור אחרת.",
+   "en": "In negotiation disagreement is conveyed through tactful expressions instead of direct refusal. בכל הכבוד, אני סבור אחרת (with respect, I take a different view); אני תוהה אם נוכל ללכת לקראת (I wonder whether we could meet halfway); קרקע משותפת (common ground); קו אדום (red line); ויתור (concession). The usual order is common ground → red line → concession → agreement. Examples: בכל הכבוד, אני סבור אחרת · יש בינינו קרקע משותפת חשובה · אנחנו מוכנים לוויתור אחד · הגענו להסכמה. Ask: איך מביעים אי הסכמה בנימוס? Answer: בכל הכבוד, אני סבור אחרת."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "בכל הכבוד",
+     "존중하지만",
+     "בכל הכבוד, אני סבור אחרת."
+    ],
+    [
+     "קרקע משותפת",
+     "공통 기반",
+     "מצאנו קרקע."
+    ],
+    [
+     "קו אדום",
+     "레드라인",
+     "נקודה שלא נחצה."
+    ],
+    [
+     "ויתור",
+     "양보",
+     "הוא הציע ויתור."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "직접 거절을 피합니다.",
+    "en": "Avoid flat refusal."
+   },
+   {
+    "ko": "공통 기반부터 찾습니다.",
+    "en": "Find common ground."
+   },
+   {
+    "ko": "레드라인을 분명히 합니다.",
+    "en": "Make red lines clear."
+   }
+  ],
+  "examples": [
+   {
+    "t": "בכל הכבוד, אני סבור אחרת.",
+    "read": "bekhal hakavod, ani savur akheret.",
+    "ko": "우리는 공통점을 찾았어요.",
+    "en": "We found common ground."
+   },
+   {
+    "t": "יש בינינו קרקע משתפת חשובה.",
+    "read": "yesh beineinu karka mushtefet khashuva.",
+    "ko": "양쪽이 중간에서 만나야 해요.",
+    "en": "Both sides must meet halfway."
+   },
+   {
+    "t": "אנחנו מוכנים לויתור אחד.",
+    "read": "anakhnu mukhanim levitur ekhad.",
+    "ko": "이것은 우리의 넘어서는 안 될 선이에요.",
+    "en": "This is our red line."
+   },
+   {
+    "t": "הגענו להסכמה.",
+    "read": "higanu lahasakama.",
+    "ko": "협상은 교착 상태에 빠졌어요.",
+    "en": "The negotiation reached a deadlock."
+   },
+   {
+    "t": "זה קו אדם.",
+    "read": "ze kav adom.",
+    "ko": "마침내 합의에 이르렀어요.",
+    "en": "We finally reached an agreement."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "בכל ___, אני סבור אחרת.",
+    "options": [
+     "הכבוד",
+     "הכבד",
+     "הכבש"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "מצאנו קרקע ___.",
+    "options": [
+     "משותפת",
+     "קטנה",
+     "ישנה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "שני הצדדים הלכו ___.",
+    "options": [
+     "לקראת",
+     "לאחור",
+     "לבית"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הגענו ל___.",
+    "options": [
+     "הסכמה",
+     "הסכמים",
+     "הסכת"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך מביעים אי הסכמה בנימוס?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 정중하게 이견을 말하려면 어떻게 하나요?",
+     "en": "(Question) How do you disagree politely?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בכל הכבוד, אני סבור אחרת.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מהו 'קו אדום'?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 'red line'은 무엇인가요?",
+     "en": "(Question) What is a 'red line'?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "גבול שאי אפשר לחצות.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "קשה לנו לקבל את התנאי הזה."
+      },
+      {
+       "s": "B",
+       "t": "אני מבין. אבל אני תוהה אם נוכל ללכת לקראת."
+      },
+      {
+       "s": "A",
+       "t": "אפשר ויתור אחד."
+      },
+      {
+       "s": "B",
+       "t": "זה יעזור להגיע להסכמה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 조건은 받아들이기 어렵습니다.\nB: 이해합니다. 그러나 중간에서 만날 수 있을지 궁금합니다.\nA: 한 가지 양보는 가능합니다.\nB: 좋습니다. 그러면 합의에 이를 수 있을 것 같습니다.",
+     "en": "A: This condition is hard for us to accept.\nB: I understand. But I wonder whether we could meet halfway.\nA: One concession is possible.\nB: Good. Then I think we can reach an agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה אפשרי?",
+      "options": [
+       "ויתור אחד",
+       "שני ויתורים",
+       "אף אחד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "במשא ומתן דיפלומטי משתמשים בביטויים עדינים במקום סירוב ישיר. ביטויים כמו 'בכל הכבוד' ו'אני תוהה אם' מבטאים אי הסכמה בנימוס. הסדר הרגיל הוא קרקע משותפת, קווים אדומים, ויתורים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "외교적 협상에서는 직접적인 거절 대신 완곡한 표현을 씁니다. With respect, I wonder whether 같은 표현은 이견을 정중하게 전달합니다. 공통점을 먼저 확인하고, 넘어서는 안 되는 선을 분명히 한 뒤, 서로 양보할 부분을 찾는 것이 일반적인 순서입니다.",
+     "en": "In diplomatic negotiation, tactful expressions are used instead of direct refusal. Expressions such as With respect and I wonder whether convey disagreement politely. The usual order is to confirm common ground first, make clear the red lines, and then look for areas where each side can make concessions."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהו הסדר הרגיל?",
+      "options": [
+       "קרקע משותפת, קווים אדומים, ויתורים",
+       "ויתורים תחילה",
+       "סירוב"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "יש לנו הסתייגויות מהסעיף הזה."
+      },
+      {
+       "s": "B",
+       "t": "מה מדאיג אתכם?"
+      },
+      {
+       "s": "A",
+       "t": "לדעתי הסיכון גדול מדי."
+      },
+      {
+       "s": "B",
+       "t": "אז נתקן את הסעיף."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "대표: 이 조항에는 우려가 있습니다.\n상대: 어떤 점이 걱정이십니까?\n대표: 위험이 너무 크다고 생각합니다.\n상대: 그렇다면 조항을 수정하겠습니다.",
+     "en": "Representative: We have some reservations about this clause.\nCounterpart: What concerns you?\nRepresentative: I think the risk is too great.\nCounterpart: Then we will amend the clause."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "יש לנו ______ מהסעיף הזה",
+      "answers": [
+       "הסתייגויות"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "אז נתקן את ה______",
+      "answers": [
+       "סעיף"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) מצאנו קרקע ___.\n2) שני הצדדים צריכים ללכת ___.\n3) לבסוף הגענו ל___.",
+    "trans": {
+     "ko": "1) 우리는 공통점을 찾았어요. 2) 양쪽이 중간에서 만나야 해요. 3) 마침내 합의에 이르렀어요.",
+     "en": "1) We found common ground. 2) Both sides must meet halfway. 3) We finally reached an agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מצאנו קרקע ___.",
+      "options": [
+       "משותפת",
+       "קטנה",
+       "ישנה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "שני הצדדים צריכים ללכת ___.",
+      "options": [
+       "לקראת",
+       "לאחור",
+       "לבית"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "לבסוף הגענו ל___.",
+      "options": [
+       "הסכמה",
+       "הסכמים",
+       "הסכת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "המשא ומתן הגיע ל(1). אך צד אחד הציע (2). שני הצדדים הלכו בסוף לקראת ו הגיעו ל(3).",
+    "trans": {
+     "ko": "협상은 교착 상태에 빠졌다. 그러나 한쪽이 양보를 제안했다. 양쪽은 마침내 중간에서 만나 합의에 이르렀다.",
+     "en": "The negotiation reached a deadlock. But one side proposed a concession. The two sides finally met halfway and reached an agreement."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "קיפאון",
+       "שמחה",
+       "מנוחה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ויתור",
+       "מחיר",
+       "חג"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "הסכמה",
+       "הסכמים",
+       "הסכת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מדריך דיפלומטי\nאמנות המשא ומתן\nבמשא ומתן מוצאים תחילה קרקע משותפת ומבהירים את הקווים האדומים. מביעים אי הסכמה בנימוס. המטרה היא הסכמה המועילה לשני הצדדים.",
+    "trans": {
+     "ko": "외교 가이드\n협상의 기술\n협상에서는 먼저 공통점을 찾고, 넘어서는 안 되는 선을 분명히 하세요. 그리고 직접적인 거절 대신 '존경을 담아' 같은 표현으로 이견을 전하세요. 서로 이익이 되는 합의를 찾는 것이 목표입니다.",
+     "en": "DIPLOMATIC GUIDE\nThe art of negotiation\nIn negotiation, first find common ground and make your red lines clear. And convey disagreement with phrases such as 'with respect' instead of direct refusal. The aim is to find an agreement that benefits both sides."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה מוצאים קודם?",
+      "options": [
+       "קרקע משותפת",
+       "מחיר",
+       "שם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מהי המטרה?",
+      "options": [
+       "הסכמה המועילה לשני הצדדים",
+       "ניצחון",
+       "סירוב"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "המדריך אומר למצוא קודם קרקע משותפת. המדריך אומר שסירוב ישיר הוא הטוב ביותר. המדריך אומר שהמטרה היא הסכמה המועילה לשני הצדדים.",
+    "trans": {
+     "ko": "가이드는 먼저 공통점을 찾으라고 한다. 가이드는 직접적인 거절이 가장 좋다고 한다. 가이드는 서로 이익이 되는 합의가 목표라고 본다.",
+     "en": "The guide says to find common ground first. The guide says direct refusal is best. The guide says the aim is an agreement that benefits both sides."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "יש למצוא קודם קרקע משותפת.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "סירוב ישיר הוא הטוב ביותר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המדריך נכתב על ידי דיפלומט.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "בכל הכבוד, אני סבור אחרת קצת.",
+    "read": "bekhal hakavod, ani savur akheret ketsat.",
+    "ko": "존경을 담아 말씀드리지만, 저는 다른 견해를 가지고 있습니다.",
+    "en": "With respect, I take a different view.",
+    "situation": {
+     "ko": "정중히 이견을 말할 때",
+     "en": "Politely disagreeing"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "עם זאת, יש בינינו קרקע משתפת חשובה.",
+    "read": "im zot, yesh beineinu karka mushtefet khashuva.",
+    "ko": "제안을 조금 수정하는 것은 어떨까 합니다.",
+    "en": "I wonder whether we might modify the proposal slightly.",
+    "situation": {
+     "ko": "완곡하게 제안할 때",
+     "en": "Suggesting tactfully"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אנחנו מוכנים לויתור אחד בנקדה הזאת.",
+    "read": "anakhnu mukhanim levitur ekhad bankuda hazot.",
+    "ko": "우리는 먼저 공통점을 찾아야 합니다.",
+    "en": "We should first look for common ground.",
+    "situation": {
+     "ko": "접점을 찾을 때",
+     "en": "Seeking common ground"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "בכך נוכל להגיע להסכמה.",
+    "read": "bekhakh nukhal lehagi'a lahasakama.",
+    "ko": "양쪽이 중간에서 만나야 합니다.",
+    "en": "Both sides must meet halfway.",
+    "situation": {
+     "ko": "타협을 요청할 때",
+     "en": "Asking for compromise"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "זה קו אדם.",
+    "read": "ze kav adom.",
+    "ko": "이 조건은 우리에게 넘어서는 안 될 선입니다.",
+    "en": "This condition is a red line for us.",
+    "situation": {
+     "ko": "한계를 밝힐 때",
+     "en": "Stating a limit"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "המשא ומתן בקפאון.",
+    "read": "hamasa umatan bekipa'on.",
+    "ko": "우리는 이 점에서 한 가지 양보를 할 수 있습니다.",
+    "en": "We can make one concession on this point.",
+    "situation": {
+     "ko": "양보할 때",
+     "en": "Making a concession"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הגענו לפשרה.",
+    "read": "higanu lifshara.",
+    "ko": "저는 몇 가지 우려가 있음을 말씀드리고 싶습니다.",
+    "en": "I should like to say that I have some reservations.",
+    "situation": {
+     "ko": "우려를 표명할 때",
+     "en": "Expressing reservations"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "יש לנו הסתיגות.",
+    "read": "yesh lanu histaygut.",
+    "ko": "협상은 이기는 것이 아니라 서로에게 이익이 되는 합의를 찾는 일입니다.",
+    "en": "Negotiation is not about winning but about finding a mutually beneficial agreement.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "בכל הכבוד ~.",
+    "read": "bekhal hakavod ~.",
+    "ko": "존경을 담아, ~.",
+    "en": "With respect, ..."
+   },
+   {
+    "id": "w2",
+    "t": "קרקע משתפת ~.",
+    "read": "karka mushtefet ~.",
+    "ko": "~일지 궁금합니다.",
+    "en": "I wonder whether ..."
+   },
+   {
+    "id": "w3",
+    "t": "ויתור ~.",
+    "read": "vitur ~.",
+    "ko": "양보를 하다.",
+    "en": "make a concession"
+   },
+   {
+    "id": "w4",
+    "t": "הסכמה ~.",
+    "read": "hasakama ~.",
+    "ko": "합의에 이르다.",
+    "en": "reach an agreement"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "정중한 이견, 공통점, 양보, 합의를 포함해 협상 발언 4문장을 써 보세요.",
+    "en": "Write four sentences of negotiation speech including polite disagreement, common ground, a concession and agreement."
+   },
+   "must_include": [
+    {
+     "label": "בכל הכבוד",
+     "match": [
+      "בכל הכבוד"
+     ]
+    },
+    {
+     "label": "קרקע משותפת",
+     "match": [
+      "קרקע משותפת"
+     ]
+    },
+    {
+     "label": "ויתור",
+     "match": [
+      "ויתור"
+     ]
+    },
+    {
+     "label": "הסכמה",
+     "match": [
+      "הסכמה"
+     ]
+    }
+   ],
+   "model": "בכל הכבוד, אני סבור אחרת קצת. עם זאת, יש בינינו קרקע משותפת חשובה. אנחנו מוכנים לוויתור אחד בנקודה הזאת. בכך נוכל להגיע להסכמה.",
+   "model_trans": {
+    "ko": "존경을 담아 말씀드리지만, 저는 약간 다른 견해를 가지고 있습니다. 그러나 우리는 중요한 공통점을 공유하고 있습니다. 우리는 이 점에서 한 가지 양보를 할 용의가 있습니다. 이렇게 하면 합의에 이를 수 있을 것입니다.",
+    "en": "With respect, I take a slightly different view. However, we share important common ground. We are prepared to make one concession on this point. In this way, we should be able to reach an agreement."
+   }
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c2_u16",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 16,
+  "concept": "C2.U16",
+  "status": "live",
+  "title": {
+   "target": "צמדים קבועים",
+   "ko": "고정 짝 표현",
+   "en": "Binomials and fixed pairs"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "בִּגְדוֹל",
+   "pos": "phrase",
+   "read": "bigdol",
+   "ko": "대체로",
+   "en": "by and large",
+   "ex": {
+    "t": "בגדול, התכנית הצליחה.",
+    "read": "bigdol, hatakhnit hitslikha.",
+    "ko": "대체로 그 계획은 성공적이었어요.",
+    "en": "By and large, the plan was a success."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "עֲלִיּוֹת וִירִידוֹת",
+   "pos": "phrase",
+   "read": "aliyot viridot",
+   "ko": "잡동사니",
+   "en": "odds and ends",
+   "ex": {
+    "t": "היו לנו עליות וירידות.",
+    "read": "hayu lanu aliyot viridot.",
+    "ko": "서랍에는 잡동사니가 가득했어요.",
+    "en": "The drawer was full of odds and ends."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "שָׁלֵם וּבָרִיא",
+   "pos": "phrase",
+   "read": "shalem uvari",
+   "ko": "거칠지만 쓸 만한",
+   "en": "rough and ready",
+   "ex": {
+    "t": "הוא חזר שלם ובריא.",
+    "read": "hu khazar shalem uvari.",
+    "ko": "임시방편이지만 쓸 만한 해결책이에요.",
+    "en": "It's a rough and ready solution."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "בְּמוּקְדָּם אוֹ בְּמְאֻחָר",
+   "pos": "phrase",
+   "read": "bemukdam o bemukhar",
+   "ko": "이리저리",
+   "en": "to and fro",
+   "ex": {
+    "t": "האמת תתגלה במוקדם או במאחר.",
+    "read": "ha'emet titgale bemukdam o bemukhar.",
+    "ko": "그는 방 안을 이리저리 걸었어요.",
+    "en": "He paced to and fro in the room."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "יִתְרוֹנוֹת וְחֶסְרוֹנוֹת",
+   "pos": "phrase",
+   "read": "yitronot vekhesronot",
+   "ko": "조만간",
+   "en": "sooner or later",
+   "ex": {
+    "t": "שקלנו יתרונות וחסרונות.",
+    "read": "shakalnu yitronot vekhesronot.",
+    "ko": "조만간 진실이 드러날 거예요.",
+    "en": "Sooner or later the truth will come out."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "הֲלוֹךְ וָשׁוֹב",
+   "pos": "phrase",
+   "read": "halokh vashov",
+   "ko": "우여곡절",
+   "en": "ups and downs",
+   "ex": {
+    "t": "הוא הלך הלוך ושוב.",
+    "read": "hu halakh halokh vashov.",
+    "ko": "그 결혼은 우여곡절을 겪었어요.",
+    "en": "The marriage had its ups and downs."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "זֶה וָזֶה",
+   "pos": "phrase",
+   "read": "ze vaze",
+   "ko": "안전하게",
+   "en": "safe and sound",
+   "ex": {
+    "t": "דברנו על זה וזה.",
+    "read": "dibarnu al ze vaze.",
+    "ko": "그들은 무사히 도착했어요.",
+    "en": "They arrived safe and sound."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "בָּרוּר וְצָלוּל",
+   "pos": "phrase",
+   "read": "barur vetsalul",
+   "ko": "이러니저러니",
+   "en": "this and that",
+   "ex": {
+    "t": "הקול היה ברור וצלול.",
+    "read": "hakol haya barur vetsalul.",
+    "ko": "우리는 이것저것 이야기했어요.",
+    "en": "We talked about this and that."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "דְּבָרִים קְטַנִּים",
+   "pos": "phrase",
+   "read": "devarim ketanim",
+   "ko": "요모조모",
+   "en": "pros and cons",
+   "ex": {
+    "t": "אספתי דברים קטנים.",
+    "read": "asafti devarim ketanim.",
+    "ko": "장단점을 따져 봅시다.",
+    "en": "Let's weigh up the pros and cons."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "גַּס וּמְיֻעָד",
+   "pos": "phrase",
+   "read": "gas umyu'ad",
+   "ko": "확실하고 분명한",
+   "en": "loud and clear",
+   "ex": {
+    "t": "הפתרון גס ומיעד לשמוש.",
+    "read": "hapitaron gas umyu'ad lashimush.",
+    "ko": "메시지는 분명히 전달됐어요.",
+    "en": "The message came across loud and clear."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "고정 짝: בגדול · עליות וירידות · שלם ובריא · במוקדם או במאוחר · יתרונות וחסרונות",
+   "en": "Binomials and fixed pairs: בגדול · עליות וירידות · שלם ובריא · במוקדם או במאוחר · יתרונות וחסרונות"
+  },
+  "explain": {
+   "ko": "고정 짝은 'ו'나 'או'로 이어진 두 단어로 어순이 정해져 있습니다. 'בגדול'(대체로), 'עליות וירידות'(우여곡절), 'שלם ובריא'(무사히), 'במוקדם או במאוחר'(조만간), 'יתרונות וחסרונות'(장단점). 어순을 바꾸면 어색합니다('וחסרונות יתרונות'). 말과 글에 리듬과 자연스러움을 줍니다. 예: בגדול, התוכנית הצליחה · היו לנו עליות וירידות · במוקדם או במאוחר האמת תתגלה. 질문: איך היה הפרויקט בסך הכול? 대답: בגדול, הוא עבר בהצלחה.",
+   "en": "Binomials are fixed pairs of two words linked by ו or או in a set order: בגדול (by and large), עליות וירידות (ups and downs), שלם ובריא (safe and sound), במוקדם או במאוחר (sooner or later), יתרונות וחסרונות (pros and cons). Reversing the order sounds odd. They give speech and writing rhythm. Examples: בגדול, התוכנית הצליחה · היו לנו עליות וירידות · במוקדם או במאוחר האמת תתגלה. Ask: איך היה הפרויקט בסך הכול? Answer: בגדול, הוא עבר בהצלחה."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "בגדול",
+     "대체로",
+     "בגדול, הצליח."
+    ],
+    [
+     "עליות וירידות",
+     "우여곡절",
+     "היו עליות וירידות."
+    ],
+    [
+     "שלם ובריא",
+     "무사히",
+     "חזר שלם ובריא."
+    ],
+    [
+     "במוקדם או במאוחר",
+     "조만간",
+     "האמת תתגלה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "어순은 고정되어 있습니다.",
+    "en": "Word order is fixed."
+   },
+   {
+    "ko": "글에 리듬감을 더합니다.",
+    "en": "Adds rhythm."
+   },
+   {
+    "ko": "통째로 외웁니다.",
+    "en": "Learn as chunks."
+   }
+  ],
+  "examples": [
+   {
+    "t": "בגדול, התכנית הצליחה.",
+    "read": "bigdol, hatakhnit hitslikha.",
+    "ko": "대체로 그 계획은 성공적이었어요.",
+    "en": "By and large, the plan was a success."
+   },
+   {
+    "t": "היו לנו עליות וירידות.",
+    "read": "hayu lanu aliyot viridot.",
+    "ko": "서랍에는 잡동사니가 가득했어요.",
+    "en": "The drawer was full of odds and ends."
+   },
+   {
+    "t": "הוא חזר שלם ובריא.",
+    "read": "hu khazar shalem uvari.",
+    "ko": "조만간 진실이 드러날 거예요.",
+    "en": "Sooner or later the truth will come out."
+   },
+   {
+    "t": "במוקדם או במאחר האמת תתגלה.",
+    "read": "bemukdam o bemukhar ha'emet titgale.",
+    "ko": "우리는 장단점을 따져 봤어요.",
+    "en": "We weighed up the pros and cons."
+   },
+   {
+    "t": "שקלנו יתרונות וחסרונות.",
+    "read": "shakalnu yitronot vekhesronot.",
+    "ko": "그들은 무사히 도착했어요.",
+    "en": "They arrived safe and sound."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___, התוכנית הצליחה.",
+    "options": [
+     "בגדול",
+     "בקטן",
+     "בבית"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "היו לנו עליות ו___.",
+    "options": [
+     "ירידות",
+     "עליות",
+     "ימים"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הוא חזר שלם ו___.",
+    "options": [
+     "בריא",
+     "חולה",
+     "עצוב"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "שקלנו יתרונות ו___.",
+    "options": [
+     "חסרונות",
+     "יתרונות",
+     "מחירים"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך היה הפרויקט בסך הכול?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 프로젝트는 전체적으로 어땠나요?",
+     "en": "(Question) How was the project overall?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בגדול, הוא עבר בהצלחה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מתי תיפתר הבעיה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 문제가 언제 해결될까요?",
+     "en": "(Question) When will the problem be solved?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "במוקדם או במאוחר.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך היה הטיול?"
+      },
+      {
+       "s": "B",
+       "t": "היו בו עליות וירידות, אבל בגדול הוא היה טוב."
+      },
+      {
+       "s": "A",
+       "t": "שמח שחזרת שלם ובריא."
+      },
+      {
+       "s": "B",
+       "t": "כן. במוקדם או במאוחר אסע שוב."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 여행은 어땠어?\nB: 우여곡절이 있었지만 대체로 좋았어.\nA: 무사히 돌아와서 다행이다.\nB: 맞아. 조만간 다시 가고 싶어.",
+     "en": "A: How was the trip?\nB: It had its ups and downs but, by and large, it was good.\nA: I'm glad you got back safe and sound.\nB: Yes. Sooner or later I'd like to go again."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך היה הטיול?",
+      "options": [
+       "טוב עם עליות וירידות",
+       "גרוע",
+       "משעמם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בעברית יש הרבה צמדים קבועים המחוברים ב'ו' או ב'או'. הסדר קבוע, ולכן אמירה בסדר הפוך נשמעת מוזרה. צמדים כאלה נותנים לדיבור ולכתיבה קצב טבעי."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영어에는 and, or로 연결된 고정 짝 표현이 많습니다. 순서가 고정되어 있어서 odds and ends를 ends and odds라고 하면 어색합니다. 이런 표현은 구어와 문어에서 리듬감 있고 자연스러운 느낌을 줍니다.",
+     "en": "English has many fixed pairs linked by and or or. The order is fixed, so saying ends and odds instead of odds and ends sounds odd. Such pairs give speech and writing a rhythmic, natural feel."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הסדר חשוב בצמדים?",
+      "options": [
+       "הוא קבוע",
+       "הוא חופשי",
+       "הוא מתחלף"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "האם תוכל לסכם את הפרשה?"
+      },
+      {
+       "s": "B",
+       "t": "בגדול הכול עבר חלק, אם כי היו עליות וירידות."
+      },
+      {
+       "s": "A",
+       "t": "מה התוכנית הבאה?"
+      },
+      {
+       "s": "B",
+       "t": "נשקול יתרונות וחסרונות ונחליט במוקדם או במאוחר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "진행자: 이번 일을 요약해 주시겠어요?\n손님: 대체로 순조로웠지만 우여곡절도 있었죠.\n진행자: 다음 계획은요?\n손님: 장단점을 따져 보고 조만간 결정할 겁니다.",
+     "en": "Host: Could you sum up this affair?\nGuest: By and large it went smoothly, though there were ups and downs.\nHost: What's the next plan?\nGuest: We'll weigh the pros and cons and decide sooner or later."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "בגדול הכול עבר ______",
+      "answers": [
+       "חלק"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "נחליט במוקדם או ב______",
+      "answers": [
+       "במאוחר"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___, התוכנית הצליחה.\n2) המגירה הייתה מלאה דברים ___.\n3) במוקדם או ___ האמת תתגלה.",
+    "trans": {
+     "ko": "1) 대체로 그 계획은 성공적이었어요. 2) 서랍에는 잡동사니가 가득했어요. 3) 조만간 진실이 드러날 거예요.",
+     "en": "1) By and large, the plan was a success. 2) The drawer was full of odds and ends. 3) Sooner or later the truth will come out."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___, התוכנית הצליחה.",
+      "options": [
+       "בגדול",
+       "בקטן",
+       "בבית"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "המגירה הייתה מלאה דברים ___.",
+      "options": [
+       "קטנים",
+       "גדולים",
+       "יקרים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "במוקדם או ___ האמת תתגלה.",
+      "options": [
+       "במאוחר",
+       "בלילה",
+       "בבוקר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "לחברה היו עליות ו(1) אך בגדול היא (2). המנהלים שקלו יתרונות ו(3) של המוצר החדש. במוקדם או במאוחר תתקבל החלטה.",
+    "trans": {
+     "ko": "그 회사는 우여곡절을 겪었지만 대체로 성공했다. 임원들은 신제품의 장단점을 따져 보았다. 조만간 결정이 내려질 것이다.",
+     "en": "The company had its ups and downs but, by and large, succeeded. The executives weighed the pros and cons of the new product. Sooner or later a decision will be made."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "ירידות",
+       "עליות",
+       "ימים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "הצליחה",
+       "נכשלה",
+       "נסגרה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "חסרונות",
+       "יתרונות",
+       "מחירים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "בלוג\nאמנות הסידור\nדברים קטנים במגירה יהפכו במוקדם או במאוחר לבעיה. שקלו יתרונות וחסרונות וסלקו את המיותר. בגדול, אנו מחזיקים יותר ממה שאנו צריכים.",
+    "trans": {
+     "ko": "블로그\n정리의 기술\n서랍 속 잡동사니는 조만간 문제가 됩니다. 불필요한 물건은 장단점을 따져 정리하세요. 대체로 우리는 필요 이상으로 많이 갖고 있습니다.",
+     "en": "BLOG\nThe art of tidying\nOdds and ends in your drawer will sooner or later become a problem. Weigh the pros and cons and clear out what's unnecessary. By and large, we own more than we need."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יהפוך לבעיה במוקדם או במאוחר?",
+      "options": [
+       "דברים קטנים במגירה",
+       "חפצי ערך",
+       "הספרים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה אומר הטקסט על מה שאנו מחזיקים?",
+      "options": [
+       "יותר ממה שצריך",
+       "פחות ממה שצריך",
+       "בדיוק מה שצריך"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הטקסט אומר שדברים קטנים במגירה יהפכו לבעיה. הטקסט אומר לשמור את כל הפריטים המיותרים. הטקסט אומר שאנו מחזיקים בדרך כלל יותר ממה שצריך.",
+    "trans": {
+     "ko": "글은 서랍 속 잡동사니가 조만간 문제가 된다고 본다. 글은 불필요한 물건을 모두 간직하라고 한다. 글은 대체로 우리가 필요 이상으로 많이 갖고 있다고 본다.",
+     "en": "The text says odds and ends in a drawer will sooner or later become a problem. The text says to keep all unnecessary items. The text says we generally own more than we need."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "דברים קטנים במגירה יהפכו לבעיה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יש לשמור את כל הפריטים המיותרים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הטקסט נכתב על ידי אדריכל.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "לצות שלנו היו עליות וירידות, אבל בגדול הוא הצליח.",
+    "read": "latsevet shelanu hayu aliyot viridot, aval bigdol hu hitsliakh.",
+    "ko": "대체로 직원들은 새 제도에 만족하고 있습니다.",
+    "en": "By and large, staff are satisfied with the new system.",
+    "situation": {
+     "ko": "전반적 평가를 말할 때",
+     "en": "A general assessment"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "במוקדם או במאחר יצא פרויקט חדש.",
+    "read": "bemukdam o bemukhar yetse peroyekt khadash.",
+    "ko": "그의 서랍에는 온갖 잡동사니가 들어 있었습니다.",
+    "en": "His drawer held all sorts of odds and ends.",
+    "situation": {
+     "ko": "잡다한 물건을 말할 때",
+     "en": "Mentioning assorted items"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "לפני כן, נשקל יתרונות וחסרונות.",
+    "read": "lifnei khen, nishkol yitronot vekhesronot.",
+    "ko": "조만간 이 문제는 해결되어야 합니다.",
+    "en": "Sooner or later this problem must be solved.",
+    "situation": {
+     "ko": "불가피함을 말할 때",
+     "en": "Stating inevitability"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אני מקוה שכלם יחזרו שלמים ובריאים.",
+    "read": "ani mekave shekulam yakhzru shelemim uvri'im.",
+    "ko": "우리는 선택의 장단점을 신중히 따져 보았습니다.",
+    "en": "We weighed up the pros and cons of each option carefully.",
+    "situation": {
+     "ko": "비교할 때",
+     "en": "Weighing options"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הקול היה ברור וצלול.",
+    "read": "hakol haya barur vetsalul.",
+    "ko": "그들은 폭풍 속에서도 무사히 돌아왔습니다.",
+    "en": "They returned safe and sound even through the storm.",
+    "situation": {
+     "ko": "무사함을 말할 때",
+     "en": "Stating safety"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "הוא הלך הלוך ושוב.",
+    "read": "hu halakh halokh vashov.",
+    "ko": "그 해결책은 거칠지만 현장에서는 충분히 쓸 만했습니다.",
+    "en": "The solution was rough and ready, but good enough in the field.",
+    "situation": {
+     "ko": "임시방편을 말할 때",
+     "en": "Describing a makeshift solution"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "דברנו על זה וזה.",
+    "read": "dibarnu al ze vaze.",
+    "ko": "우리의 우여곡절 끝에 마침내 성공했습니다.",
+    "en": "After many ups and downs, we finally succeeded.",
+    "situation": {
+     "ko": "과정을 요약할 때",
+     "en": "Summing up a journey"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "אספתי דברים קטנים.",
+    "read": "asafti devarim ketanim.",
+    "ko": "당신의 메시지는 분명하게 전달되었습니다.",
+    "en": "Your message came across loud and clear.",
+    "situation": {
+     "ko": "의사 전달을 확인할 때",
+     "en": "Confirming a message"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "בגדול ~.",
+    "read": "bigdol ~.",
+    "ko": "대체로 / 조만간.",
+    "en": "by and large / sooner or later"
+   },
+   {
+    "id": "w2",
+    "t": "במוקדם או במאחר ~.",
+    "read": "bemukdam o bemukhar ~.",
+    "ko": "장단점.",
+    "en": "pros and cons"
+   },
+   {
+    "id": "w3",
+    "t": "יתרונות וחסרונות ~.",
+    "read": "yitronot vekhesronot ~.",
+    "ko": "무사히.",
+    "en": "safe and sound"
+   },
+   {
+    "id": "w4",
+    "t": "עליות וירידות ~.",
+    "read": "aliyot viridot ~.",
+    "ko": "우여곡절.",
+    "en": "ups and downs"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "고정 짝 표현(by and large, sooner or later, pros and cons, ups and downs)을 사용해 4문장을 써 보세요.",
+    "en": "Write four sentences using binomials (by and large, sooner or later, pros and cons, ups and downs)."
+   },
+   "must_include": [
+    {
+     "label": "בגדול",
+     "match": [
+      "בגדול"
+     ]
+    },
+    {
+     "label": "במוקדם או במאוחר",
+     "match": [
+      "במוקדם או במאוחר"
+     ]
+    },
+    {
+     "label": "יתרונות וחסרונות",
+     "match": [
+      "יתרונות וחסרונות"
+     ]
+    },
+    {
+     "label": "עליות וירידות",
+     "match": [
+      "עליות וירידות"
+     ]
+    }
+   ],
+   "model": "לצוות שלנו היו עליות וירידות, אבל בגדול הוא הצליח. במוקדם או במאוחר יצא פרויקט חדש. לפני כן נשקול יתרונות וחסרונות. אני מקווה שכולם יחזרו שלמים ובריאים.",
+   "model_trans": {
+    "ko": "우리 팀은 우여곡절이 많았지만 대체로 잘 해냈어요. 조만간 새 프로젝트가 시작될 거예요. 그 전에 장단점을 따져 봐야 해요. 모두 무사히 마무리하면 좋겠어요.",
+    "en": "Our team had many ups and downs but, by and large, did well. Sooner or later a new project will begin. Before that, we need to weigh the pros and cons. I hope everyone finishes safe and sound."
+   }
+  }
+ }
+}

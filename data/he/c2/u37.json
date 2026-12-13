@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c2_u37",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 37,
+  "concept": "C2.U37",
+  "status": "live",
+  "title": {
+   "target": "תיאור שיטת מחקר",
+   "ko": "연구 방법론 서술",
+   "en": "Describing research methodology"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "מִשְׁתַּתְּפִים",
+   "pos": "noun",
+   "read": "mishtatfim",
+   "ko": "연구 참여자",
+   "en": "participants",
+   "ex": {
+    "t": "היו שלושים משתתפים.",
+    "read": "hayu sheloshim mishtatfim.",
+    "ko": "참여자는 서른 명이었어요.",
+    "en": "There were thirty participants."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "דְּגִימָה",
+   "pos": "noun",
+   "read": "degima",
+   "ko": "표집",
+   "en": "sampling",
+   "ex": {
+    "t": "הדגימה היתה אקראית.",
+    "read": "hadgima hayta akra'it.",
+    "ko": "표집은 무작위로 이루어졌어요.",
+    "en": "Sampling was random."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "אִסּוּף נְתוּנִים",
+   "pos": "phrase",
+   "read": "isuf netunim",
+   "ko": "자료 수집",
+   "en": "data collection",
+   "ex": {
+    "t": "אסוף הנתונים נערך בשאלון.",
+    "read": "isuf hantunim na'arakh beshe'elon.",
+    "ko": "자료 수집은 설문으로 진행됐어요.",
+    "en": "Data collection was conducted by questionnaire."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "תֹּקֶף",
+   "pos": "phrase",
+   "read": "tokef",
+   "ko": "분석되다",
+   "en": "be analysed",
+   "ex": {
+    "t": "תקף המחקר.",
+    "read": "tokef hamekhkar.",
+    "ko": "결과는 통계적으로 분석되었어요.",
+    "en": "The results were analysed statistically."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מַהֵימָנוּת",
+   "pos": "noun",
+   "read": "maheimanut",
+   "ko": "타당도",
+   "en": "validity",
+   "ex": {
+    "t": "מהימנות המדד.",
+    "read": "maheimanut hamadad.",
+    "ko": "도구의 타당도를 확인했어요.",
+    "en": "We checked the validity of the instrument."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "מִגְבָּלָה",
+   "pos": "noun",
+   "read": "migbala",
+   "ko": "신뢰도",
+   "en": "reliability",
+   "ex": {
+    "t": "זו מגבלה.",
+    "read": "zo migbala.",
+    "ko": "측정의 신뢰도는 높았어요.",
+    "en": "The reliability of the measure was high."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "גֹּדֶל מִדְגָּם",
+   "pos": "noun",
+   "read": "godel midgam",
+   "ko": "한계",
+   "en": "limitation",
+   "ex": {
+    "t": "גדל המדגם קטן.",
+    "read": "godel hamidgam katan.",
+    "ko": "이 연구에는 한계가 있어요.",
+    "en": "This study has limitations."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "קְבוּצַת בִּקֹּרֶת",
+   "pos": "phrase",
+   "read": "kevutsat bikoret",
+   "ko": "표본 크기",
+   "en": "sample size",
+   "ex": {
+    "t": "השוינו לקבוצת בקרת.",
+    "read": "hishvinu likvutsat bikoret.",
+    "ko": "표본 크기가 작았어요.",
+    "en": "The sample size was small."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "אִשּׁוּר אֶתִּי",
+   "pos": "phrase",
+   "read": "ishur eti",
+   "ko": "통제 집단",
+   "en": "control group",
+   "ex": {
+    "t": "המחקר קבל אשור אתי.",
+    "read": "hamekhkar kibel ishur eti.",
+    "ko": "통제 집단과 비교했어요.",
+    "en": "We compared with a control group."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "שְׁאֵלוֹן",
+   "pos": "phrase",
+   "read": "she'elon",
+   "ko": "윤리적 승인",
+   "en": "ethical approval",
+   "ex": {
+    "t": "מלאו שאלון.",
+    "read": "milu she'elon.",
+    "ko": "연구는 윤리적 승인을 받았어요.",
+    "en": "The study received ethical approval."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "연구 방법 기술: משתתפים · דגימה · איסוף נתונים · נותחו · תוקף · מגבלות",
+   "en": "Describing research methodology: participants · sampling · data collection · analysed · validity · limitations"
+  },
+  "explain": {
+   "ko": "연구 방법은 다른 연구자가 재현할 수 있을 만큼 구체적이어야 합니다. 순서: 참가자, 표집, 자료 수집, 분석, 윤리 승인. 보통 수동태와 과거 시제를 씁니다: 'נבחרו שלושים משתתפים באקראי', 'הנתונים נאספו באמצעות שאלון', 'התוצאות נותחו סטטיסטית'. 타당도(תוקף)는 정확성, 신뢰도(מהימנות)는 일관성입니다. 한계(מגבלה)도 정직하게 밝힙니다. 예: נבחרו שלושים משתתפים באקראי · הנתונים נאספו באמצעות שאלון · התוצאות נותחו סטטיסטית. 질문: מה כולל פרק השיטה? 대답: משתתפים, איסוף נתונים וניתוח.",
+   "en": "The methodology must be specific enough for others to replicate. Order: participants, sampling, data collection, analysis, ethical approval. The passive and past tense are usual: נבחרו שלושים משתתפים באקראי, הנתונים נאספו באמצעות שאלון, התוצאות נותחו סטטיסטית. Validity (תוקף) is accuracy, reliability (מהימנות) consistency. State limitations (מגבלה) honestly. Examples: נבחרו שלושים משתתפים באקראי · הנתונים נאספו באמצעות שאלון · התוצאות נותחו סטטיסטית. Ask: מה כולל פרק השיטה? Answer: משתתפים, איסוף נתונים וניתוח."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "נבחרו באקראי",
+     "무작위로 선발",
+     "שלושים משתתפים."
+    ],
+    [
+     "נאספו באמצעות שאלון",
+     "설문으로 수집",
+     "הנתונים נאספו."
+    ],
+    [
+     "נותחו סטטיסטית",
+     "통계적으로 분석",
+     "התוצאות נותחו."
+    ],
+    [
+     "מגבלה",
+     "한계",
+     "המדגם קטן."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "수동태와 과거 시제를 씁니다.",
+    "en": "Passive and past."
+   },
+   {
+    "ko": "구체적으로 씁니다.",
+    "en": "Be specific."
+   },
+   {
+    "ko": "한계를 정직하게 밝힙니다.",
+    "en": "State limits."
+   }
+  ],
+  "examples": [
+   {
+    "t": "נבחרו שלושים משתתפים באקראי.",
+    "read": "nivkharu sheloshim mishtatfim be'akra'i.",
+    "ko": "참여자는 서른 명이었어요.",
+    "en": "There were thirty participants."
+   },
+   {
+    "t": "הנתונים נאספו באמצעות שאלון.",
+    "read": "hantunim ne'esfu be'emtsa'ut she'elon.",
+    "ko": "자료 수집은 설문으로 진행됐어요.",
+    "en": "Data collection was conducted by questionnaire."
+   },
+   {
+    "t": "התוצאות נתחו סטטיסטית.",
+    "read": "hatotsa'ot nutkhu setatistit.",
+    "ko": "결과는 통계적으로 분석되었어요.",
+    "en": "The results were analysed statistically."
+   },
+   {
+    "t": "גדל המדגם קטן וזו מגבלה.",
+    "read": "godel hamidgam katan vezo migbala.",
+    "ko": "이 연구에는 한계가 있어요.",
+    "en": "This study has limitations."
+   },
+   {
+    "t": "המחקר קבל אשור אתי.",
+    "read": "hamekhkar kibel ishur eti.",
+    "ko": "연구는 윤리적 승인을 받았어요.",
+    "en": "The study received ethical approval."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "נבחרו שלושים משתתפים ___.",
+    "options": [
+     "באקראי",
+     "בבוקר",
+     "בכסף"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "הנתונים ___ באמצעות שאלון.",
+    "options": [
+     "נאספו",
+     "אספו",
+     "אוסף"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "התוצאות נותחו ___.",
+    "options": [
+     "סטטיסטית",
+     "בעצלות",
+     "בקול"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "זו ___ של המחקר.",
+    "options": [
+     "מגבלה",
+     "מגבעת",
+     "מגרש"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה כולל פרק השיטה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 방법론 부분에는 무엇이 들어가나요?",
+     "en": "(Question) What goes in the methodology section?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "משתתפים, איסוף נתונים וניתוח.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "במה נבדלים תוקף ומהימנות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 타당도와 신뢰도는 어떻게 다른가요?",
+     "en": "(Question) How do validity and reliability differ?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "תוקף הוא דיוק; מהימנות היא עקביות.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך בחרתם את המשתתפים?"
+      },
+      {
+       "s": "B",
+       "t": "בחרנו שלושים באקראי."
+      },
+      {
+       "s": "A",
+       "t": "ואיך אספתם את הנתונים?"
+      },
+      {
+       "s": "B",
+       "t": "בשאלון, ונתחנו אותם סטטיסטית."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 참여자는 어떻게 선정했어?\nB: 무작위로 서른 명을 뽑았어.\nA: 자료는 어떻게 수집했어?\nB: 설문지로 모았고 통계적으로 분석했어.",
+     "en": "A: How did you select the participants?\nB: We drew thirty at random.\nA: How did you collect the data?\nB: By questionnaire, and we analysed it statistically."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך נותחו הנתונים?",
+      "options": [
+       "סטטיסטית",
+       "בעל פה",
+       "ביד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "יש לכתוב את פרק השיטה בפירוט מספיק כדי שחוקרים אחרים יוכלו לשחזר את המחקר. מתארים משתתפים, דגימה, איסוף נתונים, ניתוח ומגבלות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "방법론은 다른 연구자가 같은 연구를 재현할 수 있을 만큼 구체적이어야 합니다. 참여자, 표집, 자료 수집, 분석 방법, 윤리적 승인을 순서대로 서술하고, 마지막에 연구의 한계를 솔직하게 밝혀야 합니다.",
+     "en": "The methodology must be specific enough for other researchers to replicate the study. Describe participants, sampling, data collection, analysis and ethical approval in order, and finally acknowledge the study's limitations honestly."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יאפשר פרק השיטה?",
+      "options": [
+       "לחוקרים אחרים לשחזר",
+       "לדלג",
+       "להמציא"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה היה גודל המדגם?"
+      },
+      {
+       "s": "B",
+       "t": "שלושים."
+      },
+      {
+       "s": "A",
+       "t": "האם אפשר להכליל את התוצאות?"
+      },
+      {
+       "s": "B",
+       "t": "יש מגבלות, ולכן נדרשת זהירות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "심사위원: 표본 크기는 얼마였나요?\n연구자: 서른 명이었습니다.\n심사위원: 일반화가 가능한가요?\n연구자: 한계가 있으므로 신중해야 합니다.",
+     "en": "Reviewer: What was the sample size?\nResearcher: Thirty.\nReviewer: Can the results be generalised?\nResearcher: There are limitations, so caution is needed."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "יש מגבלות, ולכן נדרשת ______",
+      "answers": [
+       "זהירות"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "מה היה גודל ה______",
+      "answers": [
+       "מדגם"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) היו שלושים ___.\n2) איסוף הנתונים נערך ב___.\n3) התוצאות נותחו ___.",
+    "trans": {
+     "ko": "1) 참여자는 서른 명이었어요. 2) 자료 수집은 설문으로 진행됐어요. 3) 결과는 통계적으로 분석되었어요.",
+     "en": "1) There were thirty participants. 2) Data collection was conducted by questionnaire. 3) The results were analysed statistically."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "היו שלושים ___.",
+      "options": [
+       "משתתפים",
+       "משקאות",
+       "מחשבים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "איסוף הנתונים נערך ב___.",
+      "options": [
+       "שאלון",
+       "שלג",
+       "שולחן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "התוצאות נותחו ___.",
+      "options": [
+       "סטטיסטית",
+       "בעצלות",
+       "בקול"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "המחקר קיבל אישור (1). המשתתפים חולקו לקבוצת ניסוי ולקבוצת (2). גודל המדגם הקטן מקשה (3) את הממצאים.",
+    "trans": {
+     "ko": "연구는 윤리적 승인을 받았다. 참여자는 실험 집단과 통제 집단으로 나뉘었다. 표본 크기가 작아서 결과를 일반화하기 어렵다.",
+     "en": "The study received ethical approval. Participants were divided into an experimental group and a control group. The small sample size makes it difficult to generalise the results."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "אתי",
+       "אישי",
+       "אחרון"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ביקורת",
+       "בית",
+       "בוקר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "להכליל",
+       "לשכוח",
+       "לברוח"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מדריך לשיטות מחקר\nעקרונות לתיאור שיטה\nאת השיטה מתארים בדרך כלל בסביל ובזמן עבר. כתבו באופן מפורט כדי שאחרים יוכלו לשחזר. הודו במגבלות בכנות.",
+    "trans": {
+     "ko": "연구 방법 가이드\n방법론 서술의 원칙\n방법론은 수동태와 과거 시제로 서술하는 것이 일반적입니다. 독자가 연구를 재현할 수 있도록 구체적으로 쓰되 불필요한 세부는 생략하세요. 한계는 숨기지 말고 솔직하게 밝히세요.",
+     "en": "RESEARCH METHODS GUIDE\nPrinciples of describing methodology\nMethodology is generally described in the passive and the past tense. Write specifically so that readers can replicate the study, but omit unnecessary detail. Do not hide limitations; acknowledge them honestly."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך מתארים שיטה?",
+      "options": [
+       "בסביל ובזמן עבר",
+       "בעתיד",
+       "בציווי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה יש לעשות עם מגבלות?",
+      "options": [
+       "להודות בהן בכנות",
+       "להסתיר",
+       "למחוק"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "המדריך אומר שמתארים שיטה בסביל ובזמן עבר. המדריך אומר להסתיר מגבלות. המדריך אומר לכתוב בפירוט.",
+    "trans": {
+     "ko": "가이드는 방법론을 수동태와 과거 시제로 서술하는 것이 일반적이라고 본다. 가이드는 한계를 숨기라고 한다. 가이드는 독자가 재현할 수 있도록 구체적으로 쓰라고 한다.",
+     "en": "The guide says methodology is generally described in the passive and past tense. The guide says to hide limitations. The guide says to write specifically so readers can replicate."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "מתארים שיטה בסביל ובזמן עבר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יש להסתיר מגבלות.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המדריך פורסם בשנה שעברה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "נבחרו שלושים משתתפים באקראי.",
+    "read": "nivkharu sheloshim mishtatfim be'akra'i.",
+    "ko": "참여자 서른 명은 무작위로 선정되었습니다.",
+    "en": "Thirty participants were selected at random.",
+    "situation": {
+     "ko": "표집을 서술할 때",
+     "en": "Describing sampling"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "הנתונים נאספו באמצעות שאלון.",
+    "read": "hantunim ne'esfu be'emtsa'ut she'elon.",
+    "ko": "자료는 설문지를 통해 수집되었습니다.",
+    "en": "Data were collected by means of a questionnaire.",
+    "situation": {
+     "ko": "자료 수집을 서술할 때",
+     "en": "Describing data collection"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "התוצאות נתחו סטטיסטית.",
+    "read": "hatotsa'ot nutkhu setatistit.",
+    "ko": "결과는 통계적으로 분석되었습니다.",
+    "en": "The results were analysed statistically.",
+    "situation": {
+     "ko": "분석을 서술할 때",
+     "en": "Describing analysis"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "גדל המדגם הקטן הוא מגבלה.",
+    "read": "godel hamidgam hakatan hu migbala.",
+    "ko": "도구의 타당도와 신뢰도를 사전에 확인했습니다.",
+    "en": "The validity and reliability of the instrument were checked in advance.",
+    "situation": {
+     "ko": "도구를 서술할 때",
+     "en": "Describing the instrument"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "המחקר קבל אשור אתי.",
+    "read": "hamekhkar kibel ishur eti.",
+    "ko": "실험 집단과 통제 집단을 비교했습니다.",
+    "en": "The experimental and control groups were compared.",
+    "situation": {
+     "ko": "설계를 서술할 때",
+     "en": "Describing the design"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "מלאו שאלון.",
+    "read": "milu she'elon.",
+    "ko": "연구는 기관의 윤리적 승인을 받았습니다.",
+    "en": "The study received ethical approval from the institution.",
+    "situation": {
+     "ko": "윤리를 서술할 때",
+     "en": "Describing ethics"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "השוינו לקבוצת בקרת.",
+    "read": "hishvinu likvutsat bikoret.",
+    "ko": "표본 크기가 작아 결과를 일반화하기 어렵습니다.",
+    "en": "The small sample size makes it difficult to generalise the results.",
+    "situation": {
+     "ko": "한계를 서술할 때",
+     "en": "Describing limitations"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "תקף המחקר.",
+    "read": "tokef hamekhkar.",
+    "ko": "방법론은 다른 연구자가 재현할 수 있을 만큼 구체적이어야 합니다.",
+    "en": "The methodology must be specific enough for other researchers to replicate it.",
+    "situation": {
+     "ko": "원칙을 말할 때",
+     "en": "Stating a principle"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "נבחרו ~ באקראי.",
+    "read": "nivkharu ~ be'akra'i.",
+    "ko": "무작위로 선정되다.",
+    "en": "be selected at random"
+   },
+   {
+    "id": "w2",
+    "t": "שאלון ~.",
+    "read": "she'elon ~.",
+    "ko": "통계적으로 분석되다.",
+    "en": "be analysed statistically"
+   },
+   {
+    "id": "w3",
+    "t": "נתחו ~.",
+    "read": "nutkhu ~.",
+    "ko": "일반화하기 어렵다.",
+    "en": "be difficult to generalise"
+   },
+   {
+    "id": "w4",
+    "t": "מגבלה ~.",
+    "read": "migbala ~.",
+    "ko": "재현할 수 있다.",
+    "en": "be replicable"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 연구의 방법론과 한계를 4문장으로 서술해 보세요. (수동태 사용)",
+    "en": "Describe the methodology and limitations of an imaginary study in four sentences, using the passive."
+   },
+   "must_include": [
+    {
+     "label": "נבחרו באקראי",
+     "match": [
+      "נבחרו שלושים משתתפים באקראי"
+     ]
+    },
+    {
+     "label": "שאלון",
+     "match": [
+      "שאלון"
+     ]
+    },
+    {
+     "label": "נותחו",
+     "match": [
+      "נותחו"
+     ]
+    },
+    {
+     "label": "מגבלה",
+     "match": [
+      "מגבלה"
+     ]
+    }
+   ],
+   "model": "נבחרו שלושים משתתפים באקראי. הנתונים נאספו באמצעות שאלון. התוצאות נותחו סטטיסטית. גודל המדגם הקטן הוא מגבלה.",
+   "model_trans": {
+    "ko": "참여자 서른 명이 무작위로 선정되었습니다. 자료는 설문지를 통해 수집되었습니다. 결과는 통계적으로 분석되었습니다. 표본 크기가 작은 것이 한계입니다.",
+    "en": "Thirty participants were selected at random. Data were collected by means of a questionnaire. The results were analysed statistically. The small sample size is a limitation."
+   }
+  }
+ }
+}

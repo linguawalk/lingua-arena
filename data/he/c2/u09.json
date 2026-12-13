@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c2_u09",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c2",
+  "unit": 9,
+  "concept": "C2.U09",
+  "status": "live",
+  "title": {
+   "target": "מבנה מידע וכובד סופי",
+   "ko": "정보 구조와 문장 균형",
+   "en": "Information structure and end-weight"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "מֵידָע יָדוּעַ",
+   "pos": "noun",
+   "read": "meida yadu'a",
+   "ko": "이미 알려진 정보",
+   "en": "given information",
+   "ex": {
+    "t": "המידע הידוע בא ראשון.",
+    "read": "hameida hayadu'a ba rishon.",
+    "ko": "문장은 보통 이미 알려진 정보로 시작해요.",
+    "en": "A sentence usually starts with given information."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "מֵידָע חָדָשׁ",
+   "pos": "noun",
+   "read": "meida khadash",
+   "ko": "새 정보",
+   "en": "new information",
+   "ex": {
+    "t": "המידע החדש בא בסוף.",
+    "read": "hameida hekhadash ba basof.",
+    "ko": "새 정보는 문장 끝에 오는 경향이 있어요.",
+    "en": "New information tends to come at the end."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "כֹּבֶד סוֹפִי",
+   "pos": "noun",
+   "read": "koved sofi",
+   "ko": "문미 중점",
+   "en": "end-weight",
+   "ex": {
+    "t": "כבד סופי חשוב.",
+    "read": "koved sofi khashuv.",
+    "ko": "긴 구는 문미 중점 원칙에 따라 뒤로 가요.",
+    "en": "Long phrases move to the end by end-weight."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "טָמוּן ב",
+   "pos": "verb",
+   "read": "tamun v",
+   "ko": "후치하다",
+   "en": "extrapose",
+   "ex": {
+    "t": "הבעיה טמונה בלוח.",
+    "read": "habaya temuna baluakh.",
+    "ko": "긴 주어를 뒤로 보내면 읽기 쉬워져요.",
+    "en": "Extraposing a long subject makes it easier to read."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "בָּרוּר שֶׁ",
+   "pos": "adj",
+   "read": "barur she",
+   "ko": "정돈된",
+   "en": "well-ordered",
+   "ex": {
+    "t": "ברור שהעלויות יעלו.",
+    "read": "barur sheha'aluyot ya'alu.",
+    "ko": "잘 정돈된 글은 읽기 쉬워요.",
+    "en": "A well-ordered text is easy to read."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "הָאָמוּר לְעֵיל",
+   "pos": "noun",
+   "read": "ha'amur le'eil",
+   "ko": "강조점",
+   "en": "focal point",
+   "ex": {
+    "t": "האמור לעיל חשוב.",
+    "read": "ha'amur le'eil khashuv.",
+    "ko": "문장의 강조점은 끝에 있어요.",
+    "en": "The focal point of a sentence lies at the end."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מַעֲבָר",
+   "pos": "adj",
+   "read": "ma'avar",
+   "ko": "앞서 말한",
+   "en": "aforementioned",
+   "ex": {
+    "t": "המעבר חלק.",
+    "read": "hama'avar khalak.",
+    "ko": "앞서 말한 문제를 다시 보죠.",
+    "en": "Let us revisit the aforementioned problem."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "נְקֻדַּת מוֹקֵד",
+   "pos": "phrase",
+   "read": "nekudat moked",
+   "ko": "유도하다",
+   "en": "lead into",
+   "ex": {
+    "t": "זו נקדת המוקד.",
+    "read": "zo nekudat hamoked.",
+    "ko": "서론은 본론으로 이끌어요.",
+    "en": "The introduction leads into the main body."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "מְסֻדָּר",
+   "pos": "noun",
+   "read": "mesudar",
+   "ko": "전환",
+   "en": "transition",
+   "ex": {
+    "t": "הטקסט מסדר.",
+    "read": "hatekst mesudar.",
+    "ko": "단락 사이의 전환이 매끄러워요.",
+    "en": "The transition between paragraphs is smooth."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "קְפִיצָה",
+   "pos": "noun",
+   "read": "kefitsa",
+   "ko": "비약",
+   "en": "leap",
+   "ex": {
+    "t": "יש קפיצה בהגיון.",
+    "read": "yesh kefitsa bahigayon.",
+    "ko": "논리에 비약이 있어요.",
+    "en": "There is a leap in the logic."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "정보 구조: ידוע–חדש · כובד סופי · ברור ש~ · יש ~ ש · טמון ב~",
+   "en": "Information structure: given–new · end-weight · it is clear that · there is · lies in"
+  },
+  "explain": {
+   "ko": "문장은 보통 이미 아는 정보에서 새 정보로 흐르고, 가장 중요한 정보는 끝에 둡니다(끝 강조). 긴 구절은 문장 끝으로 옮깁니다(끝 무게 원리). 'יש ~ ש' (존재문)과 'ברור ש ~ / מפתיע ש ~'(외치문)이 이를 돕습니다. 'טמון ב ~'(~에 있다), 'האמור לעיל'(앞서 언급한). 예: יש פגם חמור אחד בתוכנית הזאת · ברור שהעלויות עלולות לעלות בהרבה · לב הבעיה טמון בלוח הזמנים. 질문: מה הבעיה בתוכנית הזאת? 대답: יש בה פגם חמור אחד.",
+   "en": "Sentences flow from given to new information, and the most important information goes at the end (end-weight). Long phrases move to the end. Existential יש ~ ש and extraposed ברור ש ~ / מפתיע ש ~ help. טמון ב ~ = lies in; האמור לעיל = aforementioned. Examples: יש פגם חמור אחד בתוכנית הזאת · ברור שהעלויות עלולות לעלות בהרבה · לב הבעיה טמון בלוח הזמנים. Ask: מה הבעיה בתוכנית הזאת? Answer: יש בה פגם חמור אחד."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "יש ~ ש ~",
+     "존재문",
+     "יש פגם אחד חמור."
+    ],
+    [
+     "ברור ש ~",
+     "~는 분명하다",
+     "ברור שהעלויות יעלו."
+    ],
+    [
+     "טמון ב ~",
+     "~에 있다",
+     "הבעיה טמונה בלוח."
+    ],
+    [
+     "האמור לעיל",
+     "앞서 언급한",
+     "האמור לעיל חשוב."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "긴 주어는 문미로 보냅니다.",
+    "en": "Move long subjects to the end."
+   },
+   {
+    "ko": "핵심은 마지막에 둡니다.",
+    "en": "Put the key point last."
+   },
+   {
+    "ko": "문장 사이를 매끄럽게 잇습니다.",
+    "en": "Link sentences smoothly."
+   }
+  ],
+  "examples": [
+   {
+    "t": "יש פגם חמור אחד בתכנית הזאת.",
+    "read": "yesh pegam khamur ekhad batakhnit hazot.",
+    "ko": "그가 돌아오지 않았다는 사실은 놀라웠어요.",
+    "en": "It was surprising that he had not returned."
+   },
+   {
+    "t": "ברור שהעלויות עלולות לעלות בהרבה.",
+    "read": "barur sheha'aluyot alulot la'alot beharbe.",
+    "ko": "그 정책이 실패한 이유는 여러 가지가 있어요.",
+    "en": "There are several reasons why the policy failed."
+   },
+   {
+    "t": "לב הבעיה טמון בלוח הזמנים.",
+    "read": "lev habaya tamun beluakh hazmanim.",
+    "ko": "선생님이 학생들에게 흥미로운 책 한 권을 추천했어요.",
+    "en": "The teacher recommended to the students an interesting book on linguistics."
+   },
+   {
+    "t": "הבעיה האמורה לעיל עלולה לפגע במסקנה.",
+    "read": "habaya ha'amura le'eil alula lifgo'a bamaskana.",
+    "ko": "그들이 모든 서류를 제출할 필요가 있다는 점은 분명해요.",
+    "en": "It is clear that they need to submit all the documents."
+   },
+   {
+    "t": "המעבר בין הפסקאות חלק.",
+    "read": "hama'avar bein hapsaka'ot khalak.",
+    "ko": "이 논문의 장점은 그 방법론의 정교함에 있어요.",
+    "en": "The strength of this paper lies in the sophistication of its methodology."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ פגם חמור אחד בתוכנית.",
+    "options": [
+     "יש",
+     "היה",
+     "אין"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ שהעלויות עלולות לעלות.",
+    "options": [
+     "ברור",
+     "ברורה",
+     "בורר"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הבעיה ___ בלוח הזמנים.",
+    "options": [
+     "טמונה",
+     "טמון",
+     "טומנת"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "הבעיה ___ לעיל עלולה לפגוע.",
+    "options": [
+     "האמורה",
+     "אמורה",
+     "אמר"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הבעיה בתוכנית הזאת?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 계획의 문제는 무엇인가요?",
+     "en": "(Question) What is the problem with this plan?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "יש בה פגם חמור אחד.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מהו יתרונו של המאמר הזה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 논문의 장점은 무엇인가요?",
+     "en": "(Question) What is the strength of this paper?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "יתרונו טמון בנתונים.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הטקסט הזה קשה לקריאה. למה?"
+      },
+      {
+       "s": "B",
+       "t": "הנושא ארוך מדי. נסה להעביר את החלק הארוך לסוף."
+      },
+      {
+       "s": "A",
+       "t": "למשל?"
+      },
+      {
+       "s": "B",
+       "t": "'הפתיע אותנו שהוא עזב' במקום משפט ארוך בראשו."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 이 글을 읽기 어려워. 왜 그럴까?\nB: 주어가 너무 길어서 그래. 긴 부분은 뒤로 보내 봐.\nA: 예를 들면?\nB: 'That he left surprised us' 대신 'It surprised us that he left'처럼.",
+     "en": "A: This text is hard to read. Why?\nB: The subject is too long. Try moving the long part to the end.\nA: For example?\nB: Like 'It surprised us that he left' instead of 'That he left surprised us'."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הטקסט קשה לקריאה?",
+      "options": [
+       "הנושא ארוך מדי",
+       "הוא קצר",
+       "הוא ישן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "משפטים נוטים לזרום ממידע ידוע לחדש. לפי עקרון הכובד הסופי, צירופים ארוכים עוברים לסוף. משפט קיום ומשפט עם 'ברור ש' עוזרים לכך."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "영어 문장은 대체로 이미 아는 정보에서 새 정보로 흐릅니다. 긴 구는 문장 뒤로 옮기는 문미 중점 원칙을 따릅니다. 존재문 there is나 후치 It is ... that은 새로운 정보를 효과적으로 도입합니다.",
+     "en": "English sentences generally flow from known to new information. Long phrases move to the end by the end-weight principle. Existential there is and extraposed It is ... that introduce new information effectively."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "לאן עובר מידע חדש?",
+      "options": [
+       "לסוף המשפט",
+       "לתחילתו",
+       "נמחק"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הסבר את מבנה המאמר שלך."
+      },
+      {
+       "s": "B",
+       "t": "המבוא מציג את הבעיה ומוביל אל הגוף."
+      },
+      {
+       "s": "A",
+       "t": "המעברים חלקים?"
+      },
+      {
+       "s": "B",
+       "t": "כל פסקה עוברת ממידע ידוע לחדש."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 논문의 구조를 설명해 주세요.\n학생: 서론은 문제를 소개하고 본론으로 이끕니다.\n교수: 전환은 매끄럽습니까?\n학생: 네, 각 단락은 앞선 정보에서 새로운 정보로 이어집니다.",
+     "en": "Professor: Please explain the structure of your paper.\nStudent: The introduction presents the problem and leads into the main body.\nProfessor: Are the transitions smooth?\nStudent: Yes, each paragraph moves from given to new information."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "המבוא מוביל אל ה______",
+      "answers": [
+       "גוף"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "כל פסקה עוברת ממידע ידוע ל______ חדש",
+      "answers": [
+       "מידע"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ מפתיע שהוא לא חזר.\n2) ___ כמה סיבות לכישלון המדיניות.\n3) חוזקו של המאמר ___ בשיטתו.",
+    "trans": {
+     "ko": "1) 그가 돌아오지 않았다는 건 놀라웠어요. 2) 그 정책이 실패한 이유는 여러 가지예요. 3) 이 논문의 장점은 방법론의 정교함에 있어요.",
+     "en": "1) It was surprising that he had not returned. 2) There are several reasons why the policy failed. 3) The strength of this paper lies in the sophistication of its methodology."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ מפתיע שהוא לא חזר.",
+      "options": [
+       "היה",
+       "הייתה",
+       "יהיה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ כמה סיבות לכישלון המדיניות.",
+      "options": [
+       "יש",
+       "היה",
+       "אין"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "חוזקו של המאמר ___ בשיטתו.",
+      "options": [
+       "טמון",
+       "טמונה",
+       "טומן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "(1) כמה בעיות בדוח הזה. הגדולה ביותר (2) במקור הלא ברור של הנתונים. הבעיה (3) לעיל עלולה לפגוע במהימנות המסקנה.",
+    "trans": {
+     "ko": "이 보고서에는 몇 가지 문제가 있다. 가장 큰 문제는 자료의 출처가 불분명하다는 점이다. 앞서 말한 문제는 결론의 신뢰성을 해칠 수 있다. 따라서 자료를 다시 확인하는 것이 필요하다.",
+     "en": "There are several problems in this report. The biggest lies in the unclear source of the data. The aforementioned problem may undermine the reliability of the conclusion. It is therefore necessary to recheck the data."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "יש",
+       "היה",
+       "אין"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "טמונה",
+       "טמון",
+       "טומנת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "האמורה",
+       "אמורה",
+       "אמר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "טיפ לכתיבה\nמשפטים שקל לקרוא\nקוראים מוצאים קל לעקוב אחר טקסט שעובר ממידע ידוע לחדש. העבירו נושאים ארוכים לסוף ושימו את הנקודה העיקרית בסוף המשפט.",
+    "trans": {
+     "ko": "글쓰기 팁\n읽기 쉬운 문장\n독자는 이미 아는 정보에서 새로운 정보로 흐르는 글을 쉽게 읽습니다. 긴 주어는 뒤로 보내고, 핵심은 문장 끝에 두세요. 이렇게 하면 문장이 균형 잡히고 명확해집니다.",
+     "en": "WRITING TIP\nSentences that read easily\nReaders find it easy to follow text that moves from given to new information. Move long subjects to the end and place the key point last. This makes sentences balanced and clear."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה קל לקוראים לעקוב אחריו?",
+      "options": [
+       "טקסט שעובר מידע ידוע לחדש",
+       "טקסט מבולבל",
+       "טקסט קצר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "איפה יש לשים את הנקודה העיקרית?",
+      "options": [
+       "בסוף המשפט",
+       "בתחילתו",
+       "באמצעו"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הטקסט אומר שקוראים מוצאים קל לעקוב אחר טקסט מידע ידוע לחדש. הטקסט ממליץ להשאיר נושאים ארוכים בתחילה. הטקסט ממליץ לשים את הנקודה העיקרית בסוף.",
+    "trans": {
+     "ko": "글은 독자가 이미 아는 정보에서 새 정보로 흐르는 글을 읽기 쉽다고 말한다. 글은 긴 주어를 앞에 두라고 권한다. 글은 핵심을 문장 끝에 두라고 권한다.",
+     "en": "The text says readers find given-to-new text easy to follow. The text advises keeping long subjects at the start. The text advises placing the key point at the end."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "קוראים מוצאים קל לעקוב אחר טקסט מידע ידוע לחדש.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יש להשאיר נושאים ארוכים בתחילה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הטקסט נכתב לתלמידים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "יש פגם חמור אחד בתכנית הזאת.",
+    "read": "yesh pegam khamur ekhad batakhnit hazot.",
+    "ko": "그가 제안을 거절했다는 사실은 놀라웠습니다.",
+    "en": "It was surprising that he turned down the proposal.",
+    "situation": {
+     "ko": "긴 주어를 후치할 때",
+     "en": "Extraposing a long subject"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "ברור שהעלויות עלולות לעלות בהרבה.",
+    "read": "barur sheha'aluyot alulot la'alot beharbe.",
+    "ko": "이 문제에는 여러 가지 원인이 있습니다.",
+    "en": "There are several causes of this problem.",
+    "situation": {
+     "ko": "존재문으로 새 정보를 도입할 때",
+     "en": "Introducing new information with 'there'"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "לב הבעיה טמון בלוח הזמנים.",
+    "read": "lev habaya tamun beluakh hazmanim.",
+    "ko": "이 연구의 가치는 새로운 데이터를 제시했다는 점에 있습니다.",
+    "en": "The value of this study lies in the new data it presents.",
+    "situation": {
+     "ko": "문미에 핵심을 둘 때",
+     "en": "Placing the key point last"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "הבעיה האמורה לעיל חשובה.",
+    "read": "habaya ha'amura le'eil khashuva.",
+    "ko": "그는 팀 전체에 매우 중요한 정보를 전달했습니다.",
+    "en": "He passed on to the whole team some information of great importance.",
+    "situation": {
+     "ko": "긴 목적어를 뒤로 보낼 때",
+     "en": "Moving a long object to the end"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "המעבר בין הפסקאות חלק.",
+    "read": "hama'avar bein hapsaka'ot khalak.",
+    "ko": "앞서 언급한 문제로 돌아가 보겠습니다.",
+    "en": "Let us return to the aforementioned problem.",
+    "situation": {
+     "ko": "앞선 정보를 가리킬 때",
+     "en": "Referring back to given information"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "הטקסט מסדר.",
+    "read": "hatekst mesudar.",
+    "ko": "이 접근법에는 한 가지 심각한 결점이 있습니다.",
+    "en": "There is one serious flaw in this approach.",
+    "situation": {
+     "ko": "새 정보를 도입할 때",
+     "en": "Introducing a new point"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "זו נקדת המוקד.",
+    "read": "zo nekudat hamoked.",
+    "ko": "그 문제를 해결한 것은 바로 이 새로운 방법이었습니다.",
+    "en": "It was this new method that solved the problem.",
+    "situation": {
+     "ko": "분열문으로 초점을 줄 때",
+     "en": "Using a cleft for focus"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "יש קפיצה בהגיון.",
+    "read": "yesh kefitsa bahigayon.",
+    "ko": "이 글의 목적은 두 가지 접근을 비교하는 것입니다.",
+    "en": "The aim of this essay is to compare the two approaches.",
+    "situation": {
+     "ko": "문미에 중요한 정보를 두는 구조",
+     "en": "A balanced, end-focused structure"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "יש פגם אחד ~.",
+    "read": "yesh pegam ekhad ~.",
+    "ko": "~라는 것은 …이다 (후치).",
+    "en": "It is ... that ..."
+   },
+   {
+    "id": "w2",
+    "t": "ברור ש~.",
+    "read": "barur she~.",
+    "ko": "~이(가) 있다 (존재).",
+    "en": "There is/are ..."
+   },
+   {
+    "id": "w3",
+    "t": "טמון ב~.",
+    "read": "tamun v~.",
+    "ko": "가치/문제는 ~에 있다.",
+    "en": "The strength/problem lies in ..."
+   },
+   {
+    "id": "w4",
+    "t": "האמור לעיל ~.",
+    "read": "ha'amur le'eil ~.",
+    "ko": "앞서 말한 ~.",
+    "en": "the aforementioned ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "정보 구조(문미 중점, 후치, there is)를 사용해 문제를 분석하는 4문장을 써 보세요.",
+    "en": "Write four sentences analysing a problem, using information structure (end-weight, extraposition, there is)."
+   },
+   "must_include": [
+    {
+     "label": "יש פגם אחד",
+     "match": [
+      "יש פגם אחד"
+     ]
+    },
+    {
+     "label": "ברור ש",
+     "match": [
+      "ברור ש"
+     ]
+    },
+    {
+     "label": "טמון ב",
+     "match": [
+      "טמון ב"
+     ]
+    },
+    {
+     "label": "האמור לעיל",
+     "match": [
+      "האמור לעיל"
+     ]
+    }
+   ],
+   "model": "יש פגם אחד חמור בתוכנית הזאת. ברור שהעלויות עלולות לעלות הרבה מעבר לצפוי. לב הבעיה טמון בלוח זמנים צפוף מדי. כדי לצמצם את האמור לעיל, יש להאריך אותו.",
+   "model_trans": {
+    "ko": "이 계획에는 한 가지 심각한 결점이 있어요. 비용이 예상보다 훨씬 높아질 수 있다는 점은 분명해요. 문제의 핵심은 일정이 지나치게 빡빡하다는 데 있어요. 앞서 말한 위험을 줄이려면 단계별로 진행하는 것이 바람직해요.",
+    "en": "There is one serious flaw in this plan. It is clear that costs could rise far above expectation. The crux of the problem lies in the schedule being too tight. To reduce the aforementioned risk, it is advisable to proceed in stages."
+   }
+  }
+ }
+}
