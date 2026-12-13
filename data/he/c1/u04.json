@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "id": "he_c1_u04",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 4,
+  "concept": "C1.U04",
+  "status": "live",
+  "title": {
+   "target": "השמטה והחלפה",
+   "ko": "생략과 대용",
+   "en": "Ellipsis and substitution"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "חֲזָרָה",
+   "pos": "noun",
+   "read": "khazara",
+   "ko": "반복",
+   "en": "repetition",
+   "ex": {
+    "t": "אפשר להמנע מחזרה.",
+    "read": "efshar lehimana mekhazara.",
+    "ko": "글에서 불필요한 반복을 피하세요.",
+    "en": "Avoid unnecessary repetition in writing."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "תַּמְצִיתִי",
+   "pos": "adj",
+   "read": "tamtsiti",
+   "ko": "간결한",
+   "en": "concise",
+   "ex": {
+    "t": "המשפט תמציתי.",
+    "read": "hamishpat tamtsiti.",
+    "ko": "간결한 문장이 더 설득력이 있어요.",
+    "en": "Concise sentences are more persuasive."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "לְהַשְׁמִיט",
+   "pos": "verb",
+   "read": "lehashmit",
+   "ko": "생략하다",
+   "en": "omit",
+   "ex": {
+    "t": "אפשר להשמיט את הפעל.",
+    "read": "efshar lehashmit et hapo'al.",
+    "ko": "문맥으로 알 수 있으면 단어를 생략해도 돼요.",
+    "en": "You may omit words that are clear from context."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לְהַחֲלִיף",
+   "pos": "verb",
+   "read": "lehakhalif",
+   "ko": "대신하다",
+   "en": "substitute",
+   "ex": {
+    "t": "החלפתי אותו בכנוי.",
+    "read": "hakhlafti oto bekhinuy.",
+    "ko": "대명사가 명사를 대신해요.",
+    "en": "A pronoun substitutes for a noun."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "הֶקְשֵׁר",
+   "pos": "noun",
+   "read": "heksher",
+   "ko": "문맥",
+   "en": "context",
+   "ex": {
+    "t": "ההקשר ברור.",
+    "read": "haheksher barur.",
+    "ko": "문맥에 따라 뜻이 달라져요.",
+    "en": "The meaning changes with context."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לְהַבְהִיר",
+   "pos": "verb",
+   "read": "lehavhir",
+   "ko": "명확하게 하다",
+   "en": "clarify",
+   "ex": {
+    "t": "אבקש להבהיר.",
+    "read": "avakesh lehavhir.",
+    "ko": "그녀는 질문을 명확히 했어요.",
+    "en": "She clarified the question."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "כַּאֲמוּר",
+   "pos": "adj",
+   "read": "ka'amur",
+   "ko": "앞서 언급한",
+   "en": "aforementioned",
+   "ex": {
+    "t": "כאמור לעיל, הישיבה נדחתה.",
+    "read": "ka'amur le'eil, hayshiva nidkhata.",
+    "ko": "앞서 언급한 문제를 해결해야 해요.",
+    "en": "We must resolve the aforementioned issue."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "בְּהַתְאָמָה",
+   "pos": "adv",
+   "read": "behatama",
+   "ko": "각각",
+   "en": "respectively",
+   "ex": {
+    "t": "המנהלים יטפלו בעצוב ובפתוח בהתאמה.",
+    "read": "hamnahalim yetaplu be'itsuv uvfituakh behatama.",
+    "ko": "두 사람은 각각 의사와 변호사예요.",
+    "en": "They are a doctor and a lawyer respectively."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְהַנִּיחַ",
+   "pos": "verb",
+   "read": "lehaniakh",
+   "ko": "추측하다",
+   "en": "presume",
+   "ex": {
+    "t": "אני מניח שכן.",
+    "read": "ani maniakh sheken.",
+    "ko": "나는 그가 올 거라고 추측해요.",
+    "en": "I presume that he will come."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "כְּלוֹמַר",
+   "pos": "phrase",
+   "read": "kelomar",
+   "ko": "다시 말해",
+   "en": "in other words",
+   "ex": {
+    "t": "כלומר, זה יקר.",
+    "read": "kelomar, ze yakar.",
+    "ko": "다시 말해 우리는 계획을 바꿔야 해요.",
+    "en": "In other words, we need to change the plan."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "생략과 대용: כן / לא · אחד · זה · לעשות זאת · בהתאמה · כאמור",
+   "en": "Ellipsis and substitution: כן / לא · אחד · זה · לעשות זאת · בהתאמה · כאמור"
+  },
+  "explain": {
+   "ko": "히브리어는 반복을 피하려고 대용어와 생략을 씁니다. '그렇다/아니다'의 대용은 'אני חושב שכן / שלא' (I think so / not). 가산명사의 'one'은 'את הכחול, את הלבן'처럼 지시어로 받거나 명사를 생략하고 'אחד'를 씁니다: 'אני מעדיף את הלבן'. 앞 동사를 받는 'do so'는 'לעשות זאת / לעשות כן': מי שרוצה לעבור יכול לעשות זאת. 'respectively'는 'בהתאמה', '앞서 말했듯'은 'כאמור לעיל'. 병렬 구문에서는 두 번째 동사를 생략합니다: 'אני אשתה תה וחברי קפה'. 예: אני חושב שכן. 질문: איזה מחשב קנית? 대답: את השחור עם המסך הגדול.",
+   "en": "Hebrew avoids repetition with substitution and ellipsis. A short answer replaces a clause: אני חושב שכן / שלא (I think so / not). A countable noun is dropped and the demonstrative or an adjective remains: אני מעדיף את הלבן; אחד replaces a noun. 'Do so' is לעשות זאת / לעשות כן: מי שרוצה לעבור יכול לעשות זאת. Respectively = בהתאמה; as mentioned = כאמור לעיל. In coordination the second verb is omitted: אני אשתה תה וחברי קפה. Example: אני חושב שכן. Ask: איזה מחשב קנית? Answer: את השחור עם המסך הגדול."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "אני חושב שכן / שלא",
+     "그렇다고 / 아니라고 생각한다",
+     "הוא יבוא? אני חושב שכן."
+    ],
+    [
+     "את הלבן / אחד + 형용사",
+     "명사 대신 (one)",
+     "אני מעדיף את הלבן."
+    ],
+    [
+     "לעשות זאת / כן",
+     "그렇게 하다 (do so)",
+     "מי שרוצה יכול לעשות זאת."
+    ],
+    [
+     "בהתאמה / כאמור",
+     "각각 / 앞서 말했듯",
+     "כאמור לעיל."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "반복되는 동사는 생략합니다.",
+    "en": "Drop a repeated verb."
+   },
+   {
+    "ko": "'כן / לא'는 절 전체를 대신합니다.",
+    "en": "כן / לא replaces a whole clause."
+   },
+   {
+    "ko": "'בהתאמה'는 대응을 나타냅니다.",
+    "en": "בהתאמה marks correspondence."
+   }
+  ],
+  "examples": [
+   {
+    "t": "אני חושב שכן.",
+    "read": "ani khoshev sheken.",
+    "ko": "그가 올 것 같아요? — 그럴 것 같아요.",
+    "en": "Do you think he'll come? — I think so."
+   },
+   {
+    "t": "אני מעדיף את הלבן.",
+    "read": "ani ma'adif et halavan.",
+    "ko": "낡은 차는 팔고 새 것을 샀어요.",
+    "en": "I sold my old car and bought a new one."
+   },
+   {
+    "t": "מי שרוצה לעבר, יכול לעשות זאת.",
+    "read": "mi sherotse la'avor, yakhol la'asot zot.",
+    "ko": "원하는 대로 하셔도 됩니다.",
+    "en": "You may do as you wish."
+   },
+   {
+    "t": "המנהלים יטפלו בעצוב ובפתוח בהתאמה.",
+    "read": "hamnahalim yetaplu be'itsuv uvfituakh behatama.",
+    "ko": "가라고 했지만 그는 가지 않으려 했어요.",
+    "en": "I told him to go, but he didn't want to."
+   },
+   {
+    "t": "אני אשתה תה וחברי קפה.",
+    "read": "ani eshte te vakhaveri kafe.",
+    "ko": "A는 의사이고 B는 변호사예요, 각각.",
+    "en": "A and B are a doctor and a lawyer respectively."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הוא יבוא? — אני חושב ___.",
+    "options": [
+     "שכן",
+     "שכנה",
+     "שכנים"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אני מעדיף את ה___.",
+    "options": [
+     "לבן",
+     "לבנה",
+     "לבנים"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "מי שרוצה יכול לעשות ___.",
+    "options": [
+     "זאת",
+     "זה",
+     "אלה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "המנהלים יטפלו בעיצוב ובפיתוח ___.",
+    "options": [
+     "בהתאמה",
+     "בהתאם",
+     "בהתאמות"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איזה מחשב נייד קנית?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 새 노트북은 어떤 것을 샀어요?",
+     "en": "(Question) Which laptop did you buy?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "את השחור עם המסך הגדול.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אתה חושב שהוא יגיע לפגישה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그가 회의에 올 것 같아요?",
+     "en": "(Question) Do you think he'll come to the meeting?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אני לא חושב שכן.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה נראה יותר טוב, החולצה הכחולה או הלבנה?"
+      },
+      {
+       "s": "B",
+       "t": "אני חושב שהכחולה נראית טוב יותר."
+      },
+      {
+       "s": "A",
+       "t": "דווקא אני מעדיף את הלבנה."
+      },
+      {
+       "s": "B",
+       "t": "למה לא לקנות את שתיהן? יש מבצע."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 파란 셔츠랑 흰 셔츠 중에 뭐가 나아?\nB: 나는 파란 것이 더 좋아 보여.\nA: 사실 나는 흰 것이 더 끌려.\nB: 그럼 두 개 다 사지 그래? 할인 중이야.",
+     "en": "A: Which looks better, the blue shirt or the white one?\nB: I think the blue one looks better.\nA: Actually, I prefer the white one.\nB: Why not buy both? They're on sale."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה מציע הדובר?",
+      "options": [
+       "לקנות את שתי החולצות",
+       "לא לקנות",
+       "לחכות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הערה לגבי הפגישה. כאמור לעיל, הפגישה הועברה ליום שישי. מי שלא יכול להגיע מתבקש להודיע מראש; מי שלא יכול לעשות זאת, שיעביר נציג. הפרטים יישלחו בדוא\"ל."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "회의 일정에 대해 안내드립니다. 앞서 언급한 대로 회의는 금요일로 옮겨졌습니다. 참석이 어려운 분은 미리 알려 주시고, 그렇게 하실 수 없으면 대리인을 보내 주세요. 자세한 내용은 이메일로 보내 드리겠습니다.",
+     "en": "A note about the meeting. As mentioned above, the meeting has moved to Friday. If you can't attend, please let us know in advance; if you can't do so, send a representative. Details will follow by email."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "לאיזה יום הועברה הפגישה?",
+      "options": [
+       "ליום שישי",
+       "ליום ראשון",
+       "ליום שלישי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אפשר להזמין?"
+      },
+      {
+       "s": "B",
+       "t": "סלט גדול ומרק קטן, בבקשה."
+      },
+      {
+       "s": "A",
+       "t": "משהו לשתות?"
+      },
+      {
+       "s": "B",
+       "t": "אני אשתה תה וחברי קפה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 주문하시겠어요?\n손님: 샐러드는 큰 것으로, 수프는 작은 것으로 주세요.\n직원: 음료는요?\n손님: 저는 차를, 친구는 커피를 마실게요.",
+     "en": "Waiter: Would you like to order?\nCustomer: A large salad and a small soup, please.\nWaiter: Anything to drink?\nCustomer: I'll have tea and my friend coffee."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הלקוח יזמין סלט ______",
+      "answers": [
+       "גדול"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "החבר ישתה ______",
+      "answers": [
+       "קפה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הוא יבוא? — אני חושב ___.\n2) מכרתי את הרכב הישן וקניתי חדש. אני אוהב את ה___.\n3) ביקשתי ממנו ללכת, אבל הוא לא רצה ___.",
+    "trans": {
+     "ko": "1) 그가 올 것 같아요? — 그럴 것 같아요. 2) 낡은 차는 팔고 새 것을 샀어요. 3) 가라고 했지만 그는 가고 싶어 하지 않았어요.",
+     "en": "1) Do you think he'll come? — I think so. 2) I sold my old car and bought a new one. 3) I told him to go, but he didn't want to."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הוא יבוא? — אני חושב ___.",
+      "options": [
+       "שכן",
+       "שכנה",
+       "שכנים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מכרתי את הרכב הישן וקניתי חדש. אני אוהב את ה___.",
+      "options": [
+       "חדש",
+       "חדשה",
+       "חדשים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ביקשתי ממנו ללכת, אבל הוא לא רצה ___.",
+      "options": [
+       "לעשות זאת",
+       "לעשות",
+       "עשה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "בדקנו שתי הצעות. הראשונה זולה יותר והשנייה מהירה (1). אם ישאלו אותי במה לבחור, אני אומר את (2). אני מאמין ש(3) כך כדאי יותר בטווח הארוך.",
+    "trans": {
+     "ko": "우리는 두 개의 제안을 검토했습니다. 첫 번째는 비용이 적게 들고 두 번째는 시간이 적게 걸립니다. 어느 쪽을 선택할지 묻는다면 저는 첫 번째 것이라고 대답하겠습니다. 그렇게 하는 것이 장기적으로 더 이익이라고 생각합니다.",
+     "en": "We reviewed two proposals. The first is cheaper and the second quicker. If asked which to choose, I would say the first one. I believe doing so is more profitable in the long term."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "יותר",
+       "מאוד",
+       "פחות"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "הראשונה",
+       "הראשון",
+       "ראשונה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "לעשות",
+       "עשיתי",
+       "עושה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "דוא\"ל\nעדכון לפרויקט\nכאמור לעיל, מועד הפרויקט הוארך. חברי הצוות יגישו כל אחד את הדוח שלו. שני האחראים יטפלו בעיצוב ובפיתוח בהתאמה. אשמח לשמוע אם יש שאלות.",
+    "trans": {
+     "ko": "이메일\n프로젝트 변경 안내\n앞서 언급한 대로 프로젝트 마감이 연장되었습니다. 팀원은 각자 자신의 보고서를 제출해 주세요. 담당자 두 명은 각각 디자인과 개발을 맡습니다. 궁금한 점이 있으면 그렇게 해 주세요.",
+     "en": "EMAIL\nProject update\nAs mentioned above, the project deadline has been extended. Team members should submit their own reports. The two leads will handle design and development respectively. If you have questions, please let us know."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה עודכן הפרויקט?",
+      "options": [
+       "המועד הוארך",
+       "הצוות פוטר",
+       "הוא בוטל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מי מטפל בעיצוב ובפיתוח?",
+      "options": [
+       "שני האחראים בהתאמה",
+       "המנכ\"ל",
+       "כל הצוות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "מועד הפרויקט הוארך. חברי הצוות חייבים להגיש דוח משותף. יש שני אחראים.",
+    "trans": {
+     "ko": "프로젝트 마감이 연장되었다. 팀원들은 보고서를 함께 제출해야 한다. 담당자는 두 명이다.",
+     "en": "The project deadline has been extended. Team members must submit a joint report. There are two people in charge."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "מועד הפרויקט הוארך.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "חברי הצוות חייבים להגיש דוח משותף.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הפרויקט יבוטל.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "אני חושב שכן.",
+    "read": "ani khoshev sheken.",
+    "ko": "비가 올까요? — 그렇지 않을 거예요.",
+    "en": "Will it rain? — I don't think so.",
+    "situation": {
+     "ko": "대답에서 so/not을 쓸 때",
+     "en": "Using so/not in an answer"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אני לא חושב שכן.",
+    "read": "ani lo khoshev sheken.",
+    "ko": "저는 빨간 것보다 파란 것이 더 좋아요.",
+    "en": "I prefer the blue one to the red one.",
+    "situation": {
+     "ko": "one/ones로 반복을 피할 때",
+     "en": "Avoiding repetition with one/ones"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אני מעדיף את הגדול.",
+    "read": "ani ma'adif et hagadol.",
+    "ko": "그녀는 가고 싶어 했지만 저는 그러고 싶지 않았어요.",
+    "en": "She wanted to go, but I didn't want to.",
+    "situation": {
+     "ko": "to로 동사구를 생략할 때",
+     "en": "Omitting a verb phrase after to"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "מי שרוצה יכול לעשות זאת.",
+    "read": "mi sherotse yakhol la'asot zot.",
+    "ko": "그렇게 해도 되지만 굳이 그럴 필요는 없어요.",
+    "en": "You can do so, but you needn't.",
+    "situation": {
+     "ko": "do so로 반복을 피할 때",
+     "en": "Using do so"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "המנהלים יטפלו בכך בהתאמה.",
+    "read": "hamnahalim yetaplu bekhakh behatama.",
+    "ko": "앞서 언급한 대로 일정이 변경되었습니다.",
+    "en": "As mentioned above, the schedule has changed.",
+    "situation": {
+     "ko": "공식 글에서 앞 내용을 가리킬 때",
+     "en": "Referring back in formal text"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "כאמור לעיל, הישיבה נדחתה.",
+    "read": "ka'amur le'eil, hayshiva nidkhata.",
+    "ko": "저는 커피를, 그는 차를 마셨어요.",
+    "en": "I had coffee and he tea.",
+    "situation": {
+     "ko": "gapping으로 간결하게 쓸 때",
+     "en": "Gapping for concision"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אני אשתה תה וחברי קפה.",
+    "read": "ani eshte te vakhaveri kafe.",
+    "ko": "가능하면 일찍 오세요.",
+    "en": "Come early if possible.",
+    "situation": {
+     "ko": "문장 일부를 생략할 때",
+     "en": "Reducing a clause"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "כלומר, זה יקר.",
+    "read": "kelomar, ze yakar.",
+    "ko": "다시 말해, 우리는 방향을 바꿔야 합니다.",
+    "en": "In other words, we must change direction.",
+    "situation": {
+     "ko": "요약해서 정리할 때",
+     "en": "Rephrasing to summarise"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "אני בחרתי את הגדול ~.",
+    "read": "ani bakharti et hagadol ~.",
+    "ko": "~라고 생각해요 (so).",
+    "en": "I think/hope/suppose so."
+   },
+   {
+    "id": "w2",
+    "t": "אני חושב שכן ~.",
+    "read": "ani khoshev sheken ~.",
+    "ko": "~하지 않을 것 같아요 (not).",
+    "en": "I hope/suppose/guess not."
+   },
+   {
+    "id": "w3",
+    "t": "מי שרוצה יכול לעשות זאת ~.",
+    "read": "mi sherotse yakhol la'asot zot ~.",
+    "ko": "그것 (one/ones).",
+    "en": "the red one / the blue ones"
+   },
+   {
+    "id": "w4",
+    "t": "בהתאמה ~.",
+    "read": "behatama ~.",
+    "ko": "그렇게 하다 (do so).",
+    "en": "You may do so."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "대용 표현과 생략을 써서 반복을 줄인 글을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences that avoid repetition using substitution and ellipsis."
+   },
+   "must_include": [
+    {
+     "label": "אחד / הגדול",
+     "match": [
+      "הגדול",
+      "אחד"
+     ]
+    },
+    {
+     "label": "אני חושב ש",
+     "match": [
+      "חושב שכן",
+      "חשבתי שכן",
+      "לא חשבתי"
+     ]
+    },
+    {
+     "label": "לעשות זאת",
+     "match": [
+      "לעשות זאת"
+     ]
+    },
+    {
+     "label": "בהתאמה",
+     "match": [
+      "בהתאמה"
+     ]
+    }
+   ],
+   "model": "בחרתי את הגדול מבין שני המשרדים. עמיתיי אמרו שהקטן שקט יותר, אבל לא חשבתי שכן. מי שרוצה לעבור יכול לעשות זאת. שני המשרדים נמצאים בקומה השלישית והרביעית בהתאמה.",
+   "model_trans": {
+    "ko": "저는 두 개의 사무실 중 더 큰 것을 선택했어요. 동료들은 작은 것이 더 조용하다고 했지만 저는 그렇게 생각하지 않았어요. 원하는 사람은 옮겨도 됩니다. 두 사무실은 각각 3층과 4층에 있어요. 저는 그러지 않을 것 같아요.",
+    "en": "I chose the larger of the two offices. My colleagues said the smaller one was quieter, but I didn't think so. Those who wish to move may do so. The two offices are on the third and fourth floors respectively. I don't think I will."
+   }
+  }
+ }
+}

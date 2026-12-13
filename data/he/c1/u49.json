@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c1_u49",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 49,
+  "concept": "C1.U49",
+  "status": "live",
+  "title": {
+   "target": "הקדמה והדגשה",
+   "ko": "전치와 초점 구문",
+   "en": "Fronting and focus structures"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "כָּזוֹ הָיְתָה",
+   "pos": "phrase",
+   "read": "kazo hayta",
+   "ko": "그런 ~였다",
+   "en": "such was",
+   "ex": {
+    "t": "כזו היתה תשוקתו.",
+    "read": "kazo hayta teshukato.",
+    "ko": "그의 열정은 대단해서 모두가 감동했어요.",
+    "en": "Such was his passion that everyone was moved."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לֹא יָדַע",
+   "pos": "phrase",
+   "read": "lo yada",
+   "ko": "조금도 ~않다",
+   "en": "little did",
+   "ex": {
+    "t": "הוא לא ידע שזה סוף.",
+    "read": "hu lo yada sheze sof.",
+    "ko": "그는 그것이 마지막 만남임을 조금도 몰랐어요.",
+    "en": "Little did he know it was their last meeting."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מַה שֶּׁחָשׁוּב",
+   "pos": "phrase",
+   "read": "ma shekhashuv",
+   "ko": "중요한 것은",
+   "en": "what matters is",
+   "ex": {
+    "t": "מה שחשוב הוא האמון.",
+    "read": "ma shekhashuv hu ha'emun.",
+    "ko": "중요한 것은 시도하는 거예요.",
+    "en": "What matters is to try."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "דַּוְקָא",
+   "pos": "phrase",
+   "read": "davka",
+   "ko": "~이야말로",
+   "en": "it is ... that",
+   "ex": {
+    "t": "דוקא הכשלון שנה אותי.",
+    "read": "davka hakishalon shina oti.",
+    "ko": "그를 바꾼 것은 바로 그 경험이었어요.",
+    "en": "It was that experience that changed him."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "בְּאֹפֶן מַפְתִּיעַ",
+   "pos": "adv",
+   "read": "be'ofen mafti'a",
+   "ko": "놀랍게도",
+   "en": "surprisingly",
+   "ex": {
+    "t": "באפן מפתיע הוא נצח.",
+    "read": "be'ofen mafti'a hu nitsakh.",
+    "ko": "놀랍게도 그는 이겼어요.",
+    "en": "Surprisingly, he won."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "בְּשׁוּם שָׁלָב",
+   "pos": "phrase",
+   "read": "beshum shalav",
+   "ko": "바로 그 점",
+   "en": "that very point",
+   "ex": {
+    "t": "בשום שלב לא ותר.",
+    "read": "beshum shalav lo viter.",
+    "ko": "바로 그 점이 문제예요.",
+    "en": "That very point is the problem."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מִיָּד כְּשֶׁ",
+   "pos": "phrase",
+   "read": "miyad keshe",
+   "ko": "결코 ~않다",
+   "en": "at no point",
+   "ex": {
+    "t": "מיד כשסים, קמו.",
+    "read": "miyad keshesiyem, kamu.",
+    "ko": "그는 어느 시점에도 포기하지 않았어요.",
+    "en": "At no point did he give up."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "בְּנִגּוּד לַצִּפִּיָּה",
+   "pos": "phrase",
+   "read": "benigud latsipiya",
+   "ko": "~하자마자",
+   "en": "hardly ... when",
+   "ex": {
+    "t": "בנגוד לצפיה הוא נצח.",
+    "read": "benigud latsipiya hu nitsakh.",
+    "ko": "문을 열자마자 소리가 들렸어요.",
+    "en": "Hardly had I opened the door when I heard a noise."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "מֵעַל לַכֹּל",
+   "pos": "phrase",
+   "read": "me'al lakol",
+   "ko": "예상 밖으로",
+   "en": "contrary to expectation",
+   "ex": {
+    "t": "מעל לכל הוא התמיד.",
+    "read": "me'al lakol hu hitmid.",
+    "ko": "예상과 달리 결과는 좋았어요.",
+    "en": "Contrary to expectation, the result was good."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "בְּדִיּוּק בַּנְּקֻדָּה הַזֹּאת",
+   "pos": "phrase",
+   "read": "bediyuk bankuda hazot",
+   "ko": "무엇보다도",
+   "en": "above all",
+   "ex": {
+    "t": "בדיוק בנקדה הזאת הוא נכשל.",
+    "read": "bediyuk bankuda hazot hu nikhshal.",
+    "ko": "무엇보다도 건강이 중요해요.",
+    "en": "Above all, health matters."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "전치와 초점 구문: כזו הייתה ~ ש · לא ידע ש · מה שחשוב הוא · דווקא ~ היא ש",
+   "en": "Fronting and focus structures: such was ~ that · little did he know · what matters is · it was ~ that"
+  },
+  "explain": {
+   "ko": "강조를 위해 전치와 분열문을 쓸 수 있습니다. 강조할 요소를 문두로: 'כזו הייתה תשוקתו שכולם התרגשו'. 모르는 상태 암시: 'הוא לא ידע שזו תהיה הפגישה האחרונה'. 의사 분열문: 'מה שחשוב הוא לא לוותר'. 분열문: 'דווקא החוויה הזאת היא ששינתה אותי'. 부사 강조: 'מעל לכל / בשום שלב / בניגוד לציפייה'. 예: כזו הייתה תשוקתו שכולם התרגשו · הוא לא ידע שזו תהיה פגישתם האחרונה · מה שחשוב הוא לא לוותר. 질문: עד כמה חזקה הייתה תשוקתו? 대답: כזו הייתה תשוקתו שכולם התרגשו.",
+   "en": "For emphasis, use fronting and cleft sentences. Front the element to stress: כזו הייתה תשוקתו שכולם התרגשו. Hint at ignorance: הוא לא ידע שזו תהיה הפגישה האחרונה. Pseudo-cleft: מה שחשוב הוא לא לוותר. Cleft: דווקא החוויה הזאת היא ששינתה אותי. Adverbial emphasis: מעל לכל / בשום שלב / בניגוד לציפייה. Examples: כזו הייתה תשוקתו שכולם התרגשו · הוא לא ידע שזו תהיה פגישתם האחרונה · מה שחשוב הוא לא לוותר. Ask: עד כמה חזקה הייתה תשוקתו? Answer: כזו הייתה תשוקתו שכולם התרגשו."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "כזו הייתה ~ ש ~",
+     "~가 너무 ~해서",
+     "כזו הייתה תשוקתו ש ~"
+    ],
+    [
+     "הוא לא ידע ש ~",
+     "~를 알지 못했다",
+     "לא ידע שזו הפעם האחרונה."
+    ],
+    [
+     "מה שחשוב הוא ~",
+     "중요한 것은 ~",
+     "מה שחשוב הוא לא לוותר."
+    ],
+    [
+     "דווקא ~ הוא ש ~",
+     "바로 ~가 ~했다",
+     "דווקא הכישלון שינה אותי."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "문두 전치로 강조합니다.",
+    "en": "Front to emphasise."
+   },
+   {
+    "ko": "긴장을 높일 때 효과적입니다.",
+    "en": "Effective for tension."
+   },
+   {
+    "ko": "남용하지 않습니다.",
+    "en": "Don't overuse."
+   }
+  ],
+  "examples": [
+   {
+    "t": "כזו היתה תשוקתו שכלם התרגשו.",
+    "read": "kazo hayta teshukato shekulam hitragshu.",
+    "ko": "그의 열정은 대단해서 모두가 감동했어요.",
+    "en": "Such was his passion that everyone was moved."
+   },
+   {
+    "t": "הוא לא ידע שזו תהיה פגישתם האחרונה.",
+    "read": "hu lo yada shezo tihye pegishatam ha'akharona.",
+    "ko": "그는 그것이 마지막 만남인 줄은 조금도 몰랐어요.",
+    "en": "Little did he know it would be their last meeting."
+   },
+   {
+    "t": "מה שחשוב הוא לא לותר.",
+    "read": "ma shekhashuv hu lo levater.",
+    "ko": "중요한 것은 포기하지 않는 거예요.",
+    "en": "What matters is not giving up."
+   },
+   {
+    "t": "דוקא החויה הזאת היא ששנתה אותי.",
+    "read": "davka hakhavaya hazot hi sheshinta oti.",
+    "ko": "그를 바꿔 놓은 것은 바로 그 경험이었어요.",
+    "en": "It was that experience that changed him."
+   },
+   {
+    "t": "בשום שלב לא ותר.",
+    "read": "beshum shalav lo viter.",
+    "ko": "그는 어느 시점에도 포기하지 않았어요.",
+    "en": "At no point did he give up."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ הייתה תשוקתו שכולם התרגשו.",
+    "options": [
+     "כזו",
+     "כזה",
+     "כאלה"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "הוא לא ___ שזו תהיה הפעם האחרונה.",
+    "options": [
+     "ידע",
+     "יודע",
+     "ידוע"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "___ שחשוב הוא לא לוותר.",
+    "options": [
+     "מה",
+     "מי",
+     "איפה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ החוויה הזאת שינתה אותי.",
+    "options": [
+     "דווקא",
+     "כמעט",
+     "אולי"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "עד כמה חזקה הייתה תשוקתו?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그의 열정은 어느 정도였나요?",
+     "en": "(Question) How strong was his passion?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כזו הייתה תשוקתו שכולם התרגשו.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה הכי חשוב?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 무엇이 가장 중요한가요?",
+     "en": "(Question) What matters most?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "מה שחשוב הוא אמון.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה הוא ניצח?"
+      },
+      {
+       "s": "B",
+       "t": "מה שחשוב הוא שהוא מעולם לא וויתר."
+      },
+      {
+       "s": "A",
+       "t": "חשבת שהוא ינצח?"
+      },
+      {
+       "s": "B",
+       "t": "לא, לא ידעתי שהוא ינצח."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그가 이긴 이유가 뭘까?\nB: 중요한 것은 포기하지 않았다는 거야.\nA: 그가 이길 줄 알았어?\nB: 아니, 나는 그가 이길 줄은 조금도 몰랐어.",
+     "en": "A: Why did he win?\nB: What matters is that he never gave up.\nA: Did you think he would win?\nB: No, little did I know he'd win."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה חשוב לפי הגבר?",
+      "options": [
+       "שהוא מעולם לא וויתר",
+       "המזל",
+       "הכסף"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כדי להוסיף הדגשה לכתיבה אפשר להשתמש בהקדמה ובמשפטי פיצול. למשל, 'כזו הייתה תשוקתו שכולם התרגשו' מקדים את מה שרוצים להדגיש. אפשר גם להשתמש ב'מה שחשוב הוא'."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "글에 강조를 더하는 방법에는 전치와 분열문이 있습니다. 예를 들어 Such was his passion that everyone was moved와 같이 문장 앞에 강조할 요소를 놓습니다. 또한 It was ... that으로 특정 요소를 부각할 수 있습니다.",
+     "en": "To add emphasis to writing, you can use fronting and cleft sentences. For example, as in Such was his passion that everyone was moved, place the element to emphasise at the front. You can also highlight an element with It was ... that."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושה הקדמה?",
+      "options": [
+       "מוסיפה הדגשה",
+       "מקצרת",
+       "מבטלת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "אני רוצה להעלות את המתח בסצנה הזאת."
+      },
+      {
+       "s": "B",
+       "t": "רמוז שהוא לא יודע."
+      },
+      {
+       "s": "A",
+       "t": "למשל?"
+      },
+      {
+       "s": "B",
+       "t": "כמו 'הוא לא ידע שזו תהיה הפגישה האחרונה שלהם'."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "작가: 이 장면에서 긴장을 높이고 싶어요.\n편집자: 그가 알지 못했다는 걸 암시해 보세요.\n작가: 예를 들면요?\n편집자: '그는 그것이 마지막 만남인 줄 조금도 몰랐다'처럼요.",
+     "en": "Writer: I want to raise the tension in this scene.\nEditor: Hint that he doesn't know.\nWriter: For example?\nEditor: Like 'Little did he know it was their last meeting'."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "העורך מציע לרמוז שהוא לא ______",
+      "answers": [
+       "יודע"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "זו תהיה הפגישה ה______ שלהם",
+      "answers": [
+       "אחרונה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ הייתה תשוקתו שכולם התרגשו.\n2) הוא לא ___ שזו תהיה הפגישה האחרונה.\n3) ___ שחשוב הוא לא לוותר.",
+    "trans": {
+     "ko": "1) 그의 열정은 대단해서 모두가 감동했어요. 2) 그는 그것이 마지막 만남인 줄은 조금도 몰랐어요. 3) 중요한 것은 포기하지 않는 거예요.",
+     "en": "1) Such was his passion that everyone was moved. 2) Little did he know it would be their last meeting. 3) What matters is not giving up."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ הייתה תשוקתו שכולם התרגשו.",
+      "options": [
+       "כזו",
+       "כזה",
+       "כאלה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הוא לא ___ שזו תהיה הפגישה האחרונה.",
+      "options": [
+       "ידע",
+       "יודע",
+       "ידוע"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ שחשוב הוא לא לוותר.",
+      "options": [
+       "מה",
+       "מי",
+       "איפה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הנאום גרם לסערה גדולה. מיד (1) שהסתיים קם הקהל ומחא כפיים. אך הדובר לא (2) שזה ישנה את חייו. מאותו יום הוא צעד בדרך (3) לחלוטין.",
+    "trans": {
+     "ko": "그 연설은 큰 반향을 일으켰다. 연설이 끝나자마자 청중은 일어서서 박수를 쳤다. 그러나 연설자는 그것이 자신의 인생을 바꿀 사건이 될 줄은 조금도 몰랐다. 그날 이후 그는 전혀 다른 길을 걷게 되었다.",
+     "en": "The speech caused a great stir. No sooner had it ended than the audience rose and applauded. But little did the speaker know it would change his life. From that day on he walked a very different path."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "כשהסתיים",
+       "אחרי",
+       "בלי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ידע",
+       "יודע",
+       "ידוע"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "שונה",
+       "זהה",
+       "ישנה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "חיבור\nמה שחשוב\nקריטריונים להצלחה שונים מאדם לאדם. אך מה שחשוב אינו כמה מהר הולכים אלא לאן. דווקא חוויית הכישלון היא ששינתה אותי ולימדה אותי להתמיד.",
+    "trans": {
+     "ko": "에세이\n무엇이 중요한가\n성공에 대한 기준은 사람마다 다르다. 그러나 중요한 것은 얼마나 빨리 가느냐가 아니라 어디로 가느냐이다. 나를 바꿔 놓은 것은 바로 실패의 경험이었다. 그 경험이 없었다면 지금의 나는 없었을 것이다.",
+     "en": "ESSAY\nWhat matters\nCriteria for success differ from person to person. But what matters is not how fast you go but where you go. It was the experience of failure that changed me. Without that experience, I would not be who I am now."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה אומר הכותב שחשוב?",
+      "options": [
+       "לאן הולכים",
+       "כמה מהר",
+       "עם מי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה שינה את הכותב?",
+      "options": [
+       "חוויית הכישלון",
+       "ההצלחה",
+       "המזל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הכותב אומר שקריטריונים להצלחה שונים מאדם לאדם. הכותב חושב שמהירות היא החשובה ביותר. הכותב אומר שחוויית הכישלון שינתה אותו.",
+    "trans": {
+     "ko": "글쓴이는 성공 기준이 사람마다 다르다고 말한다. 글쓴이는 빨리 가는 것이 가장 중요하다고 생각한다. 글쓴이는 실패의 경험이 자신을 바꿨다고 말한다.",
+     "en": "The writer says criteria for success differ from person to person. The writer thinks going fast is most important. The writer says the experience of failure changed them."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "קריטריונים להצלחה שונים מאדם לאדם.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "מהירות היא החשובה ביותר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הכותב עובד בפיננסים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "כזו היתה תשוקתו שכלם התרגשו.",
+    "read": "kazo hayta teshukato shekulam hitragshu.",
+    "ko": "그의 열정은 대단해서 모두가 감동했어요.",
+    "en": "Such was his passion that everyone was moved.",
+    "situation": {
+     "ko": "정도를 강조할 때",
+     "en": "Emphasising degree"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "הוא לא ידע שזו תהיה הפגישה האחרונה.",
+    "read": "hu lo yada shezo tihye hapgisha ha'akharona.",
+    "ko": "그는 그것이 마지막 만남임을 조금도 몰랐어요.",
+    "en": "Little did he know it would be their last meeting.",
+    "situation": {
+     "ko": "극적인 반전을 암시할 때",
+     "en": "Hinting at drama"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "מה שחשוב הוא לא לותר.",
+    "read": "ma shekhashuv hu lo levater.",
+    "ko": "중요한 것은 포기하지 않는 것입니다.",
+    "en": "What matters is not giving up.",
+    "situation": {
+     "ko": "핵심을 강조할 때",
+     "en": "Highlighting the key point"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "דוקא החויה הזאת היא ששנתה אותי.",
+    "read": "davka hakhavaya hazot hi sheshinta oti.",
+    "ko": "그를 바꾼 것은 바로 그 경험이었어요.",
+    "en": "It was that experience that changed him.",
+    "situation": {
+     "ko": "특정 요소를 강조할 때",
+     "en": "Focusing on one element"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "בשום שלב לא ותר.",
+    "read": "beshum shalav lo viter.",
+    "ko": "그는 어느 시점에도 포기하지 않았습니다.",
+    "en": "At no point did he give up.",
+    "situation": {
+     "ko": "부정을 강조할 때",
+     "en": "Emphasising a negative"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "מעל לכל הוא התמיד.",
+    "read": "me'al lakol hu hitmid.",
+    "ko": "문을 열자마자 소리가 들렸습니다.",
+    "en": "Hardly had I opened the door when I heard a noise.",
+    "situation": {
+     "ko": "연속 사건을 말할 때",
+     "en": "Two events in succession"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "בנגוד לצפיה הוא נצח.",
+    "read": "benigud latsipiya hu nitsakh.",
+    "ko": "예상과 달리 결과는 매우 좋았습니다.",
+    "en": "Contrary to expectation, the result was very good.",
+    "situation": {
+     "ko": "예상과 다른 결과를 말할 때",
+     "en": "Unexpected result"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "בדיוק בנקדה הזאת הוא נכשל.",
+    "read": "bediyuk bankuda hazot hu nikhshal.",
+    "ko": "무엇보다도 가장 중요한 것은 신뢰입니다.",
+    "en": "Above all, what counts most is trust.",
+    "situation": {
+     "ko": "결론을 강조할 때",
+     "en": "Concluding with emphasis"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כזו היתה ~ ש~.",
+    "read": "kazo hayta ~ she~.",
+    "ko": "그런 ~여서 ~했다.",
+    "en": "Such was ... that ..."
+   },
+   {
+    "id": "w2",
+    "t": "הוא לא ידע ~.",
+    "read": "hu lo yada ~.",
+    "ko": "~할 줄은 조금도 몰랐다.",
+    "en": "Little did he know ..."
+   },
+   {
+    "id": "w3",
+    "t": "מה שחשוב הוא ~.",
+    "read": "ma shekhashuv hu ~.",
+    "ko": "중요한 것은 ~이다.",
+    "en": "What matters is ..."
+   },
+   {
+    "id": "w4",
+    "t": "דוקא ~ היא ש~.",
+    "read": "davka ~ hi she~.",
+    "ko": "~한 것은 바로 ~이었다.",
+    "en": "It was ... that ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "전치와 초점 구문(Such was, Little did, What matters is, It was ... that)을 모두 써서 4문장으로 써 보세요.",
+    "en": "Write four sentences using Such was, Little did, What matters is and It was ... that."
+   },
+   "must_include": [
+    {
+     "label": "כזו הייתה",
+     "match": [
+      "כזו הייתה"
+     ]
+    },
+    {
+     "label": "לא ידע",
+     "match": [
+      "לא ידע"
+     ]
+    },
+    {
+     "label": "מה שחשוב הוא",
+     "match": [
+      "מה שחשוב הוא"
+     ]
+    },
+    {
+     "label": "דווקא החוויה",
+     "match": [
+      "דווקא החוויה"
+     ]
+    }
+   ],
+   "model": "כזו הייתה תשוקתו שכל הצוות התרגש. הוא לא ידע שזו תהיה נקודת מפנה. מה שחשוב הוא לא התוצאה אלא התהליך. דווקא החוויה הזאת היא ששינתה את דרכו.",
+   "model_trans": {
+    "ko": "그의 열정은 대단해서 팀 전체가 감동했습니다. 그는 그것이 전환점이 될 줄은 조금도 몰랐습니다. 중요한 것은 결과가 아니라 과정입니다. 그를 바꾼 것은 바로 그 경험이었습니다.",
+    "en": "Such was his passion that the whole team was moved. Little did he know it would be a turning point. What matters is not the result but the process. It was that experience that changed him."
+   }
+  }
+ }
+}

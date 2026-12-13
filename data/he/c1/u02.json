@@ -1,0 +1,843 @@
+{
+ "meta": {
+  "id": "he_c1_u02",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 2,
+  "concept": "C1.U02",
+  "status": "live",
+  "title": {
+   "target": "דקדוק משלב גבוה: בקשות והמלצות",
+   "ko": "가정법 현재와 격식 구문",
+   "en": "The subjunctive and formal structures"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "לִדְרֹשׁ",
+   "pos": "verb",
+   "read": "lidrosh",
+   "ko": "요구하다",
+   "en": "demand",
+   "ex": {
+    "t": "הועדה דרשה שהבקשות יוגשו.",
+    "read": "hava'ada darsha shehabakashot yugshu.",
+    "ko": "그들은 즉각적인 조치를 요구했어요.",
+    "en": "They demanded immediate action."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לְהַמְלִיץ",
+   "pos": "verb",
+   "read": "lehamlits",
+   "ko": "권고하다",
+   "en": "recommend",
+   "ex": {
+    "t": "הרופאה המליצה שאנוח.",
+    "read": "harofe'a himlitsa she'anuakh.",
+    "ko": "의사는 그가 쉬도록 권고했어요.",
+    "en": "The doctor recommended that he rest."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "חִיּוּנִי",
+   "pos": "adj",
+   "read": "khiyuni",
+   "ko": "필수적인",
+   "en": "essential",
+   "ex": {
+    "t": "חיוני שכל עובד ילמד.",
+    "read": "khiyuni shekal oved yilmad.",
+    "ko": "시간을 지키는 것은 필수적이에요.",
+    "en": "It is essential to be punctual."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לְבַקֵּשׁ",
+   "pos": "noun",
+   "read": "levakesh",
+   "ko": "요청",
+   "en": "request",
+   "ex": {
+    "t": "אני מבקש שתחתם.",
+    "read": "ani mevakesh shetakhtom.",
+    "ko": "그 요청은 공식적으로 거절되었어요.",
+    "en": "The request was formally turned down."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "לַעֲמֹד עַל כָּךְ",
+   "pos": "verb",
+   "read": "la'amod al kakh",
+   "ko": "주장하다",
+   "en": "insist",
+   "ex": {
+    "t": "היא עמדה על כך שתסע בעצמה.",
+    "read": "hi amda al kakh shetisa be'atsmah.",
+    "ko": "그녀는 직접 가겠다고 주장했어요.",
+    "en": "She insisted on going in person."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "חוֹבָה",
+   "pos": "noun",
+   "read": "khova",
+   "ko": "의무",
+   "en": "obligation",
+   "ex": {
+    "t": "קימת חובה לדוח.",
+    "read": "kayemet khova ledaveakh.",
+    "ko": "법적 의무를 다해야 합니다.",
+    "en": "We must fulfil our legal obligations."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהַצִּיעַ",
+   "pos": "verb",
+   "read": "lehatsi'a",
+   "ko": "제안하다",
+   "en": "propose",
+   "ex": {
+    "t": "אני מציע שנפגש.",
+    "read": "ani matsi'a shenipagesh.",
+    "ko": "위원회는 규정을 바꾸자고 제안했어요.",
+    "en": "The committee proposed that the rule be changed."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "הֶכְרֵחִי",
+   "pos": "adj",
+   "read": "hekhrekhi",
+   "ko": "긴급한",
+   "en": "imperative",
+   "ex": {
+    "t": "הכרחי שנאשר את המסמכים.",
+    "read": "hekhrekhi shenasher et hamsamkhim.",
+    "ko": "지금 행동하는 것이 절대적으로 중요해요.",
+    "en": "It is imperative that we act now."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "תַּקָּנָה",
+   "pos": "noun",
+   "read": "takana",
+   "ko": "규정",
+   "en": "regulation",
+   "ex": {
+    "t": "התקנה נכנסת לתקף.",
+    "read": "hatakana nikhneset letokef.",
+    "ko": "새 규정이 다음 달에 시행돼요.",
+    "en": "The new regulation takes effect next month."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לְצַיֵּת",
+   "pos": "verb",
+   "read": "letsayet",
+   "ko": "이행하다",
+   "en": "comply",
+   "ex": {
+    "t": "מי שלא יצית יקנס.",
+    "read": "mi shelo yetsayet yiknas.",
+    "ko": "모든 회사는 이 규정을 따라야 해요.",
+    "en": "All firms must comply with this regulation."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "격식체 구조: דרש ש~ · המליץ ש~ · חיוני ש~ · אני מציע ש~ · מתבקש ל~",
+   "en": "Formal structures: דרש ש~ · המליץ ש~ · חיוני ש~ · אני מציע ש~ · מתבקש ל~"
+  },
+  "explain": {
+   "ko": "격식체에서는 요구·제안·권고 뒤에 'ש + 미래형'(가정법 역할)을 씁니다. 'דרשה ש הבקשות יוגשו' · 'המליצה ש אנוח' · 'חיוני ש כל עובד ישלים את ההכשרה' · 'הציע ש מישהו אחר ייסע'. 영어 접속법의 원형동사에 해당하는 것이 히브리어의 미래형(ש 뒤)입니다. 수동은 'יוגשו / יאושר / ייבדק' 같은 피엘·הופעל 미래형입니다. 공문서에서는 'מתבקשים ל + 동사원형 / חובה ל + 동사원형 / יש לבדוק'를 씁니다. 예: חיוני שכל עובד ישלים את ההכשרה. 질문: מה דרשה הוועדה? 대답: שכל הבקשות יוגשו עד יום שישי.",
+   "en": "In formal Hebrew, demands, suggestions and recommendations take ש + future as the subjunctive. דרשה ש הבקשות יוגשו · המליצה ש אנוח · חיוני ש כל עובד ישלים את ההכשרה · הציע ש מישהו אחר ייסע. The future after ש corresponds to the English base-verb subjunctive. The passive uses future forms like יוגשו / יאושר / ייבדק. Official notices use מתבקשים ל + infinitive / חובה ל + infinitive / יש לבדוק. Example: חיוני שכל עובד ישלים את ההכשרה. Ask: מה דרשה הוועדה? Answer: שכל הבקשות יוגשו עד יום שישי."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "דרש / המליץ ש + 미래형",
+     "~하라고 요구하다 / 권고하다",
+     "המליצה שאנוח."
+    ],
+    [
+     "חיוני / הכרחי ש + 미래형",
+     "~하는 것이 필수적이다",
+     "חיוני שכל עובד ישלים."
+    ],
+    [
+     "אני מציע ש + 미래형",
+     "~하자고 제안한다",
+     "אני מציע שנפגש."
+    ],
+    [
+     "מתבקשים ל + 동사 / חובה ל + 동사",
+     "~해야 한다 (공문)",
+     "מתבקשים להציג תעודה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'ש' 뒤에는 미래형을 씁니다.",
+    "en": "After ש use the future."
+   },
+   {
+    "ko": "수동은 미래 수동형으로 씁니다.",
+    "en": "The passive uses future passive forms."
+   },
+   {
+    "ko": "공문서에서는 명령 대신 'מתבקשים / חובה ל'를 씁니다.",
+    "en": "Official notices prefer מתבקשים / חובה ל."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הועדה דרשה שכל הבקשות יוגשו עד יום ששי.",
+    "read": "hava'ada darsha shekal habakashot yugshu ad yom shishi.",
+    "ko": "의사는 그가 쉬어야 한다고 권고했어요.",
+    "en": "The doctor recommended that he rest."
+   },
+   {
+    "t": "הרופאה המליצה שאנוח שבוע.",
+    "read": "harofe'a himlitsa she'anuakh shavu'a.",
+    "ko": "모든 직원이 참석하는 것이 필수적이에요.",
+    "en": "It is essential that every employee attend."
+   },
+   {
+    "t": "חיוני שכל עובד ישלים את ההכשרה.",
+    "read": "khiyuni shekal oved yashlim et hahakhshara.",
+    "ko": "그녀는 직접 가야 한다고 주장했어요.",
+    "en": "She insisted that she go in person."
+   },
+   {
+    "t": "אני מציע שהמסמכים יבדקו מראש.",
+    "read": "ani matsi'a shehamismakhim yibadku merosh.",
+    "ko": "위원회는 규정이 개정되어야 한다고 제안했어요.",
+    "en": "The committee proposed that the rule be amended."
+   },
+   {
+    "t": "היא עמדה על כך שתסע בעצמה.",
+    "read": "hi amda al kakh shetisa be'atsmah.",
+    "ko": "제가 그 자리에 있었더라면 좋았을 텐데요.",
+    "en": "I wish I were there."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הרופאה המליצה ש___ שבוע.",
+    "options": [
+     "אנוח",
+     "נחתי",
+     "נח"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "חיוני שכל עובד ___ את ההכשרה.",
+    "options": [
+     "ישלים",
+     "השלים",
+     "משלים"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הוועדה דרשה שהבקשות ___.",
+    "options": [
+     "יוגשו",
+     "הוגשו",
+     "מוגשות"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אני מציע ש___ בשבוע הבא.",
+    "options": [
+     "נפגש",
+     "נפגשנו",
+     "פגישה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה דרשה הוועדה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 위원회는 무엇을 요구했나요?",
+     "en": "(Question) What did the committee demand?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "שכל הבקשות יוגשו עד יום שישי.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה היא עמדה על כך לנסוע בעצמה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 그가 직접 가야 한다고 주장했나요?",
+     "en": "(Question) Why did she insist on going in person?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "היא עמדה על כך שתיסע בעצמה.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אמרה הרופאה?"
+      },
+      {
+       "s": "B",
+       "t": "היא המליצה שאנוח שבוע."
+      },
+      {
+       "s": "A",
+       "t": "ומה עם נסיעת העסקים?"
+      },
+      {
+       "s": "B",
+       "t": "המנהל הציע שמישהו אחר ייסע במקומי."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 의사 선생님이 뭐라고 하셨어?\nB: 내가 일주일 동안 쉬어야 한다고 권고하셨어.\nA: 그럼 출장은 어떻게 해?\nB: 팀장님이 다른 사람이 대신 가야 한다고 제안하셨어.",
+     "en": "A: What did the doctor say?\nB: She recommended that I rest for a week.\nA: What about the business trip?\nB: The manager suggested that someone else go instead."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הציע המנהל?",
+      "options": [
+       "שמישהו אחר ייסע",
+       "שהוא ייסע",
+       "לבטל את הנסיעה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תקנת בטיחות חדשה נכנסת לתוקף בחודש הבא. חיוני שכל עובד ישלים את ההכשרה. על ראשי המחלקות לוודא שלוח הזמנים יפורסם. צוותים שלא יצייתו ייקנסו."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "새 안전 규정이 다음 달부터 시행됩니다. 모든 직원이 교육을 이수하는 것이 필수적입니다. 부서장은 교육 일정이 공유되도록 해야 합니다. 이 규정을 따르지 않는 팀은 감사를 받게 됩니다.",
+     "en": "A new safety regulation takes effect next month. It is essential that every employee complete the training. Department heads must ensure that the schedule be shared. Teams that fail to comply will be audited."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה חיוני לפי התקנה?",
+      "options": [
+       "שכל עובד ישלים את ההכשרה",
+       "שיהיה פחות עבודה",
+       "שהמשכורת תעלה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בעניין בקשת ההחזר שלך."
+      },
+      {
+       "s": "B",
+       "t": "אני דורש שההחזר יטופל בתוך שבוע."
+      },
+      {
+       "s": "A",
+       "t": "אבדוק. חיוני שהקבלה תצורף."
+      },
+      {
+       "s": "B",
+       "t": "הבנתי."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 환불 요청 건입니다.\n고객: 환불이 일주일 안에 처리되기를 요구합니다.\n직원: 확인해 보겠습니다. 영수증이 첨부되는 것이 필수적입니다.\n고객: 알겠습니다. 지금 보내겠습니다.",
+     "en": "Clerk: This is about your refund request.\nCustomer: I demand that the refund be processed within a week.\nClerk: I'll check. It is essential that the receipt be attached.\nCustomer: Understood. I'll send it now."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הלקוח דורש שההחזר יטופל בתוך ______",
+      "answers": [
+       "שבוע"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "חיוני שה______ תצורף",
+      "answers": [
+       "קבלה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הוועדה הציעה שהכלל ___.\n2) חיוני שכולם ___.\n3) הלוואי שהייתי ___ שם.",
+    "trans": {
+     "ko": "1) 위원회는 규정이 바뀌어야 한다고 제안했어요. 2) 모두 참석하는 것이 필수적이에요. 3) 제가 그 자리에 있었더라면 좋았을 텐데요.",
+     "en": "1) The committee proposed that the rule be changed. 2) It is essential that everyone attend. 3) I wish I were there."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הוועדה הציעה שהכלל ___.",
+      "options": [
+       "ישונה",
+       "שונה",
+       "משתנה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "חיוני שכולם ___.",
+      "options": [
+       "יגיעו",
+       "הגיעו",
+       "מגיעים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הלוואי שהייתי ___ שם.",
+      "options": [
+       "נמצא",
+       "מוצא",
+       "מצאתי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "מועצת העיר אישרה תקנה סביבתית חדשה. חיוני שכל חברת בנייה (1) את הפליטות שלה. מומלץ שהמחלקה (2) את קיום הכלל בקפידה. מי שלא (3) ייקנס.",
+    "trans": {
+     "ko": "시 의회는 새 환경 규정을 승인했습니다. 모든 건설 회사가 오염 물질 배출을 줄이는 것이 필수적입니다. 담당 부서는 규정이 철저히 지켜지는지 확인하라는 권고를 받았습니다. 이를 지키지 않는 회사는 벌금을 내야 합니다.",
+     "en": "The city council has approved a new environmental regulation. It is essential that every construction firm reduce its emissions. The department was recommended to ensure the rule is strictly followed. Companies that fail to comply must pay a fine."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "תפחית",
+       "הפחיתה",
+       "מפחיתה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "תוודא",
+       "וידאה",
+       "מוודאת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "יצייתו",
+       "צייתו",
+       "מצייתים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעה\nשינויים בשעות פתיחת הספרייה\nמהחודש הבא יוארכו שעות הפתיחה. חיוני שהמשתמשים יביאו תעודה מזהה. הספרייה מבקשת שכל המשתמשים יחזירו ספרים בזמן. נא לפנות לדלפק לכל שאלה.",
+    "trans": {
+     "ko": "공지\n도서관 운영 변경\n다음 달부터 도서관 이용 시간이 연장된다. 이용자는 신분증을 지참하는 것이 필수적이다. 도서관은 모든 이용자가 대출 기한을 지킬 것을 요청하고 있다. 자세한 내용은 안내 데스크에 문의하라.",
+     "en": "NOTICE\nChanges to library opening\nFrom next month library hours will be extended. It is essential that users bring an ID card. The library requests that all users return books on time. Please ask at the information desk for details."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה חיוני למשתמשי הספרייה?",
+      "options": [
+       "להביא תעודה מזהה",
+       "לשלם דמי כניסה",
+       "להגיע מוקדם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה מבקשת הספרייה?",
+      "options": [
+       "שיחזירו ספרים בזמן",
+       "שישתקו",
+       "שלא יביאו ילדים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "סומי צריכה להשלים הכשרה לפי התקנה החדשה. היא התלוננה שלוח הזמנים צפוף מדי. ההכשרה מוצעת באינטרנט בלבד.",
+    "trans": {
+     "ko": "수미는 새 규정에 따라 교육을 이수해야 한다. 그녀는 일정이 너무 빡빡하다고 불평했다. 교육은 온라인으로만 제공된다.",
+     "en": "Sumi must complete training under the new regulation. She complained that the schedule is too tight. The training is offered online only."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "סומי צריכה להשלים הכשרה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ההכשרה מוצעת פנים אל פנים בלבד.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "סומי כבר סיימה את ההכשרה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "הועדה דרשה שהבקשות יוגשו.",
+    "read": "hava'ada darsha shehabakashot yugshu.",
+    "ko": "회의에 모든 팀장이 참석할 것을 요청드립니다.",
+    "en": "We request that every team leader attend the meeting.",
+    "situation": {
+     "ko": "격식 있는 요청",
+     "en": "A formal request"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "חיוני שכלם יגיעו.",
+    "read": "khiyuni shekulam yagi'u.",
+    "ko": "신청서는 금요일까지 제출되어야 합니다.",
+    "en": "It is essential that applications be submitted by Friday.",
+    "situation": {
+     "ko": "필수 조건을 알릴 때",
+     "en": "Stating a requirement"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "אני מציע שנפגש מחר.",
+    "read": "ani matsi'a shenipagesh makhar.",
+    "ko": "저라면 계약서를 변호사에게 검토받도록 하겠어요.",
+    "en": "I suggest that the contract be reviewed by a lawyer.",
+    "situation": {
+     "ko": "정중한 제안",
+     "en": "A polite suggestion"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "הרופאה המליצה שאנוח.",
+    "read": "harofe'a himlitsa she'anuakh.",
+    "ko": "그가 직접 사과해야 한다고 주장하는 사람들도 있어요.",
+    "en": "Some insist that he apologise in person.",
+    "situation": {
+     "ko": "강한 입장 표명",
+     "en": "A strong stance"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "היא עמדה על כך שתסע בעצמה.",
+    "read": "hi amda al kakh shetisa be'atsmah.",
+    "ko": "이 규정은 모두가 따라야 한다는 것이 중요해요.",
+    "en": "It is vital that everyone comply with this rule.",
+    "situation": {
+     "ko": "중요성을 강조할 때",
+     "en": "Emphasising importance"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "מתבקשים להציג תעודה.",
+    "read": "mitbakshim lehatsig te'uda.",
+    "ko": "그가 아니었다면 이 일은 불가능했을 거예요.",
+    "en": "Were it not for him, this would have been impossible.",
+    "situation": {
+     "ko": "격식 있는 가정",
+     "en": "A formal hypothetical"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "מי שלא יצית יקנס.",
+    "read": "mi shelo yetsayet yiknas.",
+    "ko": "모든 의견이 기록되도록 요청했습니다.",
+    "en": "I asked that all comments be recorded.",
+    "situation": {
+     "ko": "공식 요청을 설명할 때",
+     "en": "Reporting a formal request"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "הכרחי שנאשר את המסמכים.",
+    "read": "hekhrekhi shenasher et hamsamkhim.",
+    "ko": "그럼 그렇게 진행하도록 하겠습니다.",
+    "en": "Then I propose that we proceed accordingly.",
+    "situation": {
+     "ko": "결정을 마무리할 때",
+     "en": "Closing a decision"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "הועדה דרשה ש~.",
+    "read": "hava'ada darsha she~.",
+    "ko": "~가 ~하도록 요청합니다.",
+    "en": "We request that ~ (base verb)."
+   },
+   {
+    "id": "w2",
+    "t": "חיוני ש~.",
+    "read": "khiyuni she~.",
+    "ko": "~하는 것이 필수적입니다.",
+    "en": "It is essential that ~ (base verb)."
+   },
+   {
+    "id": "w3",
+    "t": "אני מציע ש~.",
+    "read": "ani matsi'a she~.",
+    "ko": "~가 ~해야 한다고 제안합니다.",
+    "en": "I propose/suggest that ~ (base verb)."
+   },
+   {
+    "id": "w4",
+    "t": "מי שלא יצית ~.",
+    "read": "mi shelo yetsayet ~.",
+    "ko": "~이 아니었다면 ~했을 것이다.",
+    "en": "Were it not for ~, ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "격식 있는 요청이나 제안을 가정법 현재를 써서 4문장으로 써 보세요.",
+    "en": "Write 4 sentences making formal requests or suggestions using the subjunctive."
+   },
+   "must_include": [
+    {
+     "label": "דרשה / דרש ש",
+     "match": [
+      "דרשה ש",
+      "דרש ש",
+      "דרשו ש"
+     ]
+    },
+    {
+     "label": "חיוני ש",
+     "match": [
+      "חיוני ש"
+     ]
+    },
+    {
+     "label": "מציע ש",
+     "match": [
+      "מציע ש",
+      "מציעה ש"
+     ]
+    },
+    {
+     "label": "מי שלא יציית",
+     "match": [
+      "מי שלא יציית",
+      "מי שלא יצייתו"
+     ]
+    }
+   ],
+   "model": "הוועדה דרשה שכל הבקשות יוגשו עד יום שישי. חיוני שהפקיד יבדוק את המועד בעצמו. אני מציע שהמסמכים ייבדקו מראש. מי שלא יציית לכללים ייקנס.",
+   "model_trans": {
+    "ko": "위원회는 모든 신청서가 금요일까지 제출되어야 한다고 요구했습니다. 담당자가 마감일을 직접 확인하는 것이 필수적입니다. 저는 지원 서류를 사전에 검토하도록 제안합니다. 모든 부서가 이 규정을 따라야 합니다.",
+    "en": "The committee demanded that all applications be submitted by Friday. It is essential that the officer check the deadline in person. I propose that the documents be reviewed in advance. Every department must comply with this regulation."
+   }
+  }
+ }
+}

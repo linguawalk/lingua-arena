@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c1_u39",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 39,
+  "concept": "C1.U39",
+  "status": "live",
+  "title": {
+   "target": "משפט וצדק",
+   "ko": "법과 정의",
+   "en": "Law and justice"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "לְהַרְשִׁיעַ",
+   "pos": "phrase",
+   "read": "leharshi'a",
+   "ko": "유죄를 선고받다",
+   "en": "be convicted of",
+   "ex": {
+    "t": "הוא הרשע בהונאה.",
+    "read": "hu hursha behavna'a.",
+    "ko": "그는 사기죄로 유죄를 선고받았어요.",
+    "en": "He was convicted of fraud."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לְהוֹדוֹת בְּאַשְׁמָה",
+   "pos": "phrase",
+   "read": "lehodot be'ashma",
+   "ko": "유죄를 인정하다",
+   "en": "plead guilty",
+   "ex": {
+    "t": "הוא הודה באשמה.",
+    "read": "hu hoda be'ashma.",
+    "ko": "피고인은 유죄를 인정했어요.",
+    "en": "The defendant pleaded guilty."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מֵעֵבֶר לְכָל סְפֵק סָבִיר",
+   "pos": "phrase",
+   "read": "me'ever lekhal sefek savir",
+   "ko": "합리적 의심의 여지 없이",
+   "en": "beyond reasonable doubt",
+   "ex": {
+    "t": "הוכח מעבר לכל ספק סביר.",
+    "read": "hukhakh me'ever lekhal sefek savir.",
+    "ko": "검찰은 합리적 의심의 여지 없이 입증해야 해요.",
+    "en": "The prosecution must prove it beyond reasonable doubt."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לְאַשֵּׁר פְּסַק דִּין",
+   "pos": "phrase",
+   "read": "le'asher pesak din",
+   "ko": "판결을 유지하다",
+   "en": "uphold a ruling",
+   "ex": {
+    "t": "בית המשפט אשר את פסק הדין.",
+    "read": "beit hamishpat isher et pesak hadin.",
+    "ko": "항소 법원은 판결을 유지했어요.",
+    "en": "The appeal court upheld the ruling."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "נֶאֱשָׁם",
+   "pos": "noun",
+   "read": "ne'esham",
+   "ko": "피고인",
+   "en": "defendant",
+   "ex": {
+    "t": "הנאשם הודה.",
+    "read": "hane'esham hoda.",
+    "ko": "피고인은 무죄를 주장했어요.",
+    "en": "The defendant claimed innocence."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "רְאָיָה",
+   "pos": "noun",
+   "read": "re'aya",
+   "ko": "증거",
+   "en": "evidence",
+   "ex": {
+    "t": "הראיה חד משמעית.",
+    "read": "haraya khad mashma'it.",
+    "ko": "증거가 충분하지 않았어요.",
+    "en": "The evidence was insufficient."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "עֵרָעוּר",
+   "pos": "verb",
+   "read": "era'ur",
+   "ko": "항소하다",
+   "en": "appeal",
+   "ex": {
+    "t": "הוגש ערעור.",
+    "read": "hugash era'ur.",
+    "ko": "그는 판결에 항소했어요.",
+    "en": "He appealed against the verdict."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לְזַכּוֹת",
+   "pos": "verb",
+   "read": "lezakot",
+   "ko": "무죄를 선고하다",
+   "en": "acquit",
+   "ex": {
+    "t": "בית המשפט זכה אותו.",
+    "read": "beit hamishpat zika oto.",
+    "ko": "배심원단은 그를 무죄로 판결했어요.",
+    "en": "The jury acquitted him."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "גְּזַר דִּין",
+   "pos": "noun",
+   "read": "gezar din",
+   "ko": "형량",
+   "en": "sentence",
+   "ex": {
+    "t": "גזר הדין שלוש שנים.",
+    "read": "gezar hadin shalosh shanim.",
+    "ko": "형량은 5년이었어요.",
+    "en": "The sentence was five years."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "מִשְׁפָּט הוֹגֵן",
+   "pos": "noun",
+   "read": "mishpat hogen",
+   "ko": "공정한 재판",
+   "en": "fair trial",
+   "ex": {
+    "t": "לכלם זכות למשפט הוגן.",
+    "read": "lekhulam zekhut lemishpat hogen.",
+    "ko": "모든 사람은 공정한 재판을 받을 권리가 있어요.",
+    "en": "Everyone has the right to a fair trial."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "법과 정의: הורשע ב~ · הודה באשמה · מעבר לכל ספק סביר · אישר את פסק הדין",
+   "en": "Law and justice: convicted of · plead guilty · beyond reasonable doubt · uphold a ruling"
+  },
+  "explain": {
+   "ko": "법률 영어(히브리어)는 고정 연어에 의존합니다: 'הואשם ב ~'(기소되다), 'הורשע ב ~'(유죄 판결), 'זוכה'(무죄 방면), 'הודה באשמה'(유죄 인정), 'ערער על ~'(항소), 'אישר את פסק הדין'(판결 확정), 'הוכח מעבר לכל ספק סביר'. 전치사에 주의합니다: 'הורשע ב + 죄명', 'ערער על + 판결'. 형사 재판에서 검찰은 피고의 유죄를 합리적 의심 없이 입증해야 합니다. 예: הוא הורשע בהונאה · הנאשם הודה באשמה · בית המשפט אישר את פסק הדין. 질문: במה הואשם הנאשם? 대답: הוא הואשם בהונאה.",
+   "en": "Legal language relies on fixed collocations: הואשם ב ~ (charged with), הורשע ב ~ (convicted of), זוכה (acquitted), הודה באשמה (pleaded guilty), ערער על ~ (appealed against), אישר את פסק הדין (upheld the ruling), הוכח מעבר לכל ספק סביר. Watch the prepositions: הורשע ב + crime, ערער על + ruling. In a criminal trial the prosecution must prove guilt beyond reasonable doubt. Examples: הוא הורשע בהונאה · הנאשם הודה באשמה · בית המשפט אישר את פסק הדין. Ask: במה הואשם הנאשם? Answer: הוא הואשם בהונאה."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "הורשע ב + 죄명",
+     "~로 유죄 판결",
+     "הורשע בהונאה."
+    ],
+    [
+     "הודה באשמה",
+     "유죄를 인정",
+     "הנאשם הודה באשמה."
+    ],
+    [
+     "ערער על ~",
+     "~에 항소",
+     "ערער על פסק הדין."
+    ],
+    [
+     "מעבר לכל ספק סביר",
+     "합리적 의심 없이",
+     "הוכח מעבר לכל ספק."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "전치사를 정확히 씁니다.",
+    "en": "Use the exact prepositions."
+   },
+   {
+    "ko": "증거가 부족하면 무죄입니다.",
+    "en": "Insufficient evidence means acquittal."
+   },
+   {
+    "ko": "공정한 재판은 권리입니다.",
+    "en": "A fair trial is a right."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הוא הרשע בהונאה.",
+    "read": "hu hursha behona'a.",
+    "ko": "그는 사기죄로 유죄를 선고받았어요.",
+    "en": "He was convicted of fraud."
+   },
+   {
+    "t": "הנאשם הודה באשמה.",
+    "read": "hane'esham hoda be'ashma.",
+    "ko": "피고인은 유죄를 인정했어요.",
+    "en": "The defendant pleaded guilty."
+   },
+   {
+    "t": "התובע חיב להוכיח מעבר לכל ספק סביר.",
+    "read": "hatove'a khayav lehokhiakh me'ever lekhal sefek savir.",
+    "ko": "검찰은 합리적 의심의 여지 없이 입증해야 해요.",
+    "en": "The prosecution must prove it beyond reasonable doubt."
+   },
+   {
+    "t": "בית המשפט אשר את פסק הדין.",
+    "read": "beit hamishpat isher et pesak hadin.",
+    "ko": "항소 법원은 원심을 유지했어요.",
+    "en": "The appeal court upheld the original ruling."
+   },
+   {
+    "t": "לכלם זכות למשפט הוגן.",
+    "read": "lekhulam zekhut lemishpat hogen.",
+    "ko": "모든 사람은 공정한 재판을 받을 권리가 있어요.",
+    "en": "Everyone has a right to a fair trial."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הוא הורשע ___ הונאה.",
+    "options": [
+     "ב",
+     "על",
+     "מ"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "הנאשם הודה ___.",
+    "options": [
+     "באשמה",
+     "אשמה",
+     "אשם"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "בית המשפט ___ את פסק הדין.",
+    "options": [
+     "אישר",
+     "אישור",
+     "מאשר"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "לכולם זכות למשפט ___.",
+    "options": [
+     "הוגן",
+     "הוגנת",
+     "הגינות"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "במה הואשם הנאשם?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 피고인은 어떤 혐의를 받았나요?",
+     "en": "(Question) What was the defendant accused of?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא הואשם בהונאה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך פסק בית המשפט לערעורים?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 항소 법원은 어떻게 판결했나요?",
+     "en": "(Question) How did the appeal court rule?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא אישר את פסק הדין המקורי.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שמעת את תוצאת המשפט?"
+      },
+      {
+       "s": "B",
+       "t": "כן, הוא הורשע בהונאה."
+      },
+      {
+       "s": "A",
+       "t": "הוא יערער?"
+      },
+      {
+       "s": "B",
+       "t": "הוא כבר ערער, ובית המשפט אישר את פסק הדין."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 그 재판 결과 들었어?\nB: 응, 사기죄로 유죄 판결을 받았대.\nA: 항소할까?\nB: 이미 했는데 항소 법원이 원심을 유지했어.",
+     "en": "A: Did you hear the trial result?\nB: Yes, he was convicted of fraud.\nA: Will he appeal?\nB: He already did, and the appeal court upheld the ruling."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עשה בית המשפט לערעורים?",
+      "options": [
+       "אישר את פסק הדין",
+       "ביטל",
+       "דחה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "במשפט פלילי על התביעה להוכיח את אשמת הנאשם מעבר לכל ספק סביר. אם הראיות אינן מספיקות, הנאשם מזוכה. עיקרון זה מגן על זכויות הפרט."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "형사 재판에서 검찰은 합리적 의심의 여지 없이 피고인의 유죄를 입증해야 합니다. 증거가 충분하지 않으면 피고인은 무죄가 선고됩니다. 이 원칙은 무고한 사람을 보호하기 위한 것입니다.",
+     "en": "In a criminal trial, the prosecution must prove the defendant's guilt beyond reasonable doubt. If the evidence is insufficient, the defendant is acquitted. This principle protects the innocent."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה על התביעה להוכיח?",
+      "options": [
+       "אשמה מעבר לכל ספק סביר",
+       "חפות",
+       "תקנות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "ניתן פסק דין."
+      },
+      {
+       "s": "B",
+       "t": "מרשי טען לחפות אך הורשע."
+      },
+      {
+       "s": "A",
+       "t": "האם תערער?"
+      },
+      {
+       "s": "B",
+       "t": "כן, אנו מתכננים לערער."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 판결이 나왔습니다.\n변호사: 의뢰인은 무죄를 주장했지만 유죄가 선고되었습니다.\n기자: 항소할 예정인가요?\n변호사: 네, 항소할 계획입니다.",
+     "en": "Reporter: A verdict has come in.\nLawyer: My client claimed innocence but was convicted.\nReporter: Will you appeal?\nLawyer: Yes, we plan to appeal."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הלקוח טען ל______",
+      "answers": [
+       "חפות"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "עורך הדין מתכנן ל______",
+      "answers": [
+       "ערער"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הוא הורשע ___ הונאה.\n2) הנאשם ___ באשמה.\n3) לכולם זכות למשפט ___.",
+    "trans": {
+     "ko": "1) 그는 사기죄로 유죄를 선고받았어요. 2) 피고인은 유죄를 인정했어요. 3) 모든 사람은 공정한 재판을 받을 권리가 있어요.",
+     "en": "1) He was convicted of fraud. 2) The defendant pleaded guilty. 3) Everyone has the right to a fair trial."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הוא הורשע ___ הונאה.",
+      "options": [
+       "ב",
+       "על",
+       "מ"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הנאשם ___ באשמה.",
+      "options": [
+       "הודה",
+       "הודאה",
+       "מודה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "לכולם זכות למשפט ___.",
+      "options": [
+       "הוגן",
+       "הוגנת",
+       "הגינות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "במשפט הציגה התביעה ראיות שהנאשם היה בזירה. הסנגוריה טענה, לעומת זאת, שהראיות הן (1). חבר המושבעים מצא ספק סביר והגיע ל(2) של לא (3).",
+    "trans": {
+     "ko": "재판에서 검찰은 피고인이 범행 장소에 있었다는 증거를 제시했습니다. 그러나 변호인단은 증거가 간접적이라고 주장했습니다. 배심원단은 합리적 의심이 남는다고 판단하여 피고인에게 무죄를 평결했습니다.",
+     "en": "At trial, the prosecution presented evidence that the defendant had been at the scene. The defence, however, argued that the evidence was circumstantial. The jury found reasonable doubt remained and returned a verdict of not guilty."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "נסיבתיות",
+       "מוחלטות",
+       "ישנות"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "פסק",
+       "חלום",
+       "קושי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "אשם",
+       "אשמה",
+       "מאשים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "חדשות\nהחלטת ערעור\nבית המשפט לערעורים אישר היום את פסק הדין המקורי. השופטים קבעו שהראיות הוכיחו את אשמת הנאשם מעבר לכל ספק סביר. הסנגוריה מתכוונת לערער לבית המשפט העליון.",
+    "trans": {
+     "ko": "뉴스\n항소심 판결\n항소 법원은 오늘 원심 판결을 유지했다. 재판부는 증거가 합리적 의심의 여지 없이 피고인의 유죄를 입증한다고 밝혔다. 피고인 측은 대법원에 상고할 방침이다.",
+     "en": "NEWS\nAppeal decision\nThe appeal court today upheld the original ruling. The bench said the evidence proved the defendant's guilt beyond reasonable doubt. The defence intends to appeal to the Supreme Court."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עשה בית המשפט לערעורים?",
+      "options": [
+       "אישר את פסק הדין המקורי",
+       "ביטל אותו",
+       "דחה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה תעשה הסנגוריה?",
+      "options": [
+       "תערער לבית המשפט העליון",
+       "תוותר",
+       "תתנצל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "בית המשפט לערעורים אישר את פסק הדין המקורי. הנאשם שוחרר. הסנגוריה מתכננת לערער לבית המשפט העליון.",
+    "trans": {
+     "ko": "항소 법원은 원심 판결을 유지했다. 피고인은 석방되었다. 피고인 측은 대법원에 상고할 계획이다.",
+     "en": "The appeal court upheld the original ruling. The defendant was released. The defence plans to appeal to the Supreme Court."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "בית המשפט לערעורים אישר את פסק הדין המקורי.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "הנאשם שוחרר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הנאשם הוא עובד ציבור.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "הוא הרשע בהונאה.",
+    "read": "hu hursha behona'a.",
+    "ko": "그는 사기죄로 유죄를 선고받았습니다.",
+    "en": "He was convicted of fraud.",
+    "situation": {
+     "ko": "판결을 보도할 때",
+     "en": "Reporting a verdict"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "הנאשם הודה באשמה.",
+    "read": "hane'esham hoda be'ashma.",
+    "ko": "피고인은 유죄를 인정하지 않았습니다.",
+    "en": "The defendant did not plead guilty.",
+    "situation": {
+     "ko": "법정 절차를 말할 때",
+     "en": "Describing court procedure"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "הוכח מעבר לכל ספק סביר.",
+    "read": "hukhakh me'ever lekhal sefek savir.",
+    "ko": "검찰은 합리적 의심의 여지 없이 입증해야 합니다.",
+    "en": "The prosecution must prove guilt beyond reasonable doubt.",
+    "situation": {
+     "ko": "원칙을 설명할 때",
+     "en": "Explaining a principle"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "בית המשפט אשר את פסק הדין.",
+    "read": "beit hamishpat isher et pesak hadin.",
+    "ko": "증거가 충분하지 않아 무죄가 선고되었습니다.",
+    "en": "He was acquitted because the evidence was insufficient.",
+    "situation": {
+     "ko": "무죄 사유를 설명할 때",
+     "en": "Explaining an acquittal"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הוגש ערעור.",
+    "read": "hugash era'ur.",
+    "ko": "그는 판결에 불복해 항소했습니다.",
+    "en": "He appealed against the verdict.",
+    "situation": {
+     "ko": "항소를 말할 때",
+     "en": "Mentioning an appeal"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "לכלם זכות למשפט הוגן.",
+    "read": "lekhulam zekhut lemishpat hogen.",
+    "ko": "법원은 원심 판결을 유지했습니다.",
+    "en": "The court upheld the original ruling.",
+    "situation": {
+     "ko": "항소 결과를 말할 때",
+     "en": "Reporting an appeal result"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "גזר הדין שלוש שנים.",
+    "read": "gezar hadin shalosh shanim.",
+    "ko": "형량이 지나치게 가볍다는 비판이 있습니다.",
+    "en": "The sentence has been criticised as too lenient.",
+    "situation": {
+     "ko": "형량을 평가할 때",
+     "en": "Evaluating a sentence"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "הראיה חד משמעית.",
+    "read": "haraya khad mashma'it.",
+    "ko": "공정한 재판은 법치의 핵심입니다.",
+    "en": "A fair trial is at the heart of the rule of law.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "הנאשם הרשע ~.",
+    "read": "hane'esham hursha ~.",
+    "ko": "~죄로 유죄를 선고받다.",
+    "en": "be convicted of ..."
+   },
+   {
+    "id": "w2",
+    "t": "הוכח מעבר לכל ספק סביר ~.",
+    "read": "hukhakh me'ever lekhal sefek savir ~.",
+    "ko": "유죄를 인정하다.",
+    "en": "plead guilty (to ...)"
+   },
+   {
+    "id": "w3",
+    "t": "אשר ~.",
+    "read": "isher ~.",
+    "ko": "합리적 의심의 여지 없이.",
+    "en": "beyond reasonable doubt"
+   },
+   {
+    "id": "w4",
+    "t": "ערר ~.",
+    "read": "arar ~.",
+    "ko": "판결을 유지하다.",
+    "en": "uphold a ruling"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 재판 사건을 사건·증거·판결·항소 순으로 4문장으로 써 보세요.",
+    "en": "Write four sentences on an imaginary court case: the charge, evidence, verdict, appeal."
+   },
+   "must_include": [
+    {
+     "label": "הרשיע",
+     "match": [
+      "הרשיע"
+     ]
+    },
+    {
+     "label": "מעבר לכל ספק סביר",
+     "match": [
+      "מעבר לכל ספק סביר"
+     ]
+    },
+    {
+     "label": "אישר",
+     "match": [
+      "אישר"
+     ]
+    },
+    {
+     "label": "ערער",
+     "match": [
+      "ערער"
+     ]
+    }
+   ],
+   "model": "הנאשם הואשם בהונאה ולא הודה באשמה. התביעה הציגה ראיות מעבר לכל ספק סביר. בית המשפט הרשיע אותו, אך הנאשם ערער. בית המשפט לערעורים אישר את פסק הדין.",
+   "model_trans": {
+    "ko": "피고인은 사기 혐의로 기소되었으나 유죄를 인정하지 않았습니다. 검찰은 합리적 의심의 여지 없는 증거를 제시했습니다. 법원은 그에게 유죄를 선고하고 징역 3년을 선고했습니다. 피고인은 항소했지만 항소 법원은 원심을 유지했습니다.",
+    "en": "The defendant was charged with fraud but did not plead guilty. The prosecution presented evidence beyond reasonable doubt. The court convicted him and sentenced him to three years in prison. He appealed, but the appeal court upheld the original ruling."
+   }
+  }
+ }
+}

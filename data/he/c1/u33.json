@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c1_u33",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 33,
+  "concept": "C1.U33",
+  "status": "live",
+  "title": {
+   "target": "שאלות בסמינרים אקדמיים",
+   "ko": "학술 세미나 질문",
+   "en": "Questions in academic seminars"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "לְפָרֵט",
+   "pos": "verb",
+   "read": "lefaret",
+   "ko": "자세히 설명하다",
+   "en": "elaborate",
+   "ex": {
+    "t": "האם תוכל לפרט?",
+    "read": "ha'im tukhal lefaret?",
+    "ko": "그 점을 더 자세히 설명해 주시겠어요?",
+    "en": "Could you elaborate on that point?"
+   }
+  },
+  {
+   "id": "v2",
+   "t": "בְּאֵיזוֹ מִדָּה",
+   "pos": "phrase",
+   "read": "be'eizo mida",
+   "ko": "어느 정도",
+   "en": "to what extent",
+   "ex": {
+    "t": "באיזו מדה אפשר להכליל?",
+    "read": "be'eizo mida efshar lehakhlil?",
+    "ko": "이 결과는 어느 정도 일반화할 수 있나요?",
+    "en": "To what extent can the results be generalised?"
+   }
+  },
+  {
+   "id": "v3",
+   "t": "הַשְׁלָכָה",
+   "pos": "noun",
+   "read": "hashlakha",
+   "ko": "함의",
+   "en": "implication",
+   "ex": {
+    "t": "מה ההשלכה של הממצא?",
+    "read": "ma hahashlakha shel hamemtsa?",
+    "ko": "이 발견은 어떤 함의를 지니나요?",
+    "en": "What are the implications of this finding?"
+   }
+  },
+  {
+   "id": "v4",
+   "t": "הַנָּחָה",
+   "pos": "noun",
+   "read": "hanakha",
+   "ko": "전제",
+   "en": "assumption",
+   "ex": {
+    "t": "ההנחה שנויה במחלקת.",
+    "read": "hahanakha shenuya bemakhaloket.",
+    "ko": "그 전제가 타당한가요?",
+    "en": "Is that assumption valid?"
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מִגְבָּלָה",
+   "pos": "noun",
+   "read": "migbala",
+   "ko": "한계",
+   "en": "limitation",
+   "ex": {
+    "t": "יש מגבלות במחקר.",
+    "read": "yesh migbalot bamekhkar.",
+    "ko": "연구의 한계는 무엇인가요?",
+    "en": "What are the limitations of the study?"
+   }
+  },
+  {
+   "id": "v6",
+   "t": "אֶתְגָּר",
+   "pos": "verb",
+   "read": "etgar",
+   "ko": "반론을 제기하다",
+   "en": "challenge",
+   "ex": {
+    "t": "הטענה מאתגרת.",
+    "read": "hata'ana me'atgeret.",
+    "ko": "그 주장에 반론을 제기하고 싶어요.",
+    "en": "I'd like to challenge that claim."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהַבְהִיר",
+   "pos": "verb",
+   "read": "lehavhir",
+   "ko": "확인하다",
+   "en": "clarify",
+   "ex": {
+    "t": "האם תוכל להבהיר?",
+    "read": "ha'im tukhal lehavhir?",
+    "ko": "한 가지만 확인하고 싶어요.",
+    "en": "I'd like to clarify one thing."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "מֵתוֹדוֹלוֹגְיָה",
+   "pos": "noun",
+   "read": "metodologya",
+   "ko": "방법론",
+   "en": "methodology",
+   "ex": {
+    "t": "המתודולוגיה מענינת.",
+    "read": "hametodologya me'anyenet.",
+    "ko": "방법론에 대해 질문이 있어요.",
+    "en": "I have a question about the methodology."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְהַשְׁוֹת",
+   "pos": "phrase",
+   "read": "lehashvot",
+   "ko": "비교하다",
+   "en": "compare with",
+   "ex": {
+    "t": "אפשר להשות למחקרים אחרים.",
+    "read": "efshar lehashvot lemekhkarim akherim.",
+    "ko": "다른 연구와 어떻게 비교되나요?",
+    "en": "How does it compare with other studies?"
+   }
+  },
+  {
+   "id": "v10",
+   "t": "אֲנִי מְקַבֵּל אֶת דְּבָרֶיךָ",
+   "pos": "phrase",
+   "read": "ani mekabel et devareikha",
+   "ko": "지적을 받아들이다",
+   "en": "take your point",
+   "ex": {
+    "t": "אני מקבל את דבריך.",
+    "read": "ani mekabel et devareikha.",
+    "ko": "말씀하신 점은 이해합니다.",
+    "en": "I take your point."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "세미나 질문: האם תוכל לפרט · באיזו מידה · מהן ההשלכות",
+   "en": "Questions in academic seminars: could you elaborate · to what extent · what are the implications"
+  },
+  "explain": {
+   "ko": "세미나 질문은 이해 확인, 비판적 검토, 범위 시험의 세 목적을 가집니다. 'האם תוכל להבהיר ~?', 'האם תוכל לפרט על ~?', 'באיזו מידה ניתן להכליל ~?', 'מהן ההשלכות של הממצא?'. 정중한 반박: 'אני מקבל את דבריך, אבל האם ייתכן ש ~?'. 먼저 발표자에게 감사합니다: 'תודה על ההרצאה'. 예: האם תוכל לפרט על נקודה זו? · באיזו מידה ניתן להכליל את התוצאות? · מהן ההשלכות של הממצא? 질문: איזו שאלה היית שואל את המרצה? 대답: האם תוכל לפרט על השיטה?",
+   "en": "Seminar questions serve three purposes: checking understanding, critical examination and testing scope. Use האם תוכל להבהיר ~? / האם תוכל לפרט על ~? / באיזו מידה ניתן להכליל ~? / מהן ההשלכות של הממצא? Polite challenge: אני מקבל את דבריך, אבל האם ייתכן ש ~? First thank the speaker: תודה על ההרצאה. Examples: האם תוכל לפרט על נקודה זו? · באיזו מידה ניתן להכליל את התוצאות? · מהן ההשלכות של הממצא? Ask: איזו שאלה היית שואל את המרצה? Answer: האם תוכל לפרט על השיטה?"
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "האם תוכל לפרט על ~?",
+     "자세히 설명해 주실 수 있나요",
+     "האם תוכל לפרט על השיטה?"
+    ],
+    [
+     "באיזו מידה ~?",
+     "어느 정도까지",
+     "באיזו מידה ניתן להכליל?"
+    ],
+    [
+     "מהן ההשלכות של ~?",
+     "시사점은",
+     "מהן ההשלכות של הממצא?"
+    ],
+    [
+     "אני מקבל את דבריך, אבל ~",
+     "정중한 반박",
+     "אני מקבל, אבל ~"
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "먼저 발표자에게 감사합니다.",
+    "en": "Thank the speaker first."
+   },
+   {
+    "ko": "하나의 질문에 집중합니다.",
+    "en": "Focus on one question."
+   },
+   {
+    "ko": "반박은 근거와 함께 합니다.",
+    "en": "Give evidence when challenging."
+   }
+  ],
+  "examples": [
+   {
+    "t": "האם תוכל לפרט על נקדה זו?",
+    "read": "ha'im tukhal lefaret al nekuda zo?",
+    "ko": "그 점을 더 자세히 설명해 주시겠어요?",
+    "en": "Could you elaborate on that point?"
+   },
+   {
+    "t": "באיזו מדה נתן להכליל את התוצאות?",
+    "read": "be'eizo mida nitan lehakhlil et hatotsa'ot?",
+    "ko": "이 결과는 어느 정도 일반화할 수 있나요?",
+    "en": "To what extent can the results be generalised?"
+   },
+   {
+    "t": "מה ההשלכות של הממצא?",
+    "read": "ma hahashlakhot shel hamemtsa?",
+    "ko": "이 발견의 함의는 무엇인가요?",
+    "en": "What are the implications of this finding?"
+   },
+   {
+    "t": "אני מקבל את דבריך, אבל האם ייתכן הסבר אחר?",
+    "read": "ani mekabel et devareikha, aval ha'im yitakhen hesber akher?",
+    "ko": "방법론에 대해 질문이 있습니다.",
+    "en": "I have a question about the methodology."
+   },
+   {
+    "t": "תודה על ההרצאה.",
+    "read": "toda al hahartsa'a.",
+    "ko": "말씀하신 점은 이해하지만 동의하지 않습니다.",
+    "en": "I take your point, but I don't fully agree."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "האם תוכל ___ על נקודה זו?",
+    "options": [
+     "לפרט",
+     "פירוט",
+     "מפרט"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "באיזו ___ ניתן להכליל?",
+    "options": [
+     "מידה",
+     "מדד",
+     "מדה"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "מהן ___ של הממצא?",
+    "options": [
+     "ההשלכות",
+     "השלכה",
+     "משליך"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אני ___ את דבריך, אבל ייתכן הסבר אחר.",
+    "options": [
+     "מקבל",
+     "קיבלה",
+     "קבלה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איזו שאלה היית שואל את המרצה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 발표자에게 어떤 질문을 하겠습니까?",
+     "en": "(Question) What question would you ask the speaker?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "האם תוכל לפרט על השיטה?",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "באיזו מידה ניתן להכליל את התוצאות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 결과는 어느 정도까지 일반화할 수 있나요?",
+     "en": "(Question) To what extent can the results be generalised?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "במידה מסוימת, אבל בזהירות.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תודה על ההרצאה. אפשר לשאול על גודל המדגם?"
+      },
+      {
+       "s": "B",
+       "t": "בבקשה."
+      },
+      {
+       "s": "A",
+       "t": "עם מאה אנשים, אפשר להכליל את התוצאות?"
+      },
+      {
+       "s": "B",
+       "t": "נקודה הוגנת. אני מקבל שיש מגבלות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 발표 잘 들었습니다. 표본 크기에 대해 질문해도 될까요?\nB: 네, 말씀하세요.\nA: 표본이 백 명인데, 결과를 일반화할 수 있을까요?\nB: 좋은 지적입니다. 한계가 있음을 인정합니다.",
+     "en": "A: Thank you for the talk. May I ask about the sample size?\nB: Please do.\nA: With one hundred people, can the results be generalised?\nB: A fair point. I accept there are limitations."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הדאגה של הגבר?",
+      "options": [
+       "גודל המדגם",
+       "המחיר",
+       "הזמן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שאלה טובה בסמינר היא ספציפית ובונה. קודם הודו למרצה, ואז בקשו הסבר או ראיות. אתגרו בנימוס והכירו בדעת הצד השני כדי לקיים דיון טוב."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "세미나에서 좋은 질문은 구체적이고 건설적입니다. 먼저 발표에 감사하고, 이어서 설명이나 근거를 요청하세요. 반론은 정중하게 하고, 상대의 관점도 인정하면 좋은 인상을 줍니다.",
+     "en": "A good seminar question is specific and constructive. First thank the speaker, then ask for explanation or evidence. Challenge politely and acknowledge the other's view to make a good impression."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך מאתגרים?",
+      "options": [
+       "בנימוס ותוך הכרה בדעת האחר",
+       "בכעס",
+       "בשתיקה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תודה על ההרצאה. יש לי שאלה אחת."
+      },
+      {
+       "s": "B",
+       "t": "בבקשה."
+      },
+      {
+       "s": "A",
+       "t": "האם התוצאות חלות על קבוצות גיל אחרות?"
+      },
+      {
+       "s": "B",
+       "t": "קשה לאשר זאת מהנתונים הנוכחיים."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "학생: 발표 감사합니다. 한 가지 질문이 있습니다.\n발표자: 네, 말씀하세요.\n학생: 이 결과는 다른 연령대에도 적용될 수 있을까요?\n발표자: 현재 자료로는 확인하기 어렵습니다.",
+     "en": "Student: Thank you for the talk. I have one question.\nSpeaker: Please go ahead.\nStudent: Could these results apply to other age groups?\nSpeaker: It's hard to confirm from the current data."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הסטודנט שואל אם התוצאות חלות על קבוצות ______ אחרות",
+      "answers": [
+       "גיל"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "קשה לאשר זאת מה______ הנוכחיים",
+      "answers": [
+       "נתונים"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) האם תוכל ___ על הנקודה הזאת?\n2) באיזו ___ אפשר להכליל את התוצאות?\n3) מהן ___ של הממצא הזה?",
+    "trans": {
+     "ko": "1) 그 점을 더 자세히 설명해 주시겠어요? 2) 이 결과는 어느 정도 일반화할 수 있나요? 3) 이 발견의 함의는 무엇인가요?",
+     "en": "1) Could you elaborate on that point? 2) To what extent can the results be generalised? 3) What are the implications of this finding?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "האם תוכל ___ על הנקודה הזאת?",
+      "options": [
+       "לפרט",
+       "פירוט",
+       "מפרט"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "באיזו ___ אפשר להכליל את התוצאות?",
+      "options": [
+       "מידה",
+       "מדד",
+       "מדה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מהן ___ של הממצא הזה?",
+      "options": [
+       "ההשלכות",
+       "השלכה",
+       "משליך"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "שאלות בסמינר חורגות מ(1) פשוטה ומראות חשיבה ביקורתית על המחקר. שאלות מתודולוגיה מכוונות למדגם, לכלים ו(2), ושאלות פרשנות מכוונות להשלכות ול(3) המשך.",
+    "trans": {
+     "ko": "세미나 질문은 단순한 의문을 넘어 연구에 대한 비판적 사고를 보여 줍니다. 방법론에 대한 질문은 표본, 측정 도구, 한계를 겨냥하고, 해석에 대한 질문은 다른 가능성을 제시합니다. 질문을 할 때는 정중한 표현으로 상대의 연구를 존중하세요.",
+     "en": "Seminar questions go beyond simple curiosity to show critical thinking about the research. Methodology questions target sample, instruments and limitations, while interpretation questions offer other possibilities. When asking, respect the researcher with polite phrasing."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "סקרנות",
+       "שתיקה",
+       "קושי"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "מגבלות",
+       "מתנות",
+       "ציורים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "אפשרויות",
+       "חדרים",
+       "ימים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעה\nכללי נימוס בשאלות בסמינר\nשמרו על שאלות קצרות והתחילו בהודיה למרצה. כשמאתגרים, הציגו ראיות והיזהרו שלא לבקר את האדם. הזמן מוגבל, ולכן מומלץ להתמקד בשאלה אחת.",
+    "trans": {
+     "ko": "안내문\n학술 세미나 질문 예절\n질문은 간결하게 하되 먼저 발표에 감사를 표하라. 반론을 제기할 때는 근거를 함께 제시하고, 개인에 대한 비판이 되지 않도록 주의하라. 시간이 한정되어 있으므로 하나의 질문에 집중하라.",
+     "en": "NOTICE\nSeminar question etiquette\nKeep questions brief and begin by thanking the speaker. When challenging, give your evidence and take care not to criticise the person. Time is limited, so focus on one question."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עושים לפני השאלה?",
+      "options": [
+       "מודים למרצה",
+       "יוצאים",
+       "מדברים ארוך"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "על מה כדאי להתמקד?",
+      "options": [
+       "על שאלה אחת",
+       "על שלוש שאלות",
+       "על ביקורת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "יש להודות למרצה לפני השאלה. אפשר לאתגר בלי ראיות. עדיף להתמקד בשאלה אחת.",
+    "trans": {
+     "ko": "질문 전에는 발표자에게 감사해야 한다. 반론은 근거 없이 제기해도 된다. 질문은 하나에 집중하는 것이 좋다.",
+     "en": "You should thank the speaker before asking. Challenges may be made without evidence. It is better to focus on one question."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "יש להודות למרצה לפני השאלה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "אפשר לאתגר בלי ראיות.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הסמינר נמשך שעתיים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "האם תוכל לפרט על נקדה זו?",
+    "read": "ha'im tukhal lefaret al nekuda zo?",
+    "ko": "발표 감사합니다. 한 가지 질문이 있습니다.",
+    "en": "Thank you for the presentation. I have one question.",
+    "situation": {
+     "ko": "질문을 시작할 때",
+     "en": "Opening a question"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "באיזו מדה נתן להכליל את התוצאות?",
+    "read": "be'eizo mida nitan lehakhlil et hatotsa'ot?",
+    "ko": "그 점을 조금 더 자세히 설명해 주시겠어요?",
+    "en": "Could you elaborate on that point a little?",
+    "situation": {
+     "ko": "설명을 요청할 때",
+     "en": "Asking for elaboration"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "מה ההשלכות של הממצא הזה?",
+    "read": "ma hahashlakhot shel hamemtsa haze?",
+    "ko": "결과를 어느 정도까지 일반화할 수 있습니까?",
+    "en": "To what extent can the results be generalised?",
+    "situation": {
+     "ko": "범위를 물을 때",
+     "en": "Asking about scope"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "אני מקבל את דבריך, אבל האם ייתכן הסבר אחר?",
+    "read": "ani mekabel et devareikha, aval ha'im yitakhen hesber akher?",
+    "ko": "이 발견의 정책적 함의는 무엇입니까?",
+    "en": "What are the policy implications of this finding?",
+    "situation": {
+     "ko": "의미를 물을 때",
+     "en": "Asking about implications"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "תודה על ההרצאה.",
+    "read": "toda al hahartsa'a.",
+    "ko": "방법론에서 표본 크기에 대한 우려가 있습니다.",
+    "en": "I have a concern about the sample size in the methodology.",
+    "situation": {
+     "ko": "우려를 말할 때",
+     "en": "Voicing a concern"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "המתודולוגיה מענינת.",
+    "read": "hametodologya me'anyenet.",
+    "ko": "말씀하신 점은 이해하지만 다른 해석도 가능하지 않을까요?",
+    "en": "I take your point, but couldn't there be another interpretation?",
+    "situation": {
+     "ko": "정중하게 반론할 때",
+     "en": "Challenging politely"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אפשר להשות למחקרים אחרים.",
+    "read": "efshar lehashvot lemekhkarim akherim.",
+    "ko": "다른 선행 연구와 어떻게 비교됩니까?",
+    "en": "How does this compare with earlier studies?",
+    "situation": {
+     "ko": "비교를 요청할 때",
+     "en": "Requesting comparison"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "יש מגבלות במחקר.",
+    "read": "yesh migbalot bamekhkar.",
+    "ko": "흥미로운 발표였습니다. 감사합니다.",
+    "en": "It was an interesting presentation. Thank you.",
+    "situation": {
+     "ko": "마무리할 때",
+     "en": "Closing"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "האם תוכל לפרט על ~?",
+    "read": "ha'im tukhal lefaret al ~?",
+    "ko": "~을 더 설명해 주시겠어요?",
+    "en": "Could you elaborate on ...?"
+   },
+   {
+    "id": "w2",
+    "t": "באיזו מדה ~?",
+    "read": "be'eizo mida ~?",
+    "ko": "어느 정도까지 ~?",
+    "en": "To what extent ...?"
+   },
+   {
+    "id": "w3",
+    "t": "מה ההשלכות ~?",
+    "read": "ma hahashlakhot ~?",
+    "ko": "~의 함의는?",
+    "en": "What are the implications of ...?"
+   },
+   {
+    "id": "w4",
+    "t": "אני מקבל את דבריך ~.",
+    "read": "ani mekabel et devareikha ~.",
+    "ko": "말씀은 이해하지만 ~.",
+    "en": "I take your point, but ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "세미나 발표 후 하는 질문 4개를 써 보세요(설명 요청, 범위, 함의, 정중한 반론).",
+    "en": "Write four questions after a seminar talk (elaboration, scope, implications, polite challenge)."
+   },
+   "must_include": [
+    {
+     "label": "לפרט על",
+     "match": [
+      "לפרט על"
+     ]
+    },
+    {
+     "label": "באיזו מידה",
+     "match": [
+      "באיזו מידה"
+     ]
+    },
+    {
+     "label": "השלכות",
+     "match": [
+      "השלכות"
+     ]
+    },
+    {
+     "label": "אני מקבל את דבריך",
+     "match": [
+      "אני מקבל את דבריך"
+     ]
+    }
+   ],
+   "model": "האם תוכל לפרט על הנקודה הזאת? באיזו מידה ניתן להכליל את התוצאות? מהן השלכות המדיניות של הממצא? אני מקבל את דבריך, אבל האם לא ייתכן הסבר אחר?",
+   "model_trans": {
+    "ko": "그 점을 조금 더 설명해 주시겠어요? 결과를 어느 정도까지 일반화할 수 있습니까? 이 발견의 정책적 함의는 무엇입니까? 말씀하신 점은 이해하지만 다른 해석도 가능하지 않을까요?",
+    "en": "Could you elaborate on that point? To what extent can the results be generalised? What are the policy implications of this finding? I take your point, but couldn't there be another interpretation?"
+   }
+  }
+ }
+}

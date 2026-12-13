@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "he_c1_u40",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 40,
+  "concept": "C1.U40",
+  "status": "live",
+  "title": {
+   "target": "מקרו־כלכלה והגלובליזציה",
+   "ko": "거시경제와 세계화",
+   "en": "Macroeconomics and globalisation"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "אִינְפְלַצְיָה",
+   "pos": "noun",
+   "read": "inflatsya",
+   "ko": "인플레이션",
+   "en": "inflation",
+   "ex": {
+    "t": "האינפלציה עולה.",
+    "read": "ha'inflatsya ola.",
+    "ko": "인플레이션이 가계를 압박해요.",
+    "en": "Inflation puts pressure on households."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "מְדִינִיּוּת פִּיסְקָלִית",
+   "pos": "noun",
+   "read": "mediniyut piskalit",
+   "ko": "재정 정책",
+   "en": "fiscal policy",
+   "ex": {
+    "t": "הממשלה משנה את המדיניות הפיסקלית.",
+    "read": "hamemshala meshana et hamdiniyut hapiskalit.",
+    "ko": "정부는 재정 정책으로 경기를 부양했어요.",
+    "en": "The government stimulated the economy through fiscal policy."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "גֵּרָעוֹן סְחַר",
+   "pos": "noun",
+   "read": "gera'on sekhar",
+   "ko": "무역 적자",
+   "en": "trade deficit",
+   "ex": {
+    "t": "גרעון הסחר התרחב.",
+    "read": "gera'on haskhar hitrakhev.",
+    "ko": "무역 적자가 커지고 있어요.",
+    "en": "The trade deficit is widening."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "צְנִיעוּת פִּיסְקָלִית",
+   "pos": "noun",
+   "read": "tseni'ut piskalit",
+   "ko": "긴축",
+   "en": "austerity",
+   "ex": {
+    "t": "הוטלה צניעות פיסקלית.",
+    "read": "hutla tseni'ut piskalit.",
+    "ko": "정부는 긴축 정책을 시행했어요.",
+    "en": "The government imposed austerity."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מִשְׁבָּר",
+   "pos": "noun",
+   "read": "mishbar",
+   "ko": "경기 침체",
+   "en": "recession",
+   "ex": {
+    "t": "יש משבר כלכלי.",
+    "read": "yesh mishbar kalkali.",
+    "ko": "경제가 경기 침체에 빠졌어요.",
+    "en": "The economy fell into recession."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "שַׁרְשֶׁרֶת הָאֲסָפָּקָה",
+   "pos": "noun",
+   "read": "sharsheret ha'asapaka",
+   "ko": "공급망",
+   "en": "supply chain",
+   "ex": {
+    "t": "שרשרת האספקה נפגעה.",
+    "read": "sharsheret ha'asapaka nifga.",
+    "ko": "공급망이 교란되었어요.",
+    "en": "The supply chain was disrupted."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "חָשׂוּף לְ",
+   "pos": "phrase",
+   "read": "khasuf le",
+   "ko": "~에 노출되다",
+   "en": "be exposed to",
+   "ex": {
+    "t": "היצואנים חשופים לתנודות.",
+    "read": "haytsu'anim khasufim letnudot.",
+    "ko": "수출 기업은 환율 변동에 노출돼요.",
+    "en": "Exporters are exposed to exchange-rate swings."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "גְּלוֹבָּלִיזַצְיָה",
+   "pos": "noun",
+   "read": "gelobalizatsya",
+   "ko": "세계화",
+   "en": "globalisation",
+   "ex": {
+    "t": "הגלובליזציה מקרבת כלכלות.",
+    "read": "haglobalizatsya mekarevet kalkalot.",
+    "ko": "세계화는 무역을 확대했어요.",
+    "en": "Globalisation expanded trade."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "תּוֹצָר",
+   "pos": "noun",
+   "read": "totsar",
+   "ko": "국내총생산",
+   "en": "GDP",
+   "ex": {
+    "t": "התוצר צמח.",
+    "read": "hatotsar tsamakh.",
+    "ko": "GDP가 2퍼센트 성장했어요.",
+    "en": "GDP grew by two per cent."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "אַבְטָלָה",
+   "pos": "noun",
+   "read": "avtala",
+   "ko": "실업률",
+   "en": "unemployment rate",
+   "ex": {
+    "t": "שעור האבטלה ירד.",
+    "read": "shi'ur ha'avtala yarad.",
+    "ko": "실업률이 하락했어요.",
+    "en": "The unemployment rate fell."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "거시경제와 세계화: אינפלציה · מדיניות פיסקלית · גירעון סחר · חשיפה ל~",
+   "en": "Macroeconomics and globalisation: inflation · fiscal policy · trade deficit · exposure to"
+  },
+  "explain": {
+   "ko": "거시경제 어휘는 지표와 정책 중심입니다. 지표: 'אינפלציה, תוצר, שיעור האבטלה, גירעון הסחר'. 정책: 'מדיניות פיסקלית, מדיניות מוניטרית, צנעה פיסקלית'. 위험: 'משבר, חשיפה'. 'חשוף ל ~'는 노출. 'הפעיל לחץ על ~'는 압박. 세계화: 'הגלובליזציה קירבה כלכלות'. 연결어: 'כתוצאה מכך / לעומת זאת'. 예: האינפלציה לוחצת על משקי הבית · היצואנים חשופים לתנודות שער החליפין · שרשרת האספקה נפגעה. 질문: איך המשק? 대답: האינפלציה לוחצת על משקי הבית.",
+   "en": "Macroeconomic language centres on indicators and policy. Indicators: אינפלציה, תוצר, שיעור האבטלה, גירעון הסחר. Policy: מדיניות פיסקלית, מדיניות מוניטרית, צנעה פיסקלית. Risk: משבר, חשיפה. חשוף ל ~ = exposed to. הפעיל לחץ על ~ = put pressure on. Globalisation: הגלובליזציה קירבה כלכלות. Linkers: כתוצאה מכך / לעומת זאת. Examples: האינפלציה לוחצת על משקי הבית · היצואנים חשופים לתנודות שער החליפין · שרשרת האספקה נפגעה. Ask: איך המשק? Answer: האינפלציה לוחצת על משקי הבית."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "אינפלציה / תוצר",
+     "물가 / 생산",
+     "האינפלציה עולה."
+    ],
+    [
+     "מדיניות פיסקלית",
+     "재정 정책",
+     "מדיניות פיסקלית מרחיבה."
+    ],
+    [
+     "חשוף ל ~",
+     "~에 노출된",
+     "חשופים לתנודות."
+    ],
+    [
+     "גירעון סחר",
+     "무역 적자",
+     "גירעון הסחר התרחב."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "지표와 정책을 구분합니다.",
+    "en": "Separate indicators from policy."
+   },
+   {
+    "ko": "원인과 결과를 연결어로 잇습니다.",
+    "en": "Link cause and effect."
+   },
+   {
+    "ko": "전망은 조심스럽게 씁니다.",
+    "en": "Hedge forecasts."
+   }
+  ],
+  "examples": [
+   {
+    "t": "האינפלציה לוחצת על משקי הבית.",
+    "read": "ha'inflatsya lokhetset al mishkei habayit.",
+    "ko": "인플레이션이 가계를 압박하고 있어요.",
+    "en": "Inflation is putting pressure on households."
+   },
+   {
+    "t": "היצואנים חשופים לתנודות שער החליפין.",
+    "read": "haytsu'anim khasufim litnudot sha'ar hakhalifin.",
+    "ko": "정부는 재정 정책으로 경기를 부양하려 했어요.",
+    "en": "The government tried to boost the economy through fiscal policy."
+   },
+   {
+    "t": "שרשרת האספקה נפגעה.",
+    "read": "sharsheret ha'asapaka nifga.",
+    "ko": "무역 적자가 지난해보다 커졌어요.",
+    "en": "The trade deficit widened compared with last year."
+   },
+   {
+    "t": "גרעון הסחר התרחב.",
+    "read": "gera'on haskhar hitrakhev.",
+    "ko": "수출 기업은 환율 변동에 노출돼 있어요.",
+    "en": "Exporters are exposed to exchange-rate swings."
+   },
+   {
+    "t": "יש למצא אזון בין צמיחה לחלוק.",
+    "read": "yesh limtso izun bein tsemikha lekhiluk.",
+    "ko": "세계화는 무역을 확대했지만 불평등도 키웠어요.",
+    "en": "Globalisation expanded trade but also widened inequality."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "האינפלציה ___ על משקי הבית.",
+    "options": [
+     "לוחצת",
+     "לחץ",
+     "לחצה"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "היצואנים ___ לתנודות.",
+    "options": [
+     "חשופים",
+     "חשיפה",
+     "חושפים"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "שרשרת ___ נפגעה.",
+    "options": [
+     "האספקה",
+     "האספקות",
+     "ספק"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "גירעון ___ התרחב.",
+    "options": [
+     "הסחר",
+     "הסוחר",
+     "סחור"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך המשק?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 경제 상황이 어떤가요?",
+     "en": "(Question) How is the economy?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "האינפלציה לוחצת על משקי הבית.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה עלו המחירים?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 물가가 왜 올랐나요?",
+     "en": "(Question) Why have prices risen?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בגלל הפרעות בשרשרת האספקה.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "המחירים כל כך גבוהים שתקציב המשפחות מתוח."
+      },
+      {
+       "s": "B",
+       "t": "אומרים שזה בגלל הפרעות בשרשרת האספקה ומחירי האנרגיה."
+      },
+      {
+       "s": "A",
+       "t": "איך הממשלה מגיבה?"
+      },
+      {
+       "s": "B",
+       "t": "היא מרחיבה את התמיכה באמצעות מדיניות פיסקלית."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 요즘 물가가 너무 올라서 가계가 힘들어.\nB: 공급망 교란과 에너지 가격 때문이래.\nA: 정부는 어떻게 대응하고 있어?\nB: 재정 정책으로 지원금을 늘리고 있어.",
+     "en": "A: Prices are so high these days that household budgets are strained.\nB: They say it's because of supply-chain disruption and energy prices.\nA: How is the government responding?\nB: It is expanding support through fiscal policy."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "איך מגיבה הממשלה?",
+      "options": [
+       "מרחיבה תמיכה באמצעות מדיניות פיסקלית",
+       "מקצצת",
+       "מתעלמת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "חדשות כלכליות. התוצר צמח בשני אחוזים ברבעון האחרון, אך האינפלציה קיזזה זאת. שיעור האבטלה ירד, אך גירעון הסחר התרחב. מומחים מזהירים מפני מיתון אפשרי."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "경제 뉴스입니다. 지난 분기 GDP는 2퍼센트 성장했지만 인플레이션이 이를 상쇄했습니다. 실업률은 하락했으나 무역 적자는 확대되었습니다. 전문가들은 경기 침체 가능성을 경고하고 있습니다.",
+     "en": "Economic news. GDP grew two per cent last quarter, but inflation offset it. The unemployment rate fell, but the trade deficit widened. Experts warn of a possible recession."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה עשה התוצר ברבעון האחרון?",
+      "options": [
+       "צמח בשני אחוזים",
+       "ירד",
+       "נשאר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה השפעת הגלובליזציה על הכלכלה?"
+      },
+      {
+       "s": "B",
+       "t": "הסחר גדל מאוד אך גם אי השוויון התרחב."
+      },
+      {
+       "s": "A",
+       "t": "איך להגיב?"
+      },
+      {
+       "s": "B",
+       "t": "יש למצוא איזון בין צמיחה לחלוקה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 세계화가 경제에 미친 영향은 무엇입니까?\n경제학자: 무역은 크게 늘었지만 불평등도 커졌습니다.\n기자: 어떻게 대응해야 할까요?\n경제학자: 성장과 분배 사이에서 균형을 찾아야 합니다.",
+     "en": "Reporter: What has been globalisation's effect on the economy?\nEconomist: Trade has grown greatly but inequality has also widened.\nReporter: How should we respond?\nEconomist: We must find a balance between growth and distribution."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הסחר גדל אך ______ התרחב",
+      "answers": [
+       "אי השוויון",
+       "השוויון"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "יש למצוא איזון בין צמיחה ל______",
+      "answers": [
+       "חלוקה"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) האינפלציה ___ על משקי הבית.\n2) הממשלה ניסתה לעודד את המשק באמצעות מדיניות ___.\n3) יצואנים ___ לתנודות שער החליפין.",
+    "trans": {
+     "ko": "1) 인플레이션이 가계를 압박하고 있어요. 2) 정부는 재정 정책으로 경기를 부양하려 했어요. 3) 수출 기업은 환율 변동에 노출돼 있어요.",
+     "en": "1) Inflation is putting pressure on households. 2) The government tried to boost the economy through fiscal policy. 3) Exporters are exposed to exchange-rate swings."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "האינפלציה ___ על משקי הבית.",
+      "options": [
+       "לוחצת",
+       "לחץ",
+       "לחצה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הממשלה ניסתה לעודד את המשק באמצעות מדיניות ___.",
+      "options": [
+       "פיסקלית",
+       "פיסקלי",
+       "פיסק"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "יצואנים ___ לתנודות שער החליפין.",
+      "options": [
+       "חשופים",
+       "חשיפה",
+       "חושפים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הגלובליזציה (1) בין כלכלות לאומיות. משבר פיננסי במדינה אחת יכול בקלות (2) למדינות אחרות. כתוצאה מכך ממשלות מחזקות שיתוף פעולה בינלאומי כדי למנוע (3).",
+    "trans": {
+     "ko": "세계화는 각국 경제를 서로 연결했습니다. 한 나라의 금융 위기는 곧 다른 나라로 번지기 쉽습니다. 그 결과 각국 정부는 위험에 대비하기 위해 국제 협력을 강화하고 있습니다.",
+     "en": "Globalisation has linked national economies. A financial crisis in one country can easily spread to others. As a result, governments are strengthening international cooperation to prepare for risk."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "קישרה",
+       "ניתקה",
+       "ביטלה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "להתפשט",
+       "להיעלם",
+       "לרדת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "סיכון",
+       "סוסים",
+       "ספרים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ניתוח\nצנעה או צמיחה?\nהממשלה הטילה צנעה כדי לצמצם את הגירעון. אך כלכלנים מזהירים שצנעה עלולה להעמיק את המיתון. לעומת זאת, העלאת ההוצאה עלולה להחריף את האינפלציה.",
+    "trans": {
+     "ko": "분석\n긴축이냐 성장이냐\n정부는 재정 적자를 줄이기 위해 긴축 정책을 시행했다. 그러나 경제학자들은 긴축이 경기 침체를 심화시킬 수 있다고 경고한다. 반대로 지출을 늘리면 인플레이션이 악화될 위험이 있다. 정책 입안자들은 어려운 선택에 직면해 있다.",
+     "en": "ANALYSIS\nAusterity or growth?\nThe government imposed austerity to reduce the fiscal deficit. But economists warn that austerity may deepen the recession. Conversely, raising spending risks worsening inflation. Policymakers face a difficult choice."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הטילה הממשלה?",
+      "options": [
+       "צנעה",
+       "מסים חדשים",
+       "תקציב חדש"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מהי אזהרת הכלכלנים?",
+      "options": [
+       "שצנעה עלולה להעמיק את המיתון",
+       "שהמחירים יירדו",
+       "שהאבטלה תיעלם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הממשלה הטילה צנעה. כל הכלכלנים תומכים בצנעה. העלאת ההוצאה עלולה להחריף את האינפלציה.",
+    "trans": {
+     "ko": "정부는 긴축 정책을 시행했다. 경제학자들은 모두 긴축을 지지한다. 지출을 늘리면 인플레이션이 악화될 수 있다.",
+     "en": "The government imposed austerity. All economists support austerity. Raising spending may worsen inflation."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "הממשלה הטילה צנעה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "כל הכלכלנים תומכים בצנעה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המאמר נכתב ב־2020.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "האינפלציה לוחצת על משקי הבית.",
+    "read": "ha'inflatsya lokhetset al mishkei habayit.",
+    "ko": "인플레이션이 가계를 압박하고 있습니다.",
+    "en": "Inflation is squeezing household budgets.",
+    "situation": {
+     "ko": "경제 상황을 말할 때",
+     "en": "Describing the economy"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "היצואנים חשופים לתנודות שער החליפין.",
+    "read": "haytsu'anim khasufim litnudot sha'ar hakhalifin.",
+    "ko": "정부는 재정 정책으로 경기를 부양하려 합니다.",
+    "en": "The government aims to stimulate growth through fiscal policy.",
+    "situation": {
+     "ko": "정책을 설명할 때",
+     "en": "Explaining policy"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "שרשרת האספקה נפגעה.",
+    "read": "sharsheret ha'asapaka nifga.",
+    "ko": "무역 적자가 지난해보다 커졌습니다.",
+    "en": "The trade deficit has widened since last year.",
+    "situation": {
+     "ko": "추세를 보고할 때",
+     "en": "Reporting a trend"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "גרעון הסחר התרחב.",
+    "read": "gera'on haskhar hitrakhev.",
+    "ko": "수출 기업은 환율 변동에 크게 노출되어 있습니다.",
+    "en": "Exporters are highly exposed to exchange-rate swings.",
+    "situation": {
+     "ko": "위험을 설명할 때",
+     "en": "Explaining risk"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הוטלה צניעות פיסקלית.",
+    "read": "hutla tseni'ut piskalit.",
+    "ko": "공급망 교란으로 물가가 올랐습니다.",
+    "en": "Supply-chain disruption pushed prices up.",
+    "situation": {
+     "ko": "원인을 설명할 때",
+     "en": "Explaining a cause"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "הגלובליזציה מקרבת כלכלות.",
+    "read": "haglobalizatsya mekarevet kalkalot.",
+    "ko": "세계화는 무역을 확대했지만 불평등도 키웠습니다.",
+    "en": "Globalisation expanded trade but also widened inequality.",
+    "situation": {
+     "ko": "양면을 말할 때",
+     "en": "Showing both sides"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "התוצר צמח.",
+    "read": "hatotsar tsamakh.",
+    "ko": "경기 침체의 징후가 나타나고 있습니다.",
+    "en": "There are signs of a recession.",
+    "situation": {
+     "ko": "전망을 말할 때",
+     "en": "Forecasting"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "יש למצא אזון בין צמיחה לחלוק.",
+    "read": "yesh limtso izun bein tsemikha lekhiluk.",
+    "ko": "정책 입안자들은 성장과 안정 사이에서 균형을 찾아야 합니다.",
+    "en": "Policymakers must balance growth and stability.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "האינפלציה ~.",
+    "read": "ha'inflatsya ~.",
+    "ko": "~가 ~을 압박하다.",
+    "en": "... puts pressure on ... / squeezes ..."
+   },
+   {
+    "id": "w2",
+    "t": "היצואנים חשופים ל~.",
+    "read": "haytsu'anim khasufim l~.",
+    "ko": "~에 노출되다.",
+    "en": "be exposed to ..."
+   },
+   {
+    "id": "w3",
+    "t": "שרשרת האספקה ~.",
+    "read": "sharsheret ha'asapaka ~.",
+    "ko": "~가 확대되고 있다.",
+    "en": "... is widening"
+   },
+   {
+    "id": "w4",
+    "t": "אזון ~.",
+    "read": "izun ~.",
+    "ko": "~와 ~ 사이의 균형.",
+    "en": "balance ... and ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "한 나라의 경제 상황을 현황·원인·영향·전망 순으로 4문장으로 써 보세요.",
+    "en": "Write four sentences on a country's economy: current situation, cause, impact, outlook."
+   },
+   "must_include": [
+    {
+     "label": "אינפלציה",
+     "match": [
+      "אינפלציה"
+     ]
+    },
+    {
+     "label": "חשופים ל",
+     "match": [
+      "חשופים ל"
+     ]
+    },
+    {
+     "label": "שרשרת האספקה",
+     "match": [
+      "שרשרת האספקה"
+     ]
+    },
+    {
+     "label": "איזון",
+     "match": [
+      "איזון"
+     ]
+    }
+   ],
+   "model": "האינפלציה לוחצת על תקציב משקי הבית. הפרעות בשרשרת האספקה ועליית מחירי האנרגיה הן הגורמים העיקריים. היצואנים חשופים לתנודות בשער החליפין וסובלים. לכן נדרש איזון בין צמיחה ליציבות.",
+   "model_trans": {
+    "ko": "인플레이션이 가계를 압박하고 있습니다. 공급망 교란과 에너지 가격 상승이 주요 원인입니다. 수출 기업은 환율 변동에 노출되어 어려움을 겪고 있습니다. 정책 입안자들은 성장과 안정 사이에서 균형을 찾아야 합니다.",
+    "en": "Inflation is squeezing household budgets. Supply-chain disruption and rising energy prices are the main causes. Exporters are exposed to exchange-rate swings and are struggling. Policymakers must balance growth and stability."
+   }
+  }
+ }
+}

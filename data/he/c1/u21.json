@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_c1_u21",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 21,
+  "concept": "C1.U21",
+  "status": "live",
+  "title": {
+   "target": "תקצירים וסיכומי מחקר",
+   "ko": "초록과 연구 요약",
+   "en": "Abstracts and research summaries"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "תַּקְצִיר",
+   "pos": "noun",
+   "read": "taktsir",
+   "ko": "초록",
+   "en": "abstract",
+   "ex": {
+    "t": "התקציר קצר.",
+    "read": "hataktsir katsar.",
+    "ko": "논문 초록은 150단어 이내로 쓰세요.",
+    "en": "Keep the abstract within 150 words."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "מֵתוֹדוֹלוֹגְיָה",
+   "pos": "noun",
+   "read": "metodologya",
+   "ko": "방법론",
+   "en": "methodology",
+   "ex": {
+    "t": "המתודולוגיה ברורה.",
+    "read": "hametodologya berura.",
+    "ko": "방법론이 명확히 설명되어야 해요.",
+    "en": "The methodology should be clearly explained."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מַדְגֵּם",
+   "pos": "noun",
+   "read": "madgem",
+   "ko": "표본",
+   "en": "sample",
+   "ex": {
+    "t": "המדגם כולל מאה סטודנטים.",
+    "read": "hamadgem kolel me'a setudentim.",
+    "ko": "표본이 너무 작아요.",
+    "en": "The sample is too small."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "לִבְחוֹן",
+   "pos": "verb",
+   "read": "livkhon",
+   "ko": "조사하다",
+   "en": "investigate",
+   "ex": {
+    "t": "המחקר בוחן את הקשר.",
+    "read": "hamekhkar bokhen et hakesher.",
+    "ko": "이 연구는 수면과 기억의 관계를 조사했어요.",
+    "en": "This study investigated the link between sleep and memory."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מֵמְצָאִים",
+   "pos": "noun",
+   "read": "memtsa'im",
+   "ko": "결과",
+   "en": "findings",
+   "ex": {
+    "t": "הממצאים תומכים בהשערה.",
+    "read": "hamemtsa'im tomkhim bahashara.",
+    "ko": "연구 결과는 가설을 지지했어요.",
+    "en": "The findings supported the hypothesis."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "הַשְׁלָכָה",
+   "pos": "noun",
+   "read": "hashlakha",
+   "ko": "시사점",
+   "en": "implication",
+   "ex": {
+    "t": "יש למחקר השלכות.",
+    "read": "yesh lamekhkar hashlakhot.",
+    "ko": "정책에 대한 시사점이 있어요.",
+    "en": "There are implications for policy."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "מִשְׁתַּנֶּה",
+   "pos": "noun",
+   "read": "mishtane",
+   "ko": "변수",
+   "en": "variable",
+   "ex": {
+    "t": "המשתנה תלוי.",
+    "read": "hamishtane taluy.",
+    "ko": "두 변수의 관계를 분석했어요.",
+    "en": "We analysed the relationship between two variables."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "מַשְׁמָעוּתִי",
+   "pos": "adj",
+   "read": "mashma'uti",
+   "ko": "유의미한",
+   "en": "significant",
+   "ex": {
+    "t": "נמצא קשר משמעותי.",
+    "read": "nimtsa kesher mashma'uti.",
+    "ko": "통계적으로 유의미한 차이가 있었어요.",
+    "en": "There was a statistically significant difference."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְהַצִּיעַ",
+   "pos": "verb",
+   "read": "lehatsi'a",
+   "ko": "제안하다",
+   "en": "propose",
+   "ex": {
+    "t": "החוקר מציע הסבר.",
+    "read": "hakhoker matsi'a hesber.",
+    "ko": "저자들은 새로운 모델을 제안했어요.",
+    "en": "The authors proposed a new model."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "מֶחְקָר נוֹסָף",
+   "pos": "noun",
+   "read": "mekhkar nosaf",
+   "ko": "추가 연구",
+   "en": "further research",
+   "ex": {
+    "t": "נדרש מחקר נוסף.",
+    "read": "nidrash mekhkar nosaf.",
+    "ko": "추가 연구가 필요해요.",
+    "en": "Further research is needed."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "초록 쓰기: מחקר זה בוחן · הממצאים מצביעים על · מסקנת המחקר",
+   "en": "Writing abstracts: מחקר זה בוחן · הממצאים מצביעים על · מסקנת המחקר"
+  },
+  "explain": {
+   "ko": "초록은 논문의 목적·방법·결과·결론을 간결하게 요약합니다. 첫 문장은 목적: 'מחקר זה בוחן את הקשר בין ~'. 방법은 과거 수동형: 'נערך סקר בקרב מאה סטודנטים / נאספו נתונים'. 결과: 'הממצאים מצביעים על ~ / נמצא קשר מובהק'. 결론: 'מסקנת המחקר היא ש ~ / נדרש מחקר נוסף'. 현재형은 목적·결과, 과거형은 방법에 씁니다. 예: מחקר זה בוחן את הקשר בין משך השינה להישגים · נערך סקר בקרב מאה סטודנטים · הממצאים מצביעים על קשר חיובי. 질문: מה בוחן המחקר הזה? 대답: הוא בוחן את הקשר בין שינה להישגים.",
+   "en": "An abstract concisely summarises a paper's aim, method, results and conclusion. The first sentence states the aim: מחקר זה בוחן את הקשר בין ~. Method uses past passive: נערך סקר בקרב מאה סטודנטים / נאספו נתונים. Results: הממצאים מצביעים על ~ / נמצא קשר מובהק. Conclusion: מסקנת המחקר היא ש ~ / נדרש מחקר נוסף. Present tense is for aim and results, past for method. Examples: מחקר זה בוחן את הקשר בין משך השינה להישגים · נערך סקר בקרב מאה סטודנטים · הממצאים מצביעים על קשר חיובי. Ask: מה בוחן המחקר הזה? Answer: הוא בוחן את הקשר בין שינה להישגים."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "מחקר זה בוחן ~",
+     "목적",
+     "מחקר זה בוחן את הקשר ~"
+    ],
+    [
+     "נערך סקר בקרב ~",
+     "방법(수동)",
+     "נערך סקר בקרב מאה."
+    ],
+    [
+     "הממצאים מצביעים על ~",
+     "결과",
+     "הממצאים מצביעים על קשר."
+    ],
+    [
+     "נדרש מחקר נוסף",
+     "결론",
+     "נדרש מחקר נוסף."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "100~150단어 안팎으로 씁니다.",
+    "en": "Keep to about 100–150 words."
+   },
+   {
+    "ko": "방법에는 과거 수동형을 씁니다.",
+    "en": "Method: past passive."
+   },
+   {
+    "ko": "결론에 한계와 시사점을 넣습니다.",
+    "en": "Include limits and implications."
+   }
+  ],
+  "examples": [
+   {
+    "t": "מחקר זה בוחן את הקשר בין שנה להשגים.",
+    "read": "mekhakar ze bokhen et hakesher bein shena lehesegim.",
+    "ko": "이 연구는 수면과 기억의 관계를 조사했어요.",
+    "en": "This study investigates the relationship between sleep and memory."
+   },
+   {
+    "t": "נערך סקר בקרב מאה סטודנטים.",
+    "read": "ne'erakh seker bekerev me'a setudentim.",
+    "ko": "연구 결과는 가설을 지지했어요.",
+    "en": "The findings support the hypothesis."
+   },
+   {
+    "t": "הממצאים מצביעים על קשר חיובי.",
+    "read": "hamemtsa'im matsbi'im al kesher khiyuvi.",
+    "ko": "표본이 작아서 일반화에 한계가 있어요.",
+    "en": "The small sample limits generalisability."
+   },
+   {
+    "t": "המדגם הקטן מגביל את ההכללה.",
+    "read": "hamadgem hakatan magbil et hahakhlala.",
+    "ko": "통계적으로 유의미한 차이가 확인되었어요.",
+    "en": "A statistically significant difference was found."
+   },
+   {
+    "t": "נדרש מחקר נוסף.",
+    "read": "nidrash mekhkar nosaf.",
+    "ko": "추가 연구가 필요하다고 결론지었어요.",
+    "en": "It is concluded that further research is needed."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "מחקר זה ___ את הקשר בין שינה לזיכרון.",
+    "options": [
+     "בוחן",
+     "בחינה",
+     "נבחן"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "נערך סקר ___ מאה סטודנטים.",
+    "options": [
+     "בקרב",
+     "לקראת",
+     "בלי"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הממצאים ___ על קשר חיובי.",
+    "options": [
+     "מצביעים",
+     "מצביע",
+     "הצבעה"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "נדרש מחקר ___.",
+    "options": [
+     "נוסף",
+     "נוספת",
+     "נוספים"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה בוחן המחקר הזה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 연구는 무엇을 조사하나요?",
+     "en": "(Question) What does this study examine?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "הוא בוחן את הקשר בין שינה להישגים.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מהי שיטת המחקר?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 연구 방법은 무엇이었나요?",
+     "en": "(Question) What was the research method?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "נערך סקר.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כתבתי את התקציר; תוכל לקרוא אותו?"
+      },
+      {
+       "s": "B",
+       "t": "יש בו מטרה, שיטה, תוצאות ומסקנה."
+      },
+      {
+       "s": "A",
+       "t": "האורך בסדר?"
+      },
+      {
+       "s": "B",
+       "t": "הוא פחות ממאה וחמישים מילים, אז זה בסדר."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 논문 초록을 썼는데 읽어 봐 줄래?\nB: 목적, 방법, 결과, 결론이 다 들어 있네.\nA: 분량은 괜찮아?\nB: 150단어 이내라서 적당해.",
+     "en": "A: I've written the abstract; could you read it?\nB: It has aim, method, results and conclusion.\nA: Is the length OK?\nB: It's under 150 words, so it's fine."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה אורך התקציר?",
+      "options": [
+       "פחות ממאה וחמישים מילים",
+       "אלף מילים",
+       "עמוד שלם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תקציר הוא סיכום קצר של מאמר שלם. עליו להציג לפי הסדר את המטרה, השיטה, התוצאות העיקריות והמסקנה. מבחינים בין הווה לעבר, ומשתמשים בסביל כדי לתאר את השיטה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "초록은 논문 전체를 짧게 요약한 글입니다. 연구 목적, 방법, 주요 결과, 결론이 순서대로 들어가야 합니다. 현재 시제와 과거 시제를 구분해 쓰고, 수동태를 자주 사용합니다. 분량은 보통 백오십 단어 이내입니다.",
+     "en": "An abstract is a short summary of a whole paper. It should present the aim, method, main results and conclusion in order. Present and past tenses are distinguished, and the passive is often used. The length is normally within 150 words."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה מציג התקציר?",
+      "options": [
+       "מטרה, שיטה, תוצאות ומסקנה",
+       "רק מסקנה",
+       "רק שיטה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "נראה לי שהמסקנה בתקציר שלי חלשה."
+      },
+      {
+       "s": "B",
+       "t": "הוסף את ההשלכות ואת המגבלות יחד."
+      },
+      {
+       "s": "A",
+       "t": "להוסיף שנדרש מחקר נוסף?"
+      },
+      {
+       "s": "B",
+       "t": "כן, זה מקובל."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "학생: 제 초록의 결론이 약한 것 같아요.\n교수: 시사점과 한계를 함께 쓰세요.\n학생: 추가 연구가 필요하다는 말도 넣을까요?\n교수: 네, 그게 좋습니다.",
+     "en": "Student: I think the conclusion in my abstract is weak.\nProfessor: Add the implications and limitations together.\nStudent: Should I add that further research is needed?\nProfessor: Yes, that would be good."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "הסטודנט חושב שה______ חלשה",
+      "answers": [
+       "מסקנה"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הפרופסור ממליץ להוסיף השלכות ו______",
+      "answers": [
+       "מגבלות"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) מחקר זה ___ את הקשר בין שינה לזיכרון.\n2) הממצאים ___ את ההשערה.\n3) ה___ הקטן מגביל את ההכללה.",
+    "trans": {
+     "ko": "1) 이 연구는 수면과 기억의 관계를 조사했어요. 2) 연구 결과는 가설을 지지했어요. 3) 표본이 작아서 일반화에 한계가 있어요.",
+     "en": "1) This study investigates the relationship between sleep and memory. 2) The findings support the hypothesis. 3) The small sample limits generalisability."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מחקר זה ___ את הקשר בין שינה לזיכרון.",
+      "options": [
+       "בוחן",
+       "בחינה",
+       "נבחן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הממצאים ___ את ההשערה.",
+      "options": [
+       "תומכים ב",
+       "תמיכה",
+       "נתמך"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "ה___ הקטן מגביל את ההכללה.",
+      "options": [
+       "מדגם",
+       "מדגמים",
+       "דוגמה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "מאמר זה (1) את הקשר בין שימוש ברשתות חברתיות ותחושות דיכאון בקרב בני נוער. סקר (2) בקרב אלף בני נוער. הניתוח הראה שהשימוש הממושך (3) עם תחושות קשות יותר.",
+    "trans": {
+     "ko": "이 논문은 소셜 미디어 사용 시간과 청소년의 우울감 사이의 관계를 조사했다. 천 명의 청소년을 대상으로 설문 조사를 실시했다. 분석 결과, 사용 시간이 길수록 우울감이 높은 경향이 나타났다. 다만 인과 관계를 단정할 수는 없다.",
+     "en": "This paper investigated the relationship between social media use and depressive feelings among teenagers. A survey was carried out with one thousand teenagers. The analysis showed a tendency for longer use to be associated with higher depression. However, a causal relationship cannot be asserted."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "בחן",
+       "מבחין",
+       "בחינה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "נערך",
+       "ערך",
+       "עורך"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "קשור",
+       "קשר",
+       "קושר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "תקציר\nשטחים ירוקים עירוניים ובריאות\nמחקר זה ניתח את הקשר בין שטחים ירוקים עירוניים ובריאות התושבים. נאספו נתוני סקר ובדיקות בריאות מחמש מאות תושבי סיאול. הממצאים מצביעים על כך שיותר שטחים ירוקים קשורים במתח נמוך יותר. למחקר השלכות על תכנון עירוני.",
+    "trans": {
+     "ko": "논문 초록\n도시 녹지와 건강\n이 연구는 도시 녹지 면적과 주민 건강 사이의 관계를 분석했다. 서울 시민 오백 명을 대상으로 설문과 건강 검진 자료를 수집했다. 결과는 녹지가 넓을수록 스트레스 수준이 낮음을 보여 준다. 이는 도시 계획에 대한 시사점을 제공한다.",
+     "en": "ABSTRACT\nUrban green space and health\nThis study analysed the relationship between urban green space and residents' health. Survey and health-check data were collected from five hundred Seoul residents. The results show that more green space is associated with lower stress. This has implications for urban planning."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כמה תושבים נחקרו?",
+      "options": [
+       "חמש מאות",
+       "אלף",
+       "מאה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "על מה יש למחקר השלכות?",
+      "options": [
+       "על תכנון עירוני",
+       "על חינוך",
+       "על מסים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "המחקר סקר חמש מאות תושבי סיאול. יותר שטחים ירוקים פירושם יותר מתח. למחקר יש השלכות על תכנון עירוני.",
+    "trans": {
+     "ko": "연구는 서울 시민 오백 명을 조사했다. 녹지가 넓을수록 스트레스 수준이 높다. 연구는 도시 계획에 시사점을 준다.",
+     "en": "The study surveyed five hundred Seoul residents. More green space means higher stress. The study has implications for urban planning."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "המחקר סקר חמש מאות תושבי סיאול.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "יותר שטחים ירוקים פירושם יותר מתח.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "המחקר מומן על ידי העירייה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מחקר זה בוחן את הקשר בין משך השנה להשגים.",
+    "read": "mekhakar ze bokhen et hakesher bein meshekh hashena lehesegim.",
+    "ko": "이 연구는 수면 시간과 학업 성취의 관계를 조사합니다.",
+    "en": "This study examines the relationship between sleep and academic achievement.",
+    "situation": {
+     "ko": "초록 첫 문장",
+     "en": "Opening an abstract"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "נערך סקר בקרב מאה סטודנטים.",
+    "read": "ne'erakh seker bekerev me'a setudentim.",
+    "ko": "백 명의 학생을 대상으로 설문 조사를 실시했습니다.",
+    "en": "A survey was conducted with one hundred students.",
+    "situation": {
+     "ko": "방법을 설명할 때",
+     "en": "Describing the method"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "הממצאים מצביעים על קשר חיובי.",
+    "read": "hamemtsa'im matsbi'im al kesher khiyuvi.",
+    "ko": "결과는 수면 시간이 길수록 성적이 높음을 보여 줍니다.",
+    "en": "The findings indicate that longer sleep is associated with higher grades.",
+    "situation": {
+     "ko": "결과를 요약할 때",
+     "en": "Summarising results"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "מסקנת המחקר היא ששנה חשובה.",
+    "read": "maskanat hamekhkar hi sheshena khashuva.",
+    "ko": "이 차이는 통계적으로 유의미했습니다.",
+    "en": "This difference was statistically significant.",
+    "situation": {
+     "ko": "수치를 보고할 때",
+     "en": "Reporting figures"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "נדרש מחקר נוסף.",
+    "read": "nidrash mekhkar nosaf.",
+    "ko": "표본이 작았기 때문에 결과를 일반화하기는 어렵습니다.",
+    "en": "Because the sample was small, the results are difficult to generalise.",
+    "situation": {
+     "ko": "한계를 말할 때",
+     "en": "Stating limitations"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "המדגם קטן.",
+    "read": "hamadgem katan.",
+    "ko": "이 결과는 교육 정책에 중요한 시사점을 제공합니다.",
+    "en": "These results have important implications for education policy.",
+    "situation": {
+     "ko": "의미를 말할 때",
+     "en": "Stating implications"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "הקשר משמעותי.",
+    "read": "hakesher mashma'uti.",
+    "ko": "추가 연구가 필요하다고 결론지을 수 있습니다.",
+    "en": "It can be concluded that further research is needed.",
+    "situation": {
+     "ko": "결론을 제시할 때",
+     "en": "Concluding"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "החוקר מציע הסבר.",
+    "read": "hakhoker matsi'a hesber.",
+    "ko": "키워드: 수면, 기억, 학업 성취",
+    "en": "Keywords: sleep, memory, academic achievement",
+    "situation": {
+     "ko": "핵심어를 제시할 때",
+     "en": "Listing keywords"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "מחקר זה בוחן ~.",
+    "read": "mekhakar ze bokhen ~.",
+    "ko": "이 연구는 ~을 조사한다.",
+    "en": "This study examines/investigates ..."
+   },
+   {
+    "id": "w2",
+    "t": "נערך סקר ~.",
+    "read": "ne'erakh seker ~.",
+    "ko": "결과는 ~임을 보여 준다.",
+    "en": "The findings indicate/suggest that ..."
+   },
+   {
+    "id": "w3",
+    "t": "הממצאים מצביעים ~.",
+    "read": "hamemtsa'im matsbi'im ~.",
+    "ko": "~이 필요하다.",
+    "en": "Further research is needed on ..."
+   },
+   {
+    "id": "w4",
+    "t": "נדרש מחקר נוסף ~.",
+    "read": "nidrash mekhkar nosaf ~.",
+    "ko": "~에 시사점이 있다.",
+    "en": "These results have implications for ..."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "가상의 연구에 대한 초록을 목적·방법·결과·결론 순서로 4문장으로 써 보세요.",
+    "en": "Write a four-sentence abstract of an imaginary study in the order aim, method, results, conclusion."
+   },
+   "must_include": [
+    {
+     "label": "מחקר זה בוחן",
+     "match": [
+      "מחקר זה בוחן"
+     ]
+    },
+    {
+     "label": "נערך סקר",
+     "match": [
+      "נערך סקר"
+     ]
+    },
+    {
+     "label": "הממצאים מצביעים",
+     "match": [
+      "הממצאים מצביעים"
+     ]
+    },
+    {
+     "label": "מחקר נוסף",
+     "match": [
+      "מחקר נוסף"
+     ]
+    }
+   ],
+   "model": "מחקר זה בוחן את הקשר בין משך השינה להישגים לימודיים. נערך סקר בקרב מאה סטודנטים באוניברסיטה. הממצאים מצביעים על כך ששינה ארוכה יותר קשורה בציונים גבוהים יותר. נדרש מחקר נוסף כדי לאשש את התוצאות.",
+   "model_trans": {
+    "ko": "이 연구는 수면 시간과 학업 성취의 관계를 조사한다. 백 명의 대학생을 대상으로 설문 조사를 실시하였다. 결과는 수면 시간이 길수록 성적이 높은 경향이 있음을 보여 준다. 표본이 작지만 교육 정책에 중요한 시사점을 제공하며 추가 연구가 필요하다.",
+    "en": "This study examines the relationship between sleep duration and academic achievement. A survey was conducted with one hundred university students. The findings indicate that longer sleep tends to be associated with higher grades. Although the sample is small, the results have important implications for education policy, and further research is needed."
+   }
+  }
+ }
+}

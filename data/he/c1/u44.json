@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "he_c1_u44",
+  "lang": "he",
+  "family": "mideast",
+  "level": "c1",
+  "unit": 44,
+  "concept": "C1.U44",
+  "status": "live",
+  "title": {
+   "target": "פילוסופיה ורעיונות",
+   "ko": "철학과 사상",
+   "en": "Philosophy and ideas"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "לְהַנִּיחַ מֵרֹאשׁ",
+   "pos": "verb",
+   "read": "lehaniakh merosh",
+   "ko": "전제하다",
+   "en": "presuppose",
+   "ex": {
+    "t": "הטענה מניחה בחירה חפשית.",
+    "read": "hata'ana manikha bekhira khafshit.",
+    "ko": "이 주장은 자유 의지를 전제해요.",
+    "en": "This claim presupposes free will."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "מִכָּאן נוֹבֵעַ",
+   "pos": "phrase",
+   "read": "mikan nove'a",
+   "ko": "따라서 ~이다",
+   "en": "it follows that",
+   "ex": {
+    "t": "מכאן נובע שכלם שווים.",
+    "read": "mikan nove'a shekulam shavvim.",
+    "ko": "따라서 모든 사람은 평등해요.",
+    "en": "It follows that all people are equal."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מֵעֶצֶם הַגְדָּרָתוֹ",
+   "pos": "phrase",
+   "read": "me'etsem hagdarato",
+   "ko": "정의상",
+   "en": "by definition",
+   "ex": {
+    "t": "מעצם הגדרתו זה לא אפשרי.",
+    "read": "me'etsem hagdarato ze lo efshari.",
+    "ko": "정의상 그것은 불가능해요.",
+    "en": "By definition, that is impossible."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "דֻּגְמָה מֻבְהֶקֶת",
+   "pos": "phrase",
+   "read": "dugma muvheket",
+   "ko": "좋은 사례",
+   "en": "a case in point",
+   "ex": {
+    "t": "זו דגמה מבהקת.",
+    "read": "zo dugma muvheket.",
+    "ko": "이것이 그 좋은 사례예요.",
+    "en": "This is a case in point."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "הַנָּחָה",
+   "pos": "noun",
+   "read": "hanakha",
+   "ko": "가정",
+   "en": "assumption",
+   "ex": {
+    "t": "ההנחה מיסדת.",
+    "read": "hahanakha meyusedet.",
+    "ko": "그 가정은 검증되지 않았어요.",
+    "en": "That assumption is untested."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "סְתִירָה",
+   "pos": "noun",
+   "read": "setira",
+   "ko": "모순",
+   "en": "contradiction",
+   "ex": {
+    "t": "יש סתירה.",
+    "read": "yesh setira.",
+    "ko": "그의 논리에는 모순이 있어요.",
+    "en": "There is a contradiction in his logic."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "בְּחִירָה חָפְשִׁית",
+   "pos": "noun",
+   "read": "bekhira khafshit",
+   "ko": "자유 의지",
+   "en": "free will",
+   "ex": {
+    "t": "בחירה חפשית היא מרכזת.",
+    "read": "bekhira khafshit hi merukazet.",
+    "ko": "자유 의지는 오래된 철학 문제예요.",
+    "en": "Free will is an old philosophical problem."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "מוּסָרִי",
+   "pos": "adj",
+   "read": "musari",
+   "ko": "도덕적",
+   "en": "moral",
+   "ex": {
+    "t": "זה ענין מוסרי.",
+    "read": "ze inyan musari.",
+    "ko": "도덕적 판단은 문화에 따라 달라요.",
+    "en": "Moral judgements vary by culture."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "מֻפְשָׁט",
+   "pos": "adj",
+   "read": "mufshat",
+   "ko": "추상적인",
+   "en": "abstract",
+   "ex": {
+    "t": "זה רעיון מפשט.",
+    "read": "ze rayon mufshat.",
+    "ko": "추상적인 개념은 이해하기 어려워요.",
+    "en": "Abstract concepts are hard to grasp."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "מִבְּחִינָה לוֹגִית",
+   "pos": "adv",
+   "read": "mibkhina logit",
+   "ko": "논리적으로",
+   "en": "logically",
+   "ex": {
+    "t": "מבחינה לוגית זה נכון.",
+    "read": "mibkhina logit ze nakhon.",
+    "ko": "논리적으로 생각해 보세요.",
+    "en": "Think logically."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "철학과 사상: מניח מראש · מכאן נובע ש~ · מעצם הגדרתו · דוגמה מובהקת",
+   "en": "Philosophy and ideas: presuppose · it follows that · by definition · a case in point"
+  },
+  "explain": {
+   "ko": "철학적 글은 전제·추론·결론의 분명한 구조에 의존합니다. 전제: 'מניח מראש / ההנחה היא ש ~'. 추론: 'מכאן נובע ש ~ / ומכאן ש ~ / לפיכך'. 정의: 'מעצם הגדרתו'. 예시: 'דוגמה מובהקת / ומקרה מובהק הוא ~'. 반론: 'יש מי שיתנגד ש ~'. 예: הטענה הזאת מניחה בחירה חופשית · מכאן נובע שאם אין בחירה חופשית, אין אחריות · מעצם הגדרתו זה בלתי אפשרי. 질문: מה מניחה הטענה הזאת? 대답: היא מניחה בחירה חופשית.",
+   "en": "Philosophical writing depends on a clear structure of premise, inference and conclusion. Premises: מניח מראש / ההנחה היא ש ~. Inference: מכאן נובע ש ~ / לפיכך. Definition: מעצם הגדרתו. Examples: דוגמה מובהקת. Objection: יש מי שיתנגד ש ~. Examples: הטענה הזאת מניחה בחירה חופשית · מכאן נובע שאם אין בחירה חופשית, אין אחריות · מעצם הגדרתו זה בלתי אפשרי. Ask: מה מניחה הטענה הזאת? Answer: היא מניחה בחירה חופשית."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "מניח מראש ש ~",
+     "~을 전제하다",
+     "מניחה בחירה חופשית."
+    ],
+    [
+     "מכאן נובע ש ~",
+     "따라서 ~",
+     "מכאן נובע שכולם שווים."
+    ],
+    [
+     "מעצם הגדרתו",
+     "정의상",
+     "מעצם הגדרתו בלתי אפשרי."
+    ],
+    [
+     "דוגמה מובהקת",
+     "대표적 예",
+     "זו דוגמה מובהקת."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "숨은 전제를 찾아야 합니다.",
+    "en": "Find the hidden premise."
+   },
+   {
+    "ko": "추론이 타당한지 확인합니다.",
+    "en": "Check validity."
+   },
+   {
+    "ko": "반론을 미리 다룹니다.",
+    "en": "Anticipate objections."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הטענה הזאת מניחה בחירה חפשית.",
+    "read": "hata'ana hazot manikha bekhira khafshit.",
+    "ko": "이 주장은 자유 의지를 전제하고 있어요.",
+    "en": "This claim presupposes free will."
+   },
+   {
+    "t": "מכאן נובע שכלם שווים.",
+    "read": "mikan nove'a shekulam shavvim.",
+    "ko": "따라서 모든 사람은 평등하다는 결론이 나와요.",
+    "en": "It follows that all people are equal."
+   },
+   {
+    "t": "מעצם הגדרתו זה לא אפשרי.",
+    "read": "me'etsem hagdarato ze lo efshari.",
+    "ko": "정의상 그것은 불가능해요.",
+    "en": "By definition, that is impossible."
+   },
+   {
+    "t": "זו דגמה מבהקת.",
+    "read": "zo dugma muvheket.",
+    "ko": "이것이 그 좋은 사례예요.",
+    "en": "This is a case in point."
+   },
+   {
+    "t": "יש מי שיתנגד לכך.",
+    "read": "yesh mi sheyitnaged lekhakh.",
+    "ko": "그의 논리에는 모순이 있어요.",
+    "en": "There is a contradiction in his logic."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הטענה הזאת ___ בחירה חופשית.",
+    "options": [
+     "מניחה",
+     "הנחה",
+     "מניח"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "מכאן ___ שכולם שווים.",
+    "options": [
+     "נובע",
+     "נבע",
+     "נובעת"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "מעצם ___ זה בלתי אפשרי.",
+    "options": [
+     "הגדרתו",
+     "הגדרה",
+     "מגדיר"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "זו דוגמה ___.",
+    "options": [
+     "מובהקת",
+     "מובהק",
+     "מובחן"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה מניחה הטענה הזאת?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 주장은 무엇을 전제하나요?",
+     "en": "(Question) What does this claim presuppose?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "היא מניחה בחירה חופשית.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך נובעת המסקנה הזאת?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 결론은 어떻게 도출되나요?",
+     "en": "(Question) How is that conclusion drawn?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "מכאן נובע שכולם שווים.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "האם אחריות מוסרית לא דורשת בחירה חופשית?"
+      },
+      {
+       "s": "B",
+       "t": "נכון, ולכן מכאן נובע שבלי בחירה חופשית אין אחריות."
+      },
+      {
+       "s": "A",
+       "t": "אז איך פועל החוק?"
+      },
+      {
+       "s": "B",
+       "t": "זהו לב הוויכוח."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 도덕적 책임이 있으려면 자유 의지가 있어야 하지 않을까?\nB: 맞아, 그렇다면 자유 의지가 없을 때 책임도 없다는 결론이 나오지.\nA: 그럼 법이 어떻게 작동하지?\nB: 그게 바로 철학적 논쟁의 핵심이야.",
+     "en": "A: Doesn't moral responsibility require free will?\nB: Right, so it follows that without free will there is no responsibility.\nA: Then how does the law work?\nB: That is the heart of the philosophical debate."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהו לב הוויכוח?",
+      "options": [
+       "איך החוק פועל בלי בחירה חופשית",
+       "המחיר",
+       "הזמן"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בפילוסופיה חשוב לזהות את הנחות הטיעון. אם ההנחות נכונות וההיגיון תקף, המסקנה נכונה. אבל כשההנחות נסתרות, טיעונים נראים משכנעים בקלות."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "철학에서는 주장의 전제를 확인하는 것이 중요합니다. 전제가 참이고 논리가 타당하면 결론은 참입니다. 그러나 전제가 숨겨져 있을 때 논증은 쉽게 오류에 빠집니다. 그래서 우리는 항상 무엇이 전제되어 있는지 물어야 합니다.",
+     "en": "In philosophy, it is important to identify an argument's premises. If the premises are true and the logic valid, the conclusion is true. But when premises are hidden, arguments easily go wrong. So we should always ask what is being presupposed."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה תמיד צריך לשאול?",
+      "options": [
+       "מה מונח מראש",
+       "מי כתב",
+       "כמה עלה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "שאלת היום היא בחירה חופשית."
+      },
+      {
+       "s": "B",
+       "t": "אם אין בחירה חופשית, אין אחריות?"
+      },
+      {
+       "s": "A",
+       "t": "אפשר להסיק כך."
+      },
+      {
+       "s": "B",
+       "t": "אז איך החוק מוצדק?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "교수: 오늘의 질문은 자유 의지입니다.\n학생: 자유 의지가 없다면 책임도 없는 것인가요?\n교수: 그렇게 결론 내릴 수도 있습니다.\n학생: 그러면 법은 어떻게 정당화되나요?",
+     "en": "Professor: Today's question is free will.\nStudent: If there is no free will, is there no responsibility?\nProfessor: One may conclude so.\nStudent: Then how is the law justified?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "שאלת היום היא בחירה ______",
+      "answers": [
+       "חופשית"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "התלמיד שואל איך החוק ______",
+      "answers": [
+       "מוצדק"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הטענה הזאת ___ בחירה חופשית.\n2) מכאן ___ שכל האנשים שווים.\n3) מעצם ___ זה בלתי אפשרי.",
+    "trans": {
+     "ko": "1) 이 주장은 자유 의지를 전제하고 있어요. 2) 따라서 모든 사람은 평등하다는 결론이 나와요. 3) 정의상 그것은 불가능해요.",
+     "en": "1) This claim presupposes free will. 2) It follows that all people are equal. 3) By definition, that is impossible."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הטענה הזאת ___ בחירה חופשית.",
+      "options": [
+       "מניחה",
+       "הנחה",
+       "מניח"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מכאן ___ שכל האנשים שווים.",
+      "options": [
+       "נובע",
+       "נבע",
+       "נובעת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מעצם ___ זה בלתי אפשרי.",
+      "options": [
+       "הגדרתו",
+       "הגדרה",
+       "מגדיר"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "פילוסופים (1) מזה זמן רב מהו 'חיים טובים'. יש הטוענים שהאושר הוא המטרה, ואחרים טוענים שהמידה הטובה חשובה יותר. בשתי הגישות יש (2), ובסופו של דבר זה תלוי במה שאנו נותנים לו (3).",
+    "trans": {
+     "ko": "철학자들은 ‘좋은 삶’이란 무엇인지에 대해 오래 논쟁해 왔습니다. 어떤 이들은 행복이 목적이라고 주장하고, 다른 이들은 덕이 더 중요하다고 주장합니다. 두 견해 모두 일리가 있으며, 결국 우리가 무엇을 가치 있다고 보느냐에 달려 있습니다.",
+     "en": "Philosophers have long debated what a 'good life' is. Some claim happiness is the goal, while others claim virtue matters more. Both views have merit, and ultimately it depends on what we value."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "דנים",
+       "שותקים",
+       "רצים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "ערך",
+       "ערכים",
+       "ערוך"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "משקל",
+       "משקלות",
+       "שקל"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "חיבור\nגבולות האינטואיציה המוסרית\nלעתים קרובות אנו שופטים צודק ושגוי על פי אינטואיציה. אך האינטואיציה משתנה בין תרבויות וניסיון. מכאן נובע שאי אפשר לבסס עקרונות אוניברסליים על אינטואיציה בלבד.",
+    "trans": {
+     "ko": "에세이\n도덕적 직관의 한계\n우리는 직관으로 옳고 그름을 판단하는 경우가 많다. 그러나 직관은 문화와 경험에 따라 달라진다. 따라서 도덕적 직관만으로는 보편적인 원칙을 세울 수 없다.",
+     "en": "ESSAY\nThe limits of moral intuition\nWe often judge right and wrong by intuition. But intuition varies with culture and experience. It follows that moral intuition alone cannot establish universal principles."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "על מה אנו מסתמכים לשפוט צודק ושגוי?",
+      "options": [
+       "על אינטואיציה",
+       "על חוקים בלבד",
+       "על מזל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה אי אפשר לבסס על אינטואיציה בלבד?",
+      "options": [
+       "עקרונות אוניברסליים",
+       "חוקים",
+       "תרבויות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "הכותב אומר שלעתים קרובות אנו שופטים צודק ושגוי על פי אינטואיציה. האינטואיציה זהה בכל תרבות. הכותב חושב שקשה לבסס עקרונות אוניברסליים.",
+    "trans": {
+     "ko": "필자는 직관으로 옳고 그름을 판단하는 경우가 많다고 한다. 직관은 문화에 상관없이 같다. 필자는 보편적 원칙을 세우기 어렵다고 본다.",
+     "en": "The writer says we often judge right and wrong by intuition. Intuition is the same regardless of culture. The writer thinks universal principles are hard to establish."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "הכותב אומר שאנו שופטים על פי אינטואיציה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "האינטואיציה זהה בכל תרבות.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הכותב פרופסור לאתיקה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "הטענה הזאת מניחה בחירה חפשית.",
+    "read": "hata'ana hazot manikha bekhira khafshit.",
+    "ko": "이 주장은 자유 의지의 존재를 전제합니다.",
+    "en": "This claim presupposes the existence of free will.",
+    "situation": {
+     "ko": "전제를 밝힐 때",
+     "en": "Revealing a premise"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "מכאן נובע שאם אין בחירה חפשית, אין אחריות.",
+    "read": "mikan nove'a she'im ein bekhira khafshit, ein akhrayut.",
+    "ko": "따라서 모든 사람은 평등하다는 결론이 나옵니다.",
+    "en": "It follows that all people are equal.",
+    "situation": {
+     "ko": "결론을 도출할 때",
+     "en": "Drawing a conclusion"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "מעצם הגדרתו זה לא אפשרי.",
+    "read": "me'etsem hagdarato ze lo efshari.",
+    "ko": "정의상 그것은 모순입니다.",
+    "en": "By definition, that is a contradiction.",
+    "situation": {
+     "ko": "정의로 논증할 때",
+     "en": "Arguing from definition"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "זו דגמה מבהקת.",
+    "read": "zo dugma muvheket.",
+    "ko": "그의 사례가 바로 그 좋은 예입니다.",
+    "en": "His example is a case in point.",
+    "situation": {
+     "ko": "예를 들 때",
+     "en": "Giving an example"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "יש מי שיתנגד לכך.",
+    "read": "yesh mi sheyitnaged lekhakh.",
+    "ko": "그 가정은 아직 검증되지 않았습니다.",
+    "en": "That assumption has yet to be tested.",
+    "situation": {
+     "ko": "가정을 비판할 때",
+     "en": "Questioning an assumption"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "ההנחה מיסדת.",
+    "read": "hahanakha meyusedet.",
+    "ko": "도덕적 판단은 문화에 따라 달라질 수 있습니다.",
+    "en": "Moral judgements may vary across cultures.",
+    "situation": {
+     "ko": "상대주의를 말할 때",
+     "en": "Stating relativism"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "יש סתירה בטענה.",
+    "read": "yesh setira bata'ana.",
+    "ko": "논리적으로 반대 주장도 성립할 수 있습니다.",
+    "en": "Logically, the opposing claim could also hold.",
+    "situation": {
+     "ko": "반론을 고려할 때",
+     "en": "Considering a counter-claim"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "זה ענין מוסרי.",
+    "read": "ze inyan musari.",
+    "ko": "이 논의는 결국 우리가 무엇을 가치 있다고 보느냐에 달려 있습니다.",
+    "en": "Ultimately this debate depends on what we value.",
+    "situation": {
+     "ko": "결론을 말할 때",
+     "en": "Concluding"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כל אחריות מוסרית מניחה ~.",
+    "read": "kal akhrayut musarit manikha ~.",
+    "ko": "~을 전제하다.",
+    "en": "presuppose ..."
+   },
+   {
+    "id": "w2",
+    "t": "מכאן נובע ש~.",
+    "read": "mikan nove'a she~.",
+    "ko": "따라서 ~이다.",
+    "en": "It follows that ..."
+   },
+   {
+    "id": "w3",
+    "t": "דגמה מבהקת ~.",
+    "read": "dugma muvheket ~.",
+    "ko": "정의상 ~이다.",
+    "en": "By definition, ..."
+   },
+   {
+    "id": "w4",
+    "t": "יש מי שיתנגד ~.",
+    "read": "yesh mi sheyitnaged ~.",
+    "ko": "이것이 좋은 사례다.",
+    "en": "... is a case in point."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "철학적 주장을 전제·논증·사례·반론 순으로 4문장으로 써 보세요.",
+    "en": "Write a philosophical argument in four sentences: premise, argument, example, objection."
+   },
+   "must_include": [
+    {
+     "label": "מניחה",
+     "match": [
+      "מניחה"
+     ]
+    },
+    {
+     "label": "מכאן נובע",
+     "match": [
+      "מכאן נובע"
+     ]
+    },
+    {
+     "label": "דוגמה מובהקת",
+     "match": [
+      "דוגמה מובהקת"
+     ]
+    },
+    {
+     "label": "מתנגד",
+     "match": [
+      "יתנגד",
+      "מתנגד"
+     ]
+    }
+   ],
+   "model": "כל אחריות מוסרית מניחה בחירה חופשית. מכאן נובע שאם אין בחירה חופשית, אי אפשר להאשים איש. היחס החוקי לנאשמים חולי נפש הוא דוגמה מובהקת. עם זאת, יש מי שיתנגד ויטען שהחוק נחוץ לחברה.",
+   "model_trans": {
+    "ko": "모든 도덕적 책임은 자유 의지를 전제합니다. 따라서 자유 의지가 없다면 누구도 비난받을 수 없다는 결론이 나옵니다. 정신 질환자에 대한 법적 판단이 그 좋은 사례입니다. 그러나 결정론자는 자유 의지가 환상이라고 반박할 수 있습니다.",
+    "en": "All moral responsibility presupposes free will. It follows that if there is no free will, no one can be blamed. The legal treatment of mentally ill defendants is a case in point. However, determinists may object that free will is an illusion."
+   }
+  }
+ }
+}
