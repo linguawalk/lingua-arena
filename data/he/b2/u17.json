@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "id": "he_b2_u17",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 17,
+  "concept": "B2.U17",
+  "status": "live",
+  "title": {
+   "target": "מטרה ותנאי",
+   "ko": "목적·조건의 연결어",
+   "en": "Purpose and condition linkers"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "מַטָּרָה",
+   "pos": "noun",
+   "read": "matara",
+   "ko": "목적",
+   "en": "purpose",
+   "ex": {
+    "t": "המטרה שלי היא ללכת לעולם.",
+    "read": "hamatara sheli hi lalekhet la'olam.",
+    "ko": "이 회의의 목적은 계획을 정하는 거예요.",
+    "en": "The purpose of this meeting is to decide the plan."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "תְּנַאי",
+   "pos": "noun",
+   "read": "tenai",
+   "ko": "조건",
+   "en": "condition",
+   "ex": {
+    "t": "זה בתנאי שתבוא בזמן.",
+    "read": "ze bitnai shetavo bazman.",
+    "ko": "계약의 조건을 확인하세요.",
+    "en": "Check the conditions of the contract."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "כְּדֵי לְ",
+   "pos": "phrase",
+   "read": "kedei le",
+   "ko": "~하기 위해",
+   "en": "in order to",
+   "ex": {
+    "t": "הלכתי מקדם כדי לקנות כרטיס.",
+    "read": "halakhti mukdam kedei liknot kartis.",
+    "ko": "표를 사기 위해 일찍 갔어요.",
+    "en": "I went early in order to buy a ticket."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "עַל מְנַת שֶׁ",
+   "pos": "phrase",
+   "read": "al menat she",
+   "ko": "~하도록",
+   "en": "so that",
+   "ex": {
+    "t": "דברתי בקול רם על מנת שכלם ישמעו.",
+    "read": "dibarti bekol ram al menat shekulam yishmu.",
+    "ko": "모두가 들을 수 있도록 크게 말했어요.",
+    "en": "I spoke loudly so that everyone could hear."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "כָּל עוֹד",
+   "pos": "phrase",
+   "read": "kal od",
+   "ko": "~하는 한",
+   "en": "as long as",
+   "ex": {
+    "t": "אסיע כל עוד תעמד בהבטחה.",
+    "read": "asaye'a kal od ta'amod bahavtakha.",
+    "ko": "약속을 지키는 한 도와줄게요.",
+    "en": "I'll help as long as you keep your promise."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "בִּתְנַאי שֶׁ",
+   "pos": "phrase",
+   "read": "bitnai she",
+   "ko": "~라는 조건으로",
+   "en": "provided that",
+   "ex": {
+    "t": "אפשר, בתנאי שתבוא בזמן.",
+    "read": "efshar, bitnai shetavo bazman.",
+    "ko": "제때 오는 조건으로 허락할게요.",
+    "en": "I'll allow it provided that you come on time."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "אֶלָּא אִם כֵּן",
+   "pos": "conj",
+   "read": "ela im ken",
+   "ko": "~하지 않으면",
+   "en": "unless",
+   "ex": {
+    "t": "תאחר, אלא אם כן תמהר.",
+    "read": "te'akher, ela im ken tamhar.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless you hurry, you'll be late."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "אַחֶרֶת",
+   "pos": "adv",
+   "read": "akheret",
+   "ko": "그렇지 않으면",
+   "en": "otherwise",
+   "ex": {
+    "t": "מהר, אחרת תאחר.",
+    "read": "maher, akheret te'akher.",
+    "ko": "서둘러요. 그렇지 않으면 늦어요.",
+    "en": "Hurry up; otherwise you'll be late."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְמִקְרֶה שֶׁ",
+   "pos": "phrase",
+   "read": "lemikre she",
+   "ko": "~에 대비해",
+   "en": "in case",
+   "ex": {
+    "t": "קח מטריה למקרה שירד גשם.",
+    "read": "kakh mitriya lemikre sheyered geshem.",
+    "ko": "비가 올 경우에 대비해 우산을 가져가요.",
+    "en": "Take an umbrella in case it rains."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "נַנִּיחַ",
+   "pos": "verb",
+   "read": "naniakh",
+   "ko": "가정하다",
+   "en": "suppose",
+   "ex": {
+    "t": "נניח שהכל יסתדר.",
+    "read": "naniakh shehakol yistader.",
+    "ko": "만약 실패한다면 어떻게 하죠?",
+    "en": "Suppose we fail, what then?"
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "목적과 조건: כדי ל~ · על מנת ש~ · בתנאי ש~ · כל עוד ~ · אלא אם כן ~ · אחרת ~",
+   "en": "Purpose and condition: כדי ל~ · על מנת ש~ · בתנאי ש~ · כל עוד ~ · אלא אם כן ~ · אחרת ~"
+  },
+  "explain": {
+   "ko": "목적은 'כדי ל + 부정사'(~하기 위해), 'על מנת ל / על מנת ש + 미래형'(~하도록)으로 씁니다: הלכתי מוקדם כדי לקנות כרטיס · דיברתי בקול רם על מנת שכולם ישמעו. 조건은 'בתנאי ש + 절'(~라는 조건으로), 'כל עוד + 절'(~하는 한), 'אלא אם כן + 절'(~하지 않는다면): אסייע כל עוד תעמוד בהבטחה · תאחר, אלא אם כן תמהר. 'אחרת'은 앞 문장의 부정 결과를 말합니다: מהר, אחרת תאחר. 대비는 'למקרה ש + 미래형'(~할 경우에 대비해): קח מטרייה למקרה שירד גשם. 질문: למה אתה עובד במשרה חלקית? 대답: כדי לחסוך כסף לנסיעה.",
+   "en": "Purpose: כדי ל + infinitive (in order to), על מנת ל / על מנת ש + future (so that): הלכתי מוקדם כדי לקנות כרטיס · דיברתי בקול רם על מנת שכולם ישמעו. Condition: בתנאי ש + clause (provided that), כל עוד + clause (as long as), אלא אם כן + clause (unless): אסייע כל עוד תעמוד בהבטחה · תאחר, אלא אם כן תמהר. אחרת (otherwise) gives the negative result: מהר, אחרת תאחר. Precaution: למקרה ש + future (in case): קח מטרייה למקרה שירד גשם. Ask: למה אתה עובד במשרה חלקית? Answer: כדי לחסוך כסף לנסיעה."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "כדי ל + 부정사 / על מנת ש + 미래형",
+     "~하기 위해 / ~하도록",
+     "הלכתי מוקדם כדי לקנות."
+    ],
+    [
+     "בתנאי ש / כל עוד + 절",
+     "~라는 조건 / ~하는 한",
+     "כל עוד תעמוד בהבטחה."
+    ],
+    [
+     "אלא אם כן + 절",
+     "~하지 않는다면",
+     "תאחר, אלא אם כן תמהר."
+    ],
+    [
+     "אחרת / למקרה ש~",
+     "그렇지 않으면 / ~할 경우에 대비해",
+     "קח מטרייה למקרה שירד גשם."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "목적은 'כדי ל'로 나타냅니다.",
+    "en": "Purpose: כדי ל."
+   },
+   {
+    "ko": "'אלא אם כן'은 '~하지 않는다면'입니다.",
+    "en": "אלא אם כן = unless."
+   },
+   {
+    "ko": "'אחרת'은 부정적 결과를 뒤에 둡니다.",
+    "en": "אחרת introduces the negative result."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הלכתי מקדם כדי לקנות כרטיס.",
+    "read": "halakhti mukdam kedei liknot kartis.",
+    "ko": "표를 사기 위해 일찍 갔어요.",
+    "en": "I went early in order to buy a ticket."
+   },
+   {
+    "t": "דברתי בקול רם על מנת שכלם ישמעו.",
+    "read": "dibarti bekol ram al menat shekulam yishmu.",
+    "ko": "모두가 들을 수 있도록 크게 말했어요.",
+    "en": "I spoke loudly so that everyone could hear."
+   },
+   {
+    "t": "אסיע לך כל עוד תעמד בהבטחה.",
+    "read": "asaye'a lekha kal od ta'amod bahavtakha.",
+    "ko": "약속을 지키는 한 도와줄게요.",
+    "en": "I'll help as long as you keep your promise."
+   },
+   {
+    "t": "תאחר, אלא אם כן תמהר.",
+    "read": "te'akher, ela im ken tamhar.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless you hurry, you'll be late."
+   },
+   {
+    "t": "קח מטריה למקרה שירד גשם.",
+    "read": "kakh mitriya lemikre sheyered geshem.",
+    "ko": "비가 올 경우에 대비해 우산을 가져가요.",
+    "en": "Take an umbrella in case it rains."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הלכתי מוקדם ___ לקנות כרטיס.",
+    "options": [
+     "כדי",
+     "אלא",
+     "אחרת"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "אסייע ___ עוד תעמוד בהבטחה.",
+    "options": [
+     "כל",
+     "בגלל",
+     "אלא"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "תאחר, ___ אם כן תמהר.",
+    "options": [
+     "אלא",
+     "אבל",
+     "אחרת"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "קח מטרייה ___ שירד גשם.",
+    "options": [
+     "למקרה",
+     "אלא",
+     "בתנאי"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה אתה עובד במשרה חלקית?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 왜 아르바이트를 해요?",
+     "en": "(Question) Why do you work part-time?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כדי לחסוך כסף לנסיעה.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "באיזה תנאי הם הסכימו?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 어떤 조건으로 허락하셨어요?",
+     "en": "(Question) On what condition did they allow it?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כל עוד אשמור על הציונים.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "למה אתה עובד כל סוף שבוע?"
+      },
+      {
+       "s": "B",
+       "t": "כדי לחסוך כסף לנסיעה. ההורים שלי הסכימו כל עוד אשמור על הציונים."
+      },
+      {
+       "s": "A",
+       "t": "קנית מעיל גשם?"
+      },
+      {
+       "s": "B",
+       "t": "כן, למקרה שירד גשם. אלא אם כן אמהר, הכרטיסים יאזלו."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 왜 주말마다 일해?\nB: 여행 경비를 모으기 위해서야. 부모님은 성적을 유지하는 한 허락해 주셨어.\nA: 우비는 샀어?\nB: 응. 비가 올 경우에 대비해서. 서두르지 않으면 표가 매진될 거야.",
+     "en": "A: Why do you work every weekend?\nB: In order to save money for my trip. My parents agreed as long as I keep up my grades.\nA: Did you buy a raincoat?\nB: Yes, in case it rains. Unless I hurry, the tickets will sell out."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הוא עובד בסופי שבוע?",
+      "options": [
+       "כדי לחסוך לנסיעה",
+       "כדי לשלם שכר דירה",
+       "כדי ללמוד"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מטרת החברה הזאת היא לשפר מוצרים על מנת שהלקוחות יוכלו להשתמש בהם בקלות. הכנסנו מערכת חדשה כדי לקצץ בעלויות. לא תהיה בעיה כל עוד העובדים יוכשרו, אחרת הטעויות עלולות לגדול."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 회사의 목적은 고객이 더 쉽게 쓸 수 있도록 제품을 개선하는 것입니다. 우리는 비용을 줄이기 위해 새 시스템을 도입했습니다. 직원들이 교육을 받는 한 문제는 없을 것입니다. 그렇지 않으면 오류가 늘 수 있습니다.",
+     "en": "The aim of this company is to improve products so that customers can use them more easily. We introduced a new system in order to cut costs. There will be no problem as long as staff are trained; otherwise errors may increase."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה הוכנסה המערכת החדשה?",
+      "options": [
+       "כדי לקצץ בעלויות",
+       "כדי להעסיק עובדים",
+       "כדי לשנות שם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "סוכנות נסיעות."
+      },
+      {
+       "s": "B",
+       "t": "אפשר להזמין בלי דמי ביטול?"
+      },
+      {
+       "s": "A",
+       "t": "אם מבטלים שלושה ימים מראש, אין דמי ביטול."
+      },
+      {
+       "s": "B",
+       "t": "טוב. אוסיף ביטוח למקרה שירד גשם."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 여행사입니다.\n손님: 취소 수수료 없이 예약할 수 있나요?\n직원: 3일 전에 취소하시면 수수료가 없습니다.\n손님: 알겠습니다. 비가 올 경우에 대비해 보험도 넣을게요.",
+     "en": "Staff: Travel agency.\nGuest: Can I book without a cancellation fee?\nStaff: If you cancel three days before, there is no fee.\nGuest: Fine. I'll add insurance in case it rains."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "אין דמי ביטול אם מבטלים ______ ימים מראש",
+      "answers": [
+       "שלושה"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "האורח יוסיף ______",
+      "answers": [
+       "ביטוח"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הלכתי מוקדם ___ לקנות כרטיס.\n2) אסייע לך ___ עוד תעמוד בהבטחה.\n3) תאחר, ___ אם כן תמהר.",
+    "trans": {
+     "ko": "1) 표를 사기 위해 일찍 갔어요. 2) 약속을 지키는 한 도와줄게요. 3) 서두르지 않으면 늦을 거예요.",
+     "en": "1) I went early in order to buy a ticket. 2) I'll help as long as you keep your promise. 3) Unless you hurry, you'll be late."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הלכתי מוקדם ___ לקנות כרטיס.",
+      "options": [
+       "כדי",
+       "אלא",
+       "אחרת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אסייע לך ___ עוד תעמוד בהבטחה.",
+      "options": [
+       "כל",
+       "בגלל",
+       "אלא"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "תאחר, ___ אם כן תמהר.",
+      "options": [
+       "אלא",
+       "אבל",
+       "אחרת"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "מטרת החברה הזאת היא לשפר מוצרים (1) שהלקוחות יוכלו להשתמש בהם בקלות. הכנסנו מערכת חדשה (2) לקצץ בעלויות. לא תהיה בעיה (3) עוד העובדים יוכשרו, אחרת הטעויות עלולות לגדול.",
+    "trans": {
+     "ko": "이 회사의 목적은 고객이 더 쉽게 쓸 수 있도록 제품을 개선하는 것입니다. 우리는 비용을 줄이기 위해 새 시스템을 도입했습니다. 직원들이 교육을 받는 한 문제는 없을 것입니다. 그렇지 않으면 오류가 늘 수 있습니다.",
+     "en": "The aim of this company is to improve products so that customers can use them more easily. We introduced a new system in order to cut costs. There will be no problem as long as staff are trained; otherwise errors may increase."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "על מנת",
+       "בגלל",
+       "אחרת"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "כדי",
+       "אלא",
+       "אם"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "כל",
+       "בגלל",
+       "אחרי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "מדריך למשתמש\nחברי הספרייה רשאים לשאול ספרים בתנאי שיביאו תעודה מזהה. תקופת ההשאלה היא שבועיים וניתן להאריך אותה כל עוד הספר אינו באיחור. נדרש פיקדון למקרה שספר ייפגע.",
+    "trans": {
+     "ko": "이용 안내\n도서관 회원은 신분증을 지참하는 조건으로 책을 빌릴 수 있습니다. 대출 기간은 2주이며, 연체하지 않는 한 연장이 가능합니다. 책을 훼손할 경우를 대비해 보증금이 필요합니다.",
+     "en": "USER GUIDE\nLibrary members may borrow books provided that they bring ID. The loan period is two weeks and can be extended as long as the book is not overdue. A deposit is required in case a book is damaged."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה צריכים החברים להביא כדי לשאול ספרים?",
+      "options": [
+       "תעודה מזהה",
+       "פיקדון",
+       "מכתב"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מתי נדרש פיקדון?",
+      "options": [
+       "למקרה שספר ייפגע",
+       "תמיד",
+       "כשמאחרים"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג'ונהו לומד כל יום כדי לעבור את הבחינה. הוריו תומכים בו כל עוד הוא נשאר בריא. אלא אם כן ימהר, ההרשמה תיסגר, ולכן הוא מתכנן להירשם היום.",
+    "trans": {
+     "ko": "준호는 시험에 합격하기 위해 매일 공부해요. 부모님은 그가 건강을 지키는 한 응원하세요. 서두르지 않으면 접수가 끝나므로 오늘 신청하려고 해요.",
+     "en": "Junho studies every day in order to pass the exam. His parents support him as long as he stays healthy. Unless he hurries, registration will close, so he plans to apply today."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ג'ונהו לומד כדי לעבור את הבחינה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "הוריו של ג'ונהו מתנגדים לתוכנית.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ההרשמה כבר נסגרה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "למה אתה עובד במשרה חלקית?",
+    "read": "lama ata oved bemisra khelkit?",
+    "ko": "왜 그렇게 일찍 갔어요?",
+    "en": "Why did you go so early?",
+    "situation": {
+     "ko": "목적을 물을 때",
+     "en": "Asking about a purpose"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "כדי לחסך כסף לנסיעה.",
+    "read": "kedei lakhsokh kesef lansi'a.",
+    "ko": "표를 사기 위해 일찍 갔어요.",
+    "en": "I went early in order to buy a ticket.",
+    "situation": {
+     "ko": "목적을 말할 때",
+     "en": "Stating a purpose"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "הורי הסכימו כל עוד אשמר על הציונים.",
+    "read": "horay hiskimu kal od eshmor al hatsiyunim.",
+    "ko": "모두가 들을 수 있도록 크게 말했어요.",
+    "en": "I spoke loudly so that everyone could hear.",
+    "situation": {
+     "ko": "결과적 목적을 말할 때",
+     "en": "A purpose with a clause"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "קח מטריה למקרה שירד גשם.",
+    "read": "kakh mitriya lemikre sheyered geshem.",
+    "ko": "약속을 지키는 한 도와줄게요.",
+    "en": "I'll help as long as you keep your promise.",
+    "situation": {
+     "ko": "조건을 말할 때",
+     "en": "Setting a condition"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "אלא אם כן אמהר, הכרטיסים יאזלו.",
+    "read": "ela im ken amaher, hakartisim ye'ezlu.",
+    "ko": "제때 오는 조건으로 허락할게요.",
+    "en": "I'll allow it provided that you come on time.",
+    "situation": {
+     "ko": "격식 있는 조건",
+     "en": "A formal condition"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "מהר, אחרת תאחר.",
+    "read": "maher, akheret te'akher.",
+    "ko": "서두르지 않으면 늦을 거예요.",
+    "en": "Unless you hurry, you'll be late.",
+    "situation": {
+     "ko": "부정 조건을 말할 때",
+     "en": "A negative condition"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אפשר, בתנאי שתבוא בזמן.",
+    "read": "efshar, bitnai shetavo bazman.",
+    "ko": "서둘러요. 그렇지 않으면 늦어요.",
+    "en": "Hurry up; otherwise you'll be late.",
+    "situation": {
+     "ko": "경고할 때",
+     "en": "Warning"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "דברתי בקול רם על מנת שכלם ישמעו.",
+    "read": "dibarti bekol ram al menat shekulam yishmu.",
+    "ko": "비가 올 경우에 대비해 우산을 가져가요.",
+    "en": "Take an umbrella in case it rains.",
+    "situation": {
+     "ko": "대비할 때",
+     "en": "Preparing for a possibility"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "כדי ל~.",
+    "read": "kedei le~.",
+    "ko": "~하기 위해",
+    "en": "(in order) to + verb / so as to + verb."
+   },
+   {
+    "id": "w2",
+    "t": "כל עוד ~.",
+    "read": "kal od ~.",
+    "ko": "~하도록",
+    "en": "so that + clause (can / could / will / would)."
+   },
+   {
+    "id": "w3",
+    "t": "למקרה ש~.",
+    "read": "lemikre she~.",
+    "ko": "~하는 한 / ~라는 조건으로",
+    "en": "as long as / provided that + clause."
+   },
+   {
+    "id": "w4",
+    "t": "אלא אם כן ~.",
+    "read": "ela im ken ~.",
+    "ko": "~하지 않으면",
+    "en": "unless + clause / otherwise + clause."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "목적과 조건을 나타내는 표현을 써서 계획을 4문장으로 써 보세요.",
+    "en": "Write 4 sentences about a plan, using purpose and condition linkers."
+   },
+   "must_include": [
+    {
+     "label": "כדי ל~",
+     "match": [
+      "כדי ל"
+     ]
+    },
+    {
+     "label": "כל עוד ~",
+     "match": [
+      "כל עוד"
+     ]
+    },
+    {
+     "label": "למקרה ש~",
+     "match": [
+      "למקרה ש"
+     ]
+    },
+    {
+     "label": "אלא אם כן ~",
+     "match": [
+      "אלא אם כן"
+     ]
+    }
+   ],
+   "model": "אני עובד במשרה חלקית בסופי שבוע כדי לחסוך כסף לנסיעה. ההורים שלי הסכימו כל עוד אשמור על הציונים. קניתי גם מעיל גשם למקרה שירד גשם. אלא אם כן אמהר, הכרטיסים יאזלו.",
+   "model_trans": {
+    "ko": "저는 여행 경비를 모으기 위해 주말에 아르바이트를 해요. 부모님은 제가 학교 성적을 유지하는 한 여행을 허락하셨어요. 비가 올 경우에 대비해 우비도 샀어요. 서두르지 않으면 표가 매진될 거예요.",
+    "en": "I work part-time at weekends in order to save money for my trip. My parents allowed it as long as I keep up my grades. I also bought a raincoat in case it rains. Unless I hurry, the tickets will sell out."
+   }
+  }
+ }
+}

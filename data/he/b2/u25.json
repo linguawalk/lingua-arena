@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "he_b2_u25",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 25,
+  "concept": "B2.U25",
+  "status": "live",
+  "title": {
+   "target": "כתיבת ביקורות",
+   "ko": "리뷰 쓰기",
+   "en": "Writing reviews"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "עֲלִילָה",
+   "pos": "noun",
+   "read": "alila",
+   "ko": "줄거리",
+   "en": "plot",
+   "ex": {
+    "t": "העלילה פשוטה אבל מרתקת.",
+    "read": "ha'alila peshuta aval merateket.",
+    "ko": "줄거리는 단순하지만 흥미로워요.",
+    "en": "The plot is simple but gripping."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "רֶקַע",
+   "pos": "noun",
+   "read": "reka",
+   "ko": "배경",
+   "en": "setting",
+   "ex": {
+    "t": "הספור מתרחש בפריז.",
+    "read": "hasipur mitrakhesh befariz.",
+    "ko": "배경은 19세기 파리예요.",
+    "en": "The setting is nineteenth-century Paris."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "הוֹפָעָה",
+   "pos": "noun",
+   "read": "hofa'a",
+   "ko": "연기",
+   "en": "performance",
+   "ex": {
+    "t": "ההופעה של השחקן הראשי מצינת.",
+    "read": "hahofa'a shel hasakhkan harashi metsuyenet.",
+    "ko": "주연 배우의 연기가 훌륭해요.",
+    "en": "The lead actor's performance is excellent."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "מַרְשִׁים",
+   "pos": "adj",
+   "read": "marshim",
+   "ko": "인상적인",
+   "en": "impressive",
+   "ex": {
+    "t": "התמונות מרשימות.",
+    "read": "hatamonot marshimot.",
+    "ko": "영상미가 인상적이에요.",
+    "en": "The visuals are impressive."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "מְשַׁעֲמֵם",
+   "pos": "adj",
+   "read": "mesha'amem",
+   "ko": "지루한",
+   "en": "tedious",
+   "ex": {
+    "t": "החלק האמצעי משעמם.",
+    "read": "hakhelek ha'emtsa'i mesha'amem.",
+    "ko": "중반부는 다소 지루해요.",
+    "en": "The middle section is rather tedious."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "מְרַגֵּשׁ",
+   "pos": "adj",
+   "read": "meragesh",
+   "ko": "감동적인",
+   "en": "moving",
+   "ex": {
+    "t": "הסוף מרגש.",
+    "read": "hasof meragesh.",
+    "ko": "결말이 매우 감동적이에요.",
+    "en": "The ending is deeply moving."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהַמְלִיץ",
+   "pos": "verb",
+   "read": "lehamlits",
+   "ko": "추천하다",
+   "en": "recommend",
+   "ex": {
+    "t": "אני ממליץ בחם על הסרט.",
+    "read": "ani mamlits bekhom al haseret.",
+    "ko": "이 영화를 강력히 추천해요.",
+    "en": "I strongly recommend this film."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "מַזְכִּיר",
+   "pos": "phrase",
+   "read": "mazkir",
+   "ko": "~를 연상시키다",
+   "en": "be reminiscent of",
+   "ex": {
+    "t": "הוא מזכיר את הספרים הישנים.",
+    "read": "hu mazkir et hasfarim hayshanim.",
+    "ko": "분위기가 고전 영화를 연상시켜요.",
+    "en": "The atmosphere is reminiscent of classic films."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "חִסָּרוֹן",
+   "pos": "noun",
+   "read": "khisaron",
+   "ko": "단점",
+   "en": "drawback",
+   "ex": {
+    "t": "החסרון היחיד הוא הארך.",
+    "read": "hakhisaron hayakhid hu ha'orekh.",
+    "ko": "유일한 단점은 길이예요.",
+    "en": "The only drawback is the length."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "דֵּרוּג",
+   "pos": "noun",
+   "read": "derug",
+   "ko": "평점",
+   "en": "rating",
+   "ex": {
+    "t": "קבל דרוג של ארבע כוכבים.",
+    "read": "kibel derug shel arba kokhavim.",
+    "ko": "이 영화는 별 네 개를 받았어요.",
+    "en": "The film got a four-star rating."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "리뷰 쓰기: העלילה ~ · ההופעה ~ · מרשים · משעמם · מרגש · החיסרון היחיד ~ · אני ממליץ ~",
+   "en": "Writing reviews: העלילה ~ · ההופעה ~ · מרשים · משעמם · מרגש · החיסרון היחיד ~ · אני ממליץ ~"
+  },
+  "explain": {
+   "ko": "리뷰는 책·영화·식당을 평가하는 글입니다. 먼저 기본 정보(배경·줄거리)를 소개하고, 예를 들어 장점과 단점을 평가한 뒤, 추천으로 마무리합니다. 현재형을 씁니다. 배경: 'הסיפור מתרחש ב ~'. 줄거리 평가: 'העלילה פשוטה אבל מרתקת'. 연기: 'ההופעה של השחקן הראשי מצוינת'. 단점: 'החיסרון היחיד הוא האורך'. 비교: 'זה מזכיר את ~'. 추천: 'אני ממליץ בחום על הסרט' · 'כדאי לראות אותו'. 질문: איך היה הסרט? 대답: העלילה פשוטה, אבל המשחק מרשים מאוד.",
+   "en": "A review evaluates a book, film or restaurant. Start with basic information (setting, plot), then evaluate strengths and weaknesses with examples, and finish with a recommendation. Use the present tense. Setting: הסיפור מתרחש ב ~. Plot evaluation: העלילה פשוטה אבל מרתקת. Performance: ההופעה של השחקן הראשי מצוינת. Drawback: החיסרון היחיד הוא האורך. Comparison: זה מזכיר את ~. Recommendation: אני ממליץ בחום על הסרט · כדאי לראות אותו. Ask: איך היה הסרט? Answer: העלילה פשוטה, אבל המשחק מרשים מאוד."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "הסיפור מתרחש ב~",
+     "배경",
+     "הסיפור מתרחש בפריז."
+    ],
+    [
+     "העלילה / ההופעה + 형용사",
+     "줄거리 / 연기 평가",
+     "ההופעה מרשימה."
+    ],
+    [
+     "החיסרון היחיד הוא ~",
+     "유일한 단점은 ~",
+     "החיסרון הוא האורך."
+    ],
+    [
+     "אני ממליץ על ~",
+     "~를 추천한다",
+     "אני ממליץ בחום על הסרט."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "리뷰는 현재형으로 씁니다.",
+    "en": "Reviews use the present tense."
+   },
+   {
+    "ko": "'מתרחש ב'는 배경을 나타냅니다.",
+    "en": "מתרחש ב gives the setting."
+   },
+   {
+    "ko": "끝에 추천을 덧붙입니다.",
+    "en": "End with a recommendation."
+   }
+  ],
+  "examples": [
+   {
+    "t": "הספור מתרחש בפריז של המאה התשע עשרה.",
+    "read": "hasipur mitrakhesh befariz shel hame'a hatsha esre.",
+    "ko": "줄거리는 단순하지만 흥미로워요.",
+    "en": "The plot is simple but gripping."
+   },
+   {
+    "t": "העלילה פשוטה אבל מרתקת.",
+    "read": "ha'alila peshuta aval merateket.",
+    "ko": "주연 배우의 연기가 훌륭해요.",
+    "en": "The lead actor's performance is excellent."
+   },
+   {
+    "t": "ההופעה של השחקן מרשימה מאד.",
+    "read": "hahofa'a shel hasakhkan marshima me'od.",
+    "ko": "중반부는 다소 지루해요.",
+    "en": "The middle section is rather tedious."
+   },
+   {
+    "t": "החסרון היחיד הוא הארך.",
+    "read": "hakhisaron hayakhid hu ha'orekh.",
+    "ko": "이 영화를 강력히 추천해요.",
+    "en": "I strongly recommend this film."
+   },
+   {
+    "t": "אני ממליץ בחם על הסרט.",
+    "read": "ani mamlits bekhom al haseret.",
+    "ko": "유일한 단점은 길이예요.",
+    "en": "The only drawback is the length."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "הסיפור ___ בפריז.",
+    "options": [
+     "מתרחש",
+     "קרה",
+     "יתרחש"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "העלילה פשוטה ___ מרתקת.",
+    "options": [
+     "אבל",
+     "כי",
+     "לכן"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "החיסרון ___ הוא האורך.",
+    "options": [
+     "היחיד",
+     "יחיד",
+     "אחד"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "אני ___ בחום על הסרט.",
+    "options": [
+     "ממליץ",
+     "ממליצים",
+     "המלצה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך היה הסרט?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 그 영화 어땠어요?",
+     "en": "(Question) What was the film like?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "העלילה פשוטה אבל המשחק מרשים.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "היית ממליץ על הספר הזה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 이 책을 추천하시겠어요?",
+     "en": "(Question) Would you recommend this book?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "כן, אני ממליץ בחום.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איך היה הסרט אתמול?"
+      },
+      {
+       "s": "B",
+       "t": "העלילה הייתה פשוטה אבל המשחק היה מרשים מאוד. החיסרון היחיד היה שהאמצע היה קצת משעמם."
+      },
+      {
+       "s": "A",
+       "t": "היית ממליץ עליו?"
+      },
+      {
+       "s": "B",
+       "t": "כן, אני ממליץ בחום."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 어제 본 영화 어땠어?\nB: 줄거리는 단순하지만 연기가 정말 인상적이었어. 유일한 단점은 중반부가 조금 지루했다는 거야.\nA: 추천해?\nB: 응, 로맨스를 좋아하면 강력히 추천해.",
+     "en": "A: What was the film like yesterday?\nB: The plot was simple but the acting was really impressive. The only drawback was that the middle was a bit tedious.\nA: Would you recommend it?\nB: Yes, I strongly recommend it if you like romance."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה היה החיסרון של הסרט?",
+      "options": [
+       "האמצע היה קצת משעמם",
+       "הסוף",
+       "המוזיקה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הרומן הזה מתרחש בפריז של המאה התשע עשרה. העלילה מורכבת, אבל הסגנון יפה ומושך. הסוף מרגש ונשאר בזיכרון. אני ממליץ על הספר לכל קורא."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 소설은 19세기 파리를 배경으로 합니다. 줄거리는 복잡하지만 문체가 아름다워서 몰입하게 됩니다. 결말은 감동적이며 오래 기억에 남습니다. 저는 이 책을 모든 독자에게 추천합니다.",
+     "en": "This novel is set in nineteenth-century Paris. The plot is complex, but the style is beautiful and draws you in. The ending is moving and stays in the memory. I recommend this book to all readers."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הכותב אומר על הסוף?",
+      "options": [
+       "הוא מרגש",
+       "הוא משעמם",
+       "הוא לא ברור"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "חנות ספרים."
+      },
+      {
+       "s": "B",
+       "t": "אפשר לקבל המלצה על רומן?"
+      },
+      {
+       "s": "A",
+       "t": "לזה יש עלילה מרתקת וסוף מרגש."
+      },
+      {
+       "s": "B",
+       "t": "אקח אותו."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 서점입니다.\n손님: 추천해 주실 소설이 있나요?\n직원: 이 책은 줄거리가 흥미롭고 결말이 감동적이에요.\n손님: 그 책으로 할게요.",
+     "en": "Staff: Bookshop.\nGuest: Can you recommend a novel?\nStaff: This one has a gripping plot and a moving ending.\nGuest: I'll take it."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "לרומן יש עלילה ______",
+      "answers": [
+       "מרתקת"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הסוף ______",
+      "answers": [
+       "מרגש"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) הסרט ___ בפריז של המאה התשע עשרה.\n2) העלילה פשוטה ___ מרתקת.\n3) אני ___ בחום על הסרט.",
+    "trans": {
+     "ko": "1) 줄거리는 단순하지만 흥미로워요. 2) 중반부는 다소 지루해요. 3) 이 영화를 강력히 추천해요.",
+     "en": "1) The plot is simple but gripping. 2) The middle section is rather tedious. 3) I strongly recommend this film."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "הסרט ___ בפריז של המאה התשע עשרה.",
+      "options": [
+       "מתרחש",
+       "קרה",
+       "יתרחש"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "העלילה פשוטה ___ מרתקת.",
+      "options": [
+       "אבל",
+       "כי",
+       "לכן"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "אני ___ בחום על הסרט.",
+      "options": [
+       "ממליץ",
+       "ממליצים",
+       "המלצה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הרומן הזה (1) בפריז של המאה התשע עשרה. העלילה מורכבת, אבל הסגנון יפה ו(2) אותך פנימה. הסוף מרגש ונשאר בזיכרון. אני (3) על הספר לכל קורא.",
+    "trans": {
+     "ko": "이 소설은 19세기 파리를 배경으로 합니다. 줄거리는 복잡하지만 문체가 아름다워서 몰입하게 됩니다. 결말은 감동적이며 오래 기억에 남습니다. 저는 이 책을 모든 독자에게 추천합니다.",
+     "en": "This novel is set in nineteenth-century Paris. The plot is complex, but the style is beautiful and draws you in. The ending is moving and stays in the memory. I recommend this book to all readers."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "מתרחש",
+       "קרה",
+       "יתרחש"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "מושך",
+       "דוחה",
+       "מרחיק"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "ממליץ",
+       "ממליצים",
+       "המלצה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "ביקורת סרט\nהסרט מתאר את החברות בין ילד לכלב. התמונות יפות והמוזיקה מרשימה. עם זאת, הקצב של החלק האחרון קצת מהיר מדי. אני ממליץ עליו כסרט משפחתי.",
+    "trans": {
+     "ko": "영화 리뷰\n이 영화는 한 소년과 개의 우정을 그립니다. 영상미가 아름답고 음악도 인상적입니다. 다만 후반부의 전개가 다소 급합니다. 가족이 함께 보기에 좋은 영화로 추천합니다.",
+     "en": "FILM REVIEW\nThis film portrays the friendship between a boy and a dog. The visuals are beautiful and the music is impressive. However, the pace of the final section is a little rushed. I recommend it as a good film for families to watch together."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה הסרט מתאר?",
+      "options": [
+       "חברות בין ילד לכלב",
+       "מסע בחלל",
+       "מלחמה"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מהו החיסרון?",
+      "options": [
+       "החלק האחרון מהיר מדי",
+       "הוא ארוך מדי",
+       "המוזיקה גרועה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "ג'ונהו כתב ביקורת על מסעדה חדשה. הוא שפט שהאוכל מצוין אבל השירות איטי. בכל זאת הוא נתן לה ארבעה כוכבים.",
+    "trans": {
+     "ko": "준호는 새 레스토랑에 대한 리뷰를 썼어요. 음식은 훌륭하지만 서비스가 느리다고 평가했어요. 그래도 별 네 개를 주었어요.",
+     "en": "Junho wrote a review of a new restaurant. He judged the food excellent but the service slow. Even so, he gave it four stars."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "ג'ונהו כתב ביקורת על מסעדה.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "ג'ונהו חשב שהשירות מהיר.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ג'ונהו נתן כוכב אחד.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "איך היה הסרט?",
+    "read": "eikh haya haseret?",
+    "ko": "그 영화 어땠어요?",
+    "en": "What was the film like?",
+    "situation": {
+     "ko": "평가를 물을 때",
+     "en": "Asking for an evaluation"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "העלילה פשוטה אבל המשחק מרשים מאד.",
+    "read": "ha'alila peshuta aval hamiskhak marshim me'od.",
+    "ko": "줄거리는 단순하지만 흥미로워요.",
+    "en": "The plot is simple but gripping.",
+    "situation": {
+     "ko": "줄거리를 평가할 때",
+     "en": "Evaluating the plot"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "הספור מתרחש בפריז של המאה התשע עשרה.",
+    "read": "hasipur mitrakhesh befariz shel hame'a hatsha esre.",
+    "ko": "주연 배우의 연기가 훌륭해요.",
+    "en": "The lead actor's performance is excellent.",
+    "situation": {
+     "ko": "연기를 평가할 때",
+     "en": "Evaluating acting"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "החלק האמצעי משעמם קצת.",
+    "read": "hakhelek ha'emtsa'i mesha'amem ketsat.",
+    "ko": "영상미가 인상적이에요.",
+    "en": "The visuals are impressive.",
+    "situation": {
+     "ko": "장점을 말할 때",
+     "en": "Praising"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "החסרון היחיד הוא הארך.",
+    "read": "hakhisaron hayakhid hu ha'orekh.",
+    "ko": "중반부는 다소 지루해요.",
+    "en": "The middle section is rather tedious.",
+    "situation": {
+     "ko": "비판할 때",
+     "en": "Criticising"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "הסוף מרגש.",
+    "read": "hasof meragesh.",
+    "ko": "유일한 단점은 길이예요.",
+    "en": "The only drawback is the length.",
+    "situation": {
+     "ko": "단점을 말할 때",
+     "en": "Mentioning a drawback"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אני ממליץ בחם על הסרט.",
+    "read": "ani mamlits bekhom al haseret.",
+    "ko": "분위기가 고전 영화를 연상시켜요.",
+    "en": "The atmosphere is reminiscent of classic films.",
+    "situation": {
+     "ko": "비교할 때",
+     "en": "Making a comparison"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "כדאי לראות אותו.",
+    "read": "kedai lirot oto.",
+    "ko": "이 영화를 강력히 추천해요.",
+    "en": "I strongly recommend this film.",
+    "situation": {
+     "ko": "추천할 때",
+     "en": "Recommending"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "הספור מתרחש ב~.",
+    "read": "hasipur mitrakhesh be~.",
+    "ko": "줄거리는 ~예요.",
+    "en": "The plot is + adjective / revolves around …"
+   },
+   {
+    "id": "w2",
+    "t": "העלילה / המשחק ~.",
+    "read": "ha'alila / hamiskhak ~.",
+    "ko": "연기가 ~해요.",
+    "en": "The performance / acting is + adjective."
+   },
+   {
+    "id": "w3",
+    "t": "החסרון היחיד ~.",
+    "read": "hakhisaron hayakhid ~.",
+    "ko": "~를 연상시킨다.",
+    "en": "It is reminiscent of … / It reminds me of …"
+   },
+   {
+    "id": "w4",
+    "t": "אני ממליץ ~.",
+    "read": "ani mamlits ~.",
+    "ko": "추천해요.",
+    "en": "I would recommend this to … / It is well worth seeing."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "최근에 본 영화나 책에 대한 리뷰를 4문장으로 써 보세요. 현재시제를 사용하세요.",
+    "en": "Write 4 sentences reviewing a recent film or book, using the present tense."
+   },
+   "must_include": [
+    {
+     "label": "מתרחש ב~",
+     "match": [
+      "מתרחש ב"
+     ]
+    },
+    {
+     "label": "מרשים / מרתק",
+     "match": [
+      "מרשים",
+      "מרתק"
+     ]
+    },
+    {
+     "label": "החיסרון",
+     "match": [
+      "החיסרון"
+     ]
+    },
+    {
+     "label": "ממליץ",
+     "match": [
+      "ממליץ"
+     ]
+    }
+   ],
+   "model": "הסרט הזה הוא סיפור אהבה שמתרחש בפריז של המאה התשע עשרה. העלילה פשוטה, אבל המשחק של הגיבור הראשי מרשים מאוד. החיסרון היחיד הוא שהחלק האמצעי משעמם קצת. ובכל זאת, אני ממליץ עליו בחום.",
+   "model_trans": {
+    "ko": "이 영화는 19세기 파리를 배경으로 한 사랑 이야기입니다. 줄거리는 단순하지만 주연 배우의 연기가 매우 인상적입니다. 유일한 단점은 중반부가 다소 지루하다는 점입니다. 그래도 로맨스를 좋아하는 사람에게 강력히 추천합니다.",
+    "en": "This film is a love story set in nineteenth-century Paris. The plot is simple, but the lead actor's performance is very impressive. The only drawback is that the middle section is rather tedious. Still, I strongly recommend it to anyone who likes romance."
+   }
+  }
+ }
+}

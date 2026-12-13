@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "id": "he_b2_u28",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 28,
+  "concept": "B2.U28",
+  "status": "live",
+  "title": {
+   "target": "מספרים וסטטיסטיקה",
+   "ko": "수치와 통계 표현",
+   "en": "Numbers and statistics"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "שִׁעוּר",
+   "pos": "noun",
+   "read": "shi'ur",
+   "ko": "비율",
+   "en": "proportion",
+   "ex": {
+    "t": "מה שעור הנושרים?",
+    "read": "ma shi'ur hanoshrim?",
+    "ko": "여성 직원의 비율이 높아요.",
+    "en": "The proportion of female staff is high."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "רֹב",
+   "pos": "noun",
+   "read": "rov",
+   "ko": "대다수",
+   "en": "majority",
+   "ex": {
+    "t": "רב הסטודנטים הסכימו.",
+    "read": "rov hastudentim hiskimu.",
+    "ko": "대다수의 학생이 찬성했어요.",
+    "en": "The majority of students agreed."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "מִעוּט",
+   "pos": "noun",
+   "read": "mi'ut",
+   "ko": "소수",
+   "en": "minority",
+   "ex": {
+    "t": "רק מעוט התנגד.",
+    "read": "rak mi'ut hitnaged.",
+    "ko": "소수의 사람만 반대했어요.",
+    "en": "Only a minority objected."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "מְמֻצָּע",
+   "pos": "noun",
+   "read": "memutsa",
+   "ko": "평균",
+   "en": "average",
+   "ex": {
+    "t": "הגיל הממצע הוא שלושים וחמש.",
+    "read": "hagil hammutsa hu sheloshim vekhamesh.",
+    "ko": "평균 나이는 35세예요.",
+    "en": "The average age is 35."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "בְּעֵרֶךְ",
+   "pos": "adv",
+   "read": "be'erekh",
+   "ko": "대략",
+   "en": "approximately",
+   "ex": {
+    "t": "הוא עלה בערך בעשרים אחוז.",
+    "read": "hu ala be'erekh be'esrim akhuz.",
+    "ko": "대략 천 명이 참석했어요.",
+    "en": "Approximately a thousand people attended."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "כִּמְעַט",
+   "pos": "adv",
+   "read": "kimat",
+   "ko": "거의",
+   "en": "nearly",
+   "ex": {
+    "t": "כמעט חצי הגיבו.",
+    "read": "kimat khatsi hegivu.",
+    "ko": "거의 절반이 응답했어요.",
+    "en": "Nearly half responded."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "הוּכְפַּל",
+   "pos": "adv",
+   "read": "hukhpal",
+   "ko": "약",
+   "en": "around",
+   "ex": {
+    "t": "המחיר הוכפל.",
+    "read": "hamkhir hukhpal.",
+    "ko": "약 20%가 늘었어요.",
+    "en": "It increased by around 20%."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "סְטָטִיסְטִיקָה",
+   "pos": "verb",
+   "read": "setatistika",
+   "ko": "두 배",
+   "en": "double",
+   "ex": {
+    "t": "מה מראות הסטטיסטיקות?",
+    "read": "ma marot hastatistikot?",
+    "ko": "가격이 두 배가 되었어요.",
+    "en": "The price doubled."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "בְּהַשְׁוָאָה לְ",
+   "pos": "noun",
+   "read": "behashva'a le",
+   "ko": "통계",
+   "en": "statistics",
+   "ex": {
+    "t": "בהשואה לשנה שעברה, הוא עלה בעשרה אחוז.",
+    "read": "behashva'a lashana she'avra, hu ala ba'asara akhuz.",
+    "ko": "통계는 놀라운 사실을 보여 줘요.",
+    "en": "The statistics reveal a surprising fact."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "שְׁלִישׁ",
+   "pos": "phrase",
+   "read": "shelish",
+   "ko": "비교하면",
+   "en": "compared with",
+   "ex": {
+    "t": "שליש מהאוכלוסיה צעירים.",
+    "read": "shelish meha'ukhlosiya tse'irim.",
+    "ko": "작년과 비교하면 10% 늘었어요.",
+    "en": "Compared with last year, it rose by 10%."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "숫자와 통계: רוב ~ · מיעוט ~ · כמעט חצי · בערך ~ · שליש · בהשוואה ל~",
+   "en": "Numbers and statistics: רוב ~ · מיעוט ~ · כמעט חצי · בערך ~ · שליש · בהשוואה ל~"
+  },
+  "explain": {
+   "ko": "숫자는 정확한 값과 근삿값을 구분해 씁니다. 근삿값: 'בערך / כ- / בסביבות / כמעט' + 숫자. 비율: 'אחוז', 분수: 'חצי / שליש / רבע / שני שלישים'. 다수와 소수: 'רוב ה + 복수 명사 / מיעוט'. 평균은 'ממוצע', 배수는 'הוכפל / גדל פי שניים'입니다. 비교는 'בהשוואה ל ~ / לעומת ~'. 예: רוב הסטודנטים הסכימו · כמעט חצי הגיבו · הוא עלה בכ-20% · בהשוואה לשנה שעברה הוא עלה ב-10%. 질문: מה מראות הסטטיסטיקות? 대답: רוב הסטודנטים מרוצים.",
+   "en": "Use exact numbers and approximations differently. Approximations: בערך / כ- / בסביבות / כמעט + number. Percentages use אחוז; fractions use חצי / שליש / רבע / שני שלישים. Majority and minority: רוב ה + plural noun / מיעוט. Average is ממוצע; a multiple is הוכפל / גדל פי שניים. Comparison: בהשוואה ל ~ / לעומת ~. Examples: רוב הסטודנטים הסכימו · כמעט חצי הגיבו · הוא עלה בכ-20% · בהשוואה לשנה שעברה הוא עלה ב-10%. Ask: מה מראות הסטטיסטיקות? Answer: רוב הסטודנטים מרוצים."
+  },
+  "table": {
+   "head": [
+    "구조 / מבנה",
+    "뜻 / משמעות",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "רוב ה~ / מיעוט",
+     "다수 / 소수",
+     "רוב הסטודנטים הסכימו."
+    ],
+    [
+     "כמעט / בערך / כ- + 숫자",
+     "근삿값",
+     "כמעט חצי הגיבו."
+    ],
+    [
+     "חצי / שליש / שני שלישים",
+     "분수",
+     "שליש מהאוכלוסייה."
+    ],
+    [
+     "בהשוואה ל ~",
+     "~와 비교하면",
+     "בהשוואה לשנה שעברה."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'רוב'는 다수를 나타냅니다.",
+    "en": "רוב = majority."
+   },
+   {
+    "ko": "'כמעט'는 근삿값입니다.",
+    "en": "כמעט = nearly."
+   },
+   {
+    "ko": "'בהשוואה ל'는 비교입니다.",
+    "en": "בהשוואה ל = compared with."
+   }
+  ],
+  "examples": [
+   {
+    "t": "רב הסטודנטים הסכימו.",
+    "read": "rov hastudentim hiskimu.",
+    "ko": "대다수의 학생이 찬성했어요.",
+    "en": "The majority of students agreed."
+   },
+   {
+    "t": "כמעט חצי הגיבו.",
+    "read": "kimat khatsi hegivu.",
+    "ko": "거의 절반이 응답했어요.",
+    "en": "Nearly half responded."
+   },
+   {
+    "t": "הוא עלה בערך בעשרים אחוז.",
+    "read": "hu ala be'erekh be'esrim akhuz.",
+    "ko": "약 20%가 늘었어요.",
+    "en": "It increased by around 20%."
+   },
+   {
+    "t": "המחיר הוכפל.",
+    "read": "hamkhir hukhpal.",
+    "ko": "가격이 두 배가 되었어요.",
+    "en": "The price doubled."
+   },
+   {
+    "t": "בהשואה לשנה שעברה, הוא עלה בעשרה אחוז.",
+    "read": "behashva'a lashana she'avra, hu ala ba'asara akhuz.",
+    "ko": "작년과 비교하면 10% 늘었어요.",
+    "en": "Compared with last year, it rose by 10%."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ הסטודנטים הסכימו.",
+    "options": [
+     "רוב",
+     "מיעוט",
+     "רבע"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "___ חצי הגיבו.",
+    "options": [
+     "כמעט",
+     "בהשוואה",
+     "אחוז"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "הוא עלה בערך ___ עשרים אחוז.",
+    "options": [
+     "ב",
+     "מ",
+     "ל"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "___ לשנה שעברה, הוא עלה בעשרה אחוז.",
+    "options": [
+     "בהשוואה",
+     "בגלל",
+     "לפי"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה מראות הסטטיסטיקות?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 통계는 무엇을 보여 줘요?",
+     "en": "(Question) What do the statistics show?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "רוב הסטודנטים מרוצים.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "איזה אחוז מהנשאלים הסכים?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 응답자 중 몇 퍼센트가 찬성했어요?",
+     "en": "(Question) What percentage of respondents agreed?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "בערך 80%.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מהן תוצאות הסקר?"
+      },
+      {
+       "s": "B",
+       "t": "רוב הסטודנטים היו מרוצים. רק מיעוט לא היה מרוצה."
+      },
+      {
+       "s": "A",
+       "t": "כמה אחוזים בדיוק?"
+      },
+      {
+       "s": "B",
+       "t": "בערך 80% מרוצים, עלייה של 10% בהשוואה לשנה שעברה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 설문 결과가 어때?\nB: 대다수의 학생이 만족했어. 소수만 불만이었지.\nA: 정확히 몇 퍼센트야?\nB: 약 80%가 만족했고, 작년과 비교하면 10% 올랐어.",
+     "en": "A: What are the survey results?\nB: The majority of students were satisfied. Only a minority were dissatisfied.\nA: Exactly what percentage?\nB: Around 80% were satisfied, up 10% compared with last year."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "בכמה עלתה שביעות הרצון?",
+      "options": [
+       "ב-10%",
+       "ב-20%",
+       "ב-5%"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הגיל הממוצע בעיר הזאת הוא שלושים וחמישה. בערך שליש מהאוכלוסייה בשנות העשרים לחייהם וכמעט חצי הם בעלי תואר. רק מיעוט עובד בחקלאות. בעשר השנים האחרונות האוכלוסייה הוכפלה."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "이 도시의 평균 연령은 35세입니다. 인구의 약 3분의 1은 20대이고 거의 절반이 대학을 졸업했습니다. 소수의 주민만 농업에 종사합니다. 지난 10년간 인구는 두 배가 되었습니다.",
+     "en": "The average age in this city is 35. Around a third of the population is in their twenties and nearly half are graduates. Only a minority work in agriculture. Over the last ten years the population has doubled."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהו הגיל הממוצע בעיר?",
+      "options": [
+       "35",
+       "25",
+       "45"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "תחנת חדשות."
+      },
+      {
+       "s": "B",
+       "t": "בסקר הזה הגיבו בערך אלף איש."
+      },
+      {
+       "s": "A",
+       "t": "מה הייתה דעת רוב המשיבים?"
+      },
+      {
+       "s": "B",
+       "t": "בסביבות 70% הסכימו."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "기자: 방송국입니다.\n전문가: 이번 설문에서는 약 천 명이 응답했습니다.\n기자: 응답자의 대다수는 어떤 의견이었나요?\n전문가: 약 70%가 찬성했습니다.",
+     "en": "Reporter: News station.\nExpert: In this survey around a thousand people responded.\nReporter: What was the view of the majority of respondents?\nExpert: Around 70% agreed."
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "בערך ______ איש הגיבו",
+      "answers": [
+       "אלף"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "בסביבות ______ הסכימו",
+      "answers": [
+       "70%",
+       "70"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ הסטודנטים הסכימו.\n2) ___ חצי הגיבו.\n3) ___ לשנה שעברה, הוא עלה בעשרה אחוז.",
+    "trans": {
+     "ko": "1) 대다수의 학생이 찬성했어요. 2) 거의 절반이 응답했어요. 3) 작년과 비교하면 10% 늘었어요.",
+     "en": "1) The majority of students agreed. 2) Nearly half responded. 3) Compared with last year, it rose by 10%."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ הסטודנטים הסכימו.",
+      "options": [
+       "רוב",
+       "מיעוט",
+       "רבע"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ חצי הגיבו.",
+      "options": [
+       "כמעט",
+       "בהשוואה",
+       "אחוז"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "___ לשנה שעברה, הוא עלה בעשרה אחוז.",
+      "options": [
+       "בהשוואה",
+       "בגלל",
+       "לפי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "הגיל הממוצע בעיר הזאת הוא שלושים וחמישה. בערך (1) מהאוכלוסייה בשנות העשרים לחייהם וכמעט חצי הם בעלי תואר. רק (2) עובד בחקלאות. בעשר השנים האחרונות האוכלוסייה (3).",
+    "trans": {
+     "ko": "이 도시의 평균 연령은 35세입니다. 인구의 약 3분의 1은 20대이고 거의 절반이 대학을 졸업했습니다. 소수의 주민만 농업에 종사합니다. 지난 10년간 인구는 두 배가 되었습니다.",
+     "en": "The average age in this city is 35. Around a third of the population is in their twenties and nearly half are graduates. Only a minority work in agriculture. Over the last ten years the population has doubled."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "שליש",
+       "שלישי",
+       "שלוש"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "מיעוט",
+       "רוב",
+       "כל"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "הוכפלה",
+       "הוכפל",
+       "הכפילו"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "תוצאות סקר\nמבין 1,000 משיבים, בערך 60% העדיפו לעבוד מהבית. רבע העדיפו את המשרד והשאר לא הביעו דעה. זמן העבודה הממוצע היה שבע וחצי שעות ביום.",
+    "trans": {
+     "ko": "설문 결과\n응답자 1,000명 중 약 60%가 재택근무를 선호했다. 4분의 1은 사무실 근무를 선호했고 나머지는 의견이 없었다. 평균 근무 시간은 하루 7.5시간이었다.",
+     "en": "SURVEY RESULTS\nOf 1,000 respondents, around 60% preferred working from home. A quarter preferred the office and the rest had no opinion. The average working time was 7.5 hours a day."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה העדיפו בערך 60%?",
+      "options": [
+       "לעבוד מהבית",
+       "לעבוד במשרד",
+       "לא לעבוד"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "כמה שעות עבדו בממוצע?",
+      "options": [
+       "שבע וחצי שעות",
+       "שמונה שעות",
+       "שש שעות"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "בכיתה של ג'יהו כמעט שני שלישים מהתלמידים מרכיבים משקפיים. רק מיעוט מרכיב עדשות מגע. ראיית העין הממוצעת היא 0.7.",
+    "trans": {
+     "ko": "지후네 반에서는 학생의 거의 3분의 2가 안경을 써요. 소수의 학생만 렌즈를 써요. 평균 시력은 0.7이에요.",
+     "en": "In Jihu's class nearly two thirds of the students wear glasses. Only a minority wear contact lenses. The average eyesight is 0.7."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "כמעט שני שלישים מרכיבים משקפיים.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "רוב התלמידים מרכיבים עדשות מגע.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "ראיית העין הממוצעת היא 1.0.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה מראות הסטטיסטיקות?",
+    "read": "ma marot hastatistikot?",
+    "ko": "통계는 뭘 보여 줘요?",
+    "en": "What do the statistics show?",
+    "situation": {
+     "ko": "통계를 물을 때",
+     "en": "Asking about statistics"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "רב הסטודנטים מרצים.",
+    "read": "rov hastudentim merutsim.",
+    "ko": "대다수의 학생이 찬성했어요.",
+    "en": "The majority of students agreed.",
+    "situation": {
+     "ko": "다수를 말할 때",
+     "en": "Describing a majority"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "רק מעוט התנגד.",
+    "read": "rak mi'ut hitnaged.",
+    "ko": "소수의 사람만 반대했어요.",
+    "en": "Only a minority objected.",
+    "situation": {
+     "ko": "소수를 말할 때",
+     "en": "Describing a minority"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "כמעט חצי הגיבו.",
+    "read": "kimat khatsi hegivu.",
+    "ko": "거의 절반이 응답했어요.",
+    "en": "Nearly half responded.",
+    "situation": {
+     "ko": "근사치를 말할 때",
+     "en": "Approximating"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הוא עלה בערך בעשרים אחוז.",
+    "read": "hu ala be'erekh be'esrim akhuz.",
+    "ko": "약 20%가 늘었어요.",
+    "en": "It increased by around 20%.",
+    "situation": {
+     "ko": "비율을 말할 때",
+     "en": "Giving a percentage"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "המחיר הוכפל.",
+    "read": "hamkhir hukhpal.",
+    "ko": "가격이 두 배가 되었어요.",
+    "en": "The price doubled.",
+    "situation": {
+     "ko": "배수를 말할 때",
+     "en": "Describing a multiple"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "בהשואה לשנה שעברה, הוא עלה בעשרה אחוז.",
+    "read": "behashva'a lashana she'avra, hu ala ba'asara akhuz.",
+    "ko": "작년과 비교하면 10% 늘었어요.",
+    "en": "Compared with last year, it rose by 10%.",
+    "situation": {
+     "ko": "비교할 때",
+     "en": "Making a comparison"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "הגיל הממצע הוא שלושים וחמש.",
+    "read": "hagil hammutsa hu sheloshim vekhamesh.",
+    "ko": "평균 나이는 35세예요.",
+    "en": "The average age is 35.",
+    "situation": {
+     "ko": "평균을 말할 때",
+     "en": "Stating the average"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "רב ה~ ~.",
+    "read": "rov ah~ ~.",
+    "ko": "대다수 / 소수",
+    "en": "the majority / a minority of + plural."
+   },
+   {
+    "id": "w2",
+    "t": "רק מעוט ~.",
+    "read": "rak mi'ut ~.",
+    "ko": "거의 / 약",
+    "en": "nearly / around / approximately + number."
+   },
+   {
+    "id": "w3",
+    "t": "~ שני שלישים ~.",
+    "read": "~ shenei shelishim ~.",
+    "ko": "~의 3분의 1",
+    "en": "a third of / two thirds of …"
+   },
+   {
+    "id": "w4",
+    "t": "בהשואה ל~, ~.",
+    "read": "behashva'a le~, ~.",
+    "ko": "~와 비교하면",
+    "en": "compared with / in comparison to …"
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "통계를 설명하는 4문장을 써 보세요. majority, minority, 분수나 비율, 평균을 사용하세요.",
+    "en": "Write 4 sentences about statistics, using majority, minority, a fraction or percentage, and an average."
+   },
+   "must_include": [
+    {
+     "label": "רוב ה~",
+     "match": [
+      "רוב ה"
+     ]
+    },
+    {
+     "label": "מיעוט",
+     "match": [
+      "מיעוט"
+     ]
+    },
+    {
+     "label": "שני שלישים",
+     "match": [
+      "שני שלישים"
+     ]
+    },
+    {
+     "label": "בהשוואה ל~",
+     "match": [
+      "בהשוואה ל"
+     ]
+    }
+   ],
+   "model": "רוב הסטודנטים שנשאלו היו מרוצים מהשיעורים המקוונים. רק מיעוט לא היה מרוצה. בערך שני שלישים השתמשו בהם יותר משעתיים ביום בממוצע. בהשוואה לשנה שעברה שביעות הרצון עלתה.",
+   "model_trans": {
+    "ko": "설문에 응답한 학생의 대다수가 온라인 수업에 만족했습니다. 소수의 학생만 불만이었습니다. 약 3분의 2가 하루 평균 두 시간 이상 사용했습니다. 작년과 비교하면 만족도는 10% 올랐습니다.",
+    "en": "The majority of students surveyed were satisfied with online classes. Only a minority were dissatisfied. Around two thirds used it for more than two hours a day on average. Compared with last year, satisfaction rose by 10%."
+   }
+  }
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "meta": {
+  "id": "he_b2_u04",
+  "lang": "he",
+  "family": "mideast",
+  "level": "b2",
+  "unit": 4,
+  "concept": "B2.U04",
+  "status": "live",
+  "title": {
+   "target": "מבני גרימה",
+   "ko": "사역과 have/get something done 심화",
+   "en": "Causative structures"
+  }
+ },
+ "vocab": [
+  {
+   "id": "v1",
+   "t": "לְתַקֵּן",
+   "pos": "verb",
+   "read": "letaken",
+   "ko": "수리하다",
+   "en": "repair",
+   "ex": {
+    "t": "נתתי לתקן את המחשב.",
+    "read": "natati letaken et hamakhshev.",
+    "ko": "저는 컴퓨터를 수리받았어요.",
+    "en": "I had my computer repaired."
+   }
+  },
+  {
+   "id": "v2",
+   "t": "לְהַתְקִין",
+   "pos": "verb",
+   "read": "lehatkin",
+   "ko": "설치하다",
+   "en": "install",
+   "ex": {
+    "t": "התקנו לנו מזגן חדש.",
+    "read": "hitkanu lanu mazgan khadash.",
+    "ko": "우리는 새 에어컨을 설치했어요.",
+    "en": "We had a new air conditioner installed."
+   }
+  },
+  {
+   "id": "v3",
+   "t": "לִבְדֹּק",
+   "pos": "verb",
+   "read": "livdok",
+   "ko": "점검하다",
+   "en": "inspect",
+   "ex": {
+    "t": "נתתי לבדק את המעלית.",
+    "read": "nitati livdok et hama'alit.",
+    "ko": "엔지니어가 기계를 점검해요.",
+    "en": "An engineer inspects the machine."
+   }
+  },
+  {
+   "id": "v4",
+   "t": "מֶרְכַּז שֵׁרוּת",
+   "pos": "noun",
+   "read": "merkaz sherut",
+   "ko": "서비스 센터",
+   "en": "service centre",
+   "ex": {
+    "t": "הגעתי למרכז השרות.",
+    "read": "higati lemerkaz hasherut.",
+    "ko": "서비스 센터는 월요일에 열어요.",
+    "en": "The service centre opens on Mondays."
+   }
+  },
+  {
+   "id": "v5",
+   "t": "לְנַקּוֹת",
+   "pos": "verb",
+   "read": "lenakot",
+   "ko": "청소하다",
+   "en": "clean",
+   "ex": {
+    "t": "הזמנו אנשים לנקות את הבית.",
+    "read": "hizmanu anashim lenakot et habayit.",
+    "ko": "집을 전문 업체에 청소받았어요.",
+    "en": "We had the house cleaned by professionals."
+   }
+  },
+  {
+   "id": "v6",
+   "t": "לְאַפְשֵׁר",
+   "pos": "verb",
+   "read": "le'afsher",
+   "ko": "허락하다",
+   "en": "allow",
+   "ex": {
+    "t": "הורי מאפשרים לי לשבת עד מאחר.",
+    "read": "horay me'afshrim li lashevet ad me'ukhar.",
+    "ko": "부모님은 제가 늦게까지 놀게 허락하세요.",
+    "en": "My parents let me stay out late."
+   }
+  },
+  {
+   "id": "v7",
+   "t": "לְהַכְרִיחַ",
+   "pos": "verb",
+   "read": "lehakhriakh",
+   "ko": "강요하다",
+   "en": "force",
+   "ex": {
+    "t": "הוא הכריח אותי ללכת.",
+    "read": "hu hikhriakh oti lalekhet.",
+    "ko": "아무도 그에게 서명을 강요하지 않았어요.",
+    "en": "Nobody forced him to sign."
+   }
+  },
+  {
+   "id": "v8",
+   "t": "לְשַׁכְנֵעַ",
+   "pos": "verb",
+   "read": "leshakhne'a",
+   "ko": "설득하다",
+   "en": "persuade",
+   "ex": {
+    "t": "היא שכנעה אותי לבוא.",
+    "read": "hi shikhna oti lavo.",
+    "ko": "그녀가 나를 설득해서 함께 가게 했어요.",
+    "en": "She got me to go with her."
+   }
+  },
+  {
+   "id": "v9",
+   "t": "לְגָרֹם",
+   "pos": "phrase",
+   "read": "legarom",
+   "ko": "하게 하다",
+   "en": "make sb do",
+   "ex": {
+    "t": "הסרט גרם לי לבכות.",
+    "read": "haseret garam li livkot.",
+    "ko": "그 영화는 나를 울게 했어요.",
+    "en": "The film made me cry."
+   }
+  },
+  {
+   "id": "v10",
+   "t": "לְהִזְמִין עֲבוֹדָה",
+   "pos": "phrase",
+   "read": "lehizmin avoda",
+   "ko": "주문 제작하다",
+   "en": "have made to order",
+   "ex": {
+    "t": "הזמנתי עבודה במדה.",
+    "read": "hizmanti avoda bemida.",
+    "ko": "그 재킷은 주문 제작했어요.",
+    "en": "I had the jacket made to order."
+   }
+  }
+ ],
+ "grammar": {
+  "title": {
+   "ko": "사역 구조: תיקנתי / התקנתי (אצל ~) · גרם לי ל~ · נתן לי ל~ · שכנע אותי ל~",
+   "en": "Causative structures: תיקנתי / התקנתי (אצל ~) · גרם לי ל~ · נתן לי ל~ · שכנע אותי ל~"
+  },
+  "explain": {
+   "ko": "히브리어에는 'have + 목적어 + 과거분사'에 해당하는 구조가 없고, '맡기다 / 주문하다 / 시키다' 동사로 말합니다: נתתי לתקן את המחשב · הזמנו להתקין מזגן · תיקנתי את המחשב אצל טכנאי. 'make + 사람 + 동사'는 'גרם לי ל + 부정사' 또는 'הכריח אותי ל + 부정사': הסרט גרם לי לבכות. 'let'은 'נתן לי / איפשר לי ל + 부정사': ההורים שלי נתנו לי להישאר עד מאוחר. 'get + 사람 + to'는 'שכנע אותי ל + 부정사': היא שכנעה אותי ללכת איתה. 질문: מה אתה עושה כשהמחשב מתקלקל? 대답: אני נותן לתקן אותו במרכז השירות.",
+   "en": "Hebrew has no direct 'have + object + past participle' structure; it uses verbs of entrusting, ordering or causing: נתתי לתקן את המחשב · הזמנו להתקין מזגן · תיקנתי את המחשב אצל טכנאי. 'Make + person + verb' = גרם לי ל + infinitive or הכריח אותי ל + infinitive: הסרט גרם לי לבכות. 'Let' = נתן לי / איפשר לי ל + infinitive: ההורים שלי נתנו לי להישאר עד מאוחר. 'Get + person + to' = שכנע אותי ל + infinitive: היא שכנעה אותי ללכת איתה. Ask: מה אתה עושה כשהמחשב מתקלקל? Answer: אני נותן לתקן אותו במרכז השירות."
+  },
+  "table": {
+   "head": [
+    "영어 / English",
+    "히브리어 / עברית",
+    "예 / דוגמה"
+   ],
+   "rows": [
+    [
+     "have sth repaired",
+     "לתת לתקן / לתקן אצל ~",
+     "נתתי לתקן את המחשב."
+    ],
+    [
+     "make sb do",
+     "גרם לי / הכריח אותי ל~",
+     "הסרט גרם לי לבכות."
+    ],
+    [
+     "let sb do",
+     "נתן לי / איפשר לי ל~",
+     "נתנו לי להישאר."
+    ],
+    [
+     "get sb to do",
+     "שכנע אותי ל~",
+     "היא שכנעה אותי ללכת."
+    ]
+   ]
+  },
+  "notes": [
+   {
+    "ko": "'have + 과거분사'는 '맡기다 / 시키다'로 바꿉니다.",
+    "en": "Causative have becomes entrusting verbs."
+   },
+   {
+    "ko": "'גרם ל'는 '~하게 만들었다'입니다.",
+    "en": "גרם ל = made someone do."
+   },
+   {
+    "ko": "'שכנע ל'는 '설득해서 ~하게 했다'입니다.",
+    "en": "שכנע ל = got someone to."
+   }
+  ],
+  "examples": [
+   {
+    "t": "נתתי לתקן את המחשב שלי.",
+    "read": "natati letaken et hamakhshev sheli.",
+    "ko": "저는 컴퓨터를 수리받았어요.",
+    "en": "I had my computer repaired."
+   },
+   {
+    "t": "התקנו לנו מזגן חדש.",
+    "read": "hitkanu lanu mazgan khadash.",
+    "ko": "우리는 새 에어컨을 설치했어요.",
+    "en": "We got a new air conditioner installed."
+   },
+   {
+    "t": "הסרט גרם לי לבכות.",
+    "read": "haseret garam li livkot.",
+    "ko": "그 영화는 나를 울게 했어요.",
+    "en": "The film made me cry."
+   },
+   {
+    "t": "הורי נתנו לי להשאר עד מאחר.",
+    "read": "horay natnu li lehisha'er ad me'ukhar.",
+    "ko": "부모님은 제가 늦게까지 놀게 허락하세요.",
+    "en": "My parents let me stay out late."
+   },
+   {
+    "t": "היא שכנעה אותי ללכת אתה.",
+    "read": "hi shikhna oti lalekhet itah.",
+    "ko": "그녀가 나를 설득해서 함께 가게 했어요.",
+    "en": "She got me to go with her."
+   }
+  ],
+  "practice": [
+   {
+    "type": "mc",
+    "q": "___ לתקן את המחשב שלי בשבוע שעבר.",
+    "options": [
+     "נתתי",
+     "תיקנתי בעצמי",
+     "שבר"
+    ],
+    "answer": 0,
+    "id": "g1"
+   },
+   {
+    "type": "mc",
+    "q": "הסרט ___ לי לבכות.",
+    "options": [
+     "גרם",
+     "נתן",
+     "שכנע"
+    ],
+    "answer": 0,
+    "id": "g2"
+   },
+   {
+    "type": "mc",
+    "q": "ההורים שלי ___ לי להישאר עד מאוחר.",
+    "options": [
+     "נתנו",
+     "גרמו",
+     "הכריחו"
+    ],
+    "answer": 0,
+    "id": "g3"
+   },
+   {
+    "type": "mc",
+    "q": "היא ___ אותי ללכת איתה.",
+    "options": [
+     "שכנעה",
+     "נתנה",
+     "גרמה"
+    ],
+    "answer": 0,
+    "id": "g4"
+   }
+  ]
+ },
+ "listening": {
+  "video_id": null,
+  "items": [
+   {
+    "id": "l1",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מה אתה עושה כשהמחשב מתקלקל?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 컴퓨터가 고장 나면 어떻게 하세요?",
+     "en": "(Question) What do you do when your computer breaks down?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "אני נותן לתקן אותו במרכז השירות.",
+       "אני בן עשר.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l2",
+    "format": "qr",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "כל כמה זמן אתה גוזר שיער?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "(질문) 머리는 얼마나 자주 자르세요?",
+     "en": "(Question) How often do you have your hair cut?"
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מהי התשובה המתאימה?",
+      "options": [
+       "פעם בחודש.",
+       "השעה תשע.",
+       "בסיאול."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l3",
+    "format": "conv",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "הלפטופ שלי מקולקל."
+      },
+      {
+       "s": "B",
+       "t": "כדאי שתיתן לתקן אותו במרכז השירות. אני נתתי לתקן את שלי בשבוע שעבר."
+      },
+      {
+       "s": "A",
+       "t": "כמה זמן זה לקח?"
+      },
+      {
+       "s": "B",
+       "t": "בדקו ותיקנו יום אחד. אבל זה עלה קצת."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "A: 노트북이 고장 났어.\nB: 서비스 센터에서 고치게 하는 게 좋아. 나도 지난주에 수리받았어.\nA: 얼마나 걸렸어?\nB: 하루 만에 점검하고 고쳐 줬어. 수리비는 좀 들었지만.",
+     "en": "A: My laptop is broken.\nB: You should have it repaired at the service centre. I had mine repaired last week.\nA: How long did it take?\nB: They inspected and fixed it in one day. It cost a bit, though."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "כמה זמן לקח התיקון?",
+      "options": [
+       "יום אחד",
+       "שבוע",
+       "שעה"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l4",
+    "format": "talk",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "בחודש שעבר נתנו לאנשי מקצוע לנקות את הבית. הזמנו גם להתקין מזגן חדש ולהחליף את החלונות. היה קשה מדי לעשות את זה בעצמנו. הכול הסתיים בתוך שבוע."
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "우리는 지난달에 집을 전문 업체에 맡겨 청소받았어요. 새 에어컨도 설치했고 창문도 교체받았어요. 직접 하기에는 너무 힘들었기 때문이에요. 모든 일이 일주일 안에 끝났어요.",
+     "en": "Last month we had the house cleaned by professionals. We also had a new air conditioner installed and the windows replaced. It would have been too difficult to do ourselves. Everything was finished within a week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "למה השתמשו באנשי מקצוע?",
+      "options": [
+       "היה קשה מדי לעשות לבד",
+       "זה היה זול",
+       "אף אחד לא היה בבית"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "format": "form",
+    "tts": {
+     "speakers": [
+      {
+       "id": "A",
+       "voice": "female"
+      },
+      {
+       "id": "B",
+       "voice": "male"
+      }
+     ],
+     "lines": [
+      {
+       "s": "A",
+       "t": "מרכז שירות."
+      },
+      {
+       "s": "B",
+       "t": "אני רוצה שיבדקו את המזגן שלי."
+      },
+      {
+       "s": "A",
+       "t": "טכנאי יכול להגיע ביום רביעי."
+      },
+      {
+       "s": "B",
+       "t": "כמה זה יעלה?"
+      }
+     ]
+    },
+    "audio": {
+     "start": null,
+     "end": null
+    },
+    "trans": {
+     "ko": "직원: 서비스 센터입니다.\n손님: 제 에어컨을 점검받고 싶어요.\n직원: 수요일에 엔지니어가 방문할 수 있습니다.\n손님: 비용은 얼마인가요?",
+     "en": "Staff: Service centre.\nGuest: I'd like to have my air conditioner inspected.\nStaff: An engineer can visit on Wednesday.\nGuest: How much will it cost?"
+    },
+    "questions": [
+     {
+      "type": "blank",
+      "q": "האורח רוצה שיבדקו את ה______",
+      "answers": [
+       "מזגן"
+      ]
+     },
+     {
+      "type": "blank",
+      "q": "הטכנאי יכול להגיע ביום ______",
+      "answers": [
+       "רביעי"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "items": [
+   {
+    "id": "r1",
+    "format": "incomplete",
+    "passage": "1) ___ לתקן את המחשב שלי.\n2) הסרט ___ לי לבכות.\n3) היא שכנעה אותי ___ איתה.",
+    "trans": {
+     "ko": "1) 저는 컴퓨터를 수리받았어요. 2) 그 영화는 나를 울게 했어요. 3) 그녀가 나를 설득해서 함께 가게 했어요.",
+     "en": "1) I had my computer repaired. 2) The film made me cry. 3) She got me to go with her."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "___ לתקן את המחשב שלי.",
+      "options": [
+       "נתתי",
+       "תיקנתי בעצמי",
+       "שבר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "הסרט ___ לי לבכות.",
+      "options": [
+       "גרם",
+       "נתן",
+       "שכנע"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "היא שכנעה אותי ___ איתה.",
+      "options": [
+       "ללכת",
+       "הולך",
+       "הלכתי"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "format": "textcomp",
+    "passage": "בחודש שעבר (1) לאנשי מקצוע לנקות את הבית. הזמנו גם להתקין מזגן חדש ולהחליף את (2). היה קשה מדי לעשות את זה (3), והכול הסתיים בתוך שבוע.",
+    "trans": {
+     "ko": "우리는 지난달에 집을 전문 업체에 맡겨 청소받았어요. 새 에어컨도 설치했고 창문도 교체받았어요. 직접 하기에는 너무 힘들었기 때문이에요. 모든 일이 일주일 안에 끝났어요.",
+     "en": "Last month we had the house cleaned by professionals. We also had a new air conditioner installed and the windows replaced. It would have been too difficult to do ourselves. Everything was finished within a week."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "(1)",
+      "options": [
+       "נתנו",
+       "נתן",
+       "נותנים"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(2)",
+      "options": [
+       "החלונות",
+       "החלון",
+       "חלונות"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "(3)",
+      "options": [
+       "בעצמנו",
+       "בעצמי",
+       "לבד שלהם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "format": "short",
+    "passage": "הודעה\nטכנאי יבדוק את המעלית של הבניין ביום שישי. בקשה לדיירים להשתמש במדרגות בין השעות 10:00 ל-14:00 באותו יום. אנו מתנצלים על אי הנוחות.",
+    "trans": {
+     "ko": "공지\n오는 금요일에 엔지니어가 건물의 엘리베이터를 점검할 예정입니다. 입주민 여러분은 그날 오전 10시부터 오후 2시까지 계단을 이용해 주세요. 불편을 드려 죄송합니다.",
+     "en": "NOTICE\nAn engineer will inspect the building's lift this Friday. Residents are asked to use the stairs from 10 a.m. to 2 p.m. that day. We apologise for the inconvenience."
+    },
+    "questions": [
+     {
+      "type": "mc",
+      "q": "מה יעשה הטכנאי ביום שישי?",
+      "options": [
+       "יבדוק את המעלית",
+       "יצבע את הבניין",
+       "ינקה את המדרגות"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "mc",
+      "q": "מה מבקשים מהדיירים?",
+      "options": [
+       "להשתמש במדרגות",
+       "להישאר בבית",
+       "לשלם"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "format": "tfng",
+    "passage": "סומי שכנעה את חברתה להירשם איתה לחוג בישול. בהתחלה החברה היססה, אבל נהנתה בשיעור הראשון. עכשיו הן הולכות יחד כל שבוע.",
+    "trans": {
+     "ko": "수미는 친구를 설득해서 함께 요리 수업에 등록하게 했어요. 처음에 친구는 망설였지만 첫 수업 후 즐거워했어요. 지금은 둘이 매주 함께 가요.",
+     "en": "Sumi got her friend to sign up for a cooking class with her. At first the friend hesitated but enjoyed the first class. Now they go together every week."
+    },
+    "questions": [
+     {
+      "type": "tfng",
+      "q": "סומי שכנעה את חברתה להצטרף לחוג.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "tfng",
+      "q": "החברה שנאה את השיעור הראשון.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "tfng",
+      "q": "הן הולכות בימי שישי.",
+      "options": [
+       "נכון",
+       "לא נכון",
+       "לא מוזכר"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "expressions": [
+   {
+    "id": "s1",
+    "t": "מה אתה עושה כשהמחשב מתקלקל?",
+    "read": "ma ata ose keshehamakhshev mitkalkel?",
+    "ko": "컴퓨터가 고장 났는데 어떻게 하셨어요?",
+    "en": "Your computer broke down. What did you do?",
+    "situation": {
+     "ko": "문제 해결 방식을 물을 때",
+     "en": "Asking how a problem was solved"
+    }
+   },
+   {
+    "id": "s2",
+    "t": "אני נותן לתקן אותו במרכז השרות.",
+    "read": "ani noten letaken oto bemerkaz hasherut.",
+    "ko": "저는 컴퓨터를 수리받았어요.",
+    "en": "I had my computer repaired.",
+    "situation": {
+     "ko": "서비스를 받았을 때",
+     "en": "Saying you received a service"
+    }
+   },
+   {
+    "id": "s3",
+    "t": "התקנו לנו מזגן חדש.",
+    "read": "hitkanu lanu mazgan khadash.",
+    "ko": "우리는 새 에어컨을 설치했어요.",
+    "en": "We got a new air conditioner installed.",
+    "situation": {
+     "ko": "업체에 맡겼을 때",
+     "en": "Using a professional"
+    }
+   },
+   {
+    "id": "s4",
+    "t": "הסרט גרם לי לבכות.",
+    "read": "haseret garam li livkot.",
+    "ko": "그 영화는 나를 울게 했어요.",
+    "en": "The film made me cry.",
+    "situation": {
+     "ko": "감정을 유발했을 때",
+     "en": "Saying what caused a reaction"
+    }
+   },
+   {
+    "id": "s5",
+    "t": "הורי נתנו לי להשאר עד מאחר.",
+    "read": "horay natnu li lehisha'er ad me'ukhar.",
+    "ko": "부모님은 제가 늦게까지 놀게 허락하세요.",
+    "en": "My parents let me stay out late.",
+    "situation": {
+     "ko": "허락을 말할 때",
+     "en": "Saying what is allowed"
+    }
+   },
+   {
+    "id": "s6",
+    "t": "היא שכנעה אותי ללכת אתה.",
+    "read": "hi shikhna oti lalekhet itah.",
+    "ko": "그녀가 나를 설득해서 함께 가게 했어요.",
+    "en": "She got me to go with her.",
+    "situation": {
+     "ko": "설득의 결과를 말할 때",
+     "en": "Describing persuasion"
+    }
+   },
+   {
+    "id": "s7",
+    "t": "אני גוזז שער פעם בחדש.",
+    "read": "ani gozez se'ar pa'am bekhodesh.",
+    "ko": "저는 머리를 한 달에 한 번 자르게 해요.",
+    "en": "I have my hair cut once a month.",
+    "situation": {
+     "ko": "정기적인 서비스를 말할 때",
+     "en": "Talking about regular services"
+    }
+   },
+   {
+    "id": "s8",
+    "t": "כמה עלה התקון?",
+    "read": "kama ala hatikun?",
+    "ko": "수리비는 얼마나 들었어요?",
+    "en": "How much did the repair cost?",
+    "situation": {
+     "ko": "비용을 물을 때",
+     "en": "Asking about the cost"
+    }
+   }
+  ]
+ },
+ "writing": {
+  "expressions": [
+   {
+    "id": "w1",
+    "t": "נתתי לתקן את ~.",
+    "read": "natati letaken et ~.",
+    "ko": "~을 (남에게) ~받다.",
+    "en": "have + object + past participle."
+   },
+   {
+    "id": "w2",
+    "t": "~ גרם לי ל~.",
+    "read": "~ garam li le~.",
+    "ko": "~하게 만들다.",
+    "en": "make + person + base verb."
+   },
+   {
+    "id": "w3",
+    "t": "הורי נתנו לי ל~.",
+    "read": "horay natnu li le~.",
+    "ko": "~하게 허락하다.",
+    "en": "let + person + base verb."
+   },
+   {
+    "id": "w4",
+    "t": "היא שכנעה אותי ל~.",
+    "read": "hi shikhna oti le~.",
+    "ko": "~하도록 설득하다/시키다.",
+    "en": "get + person + to + base verb."
+   }
+  ],
+  "task": {
+   "prompt": {
+    "ko": "서비스를 받은 일이나 누군가에게 시킨 일을 사역 구조로 4문장 써 보세요.",
+    "en": "Write 4 sentences about services you had done or things you got people to do, using causative structures."
+   },
+   "must_include": [
+    {
+     "label": "נתתי לתקן",
+     "match": [
+      "נתתי לתקן",
+      "הזמנתי"
+     ]
+    },
+    {
+     "label": "גרם לי ל~",
+     "match": [
+      "גרם לי",
+      "גרמו לי"
+     ]
+    },
+    {
+     "label": "תיקנו / בדקו",
+     "match": [
+      "תיקנו",
+      "תיקון",
+      "תוקן"
+     ]
+    },
+    {
+     "label": "בדקו",
+     "match": [
+      "בדקו",
+      "בדיקה",
+      "יבדקו"
+     ]
+    }
+   ],
+   "model": "בשבוע שעבר נתתי לתקן את הלפטופ שלי. בדקו ותיקנו אותו ביום אחד במרכז השירות. ההורים שלי גרמו לי להשאיר אותו למומחים ולא לתקן בעצמי. אז אעשה את אותו הדבר בפעם הבאה.",
+   "model_trans": {
+    "ko": "지난주에 저는 노트북을 수리받았어요. 서비스 센터에서 하루 만에 점검하고 고쳐 줬어요. 부모님은 제가 직접 고치려 하지 않고 전문가에게 맡기게 하셨어요. 그래서 저는 다음에도 이렇게 하려고 해요.",
+    "en": "Last week I had my laptop repaired. The service centre inspected and fixed it in one day. My parents made me leave it to the experts rather than fix it myself. So I'll do the same next time."
+   }
+  }
+ }
+}
